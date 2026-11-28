@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sat Nov 28, 2:02 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sat Nov 28, 2:12 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 70078 | 70042 | 260 (0%) | 1.07% | -$4,827.35 (-57%) | Hold to the close: -$4,827.35 (-57%) |
+| 70080 | 70042 | 260 (0%) | 1.07% | -$4,827.35 (-57%) | Hold to the close: -$4,827.35 (-57%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 8. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,8 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 11/28 2:12:54 PM | SOL | UP | 2.1 min | -0.126% | — | In play | — |
+| 11/28 2:10:59 PM | HYPE | DOWN | 4.0 min | +0.279% | — | In play | — |
 | 11/28 1:58:51 PM | SOL | DOWN | 68 sec | +0.074% | 0¢ | ❌ Lost | -$0.15 |
 | 11/28 1:58:35 PM | ZEC | DOWN | 85 sec | +0.267% | 0¢ | ❌ Lost | $0.00 |
 | 11/28 1:58:35 PM | HYPE | DOWN | 85 sec | +0.135% | 0¢ | ❌ Lost | $0.00 |
@@ -218,8 +220,6 @@
 | 11/28 1:27:09 PM | HYPE | DOWN | 2.9 min | +0.210% | 1¢ | ❌ Lost | -$0.15 |
 | 11/28 1:27:09 PM | SOL | DOWN | 2.9 min | +0.149% | 1¢ | ❌ Lost | -$0.15 |
 | 11/28 1:26:18 PM | DOGE | DOWN | 3.7 min | +0.220% | 1¢ | ❌ Lost | -$0.15 |
-| 11/28 1:14:44 PM | DOGE | DOWN | 16 sec | +0.007% | 0¢ | ❌ Lost | -$0.15 |
-| 11/28 1:14:44 PM | ETH | UP | 16 sec | -0.007% | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
