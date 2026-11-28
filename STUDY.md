@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Nov 28, 3:58 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Nov 28, 4:09 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 78945 | 4372 | 21 (0%) | 1.1% | -$361.80 (-55%) | Hold to the end: -$361.80 (-55%) |
+| 78958 | 4372 | 21 (0%) | 1.1% | -$361.80 (-55%) | Hold to the end: -$361.80 (-55%) |
 
-*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 38. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4372 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 74544 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 74548 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -104,8 +104,8 @@
 | Counter-Strike 2 Game | ✘ | 1978 | 4 | 6% | 3% | -81% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1419 | 6 | 12% | 5% | -61% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| Men's College Basketball Game | partly | 1136 | 5 | 19% | 8% | -59% | -68% | 23 min |
-| Women's College Basketball Game | partly | 1064 | 3 | 14% | 6% | -74% | -75% | 29 min |
+| Men's College Basketball Game | partly | 1137 | 5 | 19% | 8% | -59% | -68% | 23 min |
+| Women's College Basketball Game | partly | 1065 | 3 | 14% | 6% | -74% | -75% | 29 min |
 | eFootball Game | ✘ | 878 | 2 | 2% | 1% | -79% | -97% | 2 min |
 | College Football Game | partly | 756 | 5 | 11% | 5% | -38% | -81% | 23 min |
 | Darts Match | ✘ | 511 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -196,11 +196,11 @@
 | Copa Del Rey Game | ✘ | 85 | 0 | 6% | 5% | -100% | -90% | 40 min |
 | Thai League 1 Game | ✘ | 84 | 0 | 13% | 6% | -100% | -77% | 15 min |
 | NWSL Game | ✔ | 81 | 0 | 6% | 1% | -100% | -89% | 7 min |
+| Chile Liga de Primera Game | ✘ | 81 | 0 | 16% | 4% | -100% | -72% | 14 min |
 | England Women's Super League Game | ✘ | 81 | 0 | 14% | 6% | -100% | -76% | 20 min |
 | Mobile Legends Bang Bang Game | ✘ | 81 | 0 | 0% | 0% | -100% | -100% | 4 min |
 | Czech National Football League Game | ✘ | 81 | 0 | 14% | 7% | -100% | -76% | 11 min |
 | Serbian SuperLiga Game | ✘ | 81 | 0 | 6% | 1% | -100% | -89% | 16 min |
-| Chile Liga de Primera Game | ✘ | 79 | 0 | 15% | 4% | -100% | -74% | 13 min |
 | Scottish Premiership Game | ✘ | 79 | 0 | 9% | 1% | -100% | -85% | 13 min |
 | Brazil NBB Basketball Game | ✘ | 79 | 0 | 6% | 3% | -100% | -89% | 18 min |
 | Israeli Premier League Game | ✘ | 78 | 0 | 6% | 1% | -100% | -89% | 13 min |
@@ -395,9 +395,22 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 11-28 23:07 | Men's College Basketball Game | Louisiana | ✘ | — | — | In play | — |
+| 11-28 23:06 | College Hockey Game | Rensselaer | ✘ | — | — | In play | — |
+| 11-28 23:06 | Russia Liga Pro Match | Zelenskii Roman | ✘ | — | — | In play | — |
+| 11-28 23:05 | Russia Liga Pro Match | SHipitsyn Gennadii | ✘ | — | — | In play | — |
+| 11-28 23:03 | Men's College Basketball Game | Mount St. Mary's | ✘ | — | — | In play | — |
+| 11-28 23:02 | College Football Game | Virginia Tech | ✔ | 12:22 - 4th · UVA 23 - VT 7 | — | In play | — |
+| 11-28 23:01 | College Football Game | Cincinnati | ✔ | 2:12 - 3rd · CIN 10 - BYU 28 | — | In play | — |
+| 11-28 23:00 | Women's College Basketball Game | Cal State Northridge | ✘ | — | — | In play | — |
+| 11-28 23:00 | eSoccer Game | Spurs (Mei) | ✘ | — | — | In play | — |
+| 11-28 23:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-28 23:00 | eBasketball Game | Dallas Mavericks (Devin) | ✘ | — | — | In play | — |
+| 11-28 23:00 | Bolivia Premier Division Game | Tie | ✘ | — | — | In play | — |
+| 11-28 23:00 | College Football Game | Duke | ✔ | 4:30 - 3rd · DUKE 7 - WAKE 24 | — | In play | — |
 | 11-28 22:54 | Valorant game winner | SO TEM VELHO | ✘ | — | — | In play | — |
 | 11-28 22:52 | Men's College Basketball Game | American | ✘ | — | — | In play | — |
-| 11-28 22:51 | Women's College Basketball Game | Liberty | ✘ | — | — | In play | — |
+| 11-28 22:51 | Women's College Basketball Game | Liberty | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 11-28 22:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-28 22:49 | eSoccer Game | RCD Mallorca (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-28 22:49 | eFootball Game | Buffalo (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -412,19 +425,6 @@
 | 11-28 22:45 | eSoccer Game | Arsenal (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-28 22:45 | eSoccer Game | Chelsea (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-28 22:45 | eBasketball Game | Indiana Pacers (Tyler) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:44 | College Football Game | UCLA | ✔ | 8:54 - 3rd · USC 28 - UCLA 3 | — | In play | — |
-| 11-28 22:44 | Men's College Basketball Game | Delaware | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:42 | Russia Liga Pro Match | Fursov Pavel | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:41 | eSoccer Game | Universitario (Vini) | ✘ | — | 28¢ | ❌ Lost | -$0.15 |
-| 11-28 22:40 | College Football Game | Western Illinois | ✘ | — | — | In play | — |
-| 11-28 22:38 | Chile Liga de Primera Game | Tie | ✘ | — | — | In play | — |
-| 11-28 22:35 | Chile Liga de Primera Game | Deportes Limache | ✘ | — | — | In play | — |
-| 11-28 22:35 | eSoccer Game | Real Madrid (Strudl) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:34 | Liga Portugal Game | Estrela Amadora | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:34 | College Football Game | Troy | ✔ | 1:54 - 4th · TROY 7 - ARST 14 | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:31 | eSoccer Game | Manchester City (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
