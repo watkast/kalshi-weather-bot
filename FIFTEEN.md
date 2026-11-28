@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sat Nov 28, 6:16 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sat Nov 28, 6:26 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 69957 | 69921 | 259 (0%) | 1.07% | -$4,828.00 (-57%) | Hold to the close: -$4,828.00 (-57%) |
+| 69960 | 69921 | 259 (0%) | 1.07% | -$4,828.00 (-57%) | Hold to the close: -$4,828.00 (-57%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 11/28 6:26:01 AM | BNB | UP | 4.0 min | -0.211% | — | In play | — |
+| 11/28 6:25:46 AM | DOGE | UP | 4.2 min | -0.272% | — | In play | — |
+| 11/28 6:24:09 AM | ETH | UP | 5.8 min | -0.230% | — | In play | — |
 | 11/28 6:14:57 AM | BNB | DOWN | 2 sec | -0.007% | 0¢ | ❌ Lost | $0.00 |
 | 11/28 6:14:27 AM | NEAR | UP | 32 sec | -0.212% | 0¢ | ❌ Lost | $0.00 |
 | 11/28 6:14:27 AM | DOGE | UP | 32 sec | -0.147% | 0¢ | ❌ Lost | $0.00 |
@@ -217,9 +220,6 @@
 | 11/28 5:41:54 AM | NEAR | UP | 3.1 min | -0.341% | 1¢ | ❌ Lost | -$0.15 |
 | 11/28 5:29:21 AM | BNB | UP | 38 sec | -0.036% | 0¢ | ❌ Lost | -$0.15 |
 | 11/28 5:29:21 AM | NEAR | UP | 38 sec | -0.150% | 0¢ | ❌ Lost | -$0.15 |
-| 11/28 5:29:21 AM | XRP | DOWN | 38 sec | +0.053% | 0¢ | ❌ Lost | $0.00 |
-| 11/28 5:29:21 AM | BTC | UP | 38 sec | -0.053% | 0¢ | ❌ Lost | $0.00 |
-| 11/28 5:29:07 AM | ETH | UP | 52 sec | -0.087% | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
