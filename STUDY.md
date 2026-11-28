@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Nov 28, 3:37 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Nov 28, 3:48 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 78922 | 4370 | 21 (0%) | 1.1% | -$361.50 (-55%) | Hold to the end: -$361.50 (-55%) |
+| 78938 | 4370 | 21 (0%) | 1.1% | -$361.50 (-55%) | Hold to the end: -$361.50 (-55%) |
 
-*In play right now: 40. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 41. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4370 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 74512 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 74527 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -96,16 +96,16 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 37853 | 29 | 1% | 1% | -93% | -98% | 3 min |
-| Russia Liga Pro Match | ✘ | 5002 | 0 | 2% | 1% | -100% | -97% | 4 min |
+| eSoccer Game | ✘ | 37863 | 29 | 1% | 1% | -93% | -98% | 3 min |
+| Russia Liga Pro Match | ✘ | 5003 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3770 | 8 | 4% | 2% | -80% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2171 | 8 | 14% | 6% | -66% | -76% | 4 min |
 | ITF Men's Match | ✘ | 2071 | 5 | 14% | 6% | -77% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 1978 | 4 | 6% | 3% | -81% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1419 | 6 | 12% | 5% | -61% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| Men's College Basketball Game | partly | 1133 | 5 | 19% | 8% | -59% | -68% | 23 min |
-| Women's College Basketball Game | partly | 1060 | 3 | 14% | 6% | -74% | -75% | 29 min |
+| Men's College Basketball Game | partly | 1134 | 5 | 19% | 8% | -59% | -68% | 23 min |
+| Women's College Basketball Game | partly | 1062 | 3 | 14% | 6% | -74% | -75% | 29 min |
 | eFootball Game | ✘ | 877 | 2 | 2% | 1% | -79% | -97% | 2 min |
 | College Football Game | partly | 755 | 5 | 11% | 5% | -38% | -81% | 23 min |
 | Darts Match | ✘ | 511 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -211,7 +211,7 @@
 | Super League Greece Game | ✘ | 77 | 0 | 14% | 3% | -100% | -75% | 14 min |
 | Romanian Liga I Game | ✘ | 77 | 1 | 12% | 4% | +21% | -80% | 13 min |
 | Korea K League Game | ✘ | 76 | 1 | 14% | 7% | +23% | -75% | 9 min |
-| Liga Portugal Game | ✘ | 73 | 0 | 7% | 3% | -100% | -88% | 13 min |
+| Liga Portugal Game | ✘ | 74 | 0 | 7% | 3% | -100% | -88% | 13 min |
 | Taca de Portugal Game | ✘ | 73 | 0 | 16% | 5% | -100% | -72% | 14 min |
 | Vietnam V-League 1 Game | ✘ | 72 | 1 | 4% | 3% | +30% | -93% | 10 min |
 | LNBP Basketball Game | ✘ | 68 | 0 | 10% | 3% | -100% | -82% | 12 min |
@@ -395,36 +395,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 11-28 22:46 | Women's College Basketball Game | Wichita St. | ✘ | — | — | In play | — |
+| 11-28 22:46 | eBasketball Game | Dallas Mavericks (Rodzilla) | ✘ | — | — | In play | — |
+| 11-28 22:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-28 22:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-28 22:45 | eSoccer Game | Flamengo (Bradley) | ✘ | — | — | In play | — |
+| 11-28 22:45 | eSoccer Game | Spurs (Mei) | ✘ | — | — | In play | — |
+| 11-28 22:45 | eSoccer Game | Palmeiras (Frost) | ✘ | — | — | In play | — |
+| 11-28 22:45 | eSoccer Game | Arsenal (Florie) | ✘ | — | — | In play | — |
+| 11-28 22:45 | eSoccer Game | Chelsea (Olive) | ✘ | — | — | In play | — |
+| 11-28 22:45 | eBasketball Game | Indiana Pacers (Tyler) | ✘ | — | — | In play | — |
+| 11-28 22:44 | College Football Game | UCLA | ✔ | 8:54 - 3rd · USC 28 - UCLA 3 | — | In play | — |
+| 11-28 22:44 | Men's College Basketball Game | Delaware | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 22:42 | Russia Liga Pro Match | Fursov Pavel | ✘ | — | — | In play | — |
+| 11-28 22:41 | eSoccer Game | Universitario (Vini) | ✘ | — | — | In play | — |
+| 11-28 22:40 | College Football Game | Western Illinois | ✘ | — | — | In play | — |
+| 11-28 22:38 | Chile Liga de Primera Game | Tie | ✘ | — | — | In play | — |
 | 11-28 22:35 | Chile Liga de Primera Game | Deportes Limache | ✘ | — | — | In play | — |
-| 11-28 22:35 | eSoccer Game | Real Madrid (Strudl) | ✘ | — | — | In play | — |
-| 11-28 22:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-28 22:34 | Liga Portugal Game | Estrela Amadora | ✘ | — | — | In play | — |
+| 11-28 22:35 | eSoccer Game | Real Madrid (Strudl) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 22:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 22:34 | Liga Portugal Game | Estrela Amadora | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-28 22:34 | College Football Game | Troy | ✔ | 1:54 - 4th · TROY 7 - ARST 14 | — | In play | — |
-| 11-28 22:31 | eSoccer Game | Manchester City (Annie) | ✘ | — | — | In play | — |
-| 11-28 22:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-28 22:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-28 22:31 | eSoccer Game | Universitario (Vini) | ✘ | — | — | In play | — |
-| 11-28 22:31 | eSoccer Game | Boca Juniors (Frost) | ✘ | — | — | In play | — |
-| 11-28 22:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-28 22:30 | Russia Liga Pro Match | Utekhin Viktor | ✘ | — | — | In play | — |
-| 11-28 22:30 | Women's College Basketball Game | UT Arlington | ✘ | — | — | In play | — |
-| 11-28 22:30 | eSoccer Game | Chelsea (Olive) | ✘ | — | — | In play | — |
-| 11-28 22:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-28 22:29 | eFootball Game | Philadelphia (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:29 | Women's College Basketball Game | San Diego | ✘ | — | — | In play | — |
-| 11-28 22:29 | Men's College Basketball Game | North Texas | ✘ | — | — | In play | — |
-| 11-28 22:23 | Men's College Basketball Game | Buffalo | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:22 | Men's College Basketball Game | Utah Valley | ✘ | — | — | In play | — |
-| 11-28 22:22 | eSoccer Game | Sevilla FC (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:21 | Men's College Basketball Game | Northern Colorado | ✘ | — | — | In play | — |
-| 11-28 22:20 | Russia Liga Pro Match | Manushin Aleksei | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:20 | Men's College Basketball Game | Liberty | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:19 | Women's College Basketball Game | Coppin St. | ✘ | — | — | In play | — |
-| 11-28 22:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:18 | eSoccer Game | Everton (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:17 | eSoccer Game | Universitario (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 22:17 | eSoccer Game | Boca Juniors (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 22:31 | eSoccer Game | Manchester City (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 22:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 22:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 22:31 | eSoccer Game | Universitario (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 22:31 | eSoccer Game | Boca Juniors (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 22:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 22:30 | Russia Liga Pro Match | Utekhin Viktor | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 22:30 | Women's College Basketball Game | UT Arlington | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 22:30 | eSoccer Game | Chelsea (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
