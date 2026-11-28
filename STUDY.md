@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Nov 28, 12:02 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Nov 28, 12:13 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 78789 | 4350 | 21 (0%) | 1.1% | -$358.50 (-55%) | Hold to the end: -$358.50 (-55%) |
+| 78813 | 4350 | 21 (0%) | 1.1% | -$358.50 (-55%) | Hold to the end: -$358.50 (-55%) |
 
-*In play right now: 68. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 62. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4350 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 74371 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 74401 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -96,16 +96,16 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 37807 | 29 | 1% | 1% | -93% | -98% | 3 min |
-| Russia Liga Pro Match | ✘ | 4995 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 3765 | 8 | 4% | 2% | -80% | -91% | 3 min |
+| eSoccer Game | ✘ | 37817 | 29 | 1% | 1% | -93% | -98% | 3 min |
+| Russia Liga Pro Match | ✘ | 4997 | 0 | 2% | 1% | -100% | -97% | 4 min |
+| eBasketball Game | ✘ | 3767 | 8 | 4% | 2% | -80% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2171 | 8 | 14% | 6% | -66% | -76% | 4 min |
 | ITF Men's Match | ✘ | 2071 | 5 | 14% | 6% | -77% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 1978 | 4 | 6% | 3% | -81% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1419 | 6 | 12% | 5% | -61% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| Men's College Basketball Game | partly | 1117 | 5 | 19% | 9% | -58% | -67% | 24 min |
-| Women's College Basketball Game | partly | 1049 | 3 | 14% | 6% | -73% | -75% | 29 min |
+| Men's College Basketball Game | partly | 1119 | 5 | 19% | 9% | -58% | -67% | 24 min |
+| Women's College Basketball Game | partly | 1051 | 3 | 14% | 6% | -73% | -75% | 29 min |
 | eFootball Game | ✘ | 875 | 2 | 2% | 1% | -79% | -97% | 2 min |
 | College Football Game | partly | 744 | 5 | 11% | 5% | -37% | -81% | 23 min |
 | Darts Match | ✘ | 511 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -119,8 +119,8 @@
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
 | AHL Game | ✘ | 311 | 0 | 4% | 2% | -100% | -93% | 6 min |
 | College Hockey Game | ✘ | 280 | 0 | 1% | 0% | -100% | -99% | 16 min |
+| Valorant game winner | ✘ | 242 | 0 | 3% | 2% | -100% | -95% | 21 min |
 | Major League Soccer Game | partly | 241 | 1 | 10% | 5% | -61% | -82% | 8 min |
-| Valorant game winner | ✘ | 241 | 0 | 3% | 2% | -100% | -95% | 21 min |
 | UEFA Nations League Game | ✔ | 215 | 0 | 13% | 7% | -100% | -78% | 10 min |
 | Japan J2 League Game | ✘ | 211 | 1 | 11% | 5% | -56% | -81% | 7 min |
 | WTA Tennis Match | ✘ | 203 | 0 | 13% | 3% | -100% | -77% | 5 min |
@@ -180,13 +180,13 @@
 | Uruguay Primera Division Game | ✘ | 96 | 0 | 12% | 6% | -100% | -78% | 10 min |
 | Ecuador Liga Pro Game | ✘ | 96 | 0 | 6% | 2% | -100% | -89% | 11 min |
 | Chinese Basketball Association Game  | ✘ | 95 | 0 | 8% | 2% | -100% | -85% | 10 min |
+| Czech First League Game | ✘ | 94 | 0 | 10% | 1% | -100% | -83% | 13 min |
 | Bundesliga 2 Game | ✔ | 94 | 1 | 13% | 6% | -1% | -78% | 8 min |
 | Eliteserien Game | ✘ | 94 | 0 | 14% | 3% | -100% | -76% | 15 min |
 | Turkish Super Lig Game | ✘ | 94 | 0 | 20% | 5% | -100% | -65% | 15 min |
 | Ligue 2 Game | ✘ | 94 | 0 | 7% | 5% | -100% | -87% | 12 min |
 | Allsvenskan Game | ✘ | 93 | 1 | 14% | 8% | +0% | -76% | 12 min |
 | AFC Champions League Game | ✘ | 93 | 1 | 8% | 3% | +0% | -87% | 11 min |
-| Czech First League Game | ✘ | 92 | 0 | 10% | 1% | -100% | -83% | 13 min |
 | Eredivisie Game | ✔ | 92 | 0 | 11% | 8% | -100% | -81% | 6 min |
 | Bolivia Premier Division Game | ✘ | 90 | 0 | 7% | 1% | -100% | -88% | 11 min |
 | APF Division de Honor Game | ✘ | 89 | 0 | 17% | 4% | -100% | -71% | 13 min |
@@ -228,10 +228,10 @@
 | Italy Serie A Game | ✘ | 60 | 0 | 3% | 2% | -100% | -94% | 7 min |
 | Venezuela Liga FUTVE game | ✘ | 60 | 0 | 18% | 12% | -100% | -68% | 8 min |
 | Bundesliga Basketball Game | ✘ | 59 | 0 | 7% | 3% | -100% | -88% | 13 min |
+| Croatia HNL Game | ✘ | 59 | 0 | 7% | 3% | -100% | -88% | 11 min |
 | Hungarian NB I Game | ✘ | 58 | 0 | 7% | 5% | -100% | -88% | 8 min |
 | KBO Game | ✘ | 57 | 0 | 11% | 5% | -100% | -82% | 6 min |
 | Australia NBL Game | ✘ | 57 | 0 | 7% | 5% | -100% | -88% | 10 min |
-| Croatia HNL Game | ✘ | 57 | 0 | 7% | 4% | -100% | -88% | 11 min |
 | Danish Superliga Game | ✘ | 57 | 0 | 9% | 5% | -100% | -85% | 12 min |
 | Slovenian Prva Liga Game | ✘ | 57 | 0 | 9% | 2% | -100% | -85% | 14 min |
 | Swiss Super League Game | ✘ | 57 | 1 | 7% | 4% | +64% | -88% | 8 min |
@@ -249,6 +249,7 @@
 | Turkey BSL Game | ✘ | 49 | 0 | 2% | 2% | -100% | -96% | 10 min |
 | Eredivisie Vrouwen Game | ✘ | 48 | 0 | 4% | 4% | -100% | -93% | 8 min |
 | KNVB Cup Game | ✘ | 47 | 0 | 17% | 11% | -100% | -70% | 13 min |
+| Coupe de France Game | ✘ | 46 | 0 | 4% | 4% | -100% | -92% | 112 min |
 | Russia VTB United Game | ✘ | 45 | 0 | 4% | 0% | -100% | -92% | 16 min |
 | Latvian Virsliga Game | ✘ | 45 | 0 | 16% | 7% | -100% | -73% | 22 min |
 | Slovakia SBL Game | ✘ | 42 | 0 | 2% | 0% | -100% | -96% | 15 min |
@@ -259,7 +260,6 @@
 | England Super League Basketball Game | ✘ | 40 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Faroe Islands Premier League Game | ✘ | 40 | 0 | 2% | 0% | -100% | -96% | 31 min |
 | UAE Pro League | ✘ | 40 | 0 | 5% | 5% | -100% | -91% | 15 min |
-| Coupe de France Game | ✘ | 40 | 0 | 5% | 5% | -100% | -91% | 115 min |
 | EFL Trophy Game | ✘ | 39 | 0 | 10% | 5% | -100% | -82% | 46 min |
 | FIBA Champions League Game | ✘ | 39 | 0 | 0% | 0% | -100% | -100% | 10 min |
 | LKL Lithuania Game | ✘ | 37 | 0 | 3% | 0% | -100% | -95% | 10 min |
@@ -347,6 +347,7 @@
 | Colombian Winter League (LPB) | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 13 min |
 | Denmark Basketligaen Game | ✘ | 3 | 0 | 33% | 0% | -100% | -42% | 38 min |
 | Australian Baseball League (ABL) | ✘ | 3 | 0 | 0% | 0% | -100% | -100% | 3 min |
+| Men's Rugby Union Nations Championship Match | ✘ | 3 | 0 | 0% | 0% | -100% | -100% | 52 min |
 | France Top 14 Rugby Match | ✘ | 3 | 0 | 0% | 0% | -100% | -100% | 26 min |
 | Club Friendlies | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 12 min |
 | USL Cup Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 2 min |
@@ -364,7 +365,6 @@
 | France National Division 1 Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Men's Test Cricket Match | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 2598 min |
 | FIDE World Chess Championship Match | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 209 min |
-| Men's Rugby Union Nations Championship Match | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 63 min |
 | England Super League Rugby Match | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Rugby NRL Match | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Europe Adriatic League 2 Game | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 10 min |
@@ -395,36 +395,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 11-28 19:01 | Men's College Basketball Game | Siena | ✘ | — | — | In play | — |
+| 11-28 19:12 | Coupe de France Game | Stade Pontivy | ✘ | — | — | In play | — |
+| 11-28 19:12 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-28 19:12 | Serie B Game | Benevento | ✘ | — | — | In play | — |
+| 11-28 19:10 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-28 19:10 | eSoccer Game | Nantes (Moana) | ✘ | — | — | In play | — |
+| 11-28 19:10 | eSoccer Game | Juventus (Zaroth) | ✘ | — | — | In play | — |
+| 11-28 19:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-28 19:09 | eSoccer Game | Arsenal (Endrick) | ✘ | — | — | In play | — |
+| 11-28 19:09 | College Football Game | Michigan | ✔ | 14:04 - 3rd · MICH 0 - OSU 21 | — | In play | — |
+| 11-28 19:09 | College Football Game | NC St. | ✔ | 9:41 - 3rd · NCSU 6 - UNC 28 | — | In play | — |
+| 11-28 19:09 | eSoccer Game | Fulham (Rooney) | ✘ | — | — | In play | — |
+| 11-28 19:09 | eSoccer Game | Brighton (Sheerpy) | ✘ | — | — | In play | — |
+| 11-28 19:08 | Scottish Premiership Game | Hibernian | ✘ | — | — | In play | — |
+| 11-28 19:08 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | — | In play | — |
+| 11-28 19:08 | Women's College Basketball Game | North Carolina Central | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 19:07 | Men's College Basketball Game | Robert Morris | ✘ | — | — | In play | — |
+| 11-28 19:07 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | — | In play | — |
+| 11-28 19:07 | Saudi Pro League Game | Al-Taawoun | ✘ | — | — | In play | — |
+| 11-28 19:07 | Women's College Basketball Game | Cornell | ✘ | — | — | In play | — |
+| 11-28 19:06 | Coupe de France Game | Tie | ✘ | — | — | In play | — |
+| 11-28 19:06 | Russia Liga Pro Match | Vasilenko Andrei | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 19:05 | Men's College Basketball Game | St. Thomas | ✘ | — | — | In play | — |
+| 11-28 19:05 | Russia Liga Pro Match | Moshkov Ivan | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 19:04 | Coupe de France Game | Vermelles | ✘ | — | — | In play | — |
+| 11-28 19:01 | Men's College Basketball Game | Siena | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
 | 11-28 19:00 | Coupe de France Game | St Sotteville | ✘ | — | — | In play | — |
 | 11-28 19:00 | Belgian Pro League Game | Tie | ✘ | — | — | In play | — |
 | 11-28 19:00 | Coupe de France Game | Tie | ✘ | — | — | In play | — |
 | 11-28 18:59 | Coupe de France Game | VPSVF | ✘ | — | — | In play | — |
 | 11-28 18:59 | Dota 2 Game | V | ✘ | — | — | In play | — |
-| 11-28 18:58 | eBasketball Game | Brooklyn Nets (Lenny) | ✘ | — | — | In play | — |
-| 11-28 18:58 | Serbian SuperLiga Game | Radnicki Nis | ✘ | — | — | In play | — |
-| 11-28 18:58 | eSoccer Game | Liverpool (Arkon) | ✘ | — | — | In play | — |
-| 11-28 18:58 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-28 18:58 | eBasketball Game | New York Knicks (Ray) | ✘ | — | — | In play | — |
-| 11-28 18:58 | eSoccer Game | Montpellier (Kitana) | ✘ | — | — | In play | — |
-| 11-28 18:58 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-28 18:58 | Russia Liga Pro Match | Ekzhanov Aleksandr | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 18:57 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-28 18:56 | eSoccer Game | Chelsea (Rooney) | ✘ | — | — | In play | — |
-| 11-28 18:56 | eSoccer Game | Manchester City (Danny) | ✘ | — | — | In play | — |
-| 11-28 18:56 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-28 18:55 | Czech First League Game | Tie | ✘ | — | — | In play | — |
-| 11-28 18:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-28 18:55 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | — | In play | — |
-| 11-28 18:55 | Croatia HNL Game | Tie | ✘ | — | — | In play | — |
-| 11-28 18:54 | eFootball Game | Atlanta (Fred) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 18:54 | Coupe de France Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 18:54 | Eliteserien Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 18:53 | Serie A Game | Tie | ✔ | 90'+4' · LAZ 2 - TOR 1 | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 18:53 | Belgian Pro League Game | Mechelen | ✘ | — | — | In play | — |
-| 11-28 18:53 | Coupe de France Game | Avranches | ✘ | — | — | In play | — |
-| 11-28 18:53 | Coupe de France Game | Tie | ✘ | — | — | In play | — |
-| 11-28 18:52 | Swiss Super League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
