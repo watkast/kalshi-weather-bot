@@ -1,6 +1,6 @@
 # Kalshi Paper Bots — Results
 
-*Updated Sat Nov 28, 11:55 AM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
+*Updated Sat Nov 28, 4:47 PM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
 
 ### → [1¢ Study dashboard](STUDY.md) — every 1¢ moment across all sports, tracked to the final whistle
 
@@ -20,8 +20,8 @@
 
 | Bot | Bets | Settled | Win rate | Paper P&L | Return | Open | Verdict |
 |---|---|---|---|---|---|---|---|
-| **Temperature** | 1119 | 1084 | 36% | -$421.61 | -9.8% | 35 | Losing |
-| **Rain** | 328 | 324 | 29% | -$114.28 | -10.8% | 4 | Losing |
+| **Temperature** | 1121 | 1084 | 36% | -$421.61 | -9.8% | 37 | Losing |
+| **Rain** | 330 | 324 | 29% | -$114.28 | -10.8% | 6 | Losing |
 | **Longshot fade** | 953 | 951 | 93% | -$167.12 | -1.9% | 2 | Break-even |
 
 *Return = profit ÷ money risked on settled bets. Verdicts need at least 20 settled bets.*
@@ -44,6 +44,8 @@
 
 | Day | Market | Bet | Paid | Bot's odds | Outcome | P&L |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | LAX 70-71 | NO | 61¢ | 81% | Open | — |
+| 2026-11-29 | CHI 44-45 | YES | 9¢ | 23% | Open | — |
 | 2026-11-29 | PHIL 55-56 | YES | 10¢ | 26% | Open | — |
 | 2026-11-29 | PHIL 57-58 | NO | 59¢ | 81% | Open | — |
 | 2026-11-29 | PHIL 59-60 | NO | 55¢ | 91% | Open | — |
@@ -52,13 +54,13 @@
 | 2026-11-29 | DEN 46-47 | YES | 8¢ | 19% | Open | — |
 | 2026-11-29 | DEN 50-51 | NO | 57¢ | 77% | Open | — |
 | 2026-11-29 | AUS 62-63 | YES | 5¢ | 23% | Open | — |
-| 2026-11-29 | AUS 64-65 | NO | 47¢ | 74% | Open | — |
-| 2026-11-29 | AUS 66-67 | NO | 62¢ | 81% | Open | — |
 
 ## Latest rain bets
 
 | Day | Market | Bet | Paid | Bot's odds | Outcome | P&L |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | TTN | NO | 79¢ | 91% | Open | — |
+| 2026-11-29 | PHIL | NO | 65¢ | 90% | Open | — |
 | 2026-11-29 | OKC | NO | 69¢ | 98% | Open | — |
 | 2026-11-29 | LAX | YES | 20¢ | 60% | Open | — |
 | 2026-11-28 | CMH | YES | 6¢ | 26% | Open | — |
@@ -67,8 +69,6 @@
 | 2026-11-27 | PHIL | NO | 16¢ | 53% | YES | -$1.70 |
 | 2026-11-27 | NYC | NO | 7¢ | 20% | YES | -$0.75 |
 | 2026-11-27 | MKE | NO | 41¢ | 57% | YES | -$4.27 |
-| 2026-11-27 | EWR | NO | 7¢ | 20% | YES | -$0.75 |
-| 2026-11-27 | DC | NO | 53¢ | 81% | NO | $4.52 |
 
 ## The bots
 
