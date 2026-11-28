@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sat Nov 28, 6:47 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sat Nov 28, 6:57 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 69974 | 69938 | 259 (0%) | 1.07% | -$4,830.40 (-57%) | Hold to the close: -$4,830.40 (-57%) |
+| 69977 | 69938 | 259 (0%) | 1.07% | -$4,830.40 (-57%) | Hold to the close: -$4,830.40 (-57%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 11/28 6:57:36 AM | BNB | DOWN | 2.4 min | +0.148% | — | In play | — |
+| 11/28 6:57:36 AM | ETH | DOWN | 2.4 min | +0.181% | — | In play | — |
+| 11/28 6:57:20 AM | ZEC | DOWN | 2.6 min | +0.633% | — | In play | — |
 | 11/28 6:43:04 AM | BNB | UP | 1.9 min | -0.327% | 0¢ | ❌ Lost | -$0.15 |
 | 11/28 6:41:12 AM | BTC | UP | 3.8 min | -0.277% | 14¢ | ❌ Lost | -$0.15 |
 | 11/28 6:40:40 AM | ETH | UP | 4.3 min | -0.296% | 18¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 11/28 6:13:11 AM | ETH | DOWN | 1.8 min | +0.091% | 1¢ | ❌ Lost | -$0.15 |
 | 11/28 6:10:55 AM | XRP | UP | 4.1 min | -0.192% | 1¢ | ❌ Lost | -$0.15 |
 | 11/28 5:59:45 AM | NEAR | UP | 14 sec | -0.114% | 0¢ | ❌ Lost | $0.00 |
-| 11/28 5:59:45 AM | HYPE | UP | 14 sec | -0.083% | 0¢ | ❌ Lost | -$0.15 |
-| 11/28 5:59:45 AM | ZEC | UP | 14 sec | -0.133% | 1¢ | ❌ Lost | -$0.15 |
-| 11/28 5:58:59 AM | ETH | UP | 60 sec | -0.083% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
