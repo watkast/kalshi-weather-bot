@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Nov 28, 1:45 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Nov 28, 6:48 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 78068 | 4245 | 20 (0%) | 1.1% | -$356.75 (-56%) | Hold to the end: -$356.75 (-56%) |
+| 78096 | 4245 | 20 (0%) | 1.1% | -$356.75 (-56%) | Hold to the end: -$356.75 (-56%) |
 
-*In play right now: 39. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 46. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4245 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 73784 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 73805 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -96,9 +96,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 37603 | 29 | 1% | 1% | -93% | -98% | 3 min |
-| Russia Liga Pro Match | ✘ | 4949 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 3741 | 8 | 4% | 2% | -80% | -91% | 3 min |
+| eSoccer Game | ✘ | 37613 | 29 | 1% | 1% | -93% | -98% | 3 min |
+| Russia Liga Pro Match | ✘ | 4953 | 0 | 2% | 1% | -100% | -97% | 4 min |
+| eBasketball Game | ✘ | 3743 | 8 | 4% | 2% | -80% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2169 | 8 | 14% | 6% | -66% | -76% | 4 min |
 | ITF Men's Match | ✘ | 2068 | 5 | 14% | 6% | -77% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 1969 | 4 | 6% | 3% | -81% | -90% | 11 min |
@@ -106,9 +106,9 @@
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1117 | 5 | 19% | 9% | -58% | -67% | 24 min |
 | Women's College Basketball Game | partly | 1039 | 3 | 15% | 6% | -73% | -75% | 29 min |
-| eFootball Game | ✘ | 861 | 2 | 2% | 2% | -78% | -97% | 2 min |
+| eFootball Game | ✘ | 862 | 2 | 2% | 2% | -78% | -97% | 2 min |
 | College Football Game | partly | 744 | 5 | 11% | 5% | -37% | -81% | 23 min |
-| Darts Match | ✘ | 497 | 0 | 0% | 0% | -100% | -100% | 7 min |
+| Darts Match | ✘ | 498 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Dota 2 Game | ✘ | 469 | 1 | 1% | 1% | -80% | -98% | 32 min |
 | Women's College Volleyball Match | ✘ | 463 | 2 | 4% | 2% | -60% | -94% | 40 min |
 | Men's T20 Cricket Match | ✘ | 453 | 2 | 15% | 6% | -59% | -74% | 27 min |
@@ -133,10 +133,10 @@
 | Brasileiro Serie B Game | ✘ | 168 | 1 | 7% | 3% | -44% | -88% | 10 min |
 | Argentine Nacional B Game | ✘ | 165 | 0 | 8% | 5% | -100% | -86% | 8 min |
 | League of Legends Game | ✘ | 165 | 0 | 7% | 2% | -100% | -87% | 12 min |
-| Women's T20 Match | ✘ | 164 | 0 | 16% | 6% | -100% | -73% | 29 min |
+| Women's T20 Match | ✘ | 165 | 0 | 16% | 6% | -100% | -73% | 29 min |
 | Brasileiro Serie A Game | partly | 158 | 1 | 12% | 6% | -41% | -79% | 8 min |
+| Japan J League Game | ✘ | 158 | 2 | 17% | 6% | +18% | -70% | 11 min |
 | CONCACAF Nations League Game | partly | 156 | 2 | 20% | 8% | +20% | -66% | 20 min |
-| Japan J League Game | ✘ | 156 | 2 | 17% | 6% | +20% | -71% | 11 min |
 | ATP Tennis Match | ✘ | 155 | 0 | 15% | 6% | -100% | -73% | 4 min |
 | LaLiga 2 Game | partly | 147 | 1 | 16% | 7% | -37% | -72% | 8 min |
 | EFL League One Game | ✔ | 145 | 1 | 9% | 3% | -36% | -84% | 10 min |
@@ -394,36 +394,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 11-28 08:44 | Russia Liga Pro Match | Soldatov Ivan | ✘ | — | — | In play | — |
-| 11-28 08:43 | Russia Liga Pro Match | Kononenko Aleksandr | ✘ | — | — | In play | — |
-| 11-28 08:41 | eSoccer Game | Paris Saint-Germain (Kovboj) | ✘ | — | — | In play | — |
-| 11-28 08:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-28 08:40 | eBasketball Game | Los Angeles Lakers (Mick) | ✘ | — | — | In play | — |
-| 11-28 08:38 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
-| 11-28 08:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-28 08:37 | eSoccer Game | Juventus (Antonio) | ✘ | — | — | In play | — |
-| 11-28 08:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-28 08:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-28 08:36 | eSoccer Game | Real Madrid (Fede) | ✘ | — | — | In play | — |
-| 11-28 08:36 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | — | In play | — |
-| 11-28 08:36 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | — | In play | — |
-| 11-28 08:36 | eBasketball Game | Golden State Warriors (Gavi) | ✘ | — | — | In play | — |
-| 11-28 08:27 | eSoccer Game | OGC Nice (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 08:27 | Japan J League Game | Hiroshima | ✘ | — | — | In play | — |
-| 11-28 08:27 | eSoccer Game | Strasbourg (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 08:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 08:24 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 08:23 | eSoccer Game | Juventus (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 08:23 | eSoccer Game | Real Madrid (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 08:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 08:23 | Russia Liga Pro Match | Kuzmin Aleksandr | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 08:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 08:22 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 08:21 | Counter-Strike 2 Game | MIBR | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 08:20 | Japan B.League One Game | Tachikawa Dice | ✘ | — | — | In play | — |
-| 11-28 08:20 | eSoccer Game | Arsenal (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-28 08:19 | Japan B.League One Game | Yokohama Excellence | ✘ | — | — | In play | — |
-| 11-28 08:15 | eFootball Game | Seattle (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 13:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-28 13:46 | eSoccer Game | Manchester Utd (Ryft) | ✘ | — | — | In play | — |
+| 11-28 13:44 | Davis Cup Match | Arthur Fery | ✘ | — | — | In play | — |
+| 11-28 13:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-28 13:44 | eBasketball Game | Indiana Pacers (Zach) | ✘ | — | — | In play | — |
+| 11-28 13:43 | eSoccer Game | Hoffenheim (Antonio) | ✘ | — | — | In play | — |
+| 11-28 13:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-28 13:43 | Coupe de France Game | Olympique Charleville Prix Ardenne Metropole | ✘ | — | — | In play | — |
+| 11-28 13:42 | eSoccer Game | 1. FC Köln (Hurricane) | ✘ | — | — | In play | — |
+| 11-28 13:41 | Bundesliga 2 Game | Dresden | ✔ | 82' · STP 1 - SGD 0 | — | In play | — |
+| 11-28 13:40 | eBasketball Game | Dallas Mavericks (Kyle) | ✘ | — | — | In play | — |
+| 11-28 13:40 | Turkish Super Lig Game | Genclerbirligi | ✘ | — | — | In play | — |
+| 11-28 13:39 | Darts Match | Michael Smith | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 13:39 | Russia Liga Pro Match | Mukhamedzhanov Mikhail | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 13:39 | Russia Liga Pro Match | Andrusenko Mikhail | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 13:39 | Indonesia Super League Game | Garuda Yaksa | ✘ | — | — | In play | — |
+| 11-28 13:39 | Indonesia Super League Game | Tie | ✘ | — | — | In play | — |
+| 11-28 13:39 | KHL Game | Metallurg Magnitogorsk | ✘ | — | — | In play | — |
+| 11-28 13:39 | Bundesliga 2 Game | Kaiserslautern | ✔ | 79' · FCK 0 - KSV 3 | — | In play | — |
+| 11-28 13:39 | Bundesliga 2 Game | Tie | ✔ | 79' · FCK 0 - KSV 3 | — | In play | — |
+| 11-28 13:39 | Bundesliga 2 Game | Karlsruhe | ✔ | 78' · KSC 0 - BSC 4 | — | In play | — |
+| 11-28 13:39 | Bundesliga 2 Game | Tie | ✔ | 78' · KSC 0 - BSC 4 | — | In play | — |
+| 11-28 13:39 | eFootball Game | Philadelphia (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 13:39 | Thai League 1 Game | Rasisalai United | ✘ | — | — | In play | — |
+| 11-28 13:39 | Thai League 1 Game | Tie | ✘ | — | — | In play | — |
+| 11-28 13:39 | Counter-Strike 2 Game | 100 Thieves | ✘ | — | — | In play | — |
+| 11-28 13:39 | Counter-Strike 2 Game | Natus Vincere | ✘ | — | — | In play | — |
+| 11-28 08:48 | Japan J League Game | Tie | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
+| 11-28 08:44 | Russia Liga Pro Match | Soldatov Ivan | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-28 08:43 | Russia Liga Pro Match | Kononenko Aleksandr | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
