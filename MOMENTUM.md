@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Sat Nov 28 22:32 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Sat Nov 28 22:42 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **20¢+ jump, sell +5¢** | 52472 | 45590 | 6882 (217) | 2 | $-1078.91 | -0.3% |
-| **20¢+ jump, ride past +5¢** | 31954 | 17511 | 14443 (6400) | 2 | $-10830.90 | -5.3% |
+| **20¢+ jump, sell +5¢** | 52483 | 45601 | 6882 (217) | 1 | $-1070.60 | -0.3% |
+| **20¢+ jump, ride past +5¢** | 31958 | 17515 | 14443 (6400) | 3 | $-10825.01 | -5.3% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -18,10 +18,25 @@
 
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
-| 11-28 22:32 | J20R | NEAR | UP | 23¢ | 0.72 | open |  |
-| 11-28 22:32 | J20 | NEAR | UP | 23¢ | 0.73 | open |  |
-| 11-28 22:32 | J20R | HYPE | UP | 20¢ | 0.85 | open |  |
-| 11-28 22:32 | J20 | HYPE | UP | 20¢ | 0.85 | open |  |
+| 11-28 22:41 | J20R | HYPE | DOWN | 26¢ | 0.48 | open |  |
+| 11-28 22:41 | J20 | HYPE | DOWN | 26¢ | 0.48 | 0.53 | 0.14 |
+| 11-28 22:40 | J20 | BTC | DOWN | 23¢ | 0.25 | open |  |
+| 11-28 22:40 | J20 | BTC | DOWN | 23¢ | 0.26 | 0.42 | 1.28 |
+| 11-28 22:40 | J20 | BTC | DOWN | 23¢ | 0.26 | 0.42 | 1.28 |
+| 11-28 22:40 | J20 | ETH | DOWN | 22¢ | 0.77 | 0.86 | 0.68 |
+| 11-28 22:40 | J20R | BTC | DOWN | 23¢ | 0.24 | open |  |
+| 11-28 22:40 | J20 | BTC | DOWN | 23¢ | 0.24 | 0.42 | 1.49 |
+| 11-28 22:40 | J20 | ETH | DOWN | 22¢ | 0.75 | 0.80 | 0.24 |
+| 11-28 22:39 | J20R | XRP | DOWN | 20¢ | 0.73 | open |  |
+| 11-28 22:39 | J20 | XRP | DOWN | 20¢ | 0.73 | 0.85 | 0.97 |
+| 11-28 22:38 | J20R | NEAR | DOWN | 26¢ | 0.61 | 0.82 | 1.82 |
+| 11-28 22:38 | J20 | NEAR | DOWN | 26¢ | 0.61 | 0.72 | 0.78 |
+| 11-28 22:38 | J20R | ETH | DOWN | 24¢ | 0.42 | 0.76 | 3.09 |
+| 11-28 22:38 | J20 | ETH | DOWN | 24¢ | 0.42 | 0.50 | 0.44 |
+| 11-28 22:32 | J20R | NEAR | UP | 23¢ | 0.72 | 0.81 | 0.64 |
+| 11-28 22:32 | J20 | NEAR | UP | 23¢ | 0.73 | 0.82 | 0.65 |
+| 11-28 22:32 | J20R | HYPE | UP | 20¢ | 0.85 | 0.90 | 0.34 |
+| 11-28 22:32 | J20 | HYPE | UP | 20¢ | 0.85 | 0.90 | 0.36 |
 | 11-28 22:20 | J20R | BTC | DOWN | 21¢ | 0.44 | 0.51 | 0.34 |
 | 11-28 22:20 | J20 | BTC | DOWN | 21¢ | 0.44 | 0.51 | 0.34 |
 | 11-28 22:18 | J20R | ZEC | UP | 20¢ | 0.71 | 0.79 | 0.53 |
@@ -43,18 +58,3 @@
 | 11-28 22:11 | J20 | HYPE | UP | 24¢ | 0.19 | 0.46 | 2.41 |
 | 11-28 22:11 | J20R | HYPE | UP | 24¢ | 0.22 | 0.31 | 0.62 |
 | 11-28 22:11 | J20 | HYPE | UP | 24¢ | 0.22 | 0.46 | 2.09 |
-| 11-28 22:08 | J20 | BTC | DOWN | 23¢ | 0.60 | 0.68 | 0.47 |
-| 11-28 22:08 | J20 | BTC | DOWN | 23¢ | 0.60 | 0.68 | 0.47 |
-| 11-28 22:08 | J20 | BTC | DOWN | 23¢ | 0.57 | 0.68 | 0.76 |
-| 11-28 22:08 | J20 | BNB | DOWN | 23¢ | 0.57 | 0.62 | 0.15 |
-| 11-28 22:07 | J20R | BTC | DOWN | 32¢ | 0.63 | 0.81 | 1.52 |
-| 11-28 22:07 | J20 | BTC | DOWN | 32¢ | 0.63 | 0.68 | 0.17 |
-| 11-28 22:07 | J20R | BNB | DOWN | 24¢ | 0.53 | 0.60 | 0.39 |
-| 11-28 22:07 | J20 | BNB | DOWN | 24¢ | 0.52 | 0.60 | 0.46 |
-| 11-28 22:07 | J20R | NEAR | DOWN | 26¢ | 0.41 | yes | -4.29 |
-| 11-28 22:07 | J20 | NEAR | DOWN | 26¢ | 0.41 | 0.47 | 0.22 |
-| 11-28 22:07 | J20R | ETH | DOWN | 32¢ | 0.67 | 0.84 | 1.44 |
-| 11-28 22:07 | J20 | ETH | DOWN | 32¢ | 0.67 | 0.73 | 0.30 |
-| 11-28 22:07 | J20R | ZEC | DOWN | 32¢ | 0.64 | 0.73 | 0.62 |
-| 11-28 22:07 | J20 | ZEC | DOWN | 32¢ | 0.64 | 0.69 | 0.21 |
-| 11-28 21:58 | J20 | ZEC | DOWN | 23¢ | 0.01 | 0.06 | 0.46 |
