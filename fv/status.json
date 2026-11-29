@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-11-29T20:51:23+00:00",
+ "saved_at": "2026-11-29T21:01:46+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -14,7 +14,7 @@
   "XRP",
   "ZEC"
  ],
- "markets": 9,
+ "markets": 7,
  "trades": 2003,
  "trades_v2": 1652,
  "trades_v3": 422,
@@ -77,17 +77,17 @@
   ]
  },
  "open": 0,
- "results_known": 45305,
+ "results_known": 45315,
  "sigma_pct": {
-  "BTC": 0.0349,
-  "SOL": 0.0428,
-  "ETH": 0.0345,
-  "XRP": 0.0479,
-  "BNB": 0.0474,
-  "NEAR": 0.1043,
-  "ZEC": 0.108,
-  "DOGE": 0.0553,
-  "HYPE": 0.0781
+  "BTC": 0.0311,
+  "SOL": 0.1027,
+  "ETH": 0.0327,
+  "XRP": 0.0397,
+  "BNB": 0.0554,
+  "NEAR": 0.0975,
+  "ZEC": 0.1043,
+  "DOGE": 0.0707,
+  "HYPE": 0.1088
  },
  "errors": [
   "2026-11-29T17:48:27+00:00 loop: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
