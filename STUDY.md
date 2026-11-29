@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Nov 29, 9:36 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Nov 29, 9:46 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 79608 | 4441 | 21 (0%) | 1.1% | -$372.15 (-56%) | Hold to the end: -$372.15 (-56%) |
+| 79624 | 4441 | 21 (0%) | 1.1% | -$372.15 (-56%) | Hold to the end: -$372.15 (-56%) |
 
-*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 38. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4441 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 75135 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 75145 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -96,9 +96,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 38116 | 29 | 1% | 1% | -93% | -98% | 3 min |
+| eSoccer Game | ✘ | 38124 | 29 | 1% | 1% | -93% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5044 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 3801 | 8 | 4% | 2% | -80% | -91% | 3 min |
+| eBasketball Game | ✘ | 3803 | 8 | 4% | 2% | -80% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2181 | 8 | 14% | 6% | -66% | -76% | 4 min |
 | ITF Men's Match | ✘ | 2072 | 5 | 14% | 6% | -77% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 1981 | 4 | 6% | 4% | -81% | -90% | 11 min |
@@ -396,8 +396,24 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 11-29 16:45 | Russia Liga Pro Match | Girevenkov Alik | ✘ | — | — | In play | — |
+| 11-29 16:45 | Challenger ATP  | Juan Esteban Trujillo Hernandez | ✘ | — | — | In play | — |
+| 11-29 16:44 | Scottish Premiership Game | Tie | ✘ | — | — | In play | — |
+| 11-29 16:44 | La Liga Game | Tie | ✔ | 66' · BAR 3 - DEP 1 | — | In play | — |
+| 11-29 16:42 | Belgian Pro League Game | Royal Antwerp | ✘ | — | — | In play | — |
+| 11-29 16:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-29 16:40 | eSoccer Game | Stuttgart (Skillz) | ✘ | — | — | In play | — |
+| 11-29 16:38 | eSoccer Game | Sunderland (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 16:37 | eSoccer Game | Everton (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 16:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 16:37 | eBasketball Game | Brooklyn Nets (Ray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 16:37 | eSoccer Game | Chelsea (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 16:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 16:37 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 16:36 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 16:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 16:31 | Scottish Premiership Game | Celtic | ✘ | — | — | In play | — |
-| 11-29 16:30 | eBasketball Game | Los Angeles Lakers (Donovan) | ✘ | — | — | In play | — |
+| 11-29 16:30 | eBasketball Game | Los Angeles Lakers (Donovan) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 11-29 16:30 | ITF Women's Match | Maja Radenkovic | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 16:30 | ITF Women's Match | Maria Panigada | ✘ | — | — | In play | — |
 | 11-29 16:29 | eFootball Game | Dallas (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -410,22 +426,6 @@
 | 11-29 16:25 | Bundesliga Game | Freiburg | ✔ | 90'+5' · RBL 2 - SCF 2 | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 16:24 | Super League Greece Game | Tie | ✘ | — | — | In play | — |
 | 11-29 16:23 | eSoccer Game | Crystal Palace (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 16:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 16:23 | Serbian SuperLiga Game | Tie | ✘ | — | — | In play | — |
-| 11-29 16:23 | Slovakia Niké liga Game | Skalica | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 16:22 | eSoccer Game | Everton (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 16:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 16:21 | ITF Women's Match | Lisa Peer | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 16:21 | Challenger ATP  | Frazier Rengifo | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 11-29 16:21 | KHL Game | Lokomotiv Yaroslavl | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 16:21 | Slovakia Niké liga Game | Michalovce | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 11-29 16:18 | Challenger ATP  | Mario Andre Galarraga | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 16:18 | Bundesliga Game | Leipzig | ✔ | 88' · RBL 1 - SCF 2 | 3¢ | ❌ Lost | -$0.15 |
-| 11-29 16:13 | ELH Game | Bili Tygri Liberec | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 16:13 | Coupe de France Game | Tie | ✘ | — | — | In play | — |
-| 11-29 16:13 | Super League Greece Game | Atromitos Athinon | ✘ | — | — | In play | — |
-| 11-29 16:12 | eSoccer Game | Hoffenheim (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 16:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
