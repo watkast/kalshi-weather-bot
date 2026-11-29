@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Sun Nov 29 02:14 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Sun Nov 29 02:24 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **20¢+ jump, sell +5¢** | 52669 | 45764 | 6905 (217) | 0 | $-1039.07 | -0.3% |
-| **20¢+ jump, ride past +5¢** | 32068 | 17572 | 14496 (6427) | 1 | $-10832.85 | -5.3% |
+| **20¢+ jump, sell +5¢** | 52678 | 45773 | 6905 (217) | 1 | $-1033.52 | -0.3% |
+| **20¢+ jump, ride past +5¢** | 32075 | 17578 | 14497 (6428) | 2 | $-10826.43 | -5.3% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -18,7 +18,25 @@
 
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
-| 11-29 02:08 | J20R | BNB | DOWN | 49¢ | 0.86 | open |  |
+| 11-29 02:21 | J20R | BNB | UP | 21¢ | 0.64 | 0.72 | 0.48 |
+| 11-29 02:21 | J20 | BNB | UP | 21¢ | 0.64 | 0.74 | 0.69 |
+| 11-29 02:20 | J20 | ETH | DOWN | 56¢ | 0.71 | open |  |
+| 11-29 02:20 | J20R | ZEC | DOWN | 21¢ | 0.34 | open |  |
+| 11-29 02:20 | J20 | ZEC | DOWN | 21¢ | 0.29 | 0.40 | 0.78 |
+| 11-29 02:19 | J20 | XRP | DOWN | 30¢ | 0.74 | 0.83 | 0.66 |
+| 11-29 02:19 | J20R | HYPE | DOWN | 25¢ | 0.58 | 0.73 | 1.18 |
+| 11-29 02:19 | J20 | HYPE | DOWN | 25¢ | 0.58 | 0.67 | 0.56 |
+| 11-29 02:19 | J20R | ETH | DOWN | 40¢ | 0.60 | 0.65 | 0.17 |
+| 11-29 02:19 | J20 | ETH | DOWN | 40¢ | 0.60 | 0.68 | 0.47 |
+| 11-29 02:19 | J20R | BTC | DOWN | 36¢ | 0.57 | open |  |
+| 11-29 02:19 | J20 | BTC | DOWN | 36¢ | 0.57 | 0.63 | 0.25 |
+| 11-29 02:19 | J20R | DOGE | DOWN | 26¢ | 0.73 | 0.84 | 0.86 |
+| 11-29 02:19 | J20 | DOGE | DOWN | 26¢ | 0.73 | 0.83 | 0.76 |
+| 11-29 02:19 | J20R | SOL | DOWN | 41¢ | 0.72 | 0.86 | 1.18 |
+| 11-29 02:19 | J20 | SOL | DOWN | 41¢ | 0.72 | 0.86 | 1.18 |
+| 11-29 02:19 | J20R | XRP | DOWN | 25¢ | 0.68 | 0.83 | 1.24 |
+| 11-29 02:19 | J20 | XRP | DOWN | 25¢ | 0.68 | 0.73 | 0.20 |
+| 11-29 02:08 | J20R | BNB | DOWN | 49¢ | 0.86 | no | 1.31 |
 | 11-29 02:08 | J20 | BNB | DOWN | 49¢ | 0.86 | 0.91 | 0.38 |
 | 11-29 01:59 | J20R | ZEC | UP | 62¢ | 0.68 | no | -6.96 |
 | 11-29 01:59 | J20 | ZEC | UP | 62¢ | 0.70 | no | -7.15 |
@@ -40,21 +58,3 @@
 | 11-29 01:51 | J20R | XRP | DOWN | 20¢ | 0.43 | 0.50 | 0.34 |
 | 11-29 01:51 | J20 | XRP | DOWN | 20¢ | 0.43 | 0.50 | 0.34 |
 | 11-29 01:42 | J20 | NEAR | UP | 28¢ | 0.54 | 0.75 | 1.78 |
-| 11-29 01:42 | J20R | NEAR | UP | 26¢ | 0.45 | 0.68 | 1.96 |
-| 11-29 01:42 | J20 | NEAR | UP | 26¢ | 0.45 | 0.54 | 0.54 |
-| 11-29 01:40 | J20 | BTC | UP | 26¢ | 0.84 | 0.93 | 0.78 |
-| 11-29 01:40 | J20R | ZEC | UP | 41¢ | 0.76 | yes | 2.27 |
-| 11-29 01:40 | J20 | ZEC | UP | 41¢ | 0.76 | 0.95 | 1.72 |
-| 11-29 01:39 | J20R | XRP | UP | 21¢ | 0.72 | 0.86 | 1.16 |
-| 11-29 01:39 | J20 | XRP | UP | 21¢ | 0.72 | 0.78 | 0.32 |
-| 11-29 01:38 | J20R | DOGE | UP | 21¢ | 0.45 | 0.73 | 2.47 |
-| 11-29 01:38 | J20 | HYPE | UP | 20¢ | 0.48 | 0.55 | 0.29 |
-| 11-29 01:37 | J20 | ETH | DOWN | 56¢ | 0.73 | 0.86 | 1.07 |
-| 11-29 01:37 | J20 | BTC | DOWN | 40¢ | 0.63 | 0.71 | 0.48 |
-| 11-29 01:37 | J20 | ETH | DOWN | 56¢ | 0.70 | 0.86 | 1.36 |
-| 11-29 01:37 | J20 | BTC | DOWN | 40¢ | 0.60 | 0.71 | 0.78 |
-| 11-29 01:37 | J20 | BNB | DOWN | 41¢ | 0.52 | yes | -5.38 |
-| 11-29 01:37 | J20 | NEAR | DOWN | 20¢ | 0.80 | 0.91 | 0.86 |
-| 11-29 01:37 | J20R | ETH | DOWN | 56¢ | 0.73 | yes | -7.44 |
-| 11-29 01:37 | J20 | ETH | DOWN | 56¢ | 0.73 | 0.86 | 1.07 |
-| 11-29 01:37 | J20R | BTC | DOWN | 40¢ | 0.61 | yes | -6.27 |
