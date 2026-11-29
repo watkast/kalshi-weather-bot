@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Nov 28, 7:06 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Nov 28, 7:16 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,7 +34,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 79201 | 4398 | 21 (0%) | 1.1% | -$365.70 (-55%) | Hold to the end: -$365.70 (-55%) |
+| 79211 | 4398 | 21 (0%) | 1.1% | -$365.70 (-55%) | Hold to the end: -$365.70 (-55%) |
 
 *In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4398 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 74768 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 74778 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -96,15 +96,15 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 37979 | 29 | 1% | 1% | -93% | -98% | 3 min |
+| eSoccer Game | ✘ | 37981 | 29 | 1% | 1% | -93% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5021 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 3784 | 8 | 4% | 2% | -80% | -91% | 3 min |
+| eBasketball Game | ✘ | 3786 | 8 | 4% | 2% | -80% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2171 | 8 | 14% | 6% | -66% | -76% | 4 min |
 | ITF Men's Match | ✘ | 2071 | 5 | 14% | 6% | -77% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 1978 | 4 | 6% | 3% | -81% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1421 | 6 | 12% | 5% | -61% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| Men's College Basketball Game | partly | 1151 | 5 | 19% | 9% | -59% | -67% | 23 min |
+| Men's College Basketball Game | partly | 1156 | 5 | 19% | 9% | -60% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1084 | 3 | 14% | 6% | -74% | -75% | 28 min |
 | eFootball Game | ✘ | 884 | 2 | 2% | 1% | -79% | -97% | 2 min |
 | College Football Game | partly | 773 | 5 | 11% | 5% | -40% | -81% | 23 min |
@@ -118,7 +118,7 @@
 | NBA Game | partly | 324 | 0 | 20% | 8% | -100% | -65% | 11 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
 | AHL Game | ✘ | 315 | 0 | 4% | 2% | -100% | -93% | 6 min |
-| College Hockey Game | ✘ | 288 | 0 | 1% | 0% | -100% | -99% | 16 min |
+| College Hockey Game | ✘ | 289 | 0 | 1% | 0% | -100% | -99% | 16 min |
 | Major League Soccer Game | partly | 245 | 1 | 11% | 5% | -62% | -82% | 8 min |
 | Valorant game winner | ✘ | 244 | 0 | 3% | 2% | -100% | -95% | 20 min |
 | UEFA Nations League Game | ✔ | 215 | 0 | 13% | 7% | -100% | -78% | 10 min |
@@ -395,18 +395,28 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 11-29 02:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-29 02:05 | eBasketball Game | Dallas Mavericks (Larry) | ✘ | — | — | In play | — |
+| 11-29 02:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-29 02:13 | Men's College Basketball Game | Bethune-Cookman | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 02:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-29 02:13 | eSoccer Game | Argentina (Mei) | ✘ | — | — | In play | — |
+| 11-29 02:13 | eSoccer Game | Flamengo (Bradley) | ✘ | — | — | In play | — |
+| 11-29 02:12 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-29 02:12 | National Lacrosse League Game | Buffalo Bandits | ✘ | — | — | In play | — |
+| 11-29 02:12 | eSoccer Game | Portugal (Olive) | ✘ | — | — | In play | — |
+| 11-29 02:12 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-29 02:09 | eSoccer Game | São Paulo (Frost) | ✘ | — | — | In play | — |
+| 11-29 02:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 02:05 | eBasketball Game | Dallas Mavericks (Larry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 02:05 | College Football Game | Purdue | ✔ | 13:04 - 3rd · PUR 0 - IU 19 | — | In play | — |
 | 11-29 02:03 | College Hockey Game | Niagara | ✘ | — | — | In play | — |
-| 11-29 02:03 | eSoccer Game | Chelsea (Mordor) | ✘ | — | — | In play | — |
+| 11-29 02:03 | eSoccer Game | Chelsea (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 02:02 | Major League Soccer Game | Saint Louis | ✔ | 22' · STL 0 - LAFC 2 | — | In play | — |
-| 11-29 02:02 | Men's College Basketball Game | Morehead St. | ✘ | — | — | In play | — |
-| 11-29 02:01 | College Hockey Game | Stonehill | ✘ | — | — | In play | — |
+| 11-29 02:02 | Men's College Basketball Game | Morehead St. | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 02:01 | College Hockey Game | Stonehill | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 02:00 | College Hockey Game | Canisius | ✘ | — | — | In play | — |
-| 11-29 02:00 | Men's College Basketball Game | Monmouth | ✘ | — | — | In play | — |
+| 11-29 02:00 | Men's College Basketball Game | Monmouth | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 01:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 01:59 | Men's College Basketball Game | Southern Illinois | ✘ | — | — | In play | — |
+| 11-29 01:59 | Men's College Basketball Game | Southern Illinois | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 11-29 01:59 | eSoccer Game | São Paulo (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 01:59 | eSoccer Game | Estudiantes (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 01:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -415,16 +425,6 @@
 | 11-29 01:54 | Venezuelan Winter League (LVBP) | Aguilas del Zulia | ✘ | — | — | In play | — |
 | 11-29 01:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 01:52 | eSoccer Game | Sevilla FC (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 01:51 | Women's College Basketball Game | Kansas St. | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 01:49 | AHL Game | Springfield Thunderbirds | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 01:49 | T10 Match | Woodland Sports Club | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 01:48 | Brasileiro Serie A Game | Botafogo | ✔ | 89' · BAH 2 - BOT 1 | 1¢ | ❌ Lost | -$0.15 |
-| 11-29 01:48 | College Football Game | Colorado St. | ✔ | 13:07 - 4th · BOIS 35 - CSU 21 | — | In play | — |
-| 11-29 01:48 | Women's College Basketball Game | Marist | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 01:48 | Men's College Basketball Game | Rider | ✘ | — | — | In play | — |
-| 11-29 01:47 | eFootball Game | Kansas City (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 01:47 | College Football Game | Vanderbilt | ✔ | Halftime · TENN 20 - VAN 0 | — | In play | — |
-| 11-29 01:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
