@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Nov 29, 4:48 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Nov 29, 4:59 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 70612 | 70575 | 262 (0%) | 1.07% | -$4,859.95 (-57%) | Hold to the close: -$4,859.95 (-57%) |
+| 70629 | 70575 | 262 (0%) | 1.07% | -$4,859.95 (-57%) | Hold to the close: -$4,859.95 (-57%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 23. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,23 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 11/29 4:58:45 PM | USDJPY | UP | 74 sec | — | — | In play | — |
+| 11/29 4:58:45 PM | EURUSD | DOWN | 74 sec | — | — | In play | — |
+| 11/29 4:58:29 PM | SILVER | DOWN | 1.5 min | — | — | In play | — |
+| 11/29 4:58:09 PM | COPPER | DOWN | 1.9 min | — | — | In play | — |
+| 11/29 4:57:53 PM | SOL | DOWN | 2.1 min | +0.315% | — | In play | — |
+| 11/29 4:57:53 PM | ETH | DOWN | 2.1 min | +0.224% | — | In play | — |
+| 11/29 4:57:37 PM | AUDUSD | DOWN | 2.4 min | — | — | In play | — |
+| 11/29 4:57:37 PM | BTC | DOWN | 2.4 min | +0.202% | — | In play | — |
+| 11/29 4:57:22 PM | PALLADIUM | DOWN | 2.6 min | — | — | In play | — |
+| 11/29 4:57:22 PM | BNB | DOWN | 2.6 min | +0.208% | — | In play | — |
+| 11/29 4:57:04 PM | XRP | DOWN | 2.9 min | +0.278% | — | In play | — |
+| 11/29 4:56:32 PM | DOGE | DOWN | 3.5 min | +0.367% | — | In play | — |
+| 11/29 4:56:32 PM | ZEC | DOWN | 3.5 min | +0.751% | — | In play | — |
+| 11/29 4:56:32 PM | WTI | UP | 3.5 min | — | — | In play | — |
+| 11/29 4:56:15 PM | NEAR | DOWN | 3.7 min | +0.581% | — | In play | — |
+| 11/29 4:55:57 PM | HYPE | DOWN | 4.0 min | +0.943% | — | In play | — |
+| 11/29 4:55:09 PM | PLATINUM | DOWN | 4.8 min | — | — | In play | — |
 | 11/29 4:44:38 PM | BRENT | UP | 22 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 11/29 4:44:38 PM | GOLD | UP | 22 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 11/29 4:44:03 PM | USDJPY | DOWN | 56 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -203,23 +220,6 @@
 | 11/29 4:40:58 PM | USDCAD | DOWN | 4.0 min | — | 0¢ | ❌ Lost | -$0.15 |
 | 11/29 4:38:30 PM | BNB | DOWN | 6.5 min | +0.618% | 1¢ | ❌ Lost | -$0.15 |
 | 11/29 4:37:56 PM | ZEC | DOWN | 7.1 min | +1.626% | 1¢ | ❌ Lost | -$0.15 |
-| 11/29 4:37:56 PM | SOL | DOWN | 7.1 min | +0.908% | 1¢ | ❌ Lost | -$0.15 |
-| 11/29 4:37:56 PM | HYPE | DOWN | 7.1 min | +1.315% | 1¢ | ❌ Lost | -$0.15 |
-| 11/29 4:37:56 PM | BTC | DOWN | 7.1 min | +0.771% | 1¢ | ❌ Lost | -$0.15 |
-| 11/29 4:37:37 PM | DOGE | DOWN | 7.4 min | +0.790% | 1¢ | ❌ Lost | -$0.15 |
-| 11/29 4:37:37 PM | ETH | DOWN | 7.4 min | +0.808% | 1¢ | ❌ Lost | -$0.15 |
-| 11/29 4:37:37 PM | XRP | DOWN | 7.4 min | +0.723% | 1¢ | ❌ Lost | -$0.15 |
-| 11/29 4:37:37 PM | NEAR | DOWN | 7.4 min | +1.166% | 1¢ | ❌ Lost | -$0.15 |
-| 11/29 4:28:41 PM | GBPUSD | UP | 78 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/29 4:28:25 PM | USDCAD | DOWN | 1.6 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/29 4:28:09 PM | USDJPY | DOWN | 1.8 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/29 4:27:26 PM | NEAR | DOWN | 2.6 min | +0.288% | 1¢ | ❌ Lost | -$0.15 |
-| 11/29 4:27:26 PM | XRP | DOWN | 2.6 min | +0.271% | 1¢ | ❌ Lost | -$0.15 |
-| 11/29 4:27:26 PM | BRENT | DOWN | 2.6 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/29 4:27:10 PM | EURUSD | UP | 2.8 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/29 4:26:39 PM | ZEC | DOWN | 3.3 min | +0.609% | 1¢ | ❌ Lost | -$0.15 |
-| 11/29 4:25:49 PM | ETH | DOWN | 4.2 min | +0.398% | 1¢ | ❌ Lost | $0.00 |
-| 11/29 4:25:49 PM | DOGE | DOWN | 4.2 min | +0.418% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
