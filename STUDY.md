@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Nov 28, 7:16 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Nov 28, 7:27 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 79211 | 4398 | 21 (0%) | 1.1% | -$365.70 (-55%) | Hold to the end: -$365.70 (-55%) |
+| 79226 | 4398 | 21 (0%) | 1.1% | -$365.70 (-55%) | Hold to the end: -$365.70 (-55%) |
 
-*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 37. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4398 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 74778 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 74791 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -96,7 +96,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 37981 | 29 | 1% | 1% | -93% | -98% | 3 min |
+| eSoccer Game | ✘ | 37991 | 29 | 1% | 1% | -93% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5021 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3786 | 8 | 4% | 2% | -80% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2171 | 8 | 14% | 6% | -66% | -76% | 4 min |
@@ -118,7 +118,7 @@
 | NBA Game | partly | 324 | 0 | 20% | 8% | -100% | -65% | 11 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
 | AHL Game | ✘ | 315 | 0 | 4% | 2% | -100% | -93% | 6 min |
-| College Hockey Game | ✘ | 289 | 0 | 1% | 0% | -100% | -99% | 16 min |
+| College Hockey Game | ✘ | 291 | 0 | 1% | 0% | -100% | -99% | 16 min |
 | Major League Soccer Game | partly | 245 | 1 | 11% | 5% | -62% | -82% | 8 min |
 | Valorant game winner | ✘ | 244 | 0 | 3% | 2% | -100% | -95% | 20 min |
 | UEFA Nations League Game | ✔ | 215 | 0 | 13% | 7% | -100% | -78% | 10 min |
@@ -298,10 +298,10 @@
 | EFL Cup Game | ✘ | 16 | 0 | 19% | 0% | -100% | -68% | 15 min |
 | Coppa Italia Lega Pro Game | ✘ | 16 | 0 | 6% | 6% | -100% | -89% | 9 min |
 | Ukrainian Premier League Game | ✘ | 16 | 0 | 0% | 0% | -100% | -100% | 14 min |
+| Venezuelan Winter League (LVBP) | ✘ | 16 | 0 | 0% | 0% | -100% | -100% | 52 min |
 | GBL Basketball Game | ✘ | 15 | 0 | 0% | 0% | -100% | -100% | 10 min |
 | Women's Bundesliga Basketball Game | ✘ | 15 | 0 | 0% | 0% | -100% | -100% | 4 min |
 | Greek Cup Game | ✘ | 15 | 0 | 7% | 0% | -100% | -88% | 12 min |
-| Venezuelan Winter League (LVBP) | ✘ | 15 | 0 | 0% | 0% | -100% | -100% | 53 min |
 | Australia A League Women Game | ✘ | 14 | 0 | 7% | 0% | -100% | -88% | 5 min |
 | Scottish Championship Game | ✘ | 14 | 0 | 14% | 14% | -100% | -75% | 25 min |
 | Ukraine SuperLeague Game | ✘ | 13 | 0 | 8% | 0% | -100% | -87% | 12 min |
@@ -395,36 +395,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 11-29 02:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-29 02:25 | eSoccer Game | Portugal (Olive) | ✘ | — | — | In play | — |
+| 11-29 02:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-29 02:25 | Liga DIMAYOR Game | Atletico Nacional | ✘ | — | — | In play | — |
+| 11-29 02:25 | Liga DIMAYOR Game | Independ. Santa Fe | ✘ | — | — | In play | — |
+| 11-29 02:25 | Russia Liga Pro Match | Taltykin Mikhail | ✘ | — | — | In play | — |
+| 11-29 02:25 | Russia Liga Pro Match | Mareev Nikita | ✘ | — | — | In play | — |
+| 11-29 02:25 | College Hockey Game | Minnesota State | ✘ | — | — | In play | — |
+| 11-29 02:24 | National Lacrosse League Game | Toronto Rock | ✘ | — | — | In play | — |
+| 11-29 02:19 | College Hockey Game | Lindenwood | ✘ | — | — | In play | — |
+| 11-29 02:19 | NHL Game | St. Louis | ✔ | 8:04 - 3rd · WSH 4 - STL 1 | — | In play | — |
+| 11-29 02:19 | National Lacrosse League Game | Rochester Knighthawks | ✘ | — | — | In play | — |
+| 11-29 02:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 02:19 | eSoccer Game | Crystal Palace (Strudl) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 02:18 | College Hockey Game | Vermont | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 02:17 | AHL Game | Calgary Wranglers | ✘ | — | — | In play | — |
+| 11-29 02:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 02:13 | Men's College Basketball Game | Bethune-Cookman | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 02:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-29 02:13 | eSoccer Game | Argentina (Mei) | ✘ | — | — | In play | — |
-| 11-29 02:13 | eSoccer Game | Flamengo (Bradley) | ✘ | — | — | In play | — |
-| 11-29 02:12 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-29 02:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 02:13 | eSoccer Game | Argentina (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 02:13 | eSoccer Game | Flamengo (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 02:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 02:12 | National Lacrosse League Game | Buffalo Bandits | ✘ | — | — | In play | — |
-| 11-29 02:12 | eSoccer Game | Portugal (Olive) | ✘ | — | — | In play | — |
-| 11-29 02:12 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-29 02:09 | eSoccer Game | São Paulo (Frost) | ✘ | — | — | In play | — |
+| 11-29 02:12 | eSoccer Game | Portugal (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 02:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 02:09 | eSoccer Game | São Paulo (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 02:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 02:05 | eBasketball Game | Dallas Mavericks (Larry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 02:05 | College Football Game | Purdue | ✔ | 13:04 - 3rd · PUR 0 - IU 19 | — | In play | — |
-| 11-29 02:03 | College Hockey Game | Niagara | ✘ | — | — | In play | — |
+| 11-29 02:03 | College Hockey Game | Niagara | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 02:03 | eSoccer Game | Chelsea (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 02:02 | Major League Soccer Game | Saint Louis | ✔ | 22' · STL 0 - LAFC 2 | — | In play | — |
-| 11-29 02:02 | Men's College Basketball Game | Morehead St. | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 02:01 | College Hockey Game | Stonehill | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 02:00 | College Hockey Game | Canisius | ✘ | — | — | In play | — |
-| 11-29 02:00 | Men's College Basketball Game | Monmouth | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 01:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 01:59 | Men's College Basketball Game | Southern Illinois | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 11-29 01:59 | eSoccer Game | São Paulo (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 01:59 | eSoccer Game | Estudiantes (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 01:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 01:58 | Women's College Basketball Game | Idaho St. | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 01:57 | Brasileiro Serie A Game | Tie | ✔ | 90'+7' · BAH 2 - BOT 1 | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 01:54 | Venezuelan Winter League (LVBP) | Aguilas del Zulia | ✘ | — | — | In play | — |
-| 11-29 01:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 01:52 | eSoccer Game | Sevilla FC (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
