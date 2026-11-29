@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Nov 29, 10:17 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Nov 29, 10:28 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 79675 | 4445 | 21 (0%) | 1.1% | -$372.75 (-56%) | Hold to the end: -$372.75 (-56%) |
+| 79702 | 4445 | 21 (0%) | 1.1% | -$372.75 (-56%) | Hold to the end: -$372.75 (-56%) |
 
-*In play right now: 38. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 61. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4445 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 75192 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 75196 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -96,8 +96,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 38144 | 29 | 1% | 1% | -93% | -98% | 3 min |
-| Russia Liga Pro Match | ✘ | 5048 | 0 | 2% | 1% | -100% | -97% | 4 min |
+| eSoccer Game | ✘ | 38147 | 29 | 1% | 1% | -93% | -98% | 3 min |
+| Russia Liga Pro Match | ✘ | 5049 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3805 | 8 | 4% | 2% | -80% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2182 | 8 | 14% | 6% | -66% | -76% | 4 min |
 | ITF Men's Match | ✘ | 2072 | 5 | 14% | 6% | -77% | -76% | 5 min |
@@ -396,36 +396,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 11-29 17:26 | Women's College Basketball Game | Charleston Southern | ✘ | — | — | In play | — |
+| 11-29 17:25 | Hungarian NB I Game | Paksi | ✘ | — | — | In play | — |
+| 11-29 17:24 | German 3. Liga Game | Wiesbaden | ✘ | — | — | In play | — |
+| 11-29 17:24 | Women's College Basketball Game | Saint Joseph's | ✔ | 3:23 - 3rd · ILL 43 - JOES 29 | — | In play | — |
+| 11-29 17:24 | Super League Greece Game | Tie | ✘ | — | — | In play | — |
+| 11-29 17:24 | Serie A Game | Monza | ✔ | 24' · MON 0 - ROMA 1 | — | In play | — |
+| 11-29 17:23 | Swiss Super League Game | Tie | ✘ | — | — | In play | — |
+| 11-29 17:23 | Challenger ATP  | Nicolas Rebolledo Renjifo | ✘ | — | — | In play | — |
+| 11-29 17:23 | German 3. Liga Game | Meppen | ✘ | — | — | In play | — |
+| 11-29 17:23 | Russia Liga Pro Match | Zhelubenkov Aleksei | ✘ | — | — | In play | — |
+| 11-29 17:22 | Swiss Super League Game | Tie | ✘ | — | — | In play | — |
+| 11-29 17:22 | Bundesliga Game | Tie | ✔ | 45'+7' · FCA 3 - TSG 0 | — | In play | — |
+| 11-29 17:22 | Valorant game winner | Team NVus | ✘ | — | — | In play | — |
+| 11-29 17:22 | Men's ODI Cricket Match | Pakistan A | ✘ | — | — | In play | — |
+| 11-29 17:21 | ELH Game | HC Energie Karlovy Vary | ✘ | — | — | In play | — |
+| 11-29 17:20 | T10 Match | Clarke Road United | ✘ | — | — | In play | — |
+| 11-29 17:20 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-29 17:20 | Russia Liga Pro Match | Chernov Vyacheslav | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 17:20 | eSoccer Game | Montpellier (Trinity) | ✘ | — | — | In play | — |
+| 11-29 17:19 | Turkish Super Lig Game | Erzurum | ✘ | — | — | In play | — |
+| 11-29 17:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-29 17:19 | eSoccer Game | Chelsea (Fede) | ✘ | — | — | In play | — |
+| 11-29 17:19 | eSoccer Game | Crystal Palace (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 17:19 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 17:18 | Davis Cup Match | Rafael Jodar | ✘ | — | — | In play | — |
+| 11-29 17:18 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 17:18 | Italy Serie A (W) Game | O.ME.P.S. Battipaglia | ✘ | — | — | In play | — |
 | 11-29 17:17 | Swiss Super League Game | Sion | ✘ | — | — | In play | — |
 | 11-29 17:17 | Women's T20 Match | Muscat Shaheens Women | ✘ | — | — | In play | — |
 | 11-29 17:16 | Counter-Strike 2 Game | HAVU | ✘ | — | — | In play | — |
-| 11-29 17:15 | Swiss Super League Game | St. Gallen | ✘ | — | — | In play | — |
-| 11-29 17:15 | eFootball Game | Dallas (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 17:15 | ELH Game | HC Vitkovice | ✘ | — | — | In play | — |
-| 11-29 17:15 | Liiga Game | Vaasan Sport | ✘ | — | — | In play | — |
-| 11-29 17:14 | Polish Ekstraklasa Game | Wieczysta Krakow | ✘ | — | — | In play | — |
-| 11-29 17:13 | Italy Serie A2 Game | Elachem Vigevano 1955 | ✘ | — | — | In play | — |
-| 11-29 17:12 | Super League Greece Game | Levadiakos | ✘ | — | — | In play | — |
-| 11-29 17:10 | ITF Women's Match | Rachael Phelan | ✘ | — | — | In play | — |
-| 11-29 17:08 | Eerste Divisie Game | Roda | ✘ | — | — | In play | — |
-| 11-29 17:08 | LaLiga 2 Game | Castellon | ✔ | 90'+2' · CAS 0 - MLL 0 | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 17:07 | LaLiga 2 Game | Mallorca | ✔ | 90'+2' · CAS 0 - MLL 0 | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 17:06 | eBasketball Game | New York Knicks (Wemby) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 17:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 17:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 17:05 | eSoccer Game | Chelsea (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 17:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 17:05 | Bundesliga Game | Hoffenheim | ✔ | 35' · FCA 3 - TSG 0 | — | In play | — |
-| 11-29 17:04 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 17:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 17:04 | eSoccer Game | Manchester City (Hurricane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 17:03 | Women's College Basketball Game | East Tennessee St. | ✔ | 9:49 - 1st · ETSU 0 - LOU 2 | — | In play | — |
-| 11-29 17:03 | eBasketball Game | Golden State Warriors (Cade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 17:03 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 17:02 | Russia Liga Pro Match | Atiunin Mikhail | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 17:01 | Russia Liga Pro Match | Petrushov Sergei | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 17:00 | Italy Serie A (W) Game | CLV Limonta Costa Masnaga | ✘ | — | — | In play | — |
-| 11-29 16:59 | Women's Bundesliga Basketball Game | Panthers Osnabruck | ✘ | — | — | In play | — |
 
 ## Raw data
 
