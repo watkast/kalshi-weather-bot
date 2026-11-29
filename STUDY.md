@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Nov 28, 6:14 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Nov 28, 6:24 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,7 +34,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 79132 | 4391 | 21 (0%) | 1.1% | -$364.65 (-55%) | Hold to the end: -$364.65 (-55%) |
+| 79141 | 4391 | 21 (0%) | 1.1% | -$364.65 (-55%) | Hold to the end: -$364.65 (-55%) |
 
 *In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4391 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 74717 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 74726 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -96,16 +96,16 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 37953 | 29 | 1% | 1% | -93% | -98% | 3 min |
-| Russia Liga Pro Match | ✘ | 5016 | 0 | 2% | 1% | -100% | -97% | 4 min |
+| eSoccer Game | ✘ | 37955 | 29 | 1% | 1% | -93% | -98% | 3 min |
+| Russia Liga Pro Match | ✘ | 5019 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3782 | 8 | 4% | 2% | -80% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2171 | 8 | 14% | 6% | -66% | -76% | 4 min |
 | ITF Men's Match | ✘ | 2071 | 5 | 14% | 6% | -77% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 1978 | 4 | 6% | 3% | -81% | -90% | 11 min |
-| Challenger ATP  | ✘ | 1420 | 6 | 12% | 5% | -61% | -78% | 5 min |
+| Challenger ATP  | ✘ | 1421 | 6 | 12% | 5% | -61% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| Men's College Basketball Game | partly | 1149 | 5 | 19% | 9% | -59% | -67% | 23 min |
-| Women's College Basketball Game | partly | 1078 | 3 | 14% | 6% | -74% | -75% | 29 min |
+| Men's College Basketball Game | partly | 1150 | 5 | 19% | 9% | -59% | -67% | 23 min |
+| Women's College Basketball Game | partly | 1079 | 3 | 14% | 6% | -74% | -75% | 29 min |
 | eFootball Game | ✘ | 882 | 2 | 2% | 1% | -79% | -97% | 2 min |
 | College Football Game | partly | 773 | 5 | 11% | 5% | -40% | -81% | 23 min |
 | Darts Match | ✘ | 511 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -118,7 +118,7 @@
 | NBA Game | partly | 323 | 0 | 20% | 8% | -100% | -66% | 11 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
 | AHL Game | ✘ | 314 | 0 | 4% | 2% | -100% | -93% | 6 min |
-| College Hockey Game | ✘ | 287 | 0 | 1% | 0% | -100% | -99% | 16 min |
+| College Hockey Game | ✘ | 288 | 0 | 1% | 0% | -100% | -99% | 16 min |
 | Major League Soccer Game | partly | 243 | 1 | 10% | 5% | -62% | -82% | 8 min |
 | Valorant game winner | ✘ | 243 | 0 | 3% | 2% | -100% | -95% | 21 min |
 | UEFA Nations League Game | ✔ | 215 | 0 | 13% | 7% | -100% | -78% | 10 min |
@@ -395,10 +395,19 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 11-29 01:13 | Russia Liga Pro Match | Mareev Nikita | ✘ | — | — | In play | — |
+| 11-29 01:24 | Venezuelan Winter League (LVBP) | Leones de Caracas | ✘ | — | — | In play | — |
+| 11-29 01:22 | NBA Game | Charlotte | ✔ | 4:00 - 4th · BKN 112 - CHA 101 | — | In play | — |
+| 11-29 01:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-29 01:18 | College Hockey Game | Denver | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 01:17 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | — | In play | — |
+| 11-29 01:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-29 01:16 | eSoccer Game | OL Lyonnes (Florie) | ✘ | — | — | In play | — |
+| 11-29 01:15 | Russia Liga Pro Match | SHipitsyn Gennadii | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 01:14 | Russia Liga Pro Match | Anisimov Evgeny | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 01:13 | Russia Liga Pro Match | Mareev Nikita | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 01:07 | Venezuelan Winter League (LVBP) | Navegantes de Magallanes | ✘ | — | — | In play | — |
-| 11-29 01:07 | eSoccer Game | Montpellier (Mei) | ✘ | — | — | In play | — |
-| 11-29 01:07 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-29 01:07 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-29 01:07 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 01:05 | eSoccer Game | Universitario (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 01:05 | eSoccer Game | Flamengo (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 01:04 | eSoccer Game | Botafogo (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -407,7 +416,7 @@
 | 11-29 01:03 | eSoccer Game | Paris Saint-Germain (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 01:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 01:03 | eBasketball Game | New York Knicks (Tyler) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 01:03 | Challenger ATP  | Luis Guto Miguel | ✘ | — | — | In play | — |
+| 11-29 01:03 | Challenger ATP  | Luis Guto Miguel | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 01:02 | eBasketball Game | Brooklyn Nets (Rodzilla) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 01:00 | USL Super League Women Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 00:57 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -416,15 +425,6 @@
 | 11-29 00:56 | USL Super League Women Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 00:55 | eSoccer Game | CA Osasuna (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-29 00:55 | Women's College Basketball Game | Utah St. | ✘ | — | — | In play | — |
-| 11-29 00:54 | USL Super League Women Game | Fort Lauderdale United FC Women | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 00:53 | APF Division de Honor Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 00:53 | USL Super League Women Game | Brooklyn FC Women | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 00:51 | Women's College Basketball Game | Omaha | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 00:51 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 00:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 00:51 | Argentina Primera Division Game | Independiente Avellaneda | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 00:51 | Argentina Primera Division Game | Velez Sarsfield | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-29 00:51 | Women's College Basketball Game | Louisiana-Monroe | ✘ | — | — | In play | — |
 
 ## Raw data
 
