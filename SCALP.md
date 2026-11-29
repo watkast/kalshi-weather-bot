@@ -1,6 +1,6 @@
 # Range-Scalp Bot
 
-*Updated Sun Nov 29 17:34 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
+*Updated Sun Nov 29 17:44 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
@@ -10,25 +10,30 @@
 
 | Sell at | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **+5¢** | 75687 | 66019 | 9668 (172) | 1 | $-20456.57 | -4.3% |
-| **+10¢** | 56376 | 45094 | 11282 (218) | 1 | $-19041.04 | -5.4% |
-| **+15¢** | 47200 | 35053 | 12147 (277) | 2 | $-17055.39 | -5.8% |
-| **+20¢** | 42001 | 29221 | 12780 (346) | 2 | $-15368.70 | -5.8% |
-| **+10¢ (15¢ stop)** | 92132 | 91908 | 224 (136) | 1 | $-34092.36 | -5.9% |
+| **+5¢** | 75689 | 66021 | 9668 (172) | 0 | $-20456.08 | -4.3% |
+| **+10¢** | 56378 | 45096 | 11282 (218) | 0 | $-19039.39 | -5.4% |
+| **+15¢** | 47203 | 35056 | 12147 (277) | 0 | $-17051.36 | -5.8% |
+| **+20¢** | 42003 | 29223 | 12780 (346) | 0 | $-15364.93 | -5.8% |
+| **+10¢ (15¢ stop)** | 92135 | 91911 | 224 (136) | 0 | $-34092.91 | -5.9% |
 
 ## Latest trades
 
 | Time (UTC) | Version | Coin | Side | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|
-| 11-29 17:33 | +5 | ETH | UP | 0.67 | open |  |
-| 11-29 17:30 | +10 stop | ETH | UP | 0.69 | open |  |
-| 11-29 17:30 | +20 | ETH | UP | 0.69 | open |  |
-| 11-29 17:30 | +15 | ETH | UP | 0.69 | open |  |
-| 11-29 17:30 | +10 | ETH | UP | 0.69 | open |  |
+| 11-29 17:40 | +10 stop | ETH | UP | 0.71 | 0.85 | 1.16 |
+| 11-29 17:38 | +10 stop | ETH | UP | 0.68 | 0.46 | -2.54 |
+| 11-29 17:38 | +15 | ETH | UP | 0.68 | 0.85 | 1.45 |
+| 11-29 17:38 | +10 | ETH | UP | 0.68 | 0.79 | 0.82 |
+| 11-29 17:38 | +5 | ETH | UP | 0.68 | 0.74 | 0.30 |
+| 11-29 17:33 | +5 | ETH | UP | 0.67 | 0.72 | 0.19 |
+| 11-29 17:30 | +10 stop | ETH | UP | 0.69 | 0.80 | 0.83 |
+| 11-29 17:30 | +20 | ETH | UP | 0.69 | 0.91 | 2.02 |
+| 11-29 17:30 | +15 | ETH | UP | 0.69 | 0.84 | 1.25 |
+| 11-29 17:30 | +10 | ETH | UP | 0.69 | 0.80 | 0.83 |
 | 11-29 17:30 | +5 | ETH | UP | 0.69 | 0.77 | 0.52 |
 | 11-29 17:30 | +10 stop | ZEC | UP | 0.66 | 0.76 | 0.71 |
-| 11-29 17:30 | +20 | ZEC | UP | 0.66 | open |  |
-| 11-29 17:30 | +15 | ZEC | UP | 0.66 | open |  |
+| 11-29 17:30 | +20 | ZEC | UP | 0.66 | 0.86 | 1.75 |
+| 11-29 17:30 | +15 | ZEC | UP | 0.66 | 0.82 | 1.33 |
 | 11-29 17:30 | +10 | ZEC | UP | 0.66 | 0.76 | 0.71 |
 | 11-29 17:30 | +5 | ZEC | UP | 0.64 | 0.73 | 0.59 |
 | 11-29 17:30 | +10 stop | NEAR | UP | 0.67 | 0.79 | 0.92 |
@@ -55,8 +60,3 @@
 | 11-29 17:16 | +15 | NEAR | DOWN | 0.52 | 0.67 | 1.16 |
 | 11-29 17:16 | +10 | NEAR | DOWN | 0.52 | 0.62 | 0.65 |
 | 11-29 17:16 | +5 | NEAR | DOWN | 0.53 | 0.59 | 0.25 |
-| 11-29 17:16 | +10 stop | HYPE | DOWN | 0.60 | 0.72 | 0.92 |
-| 11-29 17:16 | +20 | HYPE | DOWN | 0.61 | 0.82 | 1.82 |
-| 11-29 17:16 | +15 | HYPE | DOWN | 0.66 | 0.82 | 1.33 |
-| 11-29 17:16 | +10 | HYPE | DOWN | 0.66 | 0.82 | 1.33 |
-| 11-29 17:16 | +5 | HYPE | DOWN | 0.66 | 0.72 | 0.29 |
