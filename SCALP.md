@@ -1,6 +1,6 @@
 # Range-Scalp Bot
 
-*Updated Sun Nov 29 11:35 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
+*Updated Sun Nov 29 11:45 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
@@ -11,9 +11,9 @@
 | Sell at | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
 | **+5¢** | 75571 | 65935 | 9636 (172) | 0 | $-20303.13 | -4.3% |
-| **+10¢** | 56284 | 45040 | 11244 (218) | 1 | $-18864.78 | -5.3% |
-| **+15¢** | 47119 | 35013 | 12106 (277) | 1 | $-16863.69 | -5.7% |
-| **+20¢** | 41926 | 29187 | 12739 (346) | 1 | $-15184.52 | -5.8% |
+| **+10¢** | 56285 | 45040 | 11245 (218) | 0 | $-18869.96 | -5.3% |
+| **+15¢** | 47120 | 35013 | 12107 (277) | 0 | $-16868.87 | -5.7% |
+| **+20¢** | 41927 | 29188 | 12739 (346) | 0 | $-15182.63 | -5.8% |
 | **+10¢ (15¢ stop)** | 91963 | 91743 | 220 (136) | 0 | $-33961.75 | -5.9% |
 
 ## Latest trades
@@ -23,7 +23,7 @@
 | 11-29 11:33 | +15 | ZEC | UP | 0.67 | 0.91 | 2.16 |
 | 11-29 11:33 | +5 | ZEC | UP | 0.67 | 0.72 | 0.19 |
 | 11-29 11:33 | +10 stop | DOGE | UP | 0.69 | 0.79 | 0.73 |
-| 11-29 11:33 | +20 | DOGE | UP | 0.69 | open |  |
+| 11-29 11:33 | +20 | DOGE | UP | 0.69 | 0.90 | 1.89 |
 | 11-29 11:33 | +5 | DOGE | UP | 0.69 | 0.79 | 0.73 |
 | 11-29 11:33 | +5 | ETH | UP | 0.69 | 0.77 | 0.52 |
 | 11-29 11:33 | +10 stop | NEAR | UP | 0.69 | 0.80 | 0.83 |
@@ -53,8 +53,8 @@
 | 11-29 11:31 | +10 | BTC | UP | 0.69 | 0.79 | 0.73 |
 | 11-29 11:31 | +5 | BTC | UP | 0.69 | 0.76 | 0.42 |
 | 11-29 11:31 | +10 stop | DOGE | DOWN | 0.50 | 0.31 | -2.23 |
-| 11-29 11:31 | +15 | DOGE | DOWN | 0.50 | open |  |
-| 11-29 11:31 | +10 | DOGE | DOWN | 0.50 | open |  |
+| 11-29 11:31 | +15 | DOGE | DOWN | 0.50 | yes | -5.18 |
+| 11-29 11:31 | +10 | DOGE | DOWN | 0.50 | yes | -5.18 |
 | 11-29 11:31 | +5 | DOGE | DOWN | 0.50 | 0.56 | 0.24 |
 | 11-29 11:31 | +10 stop | BNB | UP | 0.65 | 0.77 | 0.91 |
 | 11-29 11:31 | +20 | BNB | UP | 0.65 | 0.89 | 2.17 |
