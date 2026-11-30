@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Nov 29, 11:51 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Nov 30, 12:01 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 80499 | 4491 | 21 (0%) | 1.1% | -$379.65 (-56%) | Hold to the end: -$379.65 (-56%) |
+| 80508 | 4491 | 21 (0%) | 1.1% | -$379.65 (-56%) | Hold to the end: -$379.65 (-56%) |
 
-*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4491 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 75983 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 75993 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 38546 | 31 | 1% | 1% | -92% | -98% | 3 min |
-| Russia Liga Pro Match | ✘ | 5108 | 0 | 2% | 1% | -100% | -97% | 4 min |
+| eSoccer Game | ✘ | 38555 | 32 | 1% | 1% | -92% | -98% | 3 min |
+| Russia Liga Pro Match | ✘ | 5109 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3850 | 8 | 4% | 2% | -81% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2188 | 8 | 14% | 6% | -66% | -76% | 4 min |
 | ITF Men's Match | ✘ | 2075 | 5 | 14% | 6% | -78% | -76% | 5 min |
@@ -392,16 +392,25 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 11-30 07:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 06:59 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 06:59 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 06:59 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 06:59 | eSoccer Game | Spurs (July) | ✘ | — | — | In play | — |
+| 11-30 06:57 | eSoccer Game | CA Osasuna (Elastico) | ✘ | — | — | In play | — |
+| 11-30 06:56 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | — | In play | — |
+| 11-30 06:54 | Russia Liga Pro Match | Arbidan Aleksandr | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 06:54 | eSoccer Game | FC Barcelona (Nate) | ✘ | — | — | In play | — |
 | 11-30 06:48 | eBasketball Game | Dallas Mavericks (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 06:48 | eSoccer Game | Nantes (Dzen) | ✘ | — | — | In play | — |
-| 11-30 06:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-30 06:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-30 06:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-30 06:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-30 06:45 | eSoccer Game | RC Celta (Frost) | ✘ | — | — | In play | — |
-| 11-30 06:45 | eSoccer Game | Getafe CF (Ousmane) | ✘ | — | — | In play | — |
-| 11-30 06:44 | eSoccer Game | Spurs (July) | ✘ | — | — | In play | — |
-| 11-30 06:44 | eSoccer Game | CA Osasuna (Elastico) | ✘ | — | — | In play | — |
+| 11-30 06:48 | eSoccer Game | Nantes (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 06:48 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 06:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 06:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 06:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 06:45 | eSoccer Game | RC Celta (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 06:45 | eSoccer Game | Getafe CF (Ousmane) | ✘ | — | 99¢ | ✅ Won | $13.85 |
+| 11-30 06:44 | eSoccer Game | Spurs (July) | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
+| 11-30 06:44 | eSoccer Game | CA Osasuna (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 06:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 06:43 | eFootball Game | Baltimore (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 06:42 | eSoccer Game | Arsenal (Alicia) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
@@ -413,15 +422,6 @@
 | 11-30 06:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 06:31 | eSoccer Game | Girona (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 06:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 06:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 06:30 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 06:29 | eSoccer Game | Arsenal (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 06:29 | eSoccer Game | FC Barcelona (Nate) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 11-30 06:22 | eSoccer Game | Nantes (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 06:20 | eSoccer Game | Tie | ✘ | — | 79¢ | ❌ Lost | -$0.15 |
-| 11-30 06:20 | Russia Liga Pro Match | Fursov Pavel | ✘ | — | 53¢ | ❌ Lost | -$0.15 |
-| 11-30 06:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 06:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
