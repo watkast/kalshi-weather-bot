@@ -1,25 +1,22 @@
 {
- "saved_at": "2026-11-30T01:07:13+00:00",
+ "saved_at": "2026-11-30T01:17:37+00:00",
  "series_watched": 425,
- "markets_in_or_near_play": 211,
+ "markets_in_or_near_play": 182,
  "batch_lookup": true,
- "espn_games_linked": 20,
+ "espn_games_linked": 21,
  "espn_check": {
-  "at": "2026-11-30T00:37:22+00:00",
-  "started_games": 15,
+  "at": "2026-11-30T01:08:38+00:00",
+  "started_games": 12,
   "matched": 7,
   "unmatched_sample": [
-   "KXNCAAWBGAME-26NOV29HOUTENN",
-   "KXNCAAWBGAME-26NOV29CLMBSDSU",
-   "KXNCAAWBGAME-26NOV29UVASMU",
-   "KXNCAAWBGAME-26NOV29CARKARST",
    "KXNCAAMBGAME-26NOV29IWGC",
    "KXNCAAMBGAME-26NOV29NORFWASH",
    "KXNCAAMBGAME-26NOV29DRKEUNT",
-   "KXNCAAMBGAME-26NOV29SDSTFRES"
+   "KXNCAAWBGAME-26NOV29HOUTENN",
+   "KXNCAAWBGAME-26NOV29CLMBSDSU"
   ]
  },
- "bets": 80217,
- "open": 40,
+ "bets": 80221,
+ "open": 29,
  "errors": []
 }
