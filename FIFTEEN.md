@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Mon Nov 30, 12:32 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Mon Nov 30, 12:42 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 71557 | 71520 | 263 (0%) | 1.07% | -$4,963.10 (-57%) | Hold to the close: -$4,963.10 (-57%) |
+| 71563 | 71520 | 263 (0%) | 1.07% | -$4,963.10 (-57%) | Hold to the close: -$4,963.10 (-57%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 12. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,12 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 11/30 12:42:27 PM | 2YRRATE | UP | 2.5 min | — | — | In play | — |
+| 11/30 12:41:40 PM | NEAR | UP | 3.3 min | -0.766% | — | In play | — |
+| 11/30 12:41:24 PM | SOL | UP | 3.6 min | -0.403% | — | In play | — |
+| 11/30 12:41:24 PM | DOGE | UP | 3.6 min | -0.438% | — | In play | — |
+| 11/30 12:41:24 PM | XRP | UP | 3.6 min | -0.378% | — | In play | — |
+| 11/30 12:39:33 PM | ZEC | UP | 5.5 min | -1.146% | — | In play | — |
 | 11/30 12:29:54 PM | PALLADIUM | UP | 5 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 11/30 12:29:38 PM | NATGAS | UP | 21 sec | — | 1¢ | ❌ Lost | -$0.15 |
 | 11/30 12:29:22 PM | DOGE | DOWN | 37 sec | +0.050% | 0¢ | ❌ Lost | -$0.15 |
@@ -214,12 +220,6 @@
 | 11/30 12:14:40 PM | HYPE | DOWN | 19 sec | +0.116% | 0¢ | ❌ Lost | $0.00 |
 | 11/30 12:14:24 PM | SILVER | DOWN | 35 sec | — | 1¢ | ❌ Lost | -$0.15 |
 | 11/30 12:14:24 PM | NATGAS | DOWN | 35 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/30 12:14:24 PM | ZEC | DOWN | 35 sec | +0.185% | 0¢ | ❌ Lost | $0.00 |
-| 11/30 12:14:24 PM | SOL | UP | 35 sec | -0.049% | 1¢ | ❌ Lost | -$0.15 |
-| 11/30 12:14:09 PM | INX | DOWN | 50 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/30 12:13:53 PM | COPPER | DOWN | 66 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/30 12:13:53 PM | WTI | UP | 66 sec | — | 0¢ | ❌ Lost | $0.00 |
-| 11/30 12:13:53 PM | XRP | DOWN | 66 sec | +0.108% | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
