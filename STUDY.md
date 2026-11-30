@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Nov 29, 9:55 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Nov 29, 10:06 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 80395 | 4489 | 21 (0%) | 1.1% | -$379.35 (-56%) | Hold to the end: -$379.35 (-56%) |
+| 80403 | 4491 | 21 (0%) | 1.1% | -$379.65 (-56%) | Hold to the end: -$379.65 (-56%) |
 
-*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 4489 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 75879 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 4491 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 75891 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 21 | 0% | -$379.35 | -56% |
-| Sell at 2¢ | 635 | 14% | -$508.25 | -75% |
-| Sell at 3¢ | 455 | 10% | -$495.90 | -74% |
-| Sell at 5¢ | 302 | 7% | -$477.05 | -71% |
-| Sell at 10¢ | 129 | 3% | -$504.36 | -75% |
-| Sell at 25¢ | 51 | 1% | -$504.54 | -75% |
-| Sell at 50¢ | 35 | 1% | -$437.10 | -65% |
+| Hold to the end | 21 | 0% | -$379.65 | -56% |
+| Sell at 2¢ | 635 | 14% | -$508.55 | -75% |
+| Sell at 3¢ | 455 | 10% | -$496.20 | -74% |
+| Sell at 5¢ | 302 | 7% | -$477.35 | -71% |
+| Sell at 10¢ | 129 | 3% | -$504.66 | -75% |
+| Sell at 25¢ | 51 | 1% | -$504.84 | -75% |
+| Sell at 50¢ | 35 | 1% | -$437.40 | -65% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 38468 | 31 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 38479 | 31 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5095 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3843 | 8 | 4% | 2% | -81% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2188 | 8 | 14% | 6% | -66% | -76% | 4 min |
@@ -102,7 +102,7 @@
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1185 | 5 | 19% | 9% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1122 | 4 | 14% | 6% | -67% | -75% | 28 min |
-| eFootball Game | ✘ | 912 | 2 | 2% | 1% | -80% | -97% | 2 min |
+| eFootball Game | ✘ | 913 | 2 | 2% | 1% | -80% | -97% | 2 min |
 | College Football Game | partly | 777 | 5 | 11% | 5% | -40% | -81% | 23 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 485 | 2 | 5% | 3% | -62% | -91% | 8 min |
@@ -139,7 +139,7 @@
 | ATP Tennis Match | ✘ | 155 | 0 | 15% | 6% | -100% | -73% | 4 min |
 | German 3. Liga Game | ✘ | 151 | 0 | 9% | 4% | -100% | -84% | 11 min |
 | Liiga Game | ✘ | 144 | 0 | 0% | 0% | -100% | -100% | 6 min |
-| Liga MX Game | ✔ | 139 | 0 | 16% | 7% | -100% | -73% | 6 min |
+| Liga MX Game | ✔ | 141 | 0 | 16% | 7% | -100% | -73% | 6 min |
 | Serie A Game | ✔ | 137 | 0 | 10% | 7% | -100% | -82% | 13 min |
 | Eerste Divisie Game | ✘ | 134 | 0 | 10% | 5% | -100% | -83% | 12 min |
 | Overwatch Game | ✘ | 133 | 0 | 2% | 1% | -100% | -96% | 6 min |
@@ -370,7 +370,7 @@
 
 | Time left in game | Bets | ≥2¢ | ≥5¢ | Won | Sell@2¢ return |
 |---|---|---|---|---|---|
-| Under 5 min | 1596 | 4% | 1% | 0% | -94% |
+| Under 5 min | 1598 | 4% | 1% | 0% | -94% |
 | 5–15 min | 1010 | 17% | 8% | 1% | -71% |
 | 15–30 min | 709 | 24% | 12% | 0% | -58% |
 | 30–60 min | 567 | 20% | 12% | 1% | -66% |
@@ -392,19 +392,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 11-30 04:52 | Liga MX Game | Reg Time: Cruz Azul | ✔ | 90'+1' · LEO 2 - CAZ 2 | — | In play | — |
-| 11-30 04:52 | Liga MX Game | Reg Time: Leon | ✔ | 90'+1' · LEO 2 - CAZ 2 | — | In play | — |
-| 11-30 04:51 | eSoccer Game | Newcastle Utd (Mordor) | ✘ | — | — | In play | — |
-| 11-30 04:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 05:04 | eSoccer Game | Nottingham Forest (Strudl) | ✘ | — | — | In play | — |
+| 11-30 05:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 05:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 05:01 | Russia Liga Pro Match | Fursov Pavel | ✘ | — | — | In play | — |
+| 11-30 05:00 | eSoccer Game | England (Moana) | ✘ | — | — | In play | — |
+| 11-30 05:00 | eFootball Game | Pittsburgh (Joey) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 04:59 | eSoccer Game | Spain (Demi) | ✘ | — | — | In play | — |
+| 11-30 04:58 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 04:52 | Liga MX Game | Reg Time: Cruz Azul | ✔ | 90'+1' · LEO 2 - CAZ 2 | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 04:52 | Liga MX Game | Reg Time: Leon | ✔ | 90'+1' · LEO 2 - CAZ 2 | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 04:51 | eSoccer Game | Newcastle Utd (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 04:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 04:48 | eBasketball Game | Indiana Pacers (Tatum) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 04:47 | eSoccer Game | Freiburg (Rooney) | ✘ | — | — | In play | — |
-| 11-30 04:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-30 04:45 | eSoccer Game | Mönchengladbach (Endrick) | ✘ | — | — | In play | — |
-| 11-30 04:45 | eSoccer Game | Argentina (Kitana) | ✘ | — | — | In play | — |
-| 11-30 04:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-30 04:44 | eSoccer Game | Spain (Demi) | ✘ | — | — | In play | — |
-| 11-30 04:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-30 04:43 | eSoccer Game | RB Leipzig (Eder) | ✘ | — | — | In play | — |
+| 11-30 04:47 | eSoccer Game | Freiburg (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 04:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 04:45 | eSoccer Game | Mönchengladbach (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 04:45 | eSoccer Game | Argentina (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 04:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 04:44 | eSoccer Game | Spain (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 04:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 04:43 | eSoccer Game | RB Leipzig (Eder) | ✘ | — | 12¢ | ❌ Lost | -$0.15 |
 | 11-30 04:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 04:36 | eSoccer Game | Spurs (Strudl) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 04:34 | eBasketball Game | Denver Nuggets (Rodzilla) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
@@ -414,14 +422,6 @@
 | 11-30 04:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 04:31 | eFootball Game | Atlanta (Dexy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 04:31 | eSoccer Game | Mönchengladbach (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 04:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 04:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 04:22 | eSoccer Game | Newcastle Utd (Strudl) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 04:22 | eBasketball Game | New York Knicks (Rodzilla) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 04:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 04:19 | NFL Game | Cleveland | ✔ | 1:15 - 4th · LV 16 - CLE 13 | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 04:19 | eSoccer Game | England (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 04:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
