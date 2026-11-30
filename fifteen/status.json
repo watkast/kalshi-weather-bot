@@ -1,10 +1,10 @@
 {
- "saved_at": "2026-11-30T17:57:39+00:00",
+ "saved_at": "2026-11-30T18:08:07+00:00",
  "series": 51,
  "markets_watched": 28,
  "batch_lookup": true,
- "bets": 71305,
- "open": 6,
+ "bets": 71319,
+ "open": 0,
  "coinbase_spot": {
   "DOGE": true,
   "BNB": true,
@@ -16,5 +16,7 @@
   "NEAR": true,
   "ZEC": true
  },
- "errors": []
+ "errors": [
+  "2026-11-30T18:00:05+00:00 settle KXBNB15M-26NOV301300-00: Response ended prematurely"
+ ]
 }
