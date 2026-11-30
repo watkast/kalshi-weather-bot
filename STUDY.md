@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Nov 30, 11:39 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Nov 30, 11:50 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 80819 | 4491 | 21 (0%) | 1.1% | -$379.65 (-56%) | Hold to the end: -$379.65 (-56%) |
+| 80834 | 4491 | 21 (0%) | 1.1% | -$379.65 (-56%) | Hold to the end: -$379.65 (-56%) |
 
-*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 36. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4491 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 76298 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 76307 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,11 +92,11 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 38768 | 33 | 1% | 1% | -92% | -98% | 3 min |
-| Russia Liga Pro Match | ✘ | 5138 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 3872 | 8 | 4% | 2% | -81% | -91% | 3 min |
+| eSoccer Game | ✘ | 38772 | 33 | 1% | 1% | -92% | -98% | 3 min |
+| Russia Liga Pro Match | ✘ | 5139 | 0 | 2% | 1% | -100% | -97% | 4 min |
+| eBasketball Game | ✘ | 3874 | 8 | 4% | 2% | -81% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2193 | 8 | 14% | 6% | -66% | -76% | 4 min |
-| ITF Men's Match | ✘ | 2081 | 5 | 14% | 6% | -78% | -76% | 5 min |
+| ITF Men's Match | ✘ | 2082 | 5 | 14% | 6% | -78% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 1990 | 4 | 6% | 4% | -81% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1457 | 6 | 13% | 5% | -62% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
@@ -293,11 +293,11 @@
 | Women's Bundesliga Basketball Game | ✘ | 18 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Philippines PBA Game | ✘ | 17 | 0 | 0% | 0% | -100% | -100% | 11 min |
 | Bare Knuckle Fight Match | ✘ | 17 | 0 | 12% | 0% | -100% | -80% | 23 min |
+| FIBA Game | ✘ | 17 | 0 | 12% | 6% | -100% | -80% | 20 min |
 | Brasileiro Serie C Game | ✘ | 16 | 0 | 19% | 12% | -100% | -68% | 5 min |
 | EFL Cup Game | ✘ | 16 | 0 | 19% | 0% | -100% | -68% | 15 min |
 | Coppa Italia Lega Pro Game | ✘ | 16 | 0 | 6% | 6% | -100% | -89% | 9 min |
 | RAF Match Result | ✘ | 16 | 0 | 0% | 0% | -100% | -100% | 2815 min |
-| FIBA Game | ✘ | 16 | 0 | 12% | 6% | -100% | -78% | 20 min |
 | GBL Basketball Game | ✘ | 15 | 0 | 0% | 0% | -100% | -100% | 10 min |
 | Greek Cup Game | ✘ | 15 | 0 | 7% | 0% | -100% | -88% | 12 min |
 | Puerto Rican Winter League (LBPRC) | ✘ | 15 | 0 | 0% | 0% | -100% | -100% | 48 min |
@@ -392,36 +392,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 11-30 18:49 | eBasketball Game | Los Angeles Lakers (Kyle) | ✘ | — | — | In play | — |
+| 11-30 18:45 | Israeli Premier League Game | Be'er Sheva | ✘ | — | — | In play | — |
+| 11-30 18:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 18:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 18:44 | eSoccer Game | Slavia Praha (Raze) | ✘ | — | — | In play | — |
+| 11-30 18:44 | eSoccer Game | jafonsogv (jafonsogv) | ✘ | — | — | In play | — |
+| 11-30 18:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 18:43 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
+| 11-30 18:43 | eSoccer Game | Montpellier (Trinity) | ✘ | — | — | In play | — |
+| 11-30 18:43 | KHL Game | Torpedo Nizhny Novgorod | ✘ | — | — | In play | — |
+| 11-30 18:43 | eSoccer Game | Slavia Praha (Skillz) | ✘ | — | — | In play | — |
+| 11-30 18:42 | Challenger ATP  | Wilson Leite | ✘ | — | — | In play | — |
+| 11-30 18:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 18:41 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | — | In play | — |
+| 11-30 18:40 | Russia Liga Pro Match | Silantev Aleksei | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 18:36 | Challenger WTA | Barbora Palicova | ✘ | — | — | In play | — |
 | 11-30 18:35 | Liga Leumit Game | Tie | ✘ | — | — | In play | — |
 | 11-30 18:32 | ITF Women's Match | Tena Lukas | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 18:32 | Liga Leumit Game | Ra`anana | ✘ | — | — | In play | — |
-| 11-30 18:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-30 18:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-30 18:32 | eSoccer Game | Liverpool (Skillz) | ✘ | — | — | In play | — |
+| 11-30 18:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 18:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 18:32 | eSoccer Game | Liverpool (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 18:31 | KHL Game | HC Sochi | ✘ | — | — | In play | — |
-| 11-30 18:31 | eSoccer Game | Arsenal (Vandar) | ✘ | — | — | In play | — |
-| 11-30 18:30 | eBasketball Game | Dallas Mavericks (IceKimi) | ✘ | — | — | In play | — |
+| 11-30 18:31 | eSoccer Game | Arsenal (Vandar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 18:30 | eBasketball Game | Dallas Mavericks (IceKimi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 18:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 18:29 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 18:28 | Challenger ATP  | Gray Voelzke | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 11-30 18:27 | Liga Leumit Game | Tie | ✘ | — | — | In play | — |
 | 11-30 18:27 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 18:27 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 18:24 | Russia Liga Pro Match | Samokha Evgenii | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 18:24 | Dota 2 Game | 4ikibamboni | ✘ | — | — | In play | — |
-| 11-30 18:23 | ITF Men's Match | Mateus Napoli da Silveira | ✘ | — | — | In play | — |
-| 11-30 18:22 | eBasketball Game | New Orleans Pelicans (Kyle) | ✘ | — | — | In play | — |
-| 11-30 18:22 | Russia Liga Pro Match | Shmakov Andrey | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 18:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 18:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 18:17 | eSoccer Game | Slavia Praha (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 18:16 | eSoccer Game | Real Madrid (Zevak) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 18:15 | eSoccer Game | Manchester Utd (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 18:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 18:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 18:14 | eSoccer Game | Crystal Palace (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 18:14 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
