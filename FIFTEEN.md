@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Nov 29, 10:31 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Nov 29, 10:41 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 70959 | 70922 | 263 (0%) | 1.07% | -$4,889.60 (-57%) | Hold to the close: -$4,889.60 (-57%) |
+| 70962 | 70922 | 263 (0%) | 1.07% | -$4,889.60 (-57%) | Hold to the close: -$4,889.60 (-57%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 11/29 10:41:28 PM | GOLD | UP | 3.5 min | — | — | In play | — |
+| 11/29 10:41:12 PM | ETH | UP | 3.8 min | -0.266% | — | In play | — |
+| 11/29 10:40:57 PM | BTC | UP | 4.0 min | -0.311% | — | In play | — |
 | 11/29 10:29:48 PM | USDMXN | DOWN | 12 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 11/29 10:29:48 PM | USDJPY | DOWN | 12 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 11/29 10:29:16 PM | COPPER | UP | 44 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 11/29 10:13:44 PM | SILVER | UP | 76 sec | — | 1¢ | ❌ Lost | -$0.15 |
 | 11/29 10:13:44 PM | GOLD | UP | 76 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 11/29 10:13:09 PM | USDJPY | DOWN | 1.9 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/29 10:12:53 PM | ZEC | DOWN | 2.1 min | +0.304% | 3¢ | ❌ Lost | -$0.15 |
-| 11/29 10:12:53 PM | PLATINUM | UP | 2.1 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/29 10:12:53 PM | WTI | DOWN | 2.1 min | — | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
