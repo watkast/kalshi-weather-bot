@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Nov 29, 6:01 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Nov 29, 6:12 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 70717 | 70680 | 262 (0%) | 1.07% | -$4,873.90 (-57%) | Hold to the close: -$4,873.90 (-57%) |
+| 70722 | 70680 | 262 (0%) | 1.07% | -$4,873.90 (-57%) | Hold to the close: -$4,873.90 (-57%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 11. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,11 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 11/29 6:11:31 PM | ZEC | DOWN | 3.5 min | +0.964% | — | In play | — |
+| 11/29 6:10:08 PM | EURUSD | UP | 4.9 min | — | — | In play | — |
+| 11/29 6:10:08 PM | AUDUSD | UP | 4.9 min | — | — | In play | — |
+| 11/29 6:10:08 PM | USDCAD | DOWN | 4.9 min | — | — | In play | — |
+| 11/29 6:09:33 PM | GBPUSD | UP | 5.5 min | — | — | In play | — |
 | 11/29 5:59:56 PM | USDMXN | UP | 4 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 11/29 5:59:39 PM | SOL | DOWN | 20 sec | +0.077% | 0¢ | ❌ Lost | $0.00 |
 | 11/29 5:59:21 PM | BRENT | UP | 39 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -215,11 +220,6 @@
 | 11/29 5:44:58 PM | USDCAD | DOWN | 2 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 11/29 5:44:41 PM | AUDUSD | UP | 18 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 11/29 5:44:41 PM | BTC | DOWN | 18 sec | +0.059% | 0¢ | ❌ Lost | $0.00 |
-| 11/29 5:44:41 PM | PLATINUM | UP | 18 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/29 5:44:22 PM | DOGE | DOWN | 38 sec | +0.129% | 0¢ | ❌ Lost | $0.00 |
-| 11/29 5:44:22 PM | HYPE | DOWN | 38 sec | +0.225% | 0¢ | ❌ Lost | $0.00 |
-| 11/29 5:44:22 PM | WTI | UP | 38 sec | — | 1¢ | ❌ Lost | -$0.15 |
-| 11/29 5:43:50 PM | EURUSD | UP | 70 sec | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
