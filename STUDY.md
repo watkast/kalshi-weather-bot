@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Nov 30, 2:18 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Nov 30, 2:29 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 80633 | 4491 | 21 (0%) | 1.1% | -$379.65 (-56%) | Hold to the end: -$379.65 (-56%) |
+| 80640 | 4491 | 21 (0%) | 1.1% | -$379.65 (-56%) | Hold to the end: -$379.65 (-56%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 19. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4491 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 76121 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 76130 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,17 +92,17 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 38649 | 32 | 1% | 1% | -92% | -98% | 3 min |
-| Russia Liga Pro Match | ✘ | 5120 | 0 | 2% | 1% | -100% | -97% | 4 min |
+| eSoccer Game | ✘ | 38655 | 32 | 1% | 1% | -92% | -98% | 3 min |
+| Russia Liga Pro Match | ✘ | 5121 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3860 | 8 | 4% | 2% | -81% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2189 | 8 | 14% | 6% | -66% | -76% | 4 min |
-| ITF Men's Match | ✘ | 2079 | 5 | 14% | 6% | -78% | -76% | 5 min |
+| ITF Men's Match | ✘ | 2080 | 5 | 14% | 6% | -78% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 1989 | 4 | 6% | 4% | -81% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1448 | 6 | 13% | 5% | -61% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1185 | 5 | 19% | 9% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1122 | 4 | 14% | 6% | -67% | -75% | 28 min |
-| eFootball Game | ✘ | 920 | 2 | 2% | 1% | -80% | -97% | 2 min |
+| eFootball Game | ✘ | 921 | 2 | 2% | 1% | -80% | -97% | 2 min |
 | College Football Game | partly | 777 | 5 | 11% | 5% | -40% | -81% | 23 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 485 | 2 | 5% | 3% | -62% | -91% | 8 min |
@@ -392,12 +392,19 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 11-30 09:18 | eSoccer Game | Real Madrid (Rendeto) | ✘ | — | — | In play | — |
-| 11-30 09:16 | eSoccer Game | RC Lens (Nicol) | ✘ | — | — | In play | — |
-| 11-30 09:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-30 09:16 | Russia Liga Pro Match | Borisov Andrei | ✘ | — | — | In play | — |
-| 11-30 09:14 | ITF Men's Match | Sehaj Singh Pawar | ✘ | — | — | In play | — |
-| 11-30 09:14 | eSoccer Game | Olympique de Marseille (Quinnie) | ✘ | — | — | In play | — |
+| 11-30 09:24 | eFootball Game | Dallas (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 09:24 | Russia Liga Pro Match | Bukhtiiarov Ivan | ✘ | — | — | In play | — |
+| 11-30 09:22 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 09:22 | Russia Liga Pro Match | Tolmachev Nikita | ✘ | — | — | In play | — |
+| 11-30 09:21 | eSoccer Game | Olympique Lyon (Dzen) | ✘ | — | — | In play | — |
+| 11-30 09:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 09:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 09:18 | eSoccer Game | Real Madrid (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 09:16 | eSoccer Game | RC Lens (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 09:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 09:16 | Russia Liga Pro Match | Borisov Andrei | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 09:14 | ITF Men's Match | Sehaj Singh Pawar | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 09:14 | eSoccer Game | Olympique de Marseille (Quinnie) | ✘ | — | 7¢ | ❌ Lost | -$0.15 |
 | 11-30 09:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 09:09 | Russia Liga Pro Match | Kulikov Sergey | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 09:08 | eSoccer Game | Strasbourg (SilentShooter) | ✘ | — | 7¢ | ❌ Lost | -$0.15 |
@@ -415,13 +422,6 @@
 | 11-30 08:54 | eSoccer Game | OGC Nice (SilentShooter) | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
 | 11-30 08:51 | eSoccer Game | Olympique de Marseille (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 08:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 08:50 | eSoccer Game | OL Lyonnes (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 08:49 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 08:49 | Counter-Strike 2 Game | Nemiga | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 08:47 | Russia Liga Pro Match | Zelenskii Roman | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 08:47 | Russia Liga Pro Match | Lobanov Aleksey | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 08:40 | eSoccer Game | Paris Saint-Germain (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 08:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
