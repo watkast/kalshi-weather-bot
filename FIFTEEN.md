@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Mon Nov 30, 1:03 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Mon Nov 30, 1:14 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 71590 | 71553 | 263 (0%) | 1.07% | -$4,967.15 (-57%) | Hold to the close: -$4,967.15 (-57%) |
+| 71606 | 71553 | 263 (0%) | 1.07% | -$4,967.15 (-57%) | Hold to the close: -$4,967.15 (-57%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 22. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,22 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 11/30 1:14:23 PM | PLATINUM | DOWN | 37 sec | — | — | In play | — |
+| 11/30 1:14:23 PM | PALLADIUM | DOWN | 37 sec | — | — | In play | — |
+| 11/30 1:14:08 PM | USDMXN | DOWN | 51 sec | — | — | In play | — |
+| 11/30 1:14:08 PM | ETH | UP | 51 sec | -0.064% | — | In play | — |
+| 11/30 1:14:08 PM | DOGE | DOWN | 51 sec | +0.054% | — | In play | — |
+| 11/30 1:14:08 PM | GBPUSD | UP | 51 sec | — | — | In play | — |
+| 11/30 1:13:52 PM | USDCAD | DOWN | 67 sec | — | — | In play | — |
+| 11/30 1:13:52 PM | EURUSD | UP | 67 sec | — | — | In play | — |
+| 11/30 1:13:36 PM | BTC | UP | 84 sec | -0.202% | — | In play | — |
+| 11/30 1:13:36 PM | BNB | UP | 84 sec | -0.156% | — | In play | — |
+| 11/30 1:13:36 PM | HYPE | UP | 84 sec | -0.410% | — | In play | — |
+| 11/30 1:13:20 PM | 30YRRATE | DOWN | 1.7 min | — | — | In play | — |
+| 11/30 1:12:30 PM | BRENT | DOWN | 2.5 min | — | — | In play | — |
+| 11/30 1:11:43 PM | USDJPY | DOWN | 3.3 min | — | — | In play | — |
+| 11/30 1:11:43 PM | WTI | DOWN | 3.3 min | — | — | In play | — |
+| 11/30 1:11:11 PM | AUDUSD | DOWN | 3.8 min | — | — | In play | — |
 | 11/30 12:59:52 PM | INX | UP | 7 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 11/30 12:59:52 PM | GOLD | UP | 7 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 11/30 12:59:36 PM | DOGE | UP | 23 sec | -0.144% | 0¢ | ❌ Lost | $0.00 |
@@ -204,22 +220,6 @@
 | 11/30 12:59:20 PM | AUDUSD | DOWN | 40 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 11/30 12:59:02 PM | ETH | UP | 58 sec | -0.164% | 0¢ | ❌ Lost | $0.00 |
 | 11/30 12:56:05 PM | PLATINUM | DOWN | 3.9 min | — | 2¢ | ❌ Lost | -$0.15 |
-| 11/30 12:54:43 PM | ZEC | DOWN | 5.3 min | +0.960% | 1¢ | ❌ Lost | -$0.15 |
-| 11/30 12:44:45 PM | AUDUSD | UP | 15 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/30 12:44:30 PM | BTC | UP | 29 sec | -0.042% | 1¢ | ❌ Lost | -$0.15 |
-| 11/30 12:44:30 PM | BRENT | DOWN | 29 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/30 12:44:30 PM | BNB | DOWN | 29 sec | -0.033% | 1¢ | ❌ Lost | -$0.15 |
-| 11/30 12:44:14 PM | ETH | UP | 46 sec | -0.069% | 1¢ | ❌ Lost | -$0.15 |
-| 11/30 12:44:14 PM | USDJPY | UP | 46 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/30 12:44:14 PM | PALLADIUM | UP | 46 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/30 12:43:58 PM | INX | UP | 62 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/30 12:43:58 PM | 10YRRATE | UP | 62 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/30 12:43:58 PM | 30YRRATE | UP | 62 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/30 12:43:42 PM | USDCAD | DOWN | 78 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/30 12:43:42 PM | HYPE | UP | 78 sec | -0.194% | 0¢ | ❌ Lost | -$0.15 |
-| 11/30 12:42:27 PM | 2YRRATE | UP | 2.5 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 11/30 12:41:40 PM | NEAR | UP | 3.3 min | -0.766% | 1¢ | ❌ Lost | -$0.15 |
-| 11/30 12:41:24 PM | SOL | UP | 3.6 min | -0.403% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
