@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Nov 30, 12:42 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Nov 30, 12:52 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 80906 | 4493 | 21 (0%) | 1.1% | -$379.95 (-56%) | Hold to the end: -$379.95 (-56%) |
+| 80922 | 4493 | 21 (0%) | 1.1% | -$379.95 (-56%) | Hold to the end: -$379.95 (-56%) |
 
-*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4493 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 76385 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 76397 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 38817 | 33 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 38829 | 33 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5147 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3878 | 8 | 4% | 2% | -81% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2194 | 8 | 14% | 6% | -66% | -76% | 4 min |
@@ -392,36 +392,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 11-30 19:41 | eSoccer Game | Liverpool (Nyvex) | ✘ | — | — | In play | — |
-| 11-30 19:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-30 19:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-30 19:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-30 19:37 | eSoccer Game | France (Gigi) | ✘ | — | — | In play | — |
-| 11-30 19:37 | eSoccer Game | Nottingham Forest (Bony) | ✘ | — | — | In play | — |
-| 11-30 19:37 | eSoccer Game | Brighton (Hurricane) | ✘ | — | — | In play | — |
-| 11-30 19:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-30 19:36 | eSoccer Game | Spain (Demi) | ✘ | — | — | In play | — |
-| 11-30 19:36 | eSoccer Game | Portugal (Lexi) | ✘ | — | — | In play | — |
+| 11-30 19:52 | Counter-Strike 2 Game | Diamant Esports | ✘ | — | — | In play | — |
+| 11-30 19:52 | Challenger ATP  | Daniel Dutra Da Silva | ✘ | — | — | In play | — |
+| 11-30 19:52 | eSoccer Game | Aston Villa (Fede) | ✘ | — | — | In play | — |
+| 11-30 19:52 | eSoccer Game | Arsenal (Holis) | ✘ | — | — | In play | — |
+| 11-30 19:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 19:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 19:50 | eSoccer Game | Nottingham Forest (Bony) | ✘ | — | — | In play | — |
+| 11-30 19:50 | eSoccer Game | England (Trinity) | ✘ | — | — | In play | — |
+| 11-30 19:50 | Russia Liga Pro Match | Shmakov Andrey | ✘ | — | — | In play | — |
+| 11-30 19:50 | eSoccer Game | Portugal (Lexi) | ✘ | — | — | In play | — |
+| 11-30 19:46 | Polish Ekstraklasa Game | Korona Kielce | ✘ | — | — | In play | — |
+| 11-30 19:46 | Eliteserien Game | Tie | ✘ | — | — | In play | — |
+| 11-30 19:46 | Danish Superliga Game | Nordsjaelland | ✘ | — | — | In play | — |
+| 11-30 19:46 | National League Game | HC Ambri-Piotta | ✘ | — | — | In play | — |
+| 11-30 19:44 | eSoccer Game | Slavia Praha (Corvan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 19:42 | eSoccer Game | Liverpool (Vandar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 19:41 | eSoccer Game | Liverpool (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 19:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 19:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 19:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 19:37 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 19:37 | eSoccer Game | Nottingham Forest (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 19:37 | eSoccer Game | Brighton (Hurricane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 19:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 19:36 | eSoccer Game | Spain (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 19:36 | eSoccer Game | Portugal (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 19:35 | Counter-Strike 2 Game | Hermine Esports Club | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 19:35 | Russia Liga Pro Match | Tunitsyn Dmitrii | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 19:34 | Romanian Liga I Game | Tie | ✘ | — | — | In play | — |
 | 11-30 19:34 | Israeli Premier League Game | Tie | ✘ | — | — | In play | — |
-| 11-30 19:32 | Serie A Game | Tie | ✔ | 90'+11' · ATA 2 - LEC 1 | 2¢ | ❌ Lost | -$0.15 |
-| 11-30 19:29 | Challenger ATP  | Federico Zeballos | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:29 | eSoccer Game | Arsenal (Vandar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:29 | eBasketball Game | New York Knicks (Melo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:29 | Russia Liga Pro Match | Fursov Pavel | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:27 | eSoccer Game | Arsenal (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:27 | eSoccer Game | Real Madrid (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:25 | eSoccer Game | Young (Young) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:25 | eSoccer Game | Karimisbak (Karimisbak) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:24 | Eliteserien Game | HamKam | ✘ | — | — | In play | — |
-| 11-30 19:24 | eSoccer Game | Fulham (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:23 | eSoccer Game | Brighton (Hurricane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
