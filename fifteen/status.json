@@ -1,9 +1,9 @@
 {
- "saved_at": "2026-11-30T16:12:18+00:00",
+ "saved_at": "2026-11-30T16:22:44+00:00",
  "series": 51,
  "markets_watched": 28,
  "batch_lookup": true,
- "bets": 71151,
+ "bets": 71172,
  "open": 0,
  "coinbase_spot": {
   "DOGE": true,
