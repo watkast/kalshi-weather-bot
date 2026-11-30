@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Nov 29, 8:46 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Nov 29, 8:57 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -16,7 +16,7 @@
 |---|---|---|---|---|---|---|
 | Volatility model ≥ 5%, hold to the close | 5195 finished bets | 1% | $192.15 | +34% | +3.70¢ | $97.10 / $95.05 |
 
-*Expect about **83 buys a day** (~$12.40/day at risk); max loss per buy **15¢**.*
+*Expect about **83 buys a day** (~$12.39/day at risk); max loss per buy **15¢**.*
 
 <details><summary>Runner-up rules</summary>
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 70832 | 70795 | 262 (0%) | 1.07% | -$4,887.85 (-57%) | Hold to the close: -$4,887.85 (-57%) |
+| 70833 | 70795 | 262 (0%) | 1.07% | -$4,887.85 (-57%) | Hold to the close: -$4,887.85 (-57%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 7. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,7 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 11/29 8:55:31 PM | ETH | DOWN | 4.5 min | +0.318% | — | In play | — |
 | 11/29 8:44:46 PM | ETH | DOWN | 13 sec | +0.049% | 0¢ | ❌ Lost | $0.00 |
 | 11/29 8:44:46 PM | USDMXN | UP | 13 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 11/29 8:44:32 PM | NEAR | DOWN | 27 sec | -0.037% | 0¢ | ❌ Lost | $0.00 |
@@ -219,7 +220,6 @@
 | 11/29 8:28:59 PM | ZEC | UP | 61 sec | -0.207% | 1¢ | ❌ Lost | -$0.15 |
 | 11/29 8:28:59 PM | NEAR | UP | 61 sec | -0.324% | 0¢ | ❌ Lost | $0.00 |
 | 11/29 8:28:42 PM | HYPE | DOWN | 77 sec | +0.350% | 0¢ | ❌ Lost | $0.00 |
-| 11/29 8:28:42 PM | NATGAS | DOWN | 77 sec | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
