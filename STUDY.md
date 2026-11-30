@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Nov 30, 1:02 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Nov 30, 1:13 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 80941 | 4493 | 21 (0%) | 1.1% | -$379.95 (-56%) | Hold to the end: -$379.95 (-56%) |
+| 80956 | 4493 | 21 (0%) | 1.1% | -$379.95 (-56%) | Hold to the end: -$379.95 (-56%) |
 
-*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4493 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 76418 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 76437 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 38837 | 33 | 1% | 1% | -92% | -98% | 3 min |
-| Russia Liga Pro Match | ✘ | 5147 | 0 | 2% | 1% | -100% | -97% | 4 min |
+| eSoccer Game | ✘ | 38849 | 33 | 1% | 1% | -92% | -98% | 3 min |
+| Russia Liga Pro Match | ✘ | 5149 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3878 | 8 | 4% | 2% | -81% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2194 | 8 | 14% | 6% | -66% | -76% | 4 min |
 | ITF Men's Match | ✘ | 2082 | 5 | 14% | 6% | -78% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 1993 | 4 | 6% | 4% | -81% | -90% | 11 min |
-| Challenger ATP  | ✘ | 1460 | 6 | 13% | 5% | -62% | -78% | 5 min |
+| Counter-Strike 2 Game | ✘ | 1995 | 4 | 6% | 4% | -81% | -90% | 11 min |
+| Challenger ATP  | ✘ | 1461 | 6 | 13% | 5% | -62% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1186 | 5 | 19% | 9% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1122 | 4 | 14% | 6% | -67% | -75% | 28 min |
@@ -215,8 +215,8 @@
 | Finland Korisliiga Game | ✘ | 68 | 1 | 6% | 3% | +37% | -90% | 9 min |
 | Adriatic ABA Game | ✘ | 67 | 1 | 6% | 3% | +39% | -90% | 9 min |
 | Spain Liga ACB Game | ✘ | 67 | 0 | 6% | 3% | -100% | -90% | 14 min |
+| Danish Superliga Game | ✘ | 67 | 0 | 7% | 4% | -100% | -87% | 13 min |
 | Qatar Stars League | ✘ | 67 | 0 | 15% | 9% | -100% | -74% | 10 min |
-| Danish Superliga Game | ✘ | 65 | 0 | 8% | 5% | -100% | -87% | 13 min |
 | Egyptian Premier League Game | ✘ | 64 | 0 | 14% | 6% | -100% | -76% | 8 min |
 | EFL League Two Game | ✔ | 64 | 0 | 6% | 3% | -100% | -89% | 4 min |
 | FIFA Women's Game | ✘ | 63 | 1 | 14% | 8% | +48% | -75% | 47 min |
@@ -392,36 +392,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 11-30 20:02 | eSoccer Game | Karimisbak (Karimisbak) | ✘ | — | — | In play | — |
-| 11-30 20:02 | eSoccer Game | jafonsogv (jafonsogv) | ✘ | — | — | In play | — |
-| 11-30 20:02 | Russia Liga Pro Match | Silantev Aleksei | ✘ | — | — | In play | — |
-| 11-30 20:02 | eSoccer Game | Prodigio (Prodigio) | ✘ | — | — | In play | — |
-| 11-30 20:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-30 20:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 11-30 19:59 | Challenger ATP  | Nicolas Esteban Rico Arias | ✘ | — | — | In play | — |
+| 11-30 20:11 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 20:11 | eSoccer Game | Real Madrid (Zevak) | ✘ | — | — | In play | — |
+| 11-30 20:09 | eSoccer Game | Liverpool (Skillz) | ✘ | — | — | In play | — |
+| 11-30 20:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 20:07 | Counter-Strike 2 Game | RoundsGG | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 20:07 | ITF Women's Match | Sarai Gabrielle Clarke | ✘ | — | — | In play | — |
+| 11-30 20:06 | eSoccer Game | Arsenal (Holis) | ✘ | — | — | In play | — |
+| 11-30 20:06 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 20:06 | eSoccer Game | England (Trinity) | ✘ | — | — | In play | — |
+| 11-30 20:05 | eSoccer Game | Fulham (Antonio) | ✘ | — | — | In play | — |
+| 11-30 20:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 20:04 | eSoccer Game | Aston Villa (Fede) | ✘ | — | — | In play | — |
+| 11-30 20:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 20:04 | eSoccer Game | Spain (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 20:03 | eSoccer Game | Danipitbull (Danipitbull) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 20:02 | eSoccer Game | Karimisbak (Karimisbak) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 20:02 | eSoccer Game | jafonsogv (jafonsogv) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 20:02 | Russia Liga Pro Match | Silantev Aleksei | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 20:02 | eSoccer Game | Prodigio (Prodigio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 20:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 20:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 19:59 | Challenger ATP  | Nicolas Esteban Rico Arias | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 19:59 | Valorant game winner | Beşiktaş Esports | ✘ | — | — | In play | — |
-| 11-30 19:58 | Danish Superliga Game | Tie | ✘ | — | — | In play | — |
-| 11-30 19:57 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 11-30 19:58 | Danish Superliga Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 19:57 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 19:56 | Turkish Super Lig Game | Besiktas | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:56 | eSoccer Game | Arsenal (Zevak) | ✘ | — | — | In play | — |
-| 11-30 19:56 | eSoccer Game | Juventus (Nyvex) | ✘ | — | — | In play | — |
+| 11-30 19:56 | eSoccer Game | Arsenal (Zevak) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 19:56 | eSoccer Game | Juventus (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 11-30 19:55 | Turkish Super Lig Game | Galatasaray | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 11-30 19:54 | eSoccer Game | Arsenal (Skillz) | ✘ | — | — | In play | — |
-| 11-30 19:54 | Liga Portugal 2 Game | Academica de Coimbra | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:54 | Liga Portugal 2 Game | Torreense | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:54 | Polish Ekstraklasa Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:52 | Counter-Strike 2 Game | Diamant Esports | ✘ | — | — | In play | — |
-| 11-30 19:52 | Challenger ATP  | Daniel Dutra Da Silva | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:52 | eSoccer Game | Aston Villa (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:52 | eSoccer Game | Arsenal (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:50 | eSoccer Game | Nottingham Forest (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:50 | eSoccer Game | England (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:50 | Russia Liga Pro Match | Shmakov Andrey | ✘ | — | — | In play | — |
-| 11-30 19:50 | eSoccer Game | Portugal (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 11-30 19:46 | Polish Ekstraklasa Game | Korona Kielce | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 11-30 19:54 | eSoccer Game | Arsenal (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
