@@ -1,16 +1,16 @@
 {
- "saved_at": "2026-12-01T13:03:47+00:00",
+ "saved_at": "2026-12-01T13:08:44+00:00",
  "series_watched": 426,
  "markets_in_or_near_play": 209,
  "batch_lookup": true,
  "espn_games_linked": 0,
  "espn_check": {
-  "at": "2026-12-01T12:32:55+00:00",
+  "at": "2026-12-01T13:04:14+00:00",
   "started_games": 0,
   "matched": 0,
   "unmatched_sample": []
  },
- "bets": 81469,
- "open": 27,
+ "bets": 81474,
+ "open": 25,
  "errors": []
 }
