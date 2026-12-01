@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Tue Dec 1, 5:01 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Tue Dec 1, 5:11 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -16,7 +16,7 @@
 |---|---|---|---|---|---|---|
 | Volatility model ≥ 5%, hold to the close | 5276 finished bets | 1% | $212.20 | +37% | +4.02¢ | $93.05 / $119.15 |
 
-*Expect about **82 buys a day** (~$12.33/day at risk); max loss per buy **15¢**.*
+*Expect about **82 buys a day** (~$12.32/day at risk); max loss per buy **15¢**.*
 
 <details><summary>Runner-up rules</summary>
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 72079 | 72042 | 264 (0%) | 1.07% | -$5,013.15 (-58%) | Hold to the close: -$5,013.15 (-58%) |
+| 72082 | 72042 | 264 (0%) | 1.07% | -$5,013.15 (-58%) | Hold to the close: -$5,013.15 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/1 5:11:27 AM | ETH | DOWN | 3.5 min | +0.176% | — | In play | — |
+| 12/1 5:10:39 AM | ZEC | DOWN | 4.3 min | +0.632% | — | In play | — |
+| 12/1 5:09:31 AM | HYPE | DOWN | 5.5 min | +0.800% | — | In play | — |
 | 12/1 4:59:51 AM | NATGAS | DOWN | 8 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/1 4:59:51 AM | 5YRRATE | UP | 8 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/1 4:59:35 AM | PALLADIUM | DOWN | 24 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 12/1 4:44:34 AM | ETH | UP | 26 sec | -0.013% | 0¢ | ❌ Lost | -$0.15 |
 | 12/1 4:44:34 AM | NEAR | DOWN | 26 sec | -0.040% | 1¢ | ❌ Lost | -$0.15 |
 | 12/1 4:44:34 AM | 2YRRATE | DOWN | 26 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/1 4:44:34 AM | BNB | UP | 26 sec | -0.005% | 1¢ | ❌ Lost | -$0.15 |
-| 12/1 4:44:34 AM | SOL | DOWN | 26 sec | +0.063% | 0¢ | ❌ Lost | -$0.15 |
-| 12/1 4:44:34 AM | WTI | DOWN | 26 sec | — | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
