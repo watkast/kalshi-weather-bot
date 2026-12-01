@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 1, 5:01 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 1, 5:11 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 81387 | 4500 | 21 (0%) | 1.1% | -$381.00 (-56%) | Hold to the end: -$381.00 (-56%) |
+| 81402 | 4500 | 21 (0%) | 1.1% | -$381.00 (-56%) | Hold to the end: -$381.00 (-56%) |
 
-*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4500 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 76864 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 76876 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,17 +92,17 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 39149 | 33 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 39157 | 33 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3904 | 8 | 4% | 2% | -81% | -91% | 3 min |
-| ITF Women's Match | ✘ | 2208 | 8 | 14% | 6% | -66% | -76% | 4 min |
-| ITF Men's Match | ✘ | 2087 | 5 | 14% | 6% | -78% | -76% | 5 min |
+| ITF Women's Match | ✘ | 2209 | 8 | 14% | 6% | -66% | -76% | 4 min |
+| ITF Men's Match | ✘ | 2089 | 5 | 14% | 6% | -78% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2009 | 4 | 6% | 3% | -81% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1473 | 6 | 13% | 5% | -62% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1186 | 5 | 19% | 9% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1122 | 4 | 14% | 6% | -67% | -75% | 28 min |
-| eFootball Game | ✘ | 939 | 2 | 2% | 1% | -80% | -97% | 2 min |
+| eFootball Game | ✘ | 940 | 2 | 2% | 1% | -80% | -97% | 2 min |
 | College Football Game | partly | 777 | 5 | 11% | 5% | -40% | -81% | 23 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 489 | 2 | 5% | 3% | -62% | -91% | 8 min |
@@ -392,13 +392,28 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-01 11:59 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-01 11:59 | eSoccer Game | Crystal Palace (Zarik) | ✘ | — | — | In play | — |
-| 12-01 11:58 | ITF Men's Match | Leonardo Taddia | ✘ | — | — | In play | — |
-| 12-01 11:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-01 11:55 | ITF Men's Match | Lorenzo De Vizia | ✘ | — | — | In play | — |
+| 12-01 12:11 | ITF Men's Match | Zangar Nurlanuly | ✘ | — | — | In play | — |
+| 12-01 12:11 | ITF Men's Match | Stefano D'Agostino | ✘ | — | — | In play | — |
+| 12-01 12:08 | eSoccer Game | Arsenal (Ryft) | ✘ | — | — | In play | — |
+| 12-01 12:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-01 12:06 | ITF Men's Match | Reiya Komagata | ✘ | — | — | In play | — |
+| 12-01 12:06 | ITF Men's Match | Lamin Lourenzo Da Silva | ✘ | — | — | In play | — |
+| 12-01 12:06 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-01 12:06 | eSoccer Game | RB Leipzig (Leo) | ✘ | — | — | In play | — |
+| 12-01 12:04 | eSoccer Game | Frankfurt (Francesco) | ✘ | — | — | In play | — |
+| 12-01 12:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-01 12:04 | eFootball Game | Tampa Bay (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 12:03 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 12:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 12:02 | eSoccer Game | United States (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 12:02 | eSoccer Game | Portugal (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 11:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 11:59 | eSoccer Game | Crystal Palace (Zarik) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 11:58 | ITF Men's Match | Leonardo Taddia | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 11:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 11:55 | ITF Men's Match | Lorenzo De Vizia | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-01 11:55 | Challenger WTA | Rositsa Dencheva | ✘ | — | — | In play | — |
-| 12-01 11:54 | eSoccer Game | Crystal Palace (Dzen) | ✘ | — | — | In play | — |
+| 12-01 11:54 | eSoccer Game | Crystal Palace (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-01 11:52 | Challenger ATP  | Niklas Guttau | ✘ | — | — | In play | — |
 | 12-01 11:52 | eSoccer Game | Frankfurt (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-01 11:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -407,21 +422,6 @@
 | 12-01 11:51 | ITF Women's Match | Dayeon Back | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-01 11:50 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-01 11:50 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:50 | AFC Champions League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:48 | eSoccer Game | Spain (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:46 | eSoccer Game | United States (Mia) | ✘ | — | 22¢ | ❌ Lost | -$0.15 |
-| 12-01 11:46 | ITF Women's Match | Defne Cirpanli | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:45 | Challenger ATP  | Denis Yevseyev | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:42 | ITF Women's Match | Viktoria Veleva | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:42 | Women's T20 Match | Melbourne Renegades Women | ✘ | — | — | In play | — |
-| 12-01 11:41 | eSoccer Game | Manchester Utd (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:41 | eFootball Game | Atlanta (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:40 | ITF Women's Match | Sophie Luescher | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-01 11:40 | Challenger ATP  | Calvin Hemery | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:39 | AFC Champions League Game | Tie | ✘ | — | 10¢ | ❌ Lost | -$0.15 |
-| 12-01 11:38 | eSoccer Game | Freiburg (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
