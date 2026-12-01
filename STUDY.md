@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 1, 4:30 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 1, 4:40 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 81351 | 4500 | 21 (0%) | 1.1% | -$381.00 (-56%) | Hold to the end: -$381.00 (-56%) |
+| 81361 | 4500 | 21 (0%) | 1.1% | -$381.00 (-56%) | Hold to the end: -$381.00 (-56%) |
 
-*In play right now: 34. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4500 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 76817 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 76832 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,12 +92,12 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 39123 | 33 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 39133 | 33 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 3902 | 8 | 4% | 2% | -81% | -91% | 3 min |
+| eBasketball Game | ✘ | 3904 | 8 | 4% | 2% | -81% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2203 | 8 | 14% | 6% | -66% | -76% | 4 min |
-| ITF Men's Match | ✘ | 2086 | 5 | 14% | 6% | -78% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 2007 | 4 | 6% | 3% | -81% | -90% | 11 min |
+| ITF Men's Match | ✘ | 2087 | 5 | 14% | 6% | -78% | -76% | 5 min |
+| Counter-Strike 2 Game | ✘ | 2009 | 4 | 6% | 3% | -81% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1470 | 6 | 13% | 5% | -62% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1186 | 5 | 19% | 9% | -61% | -67% | 23 min |
@@ -392,36 +392,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-01 11:40 | Challenger ATP  | Calvin Hemery | ✘ | — | — | In play | — |
+| 12-01 11:39 | AFC Champions League Game | Tie | ✘ | — | — | In play | — |
+| 12-01 11:38 | eSoccer Game | Freiburg (Leo) | ✘ | — | — | In play | — |
+| 12-01 11:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-01 11:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-01 11:37 | eSoccer Game | Stuttgart (Nazario) | ✘ | — | — | In play | — |
+| 12-01 11:37 | ITF Women's Match | Anja Wildgruber | ✘ | — | — | In play | — |
+| 12-01 11:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-01 11:31 | eSoccer Game | Portugal (Olive) | ✘ | — | — | In play | — |
+| 12-01 11:31 | Challenger ATP  | Michael Savano | ✘ | — | — | In play | — |
 | 12-01 11:28 | ITF Women's Match | Eylul Asya Yilmaz | ✘ | — | — | In play | — |
-| 12-01 11:28 | ITF Men's Match | Vadym Konovchuk | ✘ | — | — | In play | — |
+| 12-01 11:28 | ITF Men's Match | Vadym Konovchuk | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-01 11:27 | AFC Champions League Game | Shanghai Port | ✘ | — | — | In play | — |
-| 12-01 11:27 | eSoccer Game | Crystal Palace (Ryft) | ✘ | — | — | In play | — |
-| 12-01 11:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-01 11:26 | eBasketball Game | Golden State Warriors (Clyde) | ✘ | — | — | In play | — |
-| 12-01 11:26 | eBasketball Game | New York Knicks (Barry) | ✘ | — | — | In play | — |
-| 12-01 11:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-01 11:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-01 11:25 | eSoccer Game | Mönchengladbach (Thomas) | ✘ | — | — | In play | — |
-| 12-01 11:24 | eSoccer Game | Stuttgart (Nazario) | ✘ | — | — | In play | — |
-| 12-01 11:24 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-01 11:23 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
+| 12-01 11:27 | eSoccer Game | Crystal Palace (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 11:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 11:26 | eBasketball Game | Golden State Warriors (Clyde) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 11:26 | eBasketball Game | New York Knicks (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 11:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 11:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 11:25 | eSoccer Game | Mönchengladbach (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 11:24 | eSoccer Game | Stuttgart (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 11:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 11:23 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-01 11:22 | eFootball Game | Green Bay (Mace) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:22 | eSoccer Game | United States (Mia) | ✘ | — | — | In play | — |
-| 12-01 11:22 | eSoccer Game | Portugal (Olive) | ✘ | — | — | In play | — |
-| 12-01 11:20 | Counter-Strike 2 Game | spray'n'pray | ✘ | — | — | In play | — |
+| 12-01 11:22 | eSoccer Game | United States (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 11:22 | eSoccer Game | Portugal (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 11:20 | Counter-Strike 2 Game | spray'n'pray | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-01 11:17 | ITF Men's Match | Jip Van Assendelft | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
 | 12-01 11:15 | eSoccer Game | Manchester Utd (Ezran) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-01 11:15 | eSoccer Game | Manchester City (Shadow) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:12 | Counter-Strike 2 Game | BASEMENT BOYS | ✘ | — | — | In play | — |
-| 12-01 11:11 | eSoccer Game | Manchester City (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:09 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:08 | eSoccer Game | Spain (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:06 | AFC Champions League Game | Newcastle | ✘ | — | — | In play | — |
-| 12-01 11:01 | eFootball Game | Atlanta (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 11:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
