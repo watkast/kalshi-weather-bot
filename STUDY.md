@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 1, 12:51 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 1, 1:01 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 81137 | 4500 | 21 (0%) | 1.1% | -$381.00 (-56%) | Hold to the end: -$381.00 (-56%) |
+| 81150 | 4500 | 21 (0%) | 1.1% | -$381.00 (-56%) | Hold to the end: -$381.00 (-56%) |
 
-*In play right now: 17. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4500 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 76620 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 76627 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 38971 | 33 | 1% | 1% | -92% | -98% | 3 min |
-| Russia Liga Pro Match | ✘ | 5162 | 0 | 2% | 1% | -100% | -97% | 4 min |
+| eSoccer Game | ✘ | 38977 | 33 | 1% | 1% | -92% | -98% | 3 min |
+| Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3888 | 8 | 4% | 2% | -81% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2198 | 8 | 14% | 6% | -66% | -76% | 4 min |
 | ITF Men's Match | ✘ | 2083 | 5 | 14% | 6% | -78% | -76% | 5 min |
@@ -392,11 +392,24 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-01 08:00 | Counter-Strike 2 Game | MIBR | ✘ | — | — | In play | — |
+| 12-01 07:59 | eSoccer Game | Toulouse FC (Dzen) | ✘ | — | — | In play | — |
+| 12-01 07:59 | eSoccer Game | Rennes (Ryft) | ✘ | — | — | In play | — |
+| 12-01 07:59 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-01 07:58 | eSoccer Game | Rennes (Shadow) | ✘ | — | — | In play | — |
+| 12-01 07:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-01 07:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-01 07:55 | ITF Men's Match | Yash Chaurasia | ✘ | — | — | In play | — |
+| 12-01 07:55 | Russia Liga Pro Match | Kustov Dmitrii | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 07:55 | eSoccer Game | Real Madrid (Leo) | ✘ | — | — | In play | — |
+| 12-01 07:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 07:54 | eSoccer Game | Real Sociedad (Nazario) | ✘ | — | — | In play | — |
+| 12-01 07:53 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-01 07:46 | eFootball Game | Denver (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 07:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-01 07:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-01 07:44 | eSoccer Game | AS Monaco (Bronco) | ✘ | — | — | In play | — |
-| 12-01 07:44 | eSoccer Game | AS Monaco (Dzen) | ✘ | — | — | In play | — |
+| 12-01 07:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 07:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 07:44 | eSoccer Game | AS Monaco (Bronco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-01 07:44 | eSoccer Game | AS Monaco (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-01 07:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-01 07:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-01 07:41 | eBasketball Game | Denver Nuggets (Walt) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -409,19 +422,6 @@
 | 12-01 07:39 | Russia Liga Pro Match | Ippolitov Vladimir | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-01 07:37 | eBasketball Game | New Orleans Pelicans (Mick) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
 | 12-01 07:37 | eFootball Game | Seattle (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 07:36 | Russia Liga Pro Match | Gulnitskii Vladimir | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 07:34 | Russia Liga Pro Match | Kuzmin Aleksandr | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 07:31 | eSoccer Game | Toulouse FC (Shadow) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 07:31 | eSoccer Game | Stade Brestois 29 (Zarik) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 07:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 07:30 | eSoccer Game | Toulouse FC (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 07:30 | Russia Liga Pro Match | Belugin Oleg | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 07:28 | eSoccer Game | Manchester City (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 07:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 07:28 | ITF Men's Match | Jan Wygona | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 07:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 07:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-01 07:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
