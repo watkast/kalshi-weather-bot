@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 2, 1:59 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 2, 2:10 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 81648 | 4501 | 21 (0%) | 1.1% | -$381.15 (-56%) | Hold to the end: -$381.15 (-56%) |
+| 81660 | 4501 | 21 (0%) | 1.1% | -$381.15 (-56%) | Hold to the end: -$381.15 (-56%) |
 
-*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4501 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 77121 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 77132 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 39335 | 33 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 39345 | 33 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3920 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2216 | 8 | 14% | 6% | -66% | -76% | 4 min |
@@ -141,7 +141,7 @@
 | Liiga Game | ✘ | 144 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Liga MX Game | ✔ | 141 | 0 | 16% | 7% | -100% | -73% | 6 min |
 | Serie A Game | ✔ | 141 | 0 | 11% | 6% | -100% | -80% | 13 min |
-| Overwatch Game | ✘ | 135 | 0 | 2% | 1% | -100% | -96% | 6 min |
+| Overwatch Game | ✘ | 136 | 0 | 2% | 1% | -100% | -96% | 6 min |
 | Eerste Divisie Game | ✘ | 134 | 0 | 10% | 5% | -100% | -83% | 12 min |
 | English Premier League Game | ✔ | 129 | 1 | 9% | 5% | -28% | -84% | 10 min |
 | La Liga Game | ✔ | 122 | 0 | 17% | 10% | -100% | -70% | 7 min |
@@ -392,36 +392,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-02 08:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-02 08:55 | eSoccer Game | OGC Nice (Zarik) | ✘ | — | — | In play | — |
-| 12-02 08:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-02 08:53 | eSoccer Game | OGC Nice (Dzen) | ✘ | — | — | In play | — |
+| 12-02 09:09 | eSoccer Game | Strasbourg (Dzen) | ✘ | — | — | In play | — |
+| 12-02 09:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-02 09:08 | ITF Women's Match | Zuzanna Bednarz | ✘ | — | — | In play | — |
+| 12-02 09:07 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-02 09:05 | Counter-Strike 2 Game | Astralis | ✘ | — | — | In play | — |
+| 12-02 09:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-02 09:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-02 09:05 | eSoccer Game | Arsenal (Ricardo) | ✘ | — | — | In play | — |
+| 12-02 09:04 | eSoccer Game | Montpellier (Kitana) | ✘ | — | — | In play | — |
+| 12-02 09:04 | eSoccer Game | Liverpool (Nazario) | ✘ | — | — | In play | — |
+| 12-02 09:00 | eBasketball Game | New York Knicks (Tatum) | ✘ | — | — | In play | — |
+| 12-02 09:00 | eBasketball Game | Golden State Warriors (Dirk) | ✘ | — | — | In play | — |
+| 12-02 08:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-02 08:55 | eSoccer Game | OGC Nice (Zarik) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-02 08:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-02 08:53 | eSoccer Game | OGC Nice (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-02 08:53 | eFootball Game | San Francisco (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 08:53 | Overwatch Game | All Gamers | ✘ | — | — | In play | — |
-| 12-02 08:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-02 08:52 | eSoccer Game | Montpellier (Kitana) | ✘ | — | — | In play | — |
-| 12-02 08:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-02 08:53 | Overwatch Game | All Gamers | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-02 08:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-02 08:52 | eSoccer Game | Montpellier (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-02 08:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-02 08:52 | Valorant game winner | Yu nochiQing re | ✘ | — | — | In play | — |
-| 12-02 08:51 | eSoccer Game | Arsenal (Thomas) | ✘ | — | — | In play | — |
-| 12-02 08:51 | eSoccer Game | Slavia Praha (Nazario) | ✘ | — | — | In play | — |
-| 12-02 08:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-02 08:51 | eSoccer Game | Arsenal (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-02 08:51 | eSoccer Game | Slavia Praha (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-02 08:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-02 08:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-02 08:49 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-02 08:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-02 08:42 | eSoccer Game | Paris Saint-Germain (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-02 08:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 08:41 | eSoccer Game | Olympique Lyon (Zarik) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 08:38 | eBasketball Game | New York Knicks (Conor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 08:38 | eSoccer Game | Nantes (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 08:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 08:37 | eSoccer Game | Slavia Praha (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 08:37 | eSoccer Game | Real Madrid (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 08:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 08:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 08:35 | eSoccer Game | Liverpool (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 08:35 | eSoccer Game | Paris Saint-Germain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 08:33 | eFootball Game | San Francisco (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 08:31 | ITF Women's Match | Maria Mikhailova | ✘ | — | — | In play | — |
 
 ## Raw data
 
