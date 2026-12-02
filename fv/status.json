@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-02T01:24:22+00:00",
+ "saved_at": "2026-12-02T01:34:54+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -22,7 +22,7 @@
  "trades_v5": 286,
  "trades_v6": 384,
  "trades_v7": 90,
- "trades_v8": 1749,
+ "trades_v8": 1750,
  "trades_v9": 375,
  "account_equity": 389.72,
  "account_halted": true,
@@ -77,17 +77,17 @@
   ]
  },
  "open": 0,
- "results_known": 46115,
+ "results_known": 46124,
  "sigma_pct": {
-  "DOGE": 0.0651,
-  "BTC": 0.0616,
-  "NEAR": 0.1294,
-  "XRP": 0.0604,
-  "SOL": 0.0629,
-  "BNB": 0.0701,
-  "ETH": 0.0764,
-  "ZEC": 0.1751,
-  "HYPE": 0.1203
+  "DOGE": 0.0704,
+  "BTC": 0.0606,
+  "NEAR": 0.1179,
+  "XRP": 0.0541,
+  "SOL": 0.0542,
+  "BNB": 0.0622,
+  "ETH": 0.0678,
+  "ZEC": 0.1198,
+  "HYPE": 0.1095
  },
  "errors": [
   "2026-12-02T00:41:11+00:00 candles SOL: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Read timed out. (read timeout=5)"
