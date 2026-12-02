@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 2, 12:56 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 2, 1:07 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 81585 | 4501 | 21 (0%) | 1.1% | -$381.15 (-56%) | Hold to the end: -$381.15 (-56%) |
+| 81591 | 4501 | 21 (0%) | 1.1% | -$381.15 (-56%) | Hold to the end: -$381.15 (-56%) |
 
-*In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 18. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4501 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 77064 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 77072 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 39289 | 33 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 39297 | 33 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3916 | 8 | 4% | 2% | -81% | -91% | 3 min |
 | ITF Women's Match | ✘ | 2215 | 8 | 14% | 6% | -66% | -76% | 4 min |
@@ -392,12 +392,18 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-02 07:56 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | — | In play | — |
-| 12-02 07:56 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-02 07:56 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-02 07:56 | eSoccer Game | Sevilla FC (Francesco) | ✘ | — | — | In play | — |
-| 12-02 07:56 | eSoccer Game | Real Sociedad (Nazario) | ✘ | — | — | In play | — |
-| 12-02 07:55 | eSoccer Game | RCD Mallorca (Leo) | ✘ | — | — | In play | — |
+| 12-02 08:06 | eSoccer Game | Paris Saint-Germain (Adri) | ✘ | — | — | In play | — |
+| 12-02 08:00 | eBasketball Game | Los Angeles Lakers (Tatum) | ✘ | — | — | In play | — |
+| 12-02 07:59 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-02 07:59 | eSoccer Game | Rennes (Ryft) | ✘ | — | — | In play | — |
+| 12-02 07:59 | eSoccer Game | Toulouse FC (Bronco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-02 07:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-02 07:56 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-02 07:56 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-02 07:56 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-02 07:56 | eSoccer Game | Sevilla FC (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-02 07:56 | eSoccer Game | Real Sociedad (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-02 07:55 | eSoccer Game | RCD Mallorca (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-02 07:52 | eFootball Game | Detroit (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-02 07:52 | Valorant game winner | DRX | ✘ | — | — | In play | — |
 | 12-02 07:49 | ITF Men's Match | Aashravya Mehra | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -416,12 +422,6 @@
 | 12-02 07:39 | eBasketball Game | Dallas Mavericks (Dirk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-02 07:39 | eSoccer Game | Real Sociedad (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-02 07:39 | eSoccer Game | Chelsea (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 07:38 | eSoccer Game | Sevilla FC (Nazario) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-02 07:34 | eFootball Game | Seattle (Mace) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 07:31 | eSoccer Game | Toulouse FC (Shadow) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 07:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 07:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 07:30 | eSoccer Game | Stade Brestois 29 (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
