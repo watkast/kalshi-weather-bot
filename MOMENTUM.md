@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Wed Dec 02 06:58 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Wed Dec 02 07:08 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **20¢+ jump, sell +5¢** | 54049 | 46968 | 7081 (225) | 4 | $-988.48 | -0.3% |
-| **20¢+ jump, ride past +5¢** | 32887 | 18021 | 14866 (6614) | 6 | $-10882.45 | -5.2% |
+| **20¢+ jump, sell +5¢** | 54056 | 46971 | 7085 (225) | 0 | $-1010.55 | -0.3% |
+| **20¢+ jump, ride past +5¢** | 32894 | 18022 | 14872 (6615) | 1 | $-10907.72 | -5.2% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -18,25 +18,30 @@
 
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
+| 12-02 07:04 | J20R | BNB | DOWN | 20¢ | 0.79 | open |  |
+| 12-02 07:04 | J20 | BNB | DOWN | 20¢ | 0.79 | 0.84 | 0.28 |
+| 12-02 06:58 | J20 | HYPE | UP | 24¢ | 0.57 | 0.75 | 1.48 |
+| 12-02 06:58 | J20R | ZEC | DOWN | 38¢ | 0.85 | no | 1.41 |
+| 12-02 06:58 | J20 | ZEC | DOWN | 38¢ | 0.85 | 0.92 | 0.51 |
 | 12-02 06:57 | J20 | HYPE | DOWN | 20¢ | 0.40 | 0.51 | 0.75 |
 | 12-02 06:57 | J20 | HYPE | DOWN | 20¢ | 0.45 | 0.61 | 1.25 |
 | 12-02 06:56 | J20 | HYPE | DOWN | 20¢ | 0.54 | 0.61 | 0.38 |
 | 12-02 06:56 | J20 | HYPE | DOWN | 20¢ | 0.53 | 0.61 | 0.46 |
-| 12-02 06:54 | J20 | ETH | UP | 44¢ | 0.54 | open |  |
-| 12-02 06:54 | J20R | ETH | UP | 35¢ | 0.47 | open |  |
+| 12-02 06:54 | J20 | ETH | UP | 44¢ | 0.54 | no | -5.58 |
+| 12-02 06:54 | J20R | ETH | UP | 35¢ | 0.47 | no | -4.88 |
 | 12-02 06:54 | J20 | ETH | UP | 35¢ | 0.48 | 0.53 | 0.14 |
-| 12-02 06:54 | J20R | BTC | UP | 26¢ | 0.48 | open |  |
+| 12-02 06:54 | J20R | BTC | UP | 26¢ | 0.48 | no | -4.98 |
 | 12-02 06:54 | J20R | XRP | UP | 30¢ | 0.83 | 0.92 | 0.79 |
 | 12-02 06:54 | J20 | XRP | UP | 30¢ | 0.83 | 0.88 | 0.32 |
-| 12-02 06:54 | J20 | BTC | UP | 26¢ | 0.55 | open |  |
-| 12-02 06:54 | J20R | NEAR | UP | 24¢ | 0.62 | open |  |
-| 12-02 06:54 | J20 | NEAR | UP | 24¢ | 0.62 | open |  |
-| 12-02 06:54 | J20R | DOGE | UP | 46¢ | 0.77 | open |  |
+| 12-02 06:54 | J20 | BTC | UP | 26¢ | 0.55 | no | -5.68 |
+| 12-02 06:54 | J20R | NEAR | UP | 24¢ | 0.62 | no | -6.42 |
+| 12-02 06:54 | J20 | NEAR | UP | 24¢ | 0.62 | no | -6.42 |
+| 12-02 06:54 | J20R | DOGE | UP | 46¢ | 0.77 | 0.92 | 1.25 |
 | 12-02 06:54 | J20 | DOGE | UP | 46¢ | 0.77 | 0.88 | 0.87 |
-| 12-02 06:53 | J20R | HYPE | DOWN | 32¢ | 0.49 | open |  |
+| 12-02 06:53 | J20R | HYPE | DOWN | 32¢ | 0.49 | yes | -5.08 |
 | 12-02 06:53 | J20 | HYPE | DOWN | 32¢ | 0.49 | 0.57 | 0.44 |
-| 12-02 06:53 | J20R | SOL | DOWN | 24¢ | 0.64 | open |  |
-| 12-02 06:53 | J20 | SOL | DOWN | 24¢ | 0.65 | open |  |
+| 12-02 06:53 | J20R | SOL | DOWN | 24¢ | 0.64 | yes | -6.57 |
+| 12-02 06:53 | J20 | SOL | DOWN | 24¢ | 0.65 | yes | -6.66 |
 | 12-02 06:50 | J20R | ZEC | UP | 23¢ | 0.54 | 0.73 | 1.58 |
 | 12-02 06:50 | J20 | ZEC | UP | 23¢ | 0.54 | 0.72 | 1.47 |
 | 12-02 06:43 | J20 | SOL | UP | 26¢ | 0.30 | 0.64 | 3.08 |
@@ -53,8 +58,3 @@
 | 12-02 06:41 | J20 | BTC | UP | 21¢ | 0.77 | 0.82 | 0.26 |
 | 12-02 06:41 | J20 | ZEC | UP | 21¢ | 0.72 | 0.82 | 0.74 |
 | 12-02 06:41 | J20R | BNB | UP | 25¢ | 0.45 | 0.62 | 1.35 |
-| 12-02 06:41 | J20 | BNB | UP | 25¢ | 0.45 | 0.51 | 0.22 |
-| 12-02 06:41 | J20R | BTC | UP | 29¢ | 0.67 | yes | 3.14 |
-| 12-02 06:41 | J20 | BTC | UP | 29¢ | 0.66 | 0.74 | 0.50 |
-| 12-02 06:41 | J20 | XRP | UP | 22¢ | 0.72 | 0.81 | 0.64 |
-| 12-02 06:40 | J20R | ZEC | DOWN | 20¢ | 0.61 | yes | -6.27 |
