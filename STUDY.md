@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 3, 4:45 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 3, 4:55 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 82040 | 4501 | 21 (0%) | 1.1% | -$381.15 (-56%) | Hold to the end: -$381.15 (-56%) |
+| 82058 | 4501 | 21 (0%) | 1.1% | -$381.15 (-56%) | Hold to the end: -$381.15 (-56%) |
 
-*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 34. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4501 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 77512 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 77523 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,17 +92,17 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 39584 | 33 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 39593 | 33 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3948 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2242 | 8 | 14% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2132 | 5 | 14% | 6% | -78% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2018 | 4 | 6% | 3% | -81% | -90% | 11 min |
-| Challenger ATP  | ✘ | 1494 | 6 | 13% | 5% | -63% | -78% | 5 min |
+| Challenger ATP  | ✘ | 1495 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1186 | 5 | 19% | 9% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1122 | 4 | 14% | 6% | -67% | -75% | 28 min |
-| eFootball Game | ✘ | 959 | 2 | 2% | 1% | -81% | -97% | 2 min |
+| eFootball Game | ✘ | 960 | 2 | 2% | 1% | -81% | -97% | 2 min |
 | College Football Game | partly | 777 | 5 | 11% | 5% | -40% | -81% | 23 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 489 | 2 | 5% | 3% | -62% | -91% | 8 min |
@@ -392,36 +392,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-03 11:45 | eFootball Game | Pittsburgh (Pablo) | ✘ | — | — | In play | — |
-| 12-03 11:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-03 11:55 | eSoccer Game | Crystal Palace (Ryft) | ✘ | — | — | In play | — |
+| 12-03 11:55 | eSoccer Game | Everton (SilentShooter) | ✘ | — | — | In play | — |
+| 12-03 11:51 | AFC Champions League Two Game | Tie | ✘ | — | — | In play | — |
+| 12-03 11:51 | AFC Champions League Two Game | Tie | ✘ | — | — | In play | — |
+| 12-03 11:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-03 11:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-03 11:50 | Counter-Strike 2 Game | Animus Victoria | ✘ | — | — | In play | — |
+| 12-03 11:50 | eSoccer Game | RB Leipzig (Vini) | ✘ | — | — | In play | — |
+| 12-03 11:50 | eSoccer Game | Stuttgart (Castle) | ✘ | — | — | In play | — |
+| 12-03 11:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-03 11:49 | Counter-Strike 2 Game | Bebop | ✘ | — | — | In play | — |
+| 12-03 11:48 | eSoccer Game | France (Maddy) | ✘ | — | — | In play | — |
+| 12-03 11:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-03 11:48 | eSoccer Game | Portugal (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-03 11:47 | Challenger ATP  | Kenta Miyoshi (b. 2004) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-03 11:47 | AFC Champions League Two Game | Tie | ✘ | — | — | In play | — |
+| 12-03 11:46 | AFC Champions League Two Game | Adelaide | ✘ | — | — | In play | — |
+| 12-03 11:46 | AFC Champions League Two Game | BG Tampines Rovers | ✘ | — | — | In play | — |
+| 12-03 11:45 | eFootball Game | Pittsburgh (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-03 11:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-03 11:40 | AFC Champions League Two Game | Svay Rieng | ✘ | — | — | In play | — |
-| 12-03 11:40 | eSoccer Game | Manchester City (Kovboj) | ✘ | — | — | In play | — |
-| 12-03 11:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-03 11:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-03 11:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-03 11:37 | eSoccer Game | Mönchengladbach (Bradley) | ✘ | — | — | In play | — |
-| 12-03 11:37 | eSoccer Game | Argentina (Kitana) | ✘ | — | — | In play | — |
-| 12-03 11:36 | eSoccer Game | Freiburg (Vini) | ✘ | — | — | In play | — |
+| 12-03 11:40 | eSoccer Game | Manchester City (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-03 11:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-03 11:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-03 11:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-03 11:37 | eSoccer Game | Mönchengladbach (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-03 11:37 | eSoccer Game | Argentina (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-03 11:36 | eSoccer Game | Freiburg (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-03 11:34 | ITF Men's Match | Federico Iannaccone | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-03 11:30 | ITF Men's Match | Nicola Senn | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-03 11:29 | Counter-Strike 2 Game | MOUZ NXT | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-03 11:28 | eSoccer Game | Chelsea (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-03 11:27 | eSoccer Game | Crystal Palace (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-03 11:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-03 11:26 | eBasketball Game | Los Angeles Lakers (Dirk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-03 11:25 | eSoccer Game | Frankfurt (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-03 11:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-03 11:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-03 11:24 | eSoccer Game | Mönchengladbach (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-03 11:24 | eSoccer Game | Argentina (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-03 11:23 | Women's T20 Match | Brisbane Heat Women | ✘ | — | — | In play | — |
-| 12-03 11:23 | eFootball Game | Green Bay (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-03 11:23 | ITF Men's Match | Filiberto Fumagalli | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-03 11:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-03 11:22 | eBasketball Game | Brooklyn Nets (Conor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-03 11:20 | eSoccer Game | Spain (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-03 11:16 | ITF Women's Match | Anamaria Federica Oana | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-03 11:14 | Challenger ATP  | Marwan Ehab | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
