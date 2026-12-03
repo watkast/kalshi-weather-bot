@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-03T00:57:50+00:00",
+ "saved_at": "2026-12-03T01:08:17+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -20,7 +20,7 @@
  "trades_v3": 422,
  "trades_v4": 579,
  "trades_v5": 286,
- "trades_v6": 388,
+ "trades_v6": 389,
  "trades_v7": 90,
  "trades_v8": 1760,
  "trades_v9": 375,
@@ -77,17 +77,17 @@
   ]
  },
  "open": 0,
- "results_known": 46351,
+ "results_known": 46361,
  "sigma_pct": {
-  "SOL": 0.0608,
-  "HYPE": 0.0879,
-  "ZEC": 0.1077,
-  "BNB": 0.0422,
-  "BTC": 0.0397,
-  "NEAR": 0.1405,
-  "ETH": 0.0433,
-  "XRP": 0.0503,
-  "DOGE": 0.0571
+  "SOL": 0.0593,
+  "HYPE": 0.0981,
+  "ZEC": 0.1198,
+  "BNB": 0.0503,
+  "BTC": 0.0477,
+  "NEAR": 0.157,
+  "ETH": 0.0553,
+  "XRP": 0.0489,
+  "DOGE": 0.0562
  },
  "errors": [
   "2026-12-02T23:55:52+00:00 candles ZEC: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Read timed out. (read timeout=5)"
