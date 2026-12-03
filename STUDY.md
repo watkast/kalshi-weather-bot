@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 3, 2:51 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 3, 3:01 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 81833 | 4501 | 21 (0%) | 1.1% | -$381.15 (-56%) | Hold to the end: -$381.15 (-56%) |
+| 81939 | 4501 | 21 (0%) | 1.1% | -$381.15 (-56%) | Hold to the end: -$381.15 (-56%) |
 
-*In play right now: 22. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 121. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4501 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 77310 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 77317 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -98,11 +98,11 @@
 | ITF Women's Match | ✘ | 2232 | 8 | 14% | 6% | -67% | -76% | 4 min |
 | ITF Men's Match | ✘ | 2118 | 5 | 14% | 6% | -78% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2013 | 4 | 6% | 3% | -81% | -90% | 11 min |
-| Challenger ATP  | ✘ | 1488 | 6 | 13% | 5% | -62% | -78% | 5 min |
+| Challenger ATP  | ✘ | 1489 | 6 | 13% | 5% | -62% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1186 | 5 | 19% | 9% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1122 | 4 | 14% | 6% | -67% | -75% | 28 min |
-| eFootball Game | ✘ | 954 | 2 | 2% | 1% | -80% | -97% | 2 min |
+| eFootball Game | ✘ | 957 | 2 | 2% | 1% | -80% | -97% | 2 min |
 | College Football Game | partly | 777 | 5 | 11% | 5% | -40% | -81% | 23 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 489 | 2 | 5% | 3% | -62% | -91% | 8 min |
@@ -115,7 +115,7 @@
 | AHL Game | ✘ | 327 | 0 | 4% | 2% | -100% | -94% | 6 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
 | College Hockey Game | ✘ | 302 | 0 | 1% | 0% | -100% | -99% | 16 min |
-| Valorant game winner | ✘ | 261 | 0 | 3% | 2% | -100% | -95% | 21 min |
+| Valorant game winner | ✘ | 262 | 0 | 3% | 2% | -100% | -95% | 21 min |
 | Major League Soccer Game | partly | 246 | 1 | 11% | 5% | -62% | -82% | 8 min |
 | UEFA Nations League Game | ✔ | 215 | 0 | 13% | 7% | -100% | -78% | 10 min |
 | Japan J2 League Game | ✘ | 211 | 1 | 11% | 5% | -56% | -81% | 7 min |
@@ -126,7 +126,7 @@
 | English National League Game | ✘ | 193 | 1 | 8% | 5% | -52% | -87% | 11 min |
 | Argentina Primera Division Game | ✘ | 193 | 2 | 16% | 8% | -3% | -73% | 9 min |
 | Ettan Game | ✘ | 177 | 0 | 5% | 1% | -100% | -92% | 10 min |
-| Women's T20 Match | ✘ | 175 | 0 | 16% | 7% | -100% | -72% | 29 min |
+| Women's T20 Match | ✘ | 176 | 0 | 16% | 7% | -100% | -72% | 29 min |
 | Brasileiro Serie B Game | ✘ | 170 | 1 | 8% | 3% | -45% | -87% | 10 min |
 | Brasileiro Serie A Game | partly | 168 | 1 | 12% | 6% | -44% | -79% | 9 min |
 | Argentine Nacional B Game | ✘ | 167 | 0 | 8% | 5% | -100% | -85% | 8 min |
@@ -141,7 +141,7 @@
 | Liiga Game | ✘ | 144 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Liga MX Game | ✔ | 141 | 0 | 16% | 7% | -100% | -73% | 6 min |
 | Serie A Game | ✔ | 141 | 0 | 11% | 6% | -100% | -80% | 13 min |
-| Overwatch Game | ✘ | 136 | 0 | 2% | 1% | -100% | -96% | 6 min |
+| Overwatch Game | ✘ | 137 | 0 | 2% | 1% | -100% | -96% | 6 min |
 | Eerste Divisie Game | ✘ | 134 | 0 | 10% | 5% | -100% | -83% | 12 min |
 | English Premier League Game | ✔ | 129 | 1 | 9% | 5% | -28% | -84% | 10 min |
 | La Liga Game | ✔ | 122 | 0 | 17% | 10% | -100% | -70% | 7 min |
@@ -392,36 +392,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-03 09:28 | ITF Women's Match | Klara Vaja | ✘ | — | — | In play | — |
-| 12-03 08:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-03 08:19 | eSoccer Game | Real Madrid (Vini) | ✘ | — | — | In play | — |
-| 12-03 08:19 | eSoccer Game | Sevilla FC (Castle) | ✘ | — | — | In play | — |
-| 12-03 08:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-03 08:19 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | — | In play | — |
-| 12-03 08:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-03 08:19 | eSoccer Game | Toulouse FC (Ryft) | ✘ | — | — | In play | — |
-| 12-03 08:19 | eSoccer Game | Rennes (SilentShooter) | ✘ | — | — | In play | — |
-| 12-02 12:00 | Korea K-League 2 Game | Reg Time: Daegu | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 12:00 | Korea K-League 2 Game | Reg Time: Hwaseong FC | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:58 | ITF Men's Match | Luis Garcia Paez | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:58 | ITF Women's Match | Elena Grekul | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:57 | Korea KBL (W) Game | Hana Bank | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:55 | Challenger ATP  | Marek Gengel | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:54 | eSoccer Game | Everton (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:54 | Korea K-League 2 Game | Reg Time: Busan | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:54 | Korea K-League 2 Game | Reg Time: Seoul E-Land | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:54 | AFC Champions League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:54 | AFC Champions League Two Game | Seoul | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:54 | eFootball Game | Pittsburgh (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:53 | AFC Champions League Two Game | Melbourne Victory | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:52 | AFC Champions League Two Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:52 | ITF Men's Match | Gokberk Saritas | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:52 | ITF Men's Match | Egor Pleshivtsev | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:51 | eSoccer Game | Frankfurt (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:51 | ITF Men's Match | Alessandro Spadola | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-02 11:51 | eSoccer Game | Freiburg (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-03 10:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-03 10:00 | Counter-Strike 2 Game | G2 | ✘ | — | — | In play | — |
+| 12-03 10:00 | ITF Men's Match | Muzammil Murtaza | ✘ | — | — | In play | — |
+| 12-03 10:00 | Valorant game winner | LFT | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-03 10:00 | ITF Women's Match | Anastasia Safta | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | RCD Mallorca (Bradley) | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Paris Saint-Germain (Adri) | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Liverpool (Endrick) | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Slavia Praha (Castle) | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Slavia Praha (Bradley) | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Juventus (Endrick) | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Paris Saint-Germain (Adri) | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Paris Saint-Germain (Adri) | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | OGC Nice (Kovboj) | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Leverkusen (Endrick) | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Leverkusen (Luis) | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Benfica (Vini) | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Montpellier (Kitana) | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-03 10:00 | eSoccer Game | Paris Saint-Germain (Endrick) | ✘ | — | — | In play | — |
 
 ## Raw data
 
