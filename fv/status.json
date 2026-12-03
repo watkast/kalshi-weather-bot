@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-03T03:20:07+00:00",
+ "saved_at": "2026-12-03T21:51:15+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -27,22 +27,22 @@
  "account_equity": 389.72,
  "account_halted": true,
  "extra_exchanges": {
-  "ETH": [
-   "bitstamp",
-   "gemini",
-   "kraken"
-  ],
-  "DOGE": [
-   "bitstamp",
-   "gemini",
-   "kraken"
-  ],
   "BTC": [
    "bitstamp",
    "gemini",
    "kraken"
   ],
+  "ETH": [
+   "bitstamp",
+   "gemini",
+   "kraken"
+  ],
   "SOL": [
+   "bitstamp",
+   "gemini",
+   "kraken"
+  ],
+  "DOGE": [
    "bitstamp",
    "gemini",
    "kraken"
@@ -56,41 +56,38 @@
    "bitstamp",
    "gemini"
   ],
-  "ADA": [
-   "bitstamp"
+  "HYPE": [
+   "bitstamp",
+   "gemini"
   ],
   "BCH": [
    "bitstamp",
    "gemini"
   ],
-  "HYPE": [
+  "ADA": [
+   "bitstamp"
+  ],
+  "NEAR": [
    "bitstamp",
    "gemini"
   ],
   "ZEC": [
    "bitstamp",
    "gemini"
-  ],
-  "NEAR": [
-   "bitstamp",
-   "gemini"
   ]
  },
  "open": 0,
- "results_known": 46444,
+ "results_known": 46453,
  "sigma_pct": {
-  "SOL": 0.0596,
-  "HYPE": 0.0928,
-  "ZEC": 0.0835,
-  "BNB": 0.0406,
-  "BTC": 0.0401,
-  "NEAR": 0.1341,
-  "ETH": 0.0445,
-  "XRP": 0.0475,
-  "DOGE": 0.0581
+  "DOGE": 0.1912,
+  "NEAR": 0.3165,
+  "SOL": 0.199,
+  "BNB": 0.1865,
+  "ETH": 0.1745,
+  "ZEC": 0.3577,
+  "BTC": 0.2658,
+  "XRP": 0.1777,
+  "HYPE": 0.2514
  },
- "errors": [
-  "2026-12-02T23:55:52+00:00 candles ZEC: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Read timed out. (read timeout=5)",
-  "2026-12-03T02:58:39+00:00 candles XRP: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Read timed out. (read timeout=5)"
- ]
+ "errors": []
 }
