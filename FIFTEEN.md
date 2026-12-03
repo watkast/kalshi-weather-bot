@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Thu Dec 3, 3:46 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Thu Dec 3, 3:57 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 72663 | 72612 | 267 (0%) | 1.07% | -$5,043.00 (-57%) | Hold to the close: -$5,043.00 (-57%) |
+| 72666 | 72612 | 267 (0%) | 1.07% | -$5,043.00 (-57%) | Hold to the close: -$5,043.00 (-57%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/3 3:55:28 AM | SILVER | DOWN | 4.5 min | — | — | In play | — |
+| 12/3 3:55:12 AM | PALLADIUM | DOWN | 4.8 min | — | — | In play | — |
+| 12/3 3:54:56 AM | GOLD | DOWN | 5.0 min | — | — | In play | — |
 | 12/3 3:43:56 AM | EURUSD | UP | 64 sec | — | 1¢ | ❌ Lost | -$0.15 |
 | 12/3 3:43:40 AM | BRENT | UP | 80 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/3 3:43:25 AM | DOGE | UP | 1.6 min | -0.348% | 0¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 12/3 3:29:02 AM | XRP | UP | 57 sec | -0.292% | 0¢ | ❌ Lost | $0.00 |
 | 12/3 3:28:46 AM | BNB | UP | 73 sec | -0.387% | 0¢ | ❌ Lost | $0.00 |
 | 12/3 3:28:46 AM | SILVER | DOWN | 73 sec | — | 2¢ | ❌ Lost | -$0.15 |
-| 12/3 3:28:46 AM | WTI | UP | 73 sec | — | 1¢ | ❌ Lost | -$0.15 |
-| 12/3 3:28:46 AM | ZEC | UP | 73 sec | -0.472% | 1¢ | ❌ Lost | -$0.15 |
-| 12/3 3:28:46 AM | BTC | UP | 73 sec | -0.438% | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
