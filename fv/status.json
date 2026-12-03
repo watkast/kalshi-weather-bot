@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-03T03:03:20+00:00",
+ "saved_at": "2026-12-03T03:13:48+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -79,15 +79,15 @@
  "open": 0,
  "results_known": 46435,
  "sigma_pct": {
-  "SOL": 0.0532,
-  "HYPE": 0.0916,
-  "ZEC": 0.1042,
-  "BNB": 0.0479,
-  "BTC": 0.0411,
-  "NEAR": 0.1471,
-  "ETH": 0.0514,
-  "XRP": 0.0501,
-  "DOGE": 0.051
+  "SOL": 0.0611,
+  "HYPE": 0.0966,
+  "ZEC": 0.0909,
+  "BNB": 0.0421,
+  "BTC": 0.0413,
+  "NEAR": 0.1349,
+  "ETH": 0.0455,
+  "XRP": 0.0496,
+  "DOGE": 0.059
  },
  "errors": [
   "2026-12-02T23:55:52+00:00 candles ZEC: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Read timed out. (read timeout=5)",
