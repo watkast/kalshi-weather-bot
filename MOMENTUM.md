@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Fri Dec 04 11:37 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Fri Dec 04 11:47 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **20¢+ jump, sell +5¢** | 54590 | 47439 | 7151 (227) | 3 | $-947.88 | -0.3% |
-| **20¢+ jump, ride past +5¢** | 33203 | 18187 | 15016 (6679) | 3 | $-11004.41 | -5.2% |
+| **20¢+ jump, sell +5¢** | 54593 | 47440 | 7153 (227) | 0 | $-957.20 | -0.3% |
+| **20¢+ jump, ride past +5¢** | 33206 | 18188 | 15018 (6679) | 0 | $-11014.13 | -5.2% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -18,12 +18,12 @@
 
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
-| 12-04 11:36 | J20R | NEAR | DOWN | 20¢ | 0.43 | open |  |
-| 12-04 11:36 | J20 | NEAR | DOWN | 20¢ | 0.43 | open |  |
-| 12-04 11:36 | J20R | HYPE | DOWN | 23¢ | 0.52 | open |  |
-| 12-04 11:36 | J20 | HYPE | DOWN | 23¢ | 0.52 | open |  |
-| 12-04 11:36 | J20R | BTC | DOWN | 22¢ | 0.43 | open |  |
-| 12-04 11:36 | J20 | BTC | DOWN | 22¢ | 0.43 | open |  |
+| 12-04 11:36 | J20R | NEAR | DOWN | 20¢ | 0.43 | 0.48 | 0.14 |
+| 12-04 11:36 | J20 | NEAR | DOWN | 20¢ | 0.43 | 0.52 | 0.54 |
+| 12-04 11:36 | J20R | HYPE | DOWN | 23¢ | 0.52 | yes | -5.38 |
+| 12-04 11:36 | J20 | HYPE | DOWN | 23¢ | 0.52 | yes | -5.38 |
+| 12-04 11:36 | J20R | BTC | DOWN | 22¢ | 0.43 | yes | -4.48 |
+| 12-04 11:36 | J20 | BTC | DOWN | 22¢ | 0.43 | yes | -4.48 |
 | 12-04 11:29 | J20 | BNB | UP | 33¢ | 0.34 | no | -3.56 |
 | 12-04 11:29 | J20 | BNB | UP | 33¢ | 0.19 | 0.65 | 4.33 |
 | 12-04 11:28 | J20 | BNB | UP | 33¢ | 0.37 | 0.65 | 2.47 |
