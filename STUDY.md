@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 4, 3:05 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 4, 3:16 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 82378 | 4501 | 21 (0%) | 1.1% | -$381.15 (-56%) | Hold to the end: -$381.15 (-56%) |
+| 82387 | 4501 | 21 (0%) | 1.1% | -$381.15 (-56%) | Hold to the end: -$381.15 (-56%) |
 
-*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4501 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 77848 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 77860 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 39810 | 33 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 39818 | 33 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 3966 | 8 | 4% | 2% | -81% | -90% | 3 min |
-| ITF Women's Match | ✘ | 2262 | 8 | 13% | 6% | -67% | -77% | 4 min |
+| eBasketball Game | ✘ | 3968 | 8 | 4% | 2% | -81% | -90% | 3 min |
+| ITF Women's Match | ✘ | 2263 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2141 | 5 | 14% | 6% | -78% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2026 | 4 | 6% | 4% | -82% | -90% | 11 min |
-| Challenger ATP  | ✘ | 1500 | 6 | 13% | 5% | -63% | -78% | 5 min |
+| Challenger ATP  | ✘ | 1501 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1186 | 5 | 19% | 9% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1122 | 4 | 14% | 6% | -67% | -75% | 28 min |
@@ -392,36 +392,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-04 10:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 10:15 | eSoccer Game | Benfica (Castle) | ✘ | — | — | In play | — |
+| 12-04 10:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 10:13 | Counter-Strike 2 Game | Passion Academy | ✘ | — | — | In play | — |
+| 12-04 10:09 | eSoccer Game | FC Bayern (Luis) | ✘ | — | — | In play | — |
+| 12-04 10:09 | ITF Women's Match | Federica Trevisan | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 10:06 | Challenger ATP  | Jack Loge | ✘ | — | — | In play | — |
+| 12-04 10:06 | eBasketball Game | Denver Nuggets (Walt) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 10:06 | Challenger ATP  | Kai Wehnelt | ✘ | — | — | In play | — |
 | 12-04 10:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 10:04 | eBasketball Game | Indiana Pacers (Jimmy) | ✘ | — | — | In play | — |
+| 12-04 10:04 | eBasketball Game | Indiana Pacers (Jimmy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 10:03 | eSoccer Game | Everton (Skillz) | ✘ | — | — | In play | — |
-| 12-04 10:02 | eSoccer Game | Montpellier (Thea) | ✘ | — | — | In play | — |
-| 12-04 10:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 10:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 10:01 | eSoccer Game | Manchester City (Hector) | ✘ | — | — | In play | — |
-| 12-04 10:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 10:01 | eSoccer Game | Benfica (Vini) | ✘ | — | — | In play | — |
-| 12-04 10:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 10:00 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | — | In play | — |
+| 12-04 10:02 | eSoccer Game | Montpellier (Thea) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 10:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 10:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 10:01 | eSoccer Game | Manchester City (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 10:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 10:01 | eSoccer Game | Benfica (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 10:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 10:00 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 09:58 | ITF Men's Match | Matthias Ujvary | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 09:58 | ITF Women's Match | Ani Amiraghyan | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 09:58 | ITF Women's Match | Masa Jankovic | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 09:56 | eFootball Game | Cincinnati (Joey) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 09:54 | Challenger ATP  | Viktor Durasovic | ✘ | — | — | In play | — |
+| 12-04 09:54 | Challenger ATP  | Viktor Durasovic | ✘ | — | 11¢ | ❌ Lost | -$0.15 |
 | 12-04 09:48 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 09:48 | eSoccer Game | Montpellier (Thea) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 09:48 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 09:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 09:47 | eSoccer Game | Manchester City (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 09:46 | eSoccer Game | Benfica (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 09:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 09:45 | eSoccer Game | RC Lens (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 09:42 | Overwatch Game | All Gamers | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 09:39 | Counter-Strike 2 Game | Team Falcons | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-04 09:39 | Men's ODI Cricket Match | Uganda | ✘ | — | — | In play | — |
-| 12-04 09:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 09:34 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 09:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
