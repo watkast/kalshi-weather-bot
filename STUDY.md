@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 4, 1:38 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 4, 1:48 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 82815 | 4505 | 21 (0%) | 1.1% | -$381.75 (-56%) | Hold to the end: -$381.75 (-56%) |
+| 82839 | 4505 | 21 (0%) | 1.1% | -$381.75 (-56%) | Hold to the end: -$381.75 (-56%) |
 
-*In play right now: 39. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 52. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4505 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 78271 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 78282 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,11 +92,11 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40025 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40033 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3987 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2272 | 8 | 13% | 6% | -67% | -77% | 4 min |
-| ITF Men's Match | ✘ | 2161 | 5 | 14% | 6% | -78% | -76% | 5 min |
+| ITF Men's Match | ✘ | 2163 | 5 | 14% | 6% | -78% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2047 | 4 | 6% | 4% | -82% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1514 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
@@ -161,8 +161,8 @@
 | EuroCup Basketball Game | ✘ | 109 | 0 | 5% | 4% | -100% | -92% | 11 min |
 | Allsvenskan Game | ✘ | 109 | 1 | 12% | 6% | -14% | -79% | 12 min |
 | Bundesliga Game | ✔ | 109 | 1 | 15% | 7% | -14% | -75% | 9 min |
+| DEL Game | ✘ | 108 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | UEFA Conference League Game | partly | 108 | 0 | 13% | 8% | -100% | -78% | 13 min |
-| DEL Game | ✘ | 107 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Italy Serie A2 Game | ✘ | 107 | 1 | 2% | 1% | -13% | -97% | 6 min |
 | Eliteserien Game | ✘ | 107 | 0 | 15% | 5% | -100% | -74% | 15 min |
 | International Friendly Game | partly | 106 | 1 | 16% | 5% | -12% | -72% | 17 min |
@@ -393,36 +393,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-04 20:38 | ITF Men's Match | Noah Zamora | ✘ | — | — | In play | — |
-| 12-04 20:37 | ITF Men's Match | Theo Papamalamis | ✘ | — | — | In play | — |
-| 12-04 20:37 | eSoccer Game | Paris Saint-Germain (Mordor) | ✘ | — | — | In play | — |
-| 12-04 20:37 | eSoccer Game | Manchester City (Strudl) | ✘ | — | — | In play | — |
+| 12-04 20:48 | eFootball Game | Houston (Speed) | ✘ | — | — | In play | — |
+| 12-04 20:48 | National League Game | Genève Servette | ✘ | — | — | In play | — |
+| 12-04 20:47 | eSoccer Game | Sunderland (Leo) | ✘ | — | — | In play | — |
+| 12-04 20:47 | eSoccer Game | Everton (Francesco) | ✘ | — | — | In play | — |
+| 12-04 20:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 20:47 | ITF Women's Match | Gabriela Ce | ✘ | — | — | In play | — |
+| 12-04 20:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 20:47 | National League Game | EHC Biel | ✘ | — | — | In play | — |
+| 12-04 20:47 | Counter-Strike 2 Game | Coinstep United | ✘ | — | — | In play | — |
+| 12-04 20:46 | eSoccer Game | Spain (Rose) | ✘ | — | — | In play | — |
+| 12-04 20:46 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
+| 12-04 20:43 | eBasketball Game | Indiana Pacers (Tatum) | ✘ | — | — | In play | — |
+| 12-04 20:43 | Serie C Game | Sorrento | ✘ | — | — | In play | — |
+| 12-04 20:43 | Ligue 2 Game | Pau | ✘ | — | — | In play | — |
+| 12-04 20:43 | Ligue 2 Game | Stade Lavallois | ✘ | — | — | In play | — |
+| 12-04 20:42 | Men's Iceland Basketball Premier League Game | Valur Reykjavik | ✘ | — | — | In play | — |
+| 12-04 20:41 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
+| 12-04 20:41 | Ligue 2 Game | Grenoble | ✘ | — | — | In play | — |
+| 12-04 20:41 | LNB Elite 2 Game | Antibes Sharks | ✘ | — | — | In play | — |
+| 12-04 20:40 | Euroleague Game | ASVEL Lyon-Villeurbanne | ✘ | — | — | In play | — |
+| 12-04 20:40 | ITF Women's Match | Annabelle Xu | ✘ | — | — | In play | — |
+| 12-04 20:39 | eBasketball Game | Dallas Mavericks (Jalen) | ✘ | — | — | In play | — |
+| 12-04 20:39 | LNB Elite 2 Game | Asc Denain Voltaire Ph | ✘ | — | — | In play | — |
+| 12-04 20:39 | Eerste Divisie Game | Almere | ✘ | — | — | In play | — |
+| 12-04 20:38 | ITF Men's Match | Noah Zamora | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 20:37 | ITF Men's Match | Theo Papamalamis | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 20:37 | eSoccer Game | Paris Saint-Germain (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 20:37 | eSoccer Game | Manchester City (Strudl) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 20:36 | Dota 2 Game | Team Resilience | ✘ | — | — | In play | — |
 | 12-04 20:35 | LNB Elite 2 Game | Beliers de Kemper - UJAP 1984 | ✘ | — | — | In play | — |
-| 12-04 20:35 | France National Division 1 Game | BC Orchies | ✘ | — | — | In play | — |
-| 12-04 20:34 | eSoccer Game | Sunderland (Ricardo) | ✘ | — | — | In play | — |
-| 12-04 20:34 | eSoccer Game | France (Maddy) | ✘ | — | — | In play | — |
-| 12-04 20:34 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 20:32 | DEL Game | Lowen Frankfurt | ✘ | — | — | In play | — |
-| 12-04 20:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 20:32 | Eerste Divisie Game | Maastricht | ✘ | — | — | In play | — |
-| 12-04 20:31 | eSoccer Game | Manchester City (Nazario) | ✘ | — | — | In play | — |
-| 12-04 20:30 | Dota 2 Game | PARIVISION | ✘ | — | — | In play | — |
-| 12-04 20:30 | eSoccer Game | Everton (Leo) | ✘ | — | — | In play | — |
-| 12-04 20:29 | eFootball Game | Los Angeles (Mace) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:28 | Polish Hockey Game | JKH GKS Jastrzebie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:24 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
-| 12-04 20:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:23 | Ligue 2 Game | Tie | ✘ | — | — | In play | — |
-| 12-04 20:23 | eSoccer Game | Leverkusen (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:23 | Eerste Divisie Game | Utrecht | ✘ | — | — | In play | — |
-| 12-04 20:22 | Ligue 2 Game | Clermont Foot | ✘ | — | — | In play | — |
-| 12-04 20:21 | eBasketball Game | New York Knicks (Bryce) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:18 | eSoccer Game | Crystal Palace (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:18 | eSoccer Game | Chelsea (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
