@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 4, 1:00 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 4, 1:10 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 82263 | 4501 | 21 (0%) | 1.1% | -$381.15 (-56%) | Hold to the end: -$381.15 (-56%) |
+| 82275 | 4501 | 21 (0%) | 1.1% | -$381.15 (-56%) | Hold to the end: -$381.15 (-56%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4501 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 77741 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 77749 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 39728 | 33 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 39736 | 33 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3960 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2259 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -392,14 +392,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-04 07:59 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 07:59 | eSoccer Game | Toulouse FC (Zaroth) | ✘ | — | — | In play | — |
-| 12-04 07:56 | eSoccer Game | Sevilla FC (Castle) | ✘ | — | — | In play | — |
-| 12-04 07:56 | eSoccer Game | Real Sociedad (Hector) | ✘ | — | — | In play | — |
-| 12-04 07:55 | eSoccer Game | RCD Mallorca (Endrick) | ✘ | — | — | In play | — |
-| 12-04 07:54 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 07:54 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 07:52 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
+| 12-04 08:10 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 08:09 | eBasketball Game | New York Knicks (Walt) | ✘ | — | — | In play | — |
+| 12-04 08:09 | eSoccer Game | Real Sociedad (Castle) | ✘ | — | — | In play | — |
+| 12-04 08:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 08:09 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
+| 12-04 08:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 08:08 | eSoccer Game | Real Madrid (Endrick) | ✘ | — | — | In play | — |
+| 12-04 08:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 08:08 | Men's ODI Cricket Match | Nepal | ✘ | — | — | In play | — |
+| 12-04 08:07 | eSoccer Game | Paris Saint-Germain (Millie) | ✘ | — | — | In play | — |
+| 12-04 08:06 | ITF Men's Match | Saheb Sodhi | ✘ | — | — | In play | — |
+| 12-04 08:00 | eBasketball Game | Golden State Warriors (Jimmy) | ✘ | — | — | In play | — |
+| 12-04 07:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 07:59 | eSoccer Game | Toulouse FC (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 07:56 | eSoccer Game | Sevilla FC (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 07:56 | eSoccer Game | Real Sociedad (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 07:55 | eSoccer Game | RCD Mallorca (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 07:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 07:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 07:52 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 07:50 | eFootball Game | Detroit (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 07:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 07:45 | eSoccer Game | AS Monaco (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -410,18 +422,6 @@
 | 12-04 07:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 07:40 | eSoccer Game | Real Sociedad (Vini) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-04 07:40 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 07:40 | eSoccer Game | Chelsea (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 07:33 | Women's T20 Match | North Zone Women | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 07:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 07:30 | eSoccer Game | Toulouse FC (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 07:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 07:28 | Counter-Strike 2 Game | Legacy | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 07:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 07:27 | eSoccer Game | Spurs (Thea) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 07:27 | eSoccer Game | Sevilla FC (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 07:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 07:26 | eSoccer Game | Real Betis (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 07:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
