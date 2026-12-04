@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 4, 4:50 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 4, 5:00 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 82486 | 4501 | 21 (0%) | 1.1% | -$381.15 (-56%) | Hold to the end: -$381.15 (-56%) |
+| 82494 | 4501 | 21 (0%) | 1.1% | -$381.15 (-56%) | Hold to the end: -$381.15 (-56%) |
 
-*In play right now: 36. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4501 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 77949 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 77968 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 39870 | 33 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 39880 | 33 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3972 | 8 | 4% | 2% | -81% | -90% | 3 min |
-| ITF Women's Match | ✘ | 2264 | 8 | 13% | 6% | -67% | -77% | 4 min |
+| ITF Women's Match | ✘ | 2265 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2144 | 5 | 14% | 6% | -78% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 2033 | 4 | 6% | 3% | -82% | -90% | 11 min |
-| Challenger ATP  | ✘ | 1505 | 6 | 13% | 5% | -63% | -78% | 5 min |
+| Counter-Strike 2 Game | ✘ | 2036 | 4 | 6% | 3% | -82% | -90% | 11 min |
+| Challenger ATP  | ✘ | 1508 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1186 | 5 | 19% | 9% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1122 | 4 | 14% | 6% | -67% | -75% | 28 min |
@@ -300,9 +300,9 @@
 | Coppa Italia Lega Pro Game | ✘ | 16 | 0 | 6% | 6% | -100% | -89% | 9 min |
 | RAF Match Result | ✘ | 16 | 0 | 0% | 0% | -100% | -100% | 2815 min |
 | GBL Basketball Game | ✘ | 15 | 0 | 0% | 0% | -100% | -100% | 10 min |
+| NBL Australia (W) Game | ✘ | 15 | 0 | 0% | 0% | -100% | -100% | 16 min |
 | Greek Cup Game | ✘ | 15 | 0 | 7% | 0% | -100% | -88% | 12 min |
 | Puerto Rican Winter League (LBPRC) | ✘ | 15 | 0 | 0% | 0% | -100% | -100% | 48 min |
-| NBL Australia (W) Game | ✘ | 14 | 0 | 0% | 0% | -100% | -100% | 12 min |
 | Ukraine SuperLeague Game | ✘ | 14 | 0 | 7% | 0% | -100% | -88% | 12 min |
 | Australia A League Women Game | ✘ | 14 | 0 | 7% | 0% | -100% | -88% | 5 min |
 | Scottish Championship Game | ✘ | 14 | 0 | 14% | 14% | -100% | -75% | 25 min |
@@ -320,12 +320,12 @@
 | Slovenian Cup Game | ✘ | 10 | 0 | 10% | 10% | -100% | -83% | 20 min |
 | Italy Serie A (W) Game | ✘ | 10 | 0 | 10% | 0% | -100% | -83% | 6 min |
 | CONMEBOL Libertadores Game | ✘ | 9 | 0 | 33% | 0% | -100% | -42% | 11 min |
+| Korea KBL (W) Game | ✘ | 9 | 0 | 0% | 0% | -100% | -100% | 14 min |
 | Israel National League Game | ✘ | 9 | 1 | 11% | 11% | +937% | -81% | 18 min |
 | Serbia KLS Game | ✘ | 8 | 0 | 12% | 12% | -100% | -78% | 8 min |
 | Copa do Brasil Game | ✘ | 8 | 0 | 12% | 0% | -100% | -78% | 17 min |
 | Liga MX Women Game | ✘ | 8 | 0 | 12% | 0% | -100% | -78% | 12 min |
 | Latvian-Estonian Basketball League Game | ✘ | 8 | 0 | 0% | 0% | -100% | -100% | 7 min |
-| Korea KBL (W) Game | ✘ | 8 | 0 | 0% | 0% | -100% | -100% | 12 min |
 | PREM Rugby Match | ✘ | 7 | 0 | 0% | 0% | -100% | -100% | 13 min |
 | Puerto Rico BSN (W) Game | ✘ | 7 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Romania Division A Game | ✘ | 7 | 0 | 0% | 0% | -100% | -100% | 13 min |
@@ -392,36 +392,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-04 11:50 | eSoccer Game | Stuttgart (Castle) | ✘ | — | — | In play | — |
-| 12-04 11:49 | eSoccer Game | England (Thea) | ✘ | — | — | In play | — |
-| 12-04 11:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 11:49 | ITF Women's Match | Lorena Schaedel | ✘ | — | — | In play | — |
-| 12-04 11:48 | eSoccer Game | Spain (Lotta) | ✘ | — | — | In play | — |
-| 12-04 11:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 12:00 | ITF Women's Match | Angelica Raggi | ✘ | — | — | In play | — |
+| 12-04 11:56 | eFootball Game | Atlanta (Walter) | ✘ | — | — | In play | — |
+| 12-04 11:55 | Japan B League Game | Nagasaki Velca | ✘ | — | — | In play | — |
+| 12-04 11:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 11:54 | eSoccer Game | Crystal Palace (Zaroth) | ✘ | — | — | In play | — |
+| 12-04 11:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 11:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 11:50 | eSoccer Game | Frankfurt (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 11:50 | eSoccer Game | Stuttgart (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 11:49 | eSoccer Game | England (Thea) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 11:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 11:49 | ITF Women's Match | Lorena Schaedel | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 11:48 | eSoccer Game | Spain (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 11:48 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 11:47 | ITF Men's Match | Toufik Sahtali | ✘ | — | — | In play | — |
 | 12-04 11:46 | Korea KBL Game | Mobis Phoebus | ✘ | — | — | In play | — |
-| 12-04 11:45 | Challenger ATP  | Daniel Rincon | ✘ | — | — | In play | — |
-| 12-04 11:45 | Challenger ATP  | Michael Vrbensky | ✘ | — | — | In play | — |
-| 12-04 11:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 11:41 | eSoccer Game | Manchester Utd (Zaroth) | ✘ | — | — | In play | — |
+| 12-04 11:45 | Challenger ATP  | Daniel Rincon | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 11:45 | Challenger ATP  | Michael Vrbensky | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
+| 12-04 11:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 11:41 | eSoccer Game | Manchester Utd (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 11:41 | Japan B League Game | Yokohama B-Corsairs | ✘ | — | — | In play | — |
 | 12-04 11:39 | Georgia Superleague Game | BC Telavi | ✘ | — | — | In play | — |
 | 12-04 11:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 11:39 | eSoccer Game | Mönchengladbach (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 11:38 | Counter-Strike 2 Game | KZG | ✘ | — | — | In play | — |
+| 12-04 11:38 | Counter-Strike 2 Game | KZG | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 11:38 | Challenger ATP  | Milos Karol | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 11:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 11:37 | Overwatch Game | Spacestation Gaming | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 11:36 | eSoccer Game | Freiburg (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 11:36 | Japan B League Game | Levanga Hokkaido | ✘ | — | — | In play | — |
-| 12-04 11:36 | ITF Women's Match | Marta Soriano Santiago | ✘ | — | — | In play | — |
-| 12-04 11:34 | Counter-Strike 2 Game | Sangal | ✘ | — | — | In play | — |
-| 12-04 11:33 | Challenger ATP  | Adrian Oetzbach | ✘ | — | — | In play | — |
-| 12-04 11:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 11:32 | NBL Australia (W) Game | Perth Lynx | ✘ | — | — | In play | — |
-| 12-04 11:30 | ITF Men's Match | Mak Mikovic | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 11:30 | eSoccer Game | Portugal (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 11:30 | Challenger ATP  | Anton Arzhankin | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
