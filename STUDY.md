@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 4, 12:35 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 4, 12:45 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 82725 | 4505 | 21 (0%) | 1.1% | -$381.75 (-56%) | Hold to the end: -$381.75 (-56%) |
+| 82745 | 4505 | 21 (0%) | 1.1% | -$381.75 (-56%) | Hold to the end: -$381.75 (-56%) |
 
-*In play right now: 38. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 48. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4505 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 78182 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 78192 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,17 +92,17 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 39984 | 33 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 39986 | 33 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 3983 | 8 | 4% | 2% | -81% | -90% | 3 min |
+| eBasketball Game | ✘ | 3985 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2270 | 8 | 13% | 6% | -67% | -77% | 4 min |
-| ITF Men's Match | ✘ | 2158 | 5 | 14% | 6% | -78% | -76% | 5 min |
+| ITF Men's Match | ✘ | 2160 | 5 | 14% | 6% | -78% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2044 | 4 | 6% | 3% | -82% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1513 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1186 | 5 | 19% | 9% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1123 | 4 | 14% | 6% | -67% | -75% | 28 min |
-| eFootball Game | ✘ | 982 | 2 | 2% | 1% | -81% | -97% | 2 min |
+| eFootball Game | ✘ | 983 | 2 | 2% | 1% | -81% | -97% | 2 min |
 | College Football Game | partly | 777 | 5 | 11% | 5% | -40% | -81% | 23 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 489 | 2 | 5% | 3% | -62% | -91% | 8 min |
@@ -213,7 +213,7 @@
 | Finland Korisliiga Game | ✘ | 72 | 1 | 6% | 3% | +30% | -90% | 9 min |
 | Vietnam V-League 1 Game | ✘ | 72 | 1 | 4% | 3% | +30% | -93% | 10 min |
 | LNBP Basketball Game | ✘ | 68 | 0 | 10% | 3% | -100% | -82% | 12 min |
-| Adriatic ABA Game | ✘ | 67 | 1 | 6% | 3% | +39% | -90% | 9 min |
+| Adriatic ABA Game | ✘ | 68 | 1 | 6% | 3% | +37% | -90% | 9 min |
 | Spain Liga ACB Game | ✘ | 67 | 0 | 6% | 3% | -100% | -90% | 14 min |
 | Danish Superliga Game | ✘ | 67 | 0 | 7% | 4% | -100% | -87% | 13 min |
 | Qatar Stars League | ✘ | 67 | 0 | 15% | 9% | -100% | -74% | 10 min |
@@ -243,9 +243,9 @@
 | Rugby French 14 Match | ✘ | 50 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | Australian A League Game | ✘ | 50 | 0 | 10% | 4% | -100% | -83% | 11 min |
 | German Women's Bundesliga Game | ✘ | 50 | 0 | 6% | 2% | -100% | -90% | 22 min |
+| Polish Hockey Game | ✘ | 50 | 0 | 4% | 2% | -100% | -93% | 7 min |
 | Turkey BSL Game | ✘ | 49 | 0 | 2% | 2% | -100% | -96% | 10 min |
 | Eredivisie Vrouwen Game | ✘ | 48 | 0 | 4% | 4% | -100% | -93% | 8 min |
-| Polish Hockey Game | ✘ | 48 | 0 | 4% | 2% | -100% | -93% | 8 min |
 | KNVB Cup Game | ✘ | 47 | 0 | 17% | 11% | -100% | -70% | 13 min |
 | Ligue Magnus Game | ✘ | 46 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Russia VTB United Game | ✘ | 45 | 0 | 4% | 0% | -100% | -92% | 16 min |
@@ -393,36 +393,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-04 19:34 | eFootball Game | Green Bay (Mace) | ✘ | — | — | In play | — |
-| 12-04 19:34 | Adriatic ABA Game | Igokea Aleksandrovac | ✘ | — | — | In play | — |
+| 12-04 19:44 | Challenger ATP  | Franco Agamenone | ✘ | — | — | In play | — |
+| 12-04 19:44 | German 3. Liga Game | Tie | ✘ | — | — | In play | — |
+| 12-04 19:44 | ELH Game | Bili Tygri Liberec | ✘ | — | — | In play | — |
+| 12-04 19:43 | ITF Women's Match | Barbara Gatica | ✘ | — | — | In play | — |
+| 12-04 19:42 | Romanian Liga I Game | Tie | ✘ | — | — | In play | — |
+| 12-04 19:41 | eSoccer Game | Liverpool (Mordor) | ✘ | — | — | In play | — |
+| 12-04 19:41 | eSoccer Game | Slavia Praha (Elmatador) | ✘ | — | — | In play | — |
+| 12-04 19:41 | ELH Game | BK Mlada Boleslav | ✘ | — | — | In play | — |
+| 12-04 19:39 | eSoccer Game | England (Moana) | ✘ | — | — | In play | — |
+| 12-04 19:39 | Women's College Basketball Game | Providence | ✘ | — | — | In play | — |
+| 12-04 19:39 | Romanian Liga I Game | Farul Constanta | ✘ | — | — | In play | — |
+| 12-04 19:39 | eSoccer Game | Argentina (Kitana) | ✘ | — | — | In play | — |
+| 12-04 19:38 | Austrian Bundesliga Game | Tie | ✘ | — | — | In play | — |
+| 12-04 19:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 19:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 19:37 | eSoccer Game | Nottingham Forest (Ricardo) | ✘ | — | — | In play | — |
+| 12-04 19:36 | Polish Hockey Game | TMH Polonia Bytom | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 19:36 | Counter-Strike 2 Game | Lunacy Team | ✘ | — | — | In play | — |
+| 12-04 19:36 | eSoccer Game | Brighton (Nazario) | ✘ | — | — | In play | — |
+| 12-04 19:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 19:34 | eFootball Game | Green Bay (Mace) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 19:34 | Adriatic ABA Game | Igokea Aleksandrovac | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 19:34 | Counter-Strike 2 Game | Apogee Esports | ✘ | — | — | In play | — |
 | 12-04 19:33 | eSoccer Game | Spain (Rose) | ✘ | — | — | In play | — |
-| 12-04 19:32 | Polish Hockey Game | KH GKS Katowice | ✘ | — | — | In play | — |
+| 12-04 19:32 | Polish Hockey Game | KH GKS Katowice | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 19:29 | Liiga Game | KooKoo Kouvola | ✘ | — | — | In play | — |
-| 12-04 19:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 19:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 19:27 | Bundesliga 2 Game | Tie | ✔ | 90'+5' · OSN 1 - COT 2 | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:27 | eBasketball Game | Golden State Warriors (Tim) | ✘ | — | — | In play | — |
-| 12-04 19:27 | eSoccer Game | Arsenal (Strudl) | ✘ | — | — | In play | — |
-| 12-04 19:27 | Liiga Game | Oulun Karpat | ✘ | — | — | In play | — |
-| 12-04 19:26 | Eliteserien Game | Molde | ✘ | — | — | In play | — |
-| 12-04 19:25 | ITF Men's Match | Alex Blanchar | ✘ | — | — | In play | — |
-| 12-04 19:25 | Saudi Pro League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:25 | ELH Game | HC Rytiri Kladno | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:24 | Sweden SBL Game | Hogsbo Basket | ✘ | — | — | In play | — |
-| 12-04 19:24 | eBasketball Game | New York Knicks (Jalen) | ✘ | — | — | In play | — |
-| 12-04 19:23 | eSoccer Game | Brighton (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:23 | South African Premiership Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:23 | eSoccer Game | Fulham (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:22 | Hungary NB I. A Game | Ose Lions | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:22 | eSoccer Game | Argentina (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:21 | eSoccer Game | Aston Villa (Francesco) | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
-| 12-04 19:21 | Bosnia Division I Game | KK Leotar | ✘ | — | — | In play | — |
-| 12-04 19:20 | Bundesliga 2 Game | Osnabruck | ✔ | 87' · OSN 1 - COT 2 | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:20 | Bundesliga 2 Game | Bielefeld | ✔ | 90'+2' · SGD 0 - DSC 0 | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:19 | South African Premiership Game | Chippa Utd | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:19 | Bundesliga 2 Game | Dresden | ✔ | 90'+1' · SGD 0 - DSC 0 | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 19:27 | eBasketball Game | Golden State Warriors (Tim) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 19:27 | eSoccer Game | Arsenal (Strudl) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
