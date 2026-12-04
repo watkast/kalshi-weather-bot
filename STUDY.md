@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 4, 1:27 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 4, 1:38 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 82797 | 4505 | 21 (0%) | 1.1% | -$381.75 (-56%) | Hold to the end: -$381.75 (-56%) |
+| 82815 | 4505 | 21 (0%) | 1.1% | -$381.75 (-56%) | Hold to the end: -$381.75 (-56%) |
 
-*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 39. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4505 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 78263 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 78271 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40021 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40025 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3987 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2272 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -102,7 +102,7 @@
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1186 | 5 | 19% | 9% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1123 | 4 | 14% | 6% | -67% | -75% | 28 min |
-| eFootball Game | ✘ | 984 | 2 | 2% | 1% | -81% | -97% | 2 min |
+| eFootball Game | ✘ | 985 | 2 | 2% | 1% | -81% | -97% | 2 min |
 | College Football Game | partly | 777 | 5 | 11% | 5% | -40% | -81% | 23 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 489 | 2 | 5% | 3% | -62% | -91% | 8 min |
@@ -231,19 +231,19 @@
 | Slovenian Prva Liga Game | ✘ | 61 | 0 | 8% | 2% | -100% | -86% | 13 min |
 | Italy Serie A Game | ✘ | 60 | 0 | 3% | 2% | -100% | -94% | 7 min |
 | Bundesliga Basketball Game | ✘ | 59 | 0 | 7% | 3% | -100% | -88% | 13 min |
+| Austrian Bundesliga Game | ✘ | 58 | 0 | 9% | 5% | -100% | -85% | 12 min |
 | KBO Game | ✘ | 57 | 0 | 11% | 5% | -100% | -82% | 6 min |
 | Sweden SBL Game | ✘ | 56 | 0 | 5% | 5% | -100% | -91% | 14 min |
 | Liga Nacional de Basquetbol Game | ✘ | 56 | 0 | 2% | 0% | -100% | -97% | 7 min |
-| Austrian Bundesliga Game | ✘ | 56 | 0 | 9% | 5% | -100% | -85% | 12 min |
 | French Women's Première Ligue Game | ✘ | 55 | 0 | 11% | 7% | -100% | -81% | 14 min |
 | Champions League Women's Game | partly | 54 | 1 | 20% | 9% | +73% | -65% | 26 min |
 | Korea KBL Game | ✘ | 54 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Indian Super League Game | ✘ | 54 | 0 | 11% | 6% | -100% | -81% | 9 min |
+| Polish Hockey Game | ✘ | 51 | 0 | 4% | 2% | -100% | -93% | 7 min |
 | Austria BSL Game | ✘ | 50 | 0 | 6% | 4% | -100% | -90% | 9 min |
 | Rugby French 14 Match | ✘ | 50 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | Australian A League Game | ✘ | 50 | 0 | 10% | 4% | -100% | -83% | 11 min |
 | German Women's Bundesliga Game | ✘ | 50 | 0 | 6% | 2% | -100% | -90% | 22 min |
-| Polish Hockey Game | ✘ | 50 | 0 | 4% | 2% | -100% | -93% | 7 min |
 | Turkey BSL Game | ✘ | 49 | 0 | 2% | 2% | -100% | -96% | 10 min |
 | Eredivisie Vrouwen Game | ✘ | 48 | 0 | 4% | 4% | -100% | -93% | 8 min |
 | KNVB Cup Game | ✘ | 47 | 0 | 17% | 11% | -100% | -70% | 13 min |
@@ -393,36 +393,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-04 20:38 | ITF Men's Match | Noah Zamora | ✘ | — | — | In play | — |
+| 12-04 20:37 | ITF Men's Match | Theo Papamalamis | ✘ | — | — | In play | — |
+| 12-04 20:37 | eSoccer Game | Paris Saint-Germain (Mordor) | ✘ | — | — | In play | — |
+| 12-04 20:37 | eSoccer Game | Manchester City (Strudl) | ✘ | — | — | In play | — |
+| 12-04 20:36 | Dota 2 Game | Team Resilience | ✘ | — | — | In play | — |
+| 12-04 20:35 | LNB Elite 2 Game | Beliers de Kemper - UJAP 1984 | ✘ | — | — | In play | — |
+| 12-04 20:35 | France National Division 1 Game | BC Orchies | ✘ | — | — | In play | — |
+| 12-04 20:34 | eSoccer Game | Sunderland (Ricardo) | ✘ | — | — | In play | — |
+| 12-04 20:34 | eSoccer Game | France (Maddy) | ✘ | — | — | In play | — |
+| 12-04 20:34 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 20:32 | DEL Game | Lowen Frankfurt | ✘ | — | — | In play | — |
+| 12-04 20:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 20:32 | Eerste Divisie Game | Maastricht | ✘ | — | — | In play | — |
+| 12-04 20:31 | eSoccer Game | Manchester City (Nazario) | ✘ | — | — | In play | — |
+| 12-04 20:30 | Dota 2 Game | PARIVISION | ✘ | — | — | In play | — |
+| 12-04 20:30 | eSoccer Game | Everton (Leo) | ✘ | — | — | In play | — |
+| 12-04 20:29 | eFootball Game | Los Angeles (Mace) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 20:28 | Polish Hockey Game | JKH GKS Jastrzebie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 20:24 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
-| 12-04 20:24 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 20:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 20:23 | Ligue 2 Game | Tie | ✘ | — | — | In play | — |
-| 12-04 20:23 | eSoccer Game | Leverkusen (Mordor) | ✘ | — | — | In play | — |
+| 12-04 20:23 | eSoccer Game | Leverkusen (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 20:23 | Eerste Divisie Game | Utrecht | ✘ | — | — | In play | — |
 | 12-04 20:22 | Ligue 2 Game | Clermont Foot | ✘ | — | — | In play | — |
 | 12-04 20:21 | eBasketball Game | New York Knicks (Bryce) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:20 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 20:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 20:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 20:18 | eSoccer Game | Crystal Palace (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 20:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 20:18 | eSoccer Game | Chelsea (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:18 | eBasketball Game | Brooklyn Nets (Conor) | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
-| 12-04 20:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:18 | FA Cup Game | Reg Time: Wimborne | ✘ | — | — | In play | — |
-| 12-04 20:17 | eSoccer Game | Portugal (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:17 | Eerste Divisie Game | Jong AZ Alkmaar | ✘ | — | — | In play | — |
-| 12-04 20:15 | Ligue 1 Game | Toulouse | ✔ | 30' · PSG 1 - TOU 0 | — | In play | — |
-| 12-04 20:15 | Belgium Challenger Pro League Game | Virton | ✘ | — | — | In play | — |
-| 12-04 20:15 | eSoccer Game | England (Moana) | ✘ | — | — | In play | — |
-| 12-04 20:12 | ITF Women's Match | Daria Yesypchuk | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:10 | ELH Game | HC Olomouc | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:09 | eSoccer Game | Liverpool (Strudl) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:06 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:06 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:05 | eSoccer Game | Fulham (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:05 | Challenger WTA | Sonay Kartal | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 20:04 | Counter-Strike 2 Game | Acend | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
