@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 4, 1:52 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 4, 2:02 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 82312 | 4501 | 21 (0%) | 1.1% | -$381.15 (-56%) | Hold to the end: -$381.15 (-56%) |
+| 82318 | 4501 | 21 (0%) | 1.1% | -$381.15 (-56%) | Hold to the end: -$381.15 (-56%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 19. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4501 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 77790 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 77798 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 39766 | 33 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 39774 | 33 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3964 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2260 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -392,12 +392,18 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-04 08:51 | eSoccer Game | Liverpool (Endrick) | ✘ | — | — | In play | — |
-| 12-04 08:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 08:50 | eSoccer Game | Slavia Praha (Castle) | ✘ | — | — | In play | — |
-| 12-04 08:50 | eSoccer Game | Arsenal (Luis) | ✘ | — | — | In play | — |
-| 12-04 08:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 08:50 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | — | In play | — |
+| 12-04 09:01 | Indonesia Super League Game | Adhyaksa | ✘ | — | — | In play | — |
+| 12-04 08:58 | eSoccer Game | RC Lens (Lotta) | ✘ | — | — | In play | — |
+| 12-04 08:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 08:55 | eSoccer Game | OGC Nice (Nyvex) | ✘ | — | — | In play | — |
+| 12-04 08:52 | eSoccer Game | Montpellier (Thea) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 08:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 08:51 | eSoccer Game | Liverpool (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 08:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 08:50 | eSoccer Game | Slavia Praha (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 08:50 | eSoccer Game | Arsenal (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 08:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 08:50 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 08:49 | Men's T20 Cricket Match | Punjab | ✘ | — | — | In play | — |
 | 12-04 08:46 | ITF Women's Match | Maria Pankratova | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 08:45 | eFootball Game | Denver (Joey) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -416,12 +422,6 @@
 | 12-04 08:34 | Overwatch Game | VARREL | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 08:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 08:27 | eSoccer Game | OGC Nice (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 08:26 | Australia NBL Game | New Zealand Breakers | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 08:24 | eSoccer Game | Montpellier (Thea) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 08:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 08:23 | eSoccer Game | Real Madrid (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 08:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 08:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
