@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 4, 1:06 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 4, 1:17 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 82773 | 4505 | 21 (0%) | 1.1% | -$381.75 (-56%) | Hold to the end: -$381.75 (-56%) |
+| 82780 | 4505 | 21 (0%) | 1.1% | -$381.75 (-56%) | Hold to the end: -$381.75 (-56%) |
 
-*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4505 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 78236 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 78250 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,12 +92,12 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40005 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40015 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3985 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2271 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2161 | 5 | 14% | 6% | -78% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 2044 | 4 | 6% | 3% | -82% | -90% | 11 min |
+| Counter-Strike 2 Game | ✘ | 2046 | 4 | 6% | 4% | -82% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1514 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1186 | 5 | 19% | 9% | -61% | -67% | 23 min |
@@ -110,7 +110,7 @@
 | Men's T20 Cricket Match | ✘ | 469 | 2 | 14% | 6% | -60% | -75% | 27 min |
 | Women's College Volleyball Match | ✘ | 466 | 2 | 4% | 2% | -60% | -94% | 40 min |
 | NHL Game | ✔ | 415 | 4 | 15% | 8% | -10% | -74% | 5 min |
-| Challenger WTA | ✘ | 343 | 1 | 13% | 4% | -73% | -78% | 9 min |
+| Challenger WTA | ✘ | 344 | 1 | 13% | 4% | -73% | -78% | 9 min |
 | NBA Game | partly | 334 | 0 | 20% | 8% | -100% | -66% | 10 min |
 | AHL Game | ✘ | 327 | 0 | 4% | 2% | -100% | -94% | 6 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
@@ -234,8 +234,8 @@
 | KBO Game | ✘ | 57 | 0 | 11% | 5% | -100% | -82% | 6 min |
 | Liga Nacional de Basquetbol Game | ✘ | 56 | 0 | 2% | 0% | -100% | -97% | 7 min |
 | Austrian Bundesliga Game | ✘ | 56 | 0 | 9% | 5% | -100% | -85% | 12 min |
+| Sweden SBL Game | ✘ | 55 | 0 | 5% | 5% | -100% | -91% | 14 min |
 | French Women's Première Ligue Game | ✘ | 55 | 0 | 11% | 7% | -100% | -81% | 14 min |
-| Sweden SBL Game | ✘ | 54 | 0 | 6% | 6% | -100% | -90% | 13 min |
 | Champions League Women's Game | partly | 54 | 1 | 20% | 9% | +73% | -65% | 26 min |
 | Korea KBL Game | ✘ | 54 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Indian Super League Game | ✘ | 54 | 0 | 11% | 6% | -100% | -81% | 9 min |
@@ -393,16 +393,23 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-04 20:06 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 20:06 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 20:05 | eSoccer Game | Fulham (Thomas) | ✘ | — | — | In play | — |
-| 12-04 20:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 20:05 | Challenger WTA | Sonay Kartal | ✘ | — | — | In play | — |
+| 12-04 20:15 | Ligue 1 Game | Toulouse | ✔ | 30' · PSG 1 - TOU 0 | — | In play | — |
+| 12-04 20:15 | Belgium Challenger Pro League Game | Virton | ✘ | — | — | In play | — |
+| 12-04 20:15 | eSoccer Game | England (Moana) | ✘ | — | — | In play | — |
+| 12-04 20:12 | ITF Women's Match | Daria Yesypchuk | ✘ | — | — | In play | — |
+| 12-04 20:10 | ELH Game | HC Olomouc | ✘ | — | — | In play | — |
+| 12-04 20:09 | eSoccer Game | Liverpool (Strudl) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 20:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 20:06 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 20:06 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 20:05 | eSoccer Game | Fulham (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 20:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 20:05 | Challenger WTA | Sonay Kartal | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 20:04 | Counter-Strike 2 Game | Acend | ✘ | — | — | In play | — |
-| 12-04 20:04 | eSoccer Game | Argentina (Kitana) | ✘ | — | — | In play | — |
-| 12-04 20:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 20:02 | eSoccer Game | Nottingham Forest (Nazario) | ✘ | — | — | In play | — |
-| 12-04 20:02 | eSoccer Game | Portugal (Adri) | ✘ | — | — | In play | — |
+| 12-04 20:04 | eSoccer Game | Argentina (Kitana) | ✘ | — | 18¢ | ❌ Lost | -$0.15 |
+| 12-04 20:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 20:02 | eSoccer Game | Nottingham Forest (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 20:02 | eSoccer Game | Portugal (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 19:59 | eFootball Game | Atlanta (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 19:58 | ITF Men's Match | Bruno Kuzuhara | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 19:56 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -416,13 +423,6 @@
 | 12-04 19:51 | Croatia Premijer Liga Game | Kk Alkar Sinj | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 19:51 | eSoccer Game | France (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 19:50 | eSoccer Game | Aston Villa (Leo) | ✘ | — | 10¢ | ❌ Lost | -$0.15 |
-| 12-04 19:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:49 | Eliteserien Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:49 | eSoccer Game | Portugal (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:48 | Liga Portugal 2 Game | Leixoes | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:46 | Serbia KLS Game | Kk Hercegovac | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:44 | Challenger ATP  | Franco Agamenone | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 19:44 | German 3. Liga Game | Tie | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
