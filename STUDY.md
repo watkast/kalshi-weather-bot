@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 4, 3:23 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 4, 3:34 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 83003 | 4517 | 21 (0%) | 1.1% | -$383.55 (-57%) | Hold to the end: -$383.55 (-57%) |
+| 83012 | 4517 | 21 (0%) | 1.1% | -$383.55 (-57%) | Hold to the end: -$383.55 (-57%) |
 
-*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4517 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 78456 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 78471 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40091 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40101 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 3995 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2274 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -102,7 +102,7 @@
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1186 | 5 | 19% | 9% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1124 | 4 | 14% | 6% | -67% | -75% | 28 min |
-| eFootball Game | ✘ | 988 | 2 | 2% | 1% | -81% | -97% | 2 min |
+| eFootball Game | ✘ | 989 | 2 | 2% | 2% | -81% | -97% | 2 min |
 | College Football Game | partly | 777 | 5 | 11% | 5% | -40% | -81% | 23 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 495 | 2 | 6% | 3% | -62% | -90% | 8 min |
@@ -181,9 +181,9 @@
 | Eredivisie Game | ✔ | 102 | 0 | 11% | 7% | -100% | -81% | 6 min |
 | AFC Champions League Game | ✘ | 101 | 1 | 9% | 4% | -8% | -85% | 12 min |
 | Slovakian 2. Liga Game | ✘ | 100 | 0 | 5% | 4% | -100% | -91% | 44 min |
+| APF Division de Honor Game | ✘ | 99 | 0 | 17% | 5% | -100% | -70% | 13 min |
 | Ecuador Liga Pro Game | ✘ | 99 | 0 | 7% | 2% | -100% | -88% | 11 min |
 | Bolivia Premier Division Game | ✘ | 98 | 0 | 6% | 1% | -100% | -89% | 11 min |
-| APF Division de Honor Game | ✘ | 97 | 0 | 16% | 5% | -100% | -71% | 13 min |
 | Uruguay Primera Division Game | ✘ | 96 | 0 | 12% | 6% | -100% | -78% | 10 min |
 | Chile Liga de Primera Game | ✘ | 95 | 0 | 17% | 5% | -100% | -71% | 13 min |
 | Chinese Basketball Association Game  | ✘ | 95 | 0 | 8% | 2% | -100% | -85% | 10 min |
@@ -196,12 +196,12 @@
 | Romanian Liga I Game | ✘ | 85 | 1 | 11% | 4% | +10% | -82% | 14 min |
 | LNB Elite 2 Game | ✘ | 84 | 0 | 2% | 1% | -100% | -96% | 7 min |
 | Super League Greece Game | ✘ | 83 | 0 | 13% | 2% | -100% | -77% | 15 min |
+| Liga Portugal Game | ✘ | 82 | 0 | 7% | 2% | -100% | -87% | 14 min |
 | NWSL Game | ✔ | 81 | 0 | 6% | 1% | -100% | -89% | 7 min |
 | England Women's Super League Game | ✘ | 81 | 0 | 14% | 6% | -100% | -76% | 20 min |
 | Mobile Legends Bang Bang Game | ✘ | 81 | 0 | 0% | 0% | -100% | -100% | 4 min |
 | Czech National Football League Game | ✘ | 81 | 0 | 14% | 7% | -100% | -76% | 11 min |
 | Scottish Premiership Game | ✘ | 81 | 0 | 9% | 1% | -100% | -85% | 13 min |
-| Liga Portugal Game | ✘ | 80 | 0 | 8% | 2% | -100% | -87% | 14 min |
 | Israeli Premier League Game | ✘ | 80 | 0 | 6% | 1% | -100% | -89% | 13 min |
 | Brazil NBB Basketball Game | ✘ | 79 | 0 | 6% | 3% | -100% | -89% | 18 min |
 | FIBA Europe Cup Game | ✘ | 78 | 0 | 6% | 3% | -100% | -89% | 9 min |
@@ -394,36 +394,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-04 22:22 | eFootball Game | Baltimore (Knox) | ✘ | — | — | In play | — |
-| 12-04 22:20 | eSoccer Game | Sevilla FC (SilentShooter) | ✘ | — | — | In play | — |
-| 12-04 22:20 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 22:20 | APF Division de Honor Game | Tie | ✘ | — | — | In play | — |
-| 12-04 22:18 | eSoccer Game | Universitario (Nate) | ✘ | — | — | In play | — |
-| 12-04 22:18 | eSoccer Game | Boca Juniors (Ousmane) | ✘ | — | — | In play | — |
-| 12-04 22:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 22:17 | Liga Portugal Game | Tie | ✘ | — | — | In play | — |
-| 12-04 22:16 | eSoccer Game | River Plate (Elastico) | ✘ | — | — | In play | — |
-| 12-04 22:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 22:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-04 22:16 | eSoccer Game | Chelsea (Olive) | ✘ | — | — | In play | — |
-| 12-04 22:15 | eSoccer Game | Spurs (Mei) | ✘ | — | — | In play | — |
+| 12-04 22:33 | eSoccer Game | Real Betis (Dzen) | ✘ | — | — | In play | — |
+| 12-04 22:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 22:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 22:31 | eSoccer Game | Universitario (Nate) | ✘ | — | — | In play | — |
+| 12-04 22:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 22:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-04 22:31 | eSoccer Game | Manchester City (Annie) | ✘ | — | — | In play | — |
+| 12-04 22:31 | eSoccer Game | Boca Juniors (Elastico) | ✘ | — | — | In play | — |
+| 12-04 22:30 | eSoccer Game | Arsenal (Mia) | ✘ | — | — | In play | — |
+| 12-04 22:22 | eFootball Game | Baltimore (Knox) | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
+| 12-04 22:20 | eSoccer Game | Sevilla FC (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 22:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 22:20 | APF Division de Honor Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 22:18 | eSoccer Game | Universitario (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 22:18 | eSoccer Game | Boca Juniors (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 22:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 22:17 | Liga Portugal Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 22:16 | eSoccer Game | River Plate (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 22:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 22:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 22:16 | eSoccer Game | Chelsea (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-04 22:15 | eSoccer Game | Spurs (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 22:12 | eBasketball Game | Indiana Pacers (Tatum) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 22:11 | APF Division de Honor Game | San Lorenzo | ✘ | — | — | In play | — |
+| 12-04 22:11 | APF Division de Honor Game | San Lorenzo | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-04 22:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 22:07 | eSoccer Game | Real Madrid (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 22:06 | eBasketball Game | Dallas Mavericks (Jalen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 22:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 22:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-04 22:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 22:04 | eSoccer Game | River Plate (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 22:04 | eSoccer Game | Palmeiras (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 22:04 | eSoccer Game | Manchester City (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 22:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 22:00 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 22:00 | Liga Portugal Game | Madeira | ✘ | — | — | In play | — |
-| 12-04 21:59 | T10 Match | Powergen Penal Sports Club | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-04 21:59 | La Liga Game | Espanyol | ✔ | 90'+5' · ESP 2 - ALA 2 | 3¢ | ❌ Lost | -$0.15 |
-| 12-04 21:54 | EFL Championship Game | West Ham | ✔ | 90'+6' · WHU 1 - SHU 1 | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
