@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 5, 9:44 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 5, 9:55 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 83983 | 4559 | 21 (0%) | 1.1% | -$389.85 (-57%) | Hold to the end: -$389.85 (-57%) |
+| 84031 | 4559 | 21 (0%) | 1.1% | -$389.85 (-57%) | Hold to the end: -$389.85 (-57%) |
 
-*In play right now: 98. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 134. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4559 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 79326 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 79338 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,12 +92,12 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40563 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40569 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4044 | 8 | 4% | 2% | -82% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2276 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 2082 | 4 | 6% | 3% | -82% | -90% | 11 min |
+| Counter-Strike 2 Game | ✘ | 2083 | 4 | 6% | 3% | -82% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1523 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1202 | 5 | 19% | 8% | -61% | -67% | 23 min |
@@ -173,7 +173,7 @@
 | International Friendly Game | partly | 106 | 1 | 16% | 5% | -12% | -72% | 17 min |
 | Liga Leumit Game | ✘ | 106 | 0 | 5% | 3% | -100% | -92% | 18 min |
 | Euroleague Game | ✘ | 106 | 0 | 20% | 6% | -100% | -66% | 13 min |
-| SHL Game | ✘ | 105 | 0 | 3% | 2% | -100% | -95% | 6 min |
+| SHL Game | ✘ | 106 | 0 | 3% | 2% | -100% | -95% | 6 min |
 | Ligue 1 Game | ✔ | 105 | 1 | 14% | 8% | -11% | -75% | 8 min |
 | Korea K-League 2 Game | ✘ | 104 | 0 | 10% | 5% | -100% | -83% | 9 min |
 | UEFA Europa League Game | partly | 104 | 1 | 15% | 8% | -10% | -73% | 12 min |
@@ -187,9 +187,9 @@
 | Bolivia Premier Division Game | ✘ | 98 | 0 | 6% | 1% | -100% | -89% | 11 min |
 | Uruguay Primera Division Game | ✘ | 96 | 0 | 12% | 6% | -100% | -78% | 10 min |
 | Chile Liga de Primera Game | ✘ | 95 | 0 | 17% | 5% | -100% | -71% | 13 min |
+| Saudi Pro League Game | ✘ | 94 | 2 | 17% | 12% | +99% | -70% | 14 min |
 | Belgian Pro League Game | ✘ | 93 | 0 | 13% | 3% | -100% | -78% | 19 min |
 | Thai League 1 Game | ✘ | 92 | 0 | 12% | 5% | -100% | -79% | 15 min |
-| Saudi Pro League Game | ✘ | 92 | 2 | 16% | 11% | +103% | -72% | 13 min |
 | China League 1 Game | ✘ | 89 | 0 | 9% | 4% | -100% | -84% | 12 min |
 | Copa Del Rey Game | ✘ | 85 | 0 | 6% | 5% | -100% | -90% | 40 min |
 | Serbian SuperLiga Game | ✘ | 85 | 0 | 6% | 1% | -100% | -90% | 17 min |
@@ -255,12 +255,12 @@
 | England Super League Basketball Game | ✘ | 42 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | UAE Pro League | ✘ | 42 | 0 | 5% | 5% | -100% | -92% | 15 min |
 | South African Premiership Game | ✘ | 41 | 0 | 0% | 0% | -100% | -100% | 6 min |
+| Lithuania NKL Game | ✘ | 41 | 0 | 5% | 2% | -100% | -92% | 71 min |
 | Canadian Premier League | ✘ | 40 | 1 | 15% | 12% | +133% | -74% | 17 min |
 | Faroe Islands Premier League Game | ✘ | 40 | 0 | 2% | 0% | -100% | -96% | 31 min |
 | EFL Trophy Game | ✘ | 39 | 0 | 10% | 5% | -100% | -82% | 46 min |
 | FIBA Champions League Game | ✘ | 39 | 0 | 0% | 0% | -100% | -100% | 10 min |
 | Slovakia Niké liga Game | ✘ | 39 | 0 | 8% | 3% | -100% | -87% | 15 min |
-| Lithuania NKL Game | ✘ | 39 | 0 | 3% | 3% | -100% | -96% | 71 min |
 | Croatia Premijer Liga Game | ✘ | 38 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | LKL Lithuania Game | ✘ | 37 | 0 | 3% | 0% | -100% | -95% | 10 min |
 | Singapore Premier League Game | ✘ | 37 | 0 | 11% | 3% | -100% | -81% | 20 min |
@@ -394,36 +394,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-05 16:44 | SHL Game | HC Orebro | ✘ | — | — | In play | — |
-| 12-05 16:44 | GBL Basketball Game | AS Karditsas | ✘ | — | — | In play | — |
-| 12-05 16:43 | LKL Lithuania Game | BC Jonava | ✘ | — | — | In play | — |
-| 12-05 16:43 | English National League Game | Tie | ✘ | — | — | In play | — |
-| 12-05 16:43 | EFL Championship Game | QPR | ✔ | 87' · QPR 0 - STK 1 | — | In play | — |
-| 12-05 16:42 | Liga Portugal Game | Tie | ✘ | — | — | In play | — |
-| 12-05 16:42 | FIFA Women's Game | Reg Time: Sweden | ✘ | — | — | In play | — |
-| 12-05 16:41 | FA Cup Game | Reg Time: Colchester | ✘ | — | — | In play | — |
-| 12-05 16:41 | Scottish Championship Game | Ayr | ✘ | — | — | In play | — |
-| 12-05 16:40 | EFL League Two Game | Salford | ✔ | 84' · SAL 1 - TRN 2 | — | In play | — |
-| 12-05 16:40 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 16:40 | SHL Game | Frolunda HC | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 16:39 | Scottish Premiership Game | Motherwell | ✘ | — | — | In play | — |
-| 12-05 16:39 | eSoccer Game | Stuttgart (Krocs) | ✘ | — | — | In play | — |
-| 12-05 16:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 16:37 | eSoccer Game | Nantes (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 16:37 | eSoccer Game | Chelsea (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 16:37 | eSoccer Game | Manchester City (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 16:37 | English Premier League Game | Bournemouth | ✔ | 80' · HUL 2 - BOU 0 | — | In play | — |
-| 12-05 16:37 | eBasketball Game | New York Knicks (Conor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 16:36 | Belgium Challenger Pro League Game | Hasselt | ✘ | — | — | In play | — |
-| 12-05 16:36 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 16:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 16:36 | Counter-Strike 2 Game | BASEMENT BOYS | ✘ | — | — | In play | — |
-| 12-05 16:35 | eSoccer Game | Sunderland (Vini) | ✘ | — | — | In play | — |
-| 12-05 16:35 | English Premier League Game | Tie | ✔ | 78' · CRY 3 - AVL 0 | — | In play | — |
-| 12-05 16:35 | FA Cup Game | Reg Time: Stevenage | ✘ | — | — | In play | — |
-| 12-05 16:34 | EFL Championship Game | Portsmouth | ✔ | 77' · WBA 1 - POR 0 | — | In play | — |
-| 12-05 16:34 | Serbian SuperLiga Game | Tie | ✘ | — | — | In play | — |
-| 12-05 16:34 | UAE Pro League | Khor Fakkan | ✘ | — | — | In play | — |
+| 12-05 16:54 | EFL Championship Game | Tie | ✔ | 90'+6' · BIR 1 - CHA 2 | — | In play | — |
+| 12-05 16:54 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 16:54 | eSoccer Game | RB Leipzig (Krocs) | ✘ | — | — | In play | — |
+| 12-05 16:54 | English Premier League Game | Crystal Palace | ✔ | 90'+6' · CRY 3 - AVL 3 | — | In play | — |
+| 12-05 16:54 | FA Cup Game | Reg Time: Tie | ✘ | — | — | In play | — |
+| 12-05 16:54 | Bundesliga Basketball Game | Niners Chemnitz | ✘ | — | — | In play | — |
+| 12-05 16:53 | FA Cup Game | Reg Time: Tie | ✘ | — | — | In play | — |
+| 12-05 16:53 | Portugal LPB Game | Vitoria Sport Clube | ✘ | — | — | In play | — |
+| 12-05 16:53 | SHL Game | Lulea Hockey | ✘ | — | — | In play | — |
+| 12-05 16:52 | Scottish Premiership Game | Tie | ✘ | — | — | In play | — |
+| 12-05 16:52 | Scottish Championship Game | Tie | ✘ | — | — | In play | — |
+| 12-05 16:52 | Romanian Liga I Game | Champions FC Arges | ✘ | — | — | In play | — |
+| 12-05 16:52 | Romanian Liga I Game | AFK Csikszereda Miercurea Ciuc | ✘ | — | — | In play | — |
+| 12-05 16:52 | English Premier League Game | Tie | ✔ | 90'+4' · IPS 1 - LEE 2 | — | In play | — |
+| 12-05 16:52 | English National League Game | Southend | ✘ | — | — | In play | — |
+| 12-05 16:52 | English National League Game | Harrogate | ✘ | — | — | In play | — |
+| 12-05 16:51 | Scottish Championship Game | Dunfermline | ✘ | — | — | In play | — |
+| 12-05 16:51 | Scottish Championship Game | Partick Thistle | ✘ | — | — | In play | — |
+| 12-05 16:51 | FA Cup Game | Reg Time: Oldham | ✘ | — | — | In play | — |
+| 12-05 16:51 | FA Cup Game | Reg Time: Tie | ✘ | — | — | In play | — |
+| 12-05 16:51 | Eliteserien Game | Tie | ✘ | — | — | In play | — |
+| 12-05 16:51 | Scottish Premiership Game | Tie | ✘ | — | — | In play | — |
+| 12-05 16:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 16:51 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | — | In play | — |
+| 12-05 16:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 16:50 | EFL Championship Game | Tie | ✔ | 90'+3' · WBA 2 - POR 0 | — | In play | — |
+| 12-05 16:50 | FA Cup Game | Reg Time: Tie | ✘ | — | — | In play | — |
+| 12-05 16:50 | Scottish Championship Game | Tie | ✘ | — | — | In play | — |
+| 12-05 16:50 | Scottish Championship Game | Greenock | ✘ | — | — | In play | — |
+| 12-05 16:50 | EFL League Two Game | Tie | ✔ | 90'+5' · CRA 2 - WAL 0 | — | In play | — |
 
 ## Raw data
 
