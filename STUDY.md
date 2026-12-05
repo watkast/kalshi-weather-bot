@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 5, 6:39 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 5, 6:50 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 83630 | 4531 | 21 (0%) | 1.1% | -$385.65 (-57%) | Hold to the end: -$385.65 (-57%) |
+| 83652 | 4531 | 21 (0%) | 1.1% | -$385.65 (-57%) | Hold to the end: -$385.65 (-57%) |
 
-*In play right now: 49. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 66. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4531 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 79050 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 79055 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -94,7 +94,7 @@
 |---|---|---|---|---|---|---|---|---|
 | eSoccer Game | ✘ | 40447 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4030 | 8 | 4% | 2% | -81% | -90% | 3 min |
+| eBasketball Game | ✘ | 4031 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2276 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2169 | 5 | 14% | 6% | -78% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2068 | 4 | 6% | 3% | -82% | -90% | 11 min |
@@ -102,11 +102,11 @@
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1202 | 5 | 19% | 8% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1135 | 4 | 14% | 6% | -67% | -75% | 28 min |
-| eFootball Game | ✘ | 1009 | 3 | 2% | 2% | -72% | -96% | 2 min |
+| eFootball Game | ✘ | 1010 | 3 | 2% | 2% | -72% | -96% | 2 min |
 | College Football Game | partly | 782 | 5 | 11% | 5% | -40% | -81% | 23 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 495 | 2 | 6% | 3% | -62% | -90% | 8 min |
-| Dota 2 Game | ✘ | 490 | 1 | 1% | 1% | -81% | -98% | 32 min |
+| Dota 2 Game | ✘ | 492 | 1 | 1% | 1% | -81% | -98% | 32 min |
 | Women's College Volleyball Match | ✘ | 473 | 2 | 4% | 2% | -61% | -94% | 45 min |
 | Men's T20 Cricket Match | ✘ | 471 | 2 | 14% | 6% | -60% | -75% | 27 min |
 | NHL Game | ✔ | 419 | 4 | 15% | 8% | -11% | -74% | 5 min |
@@ -125,7 +125,7 @@
 | Liga DIMAYOR Game | ✘ | 195 | 1 | 10% | 3% | -52% | -83% | 8 min |
 | English National League Game | ✘ | 195 | 1 | 8% | 5% | -52% | -87% | 11 min |
 | Argentina Primera Division Game | ✘ | 193 | 2 | 16% | 8% | -3% | -73% | 9 min |
-| Women's T20 Match | ✘ | 184 | 0 | 16% | 8% | -100% | -72% | 28 min |
+| Women's T20 Match | ✘ | 185 | 0 | 16% | 8% | -100% | -72% | 28 min |
 | Ettan Game | ✘ | 177 | 0 | 5% | 1% | -100% | -92% | 10 min |
 | Brasileiro Serie B Game | ✘ | 170 | 1 | 8% | 3% | -45% | -87% | 10 min |
 | Brasileiro Serie A Game | partly | 168 | 1 | 12% | 6% | -44% | -79% | 9 min |
@@ -394,36 +394,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-05 13:49 | eSoccer Game | Manchester City (Maddy) | ✘ | — | — | In play | — |
+| 12-05 13:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 13:49 | Saudi Pro League Game | Al-Fateh | ✘ | — | — | In play | — |
+| 12-05 13:49 | Turkey TBL Game | TED Ankara Kolejliler | ✘ | — | — | In play | — |
+| 12-05 13:49 | eSoccer Game | Arsenal (Alicia) | ✘ | — | — | In play | — |
+| 12-05 13:49 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | — | In play | — |
+| 12-05 13:49 | Counter-Strike 2 Game | Spirit | ✘ | — | — | In play | — |
+| 12-05 13:48 | Chinese Basketball Association Game  | Fujian Sturgeons | ✘ | — | — | In play | — |
+| 12-05 13:48 | Bundesliga 2 Game | Tie | ✔ | 88' · SGF 1 - FCK 3 | — | In play | — |
+| 12-05 13:46 | eSoccer Game | Spurs (Skillz) | ✘ | — | — | In play | — |
+| 12-05 13:46 | eSoccer Game | Manchester Utd (Zaroth) | ✘ | — | — | In play | — |
+| 12-05 13:44 | Bundesliga 2 Game | Karlsruhe | ✔ | 86' · KSV 1 - KSC 0 | — | In play | — |
+| 12-05 13:43 | eBasketball Game | Denver Nuggets (Jimmy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 13:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 13:42 | Counter-Strike 2 Game | maybe | ✘ | — | — | In play | — |
+| 12-05 13:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 13:41 | eSoccer Game | Hoffenheim (Holis) | ✘ | — | — | In play | — |
+| 12-05 13:41 | eSoccer Game | Werder Bremen (Antonio) | ✘ | — | — | In play | — |
+| 12-05 13:41 | EFL Championship Game | Bristol City | ✔ | 55' · SWA 3 - BRC 1 | — | In play | — |
+| 12-05 13:40 | eBasketball Game | Indiana Pacers (Tyler) | ✘ | — | — | In play | — |
+| 12-05 13:40 | German 3. Liga Game | Tie | ✘ | — | — | In play | — |
+| 12-05 13:39 | Chinese Basketball Association Game  | Tianjin Pioneers | ✘ | — | — | In play | — |
 | 12-05 13:38 | Bundesliga 2 Game | Greuther Furth | ✔ | 78' · SGF 1 - FCK 3 | — | In play | — |
 | 12-05 13:36 | German 3. Liga Game | Wurzburg | ✘ | — | — | In play | — |
 | 12-05 13:36 | Israeli Premier League Game | Ironi Tiberias | ✘ | — | — | In play | — |
-| 12-05 13:35 | eFootball Game | Los Angeles (Walter) | ✘ | — | — | In play | — |
+| 12-05 13:35 | eFootball Game | Los Angeles (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 13:34 | Indonesia Super League Game | Yogyakarta | ✘ | — | — | In play | — |
 | 12-05 13:34 | Counter-Strike 2 Game | Lunacy Team | ✘ | — | — | In play | — |
 | 12-05 13:33 | eSoccer Game | Newcastle Utd (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 13:33 | eSoccer Game | Nottingham Forest (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 13:32 | Bundesliga 2 Game | Tie | ✔ | 74' · BOC 3 - FCN 0 | — | In play | — |
-| 12-05 13:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 13:29 | eSoccer Game | Hoffenheim (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 13:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 13:28 | eSoccer Game | FC Bayern (Hurricane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 13:27 | Challenger ATP  | Ivan Ivanov | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 13:27 | KHL Game | Metallurg Magnitogorsk | ✘ | — | — | In play | — |
-| 12-05 13:26 | eSoccer Game | England (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 13:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 13:24 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 13:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 13:22 | Indian Super League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 13:22 | Bundesliga 2 Game | Nuremberg | ✔ | 64' · BOC 3 - FCN 0 | — | In play | — |
-| 12-05 13:22 | Thai League 1 Game | Tie | ✘ | — | — | In play | — |
-| 12-05 13:20 | eSoccer Game | Chelsea (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 13:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 13:20 | Indonesia Super League Game | Garuda Yaksa | ✘ | — | — | In play | — |
-| 12-05 13:18 | Women's T20 Match | Pamba Women | ✘ | — | — | In play | — |
-| 12-05 13:18 | eBasketball Game | Indiana Pacers (Walt) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 13:16 | eFootball Game | Tampa Bay (Joey) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 13:15 | eSoccer Game | Hoffenheim (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 13:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
