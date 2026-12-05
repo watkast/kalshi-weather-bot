@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 5, 7:43 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 5, 7:54 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 83719 | 4546 | 21 (0%) | 1.1% | -$387.90 (-57%) | Hold to the end: -$387.90 (-57%) |
+| 83746 | 4546 | 21 (0%) | 1.1% | -$387.90 (-57%) | Hold to the end: -$387.90 (-57%) |
 
-*In play right now: 53. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 63. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4546 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 79120 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 79137 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,17 +92,17 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40485 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40497 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4034 | 8 | 4% | 2% | -81% | -90% | 3 min |
+| eBasketball Game | ✘ | 4035 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2276 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2170 | 5 | 14% | 6% | -78% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 2072 | 4 | 6% | 3% | -82% | -90% | 11 min |
+| Counter-Strike 2 Game | ✘ | 2073 | 4 | 6% | 3% | -82% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1521 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1202 | 5 | 19% | 8% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1135 | 4 | 14% | 6% | -67% | -75% | 28 min |
-| eFootball Game | ✘ | 1011 | 3 | 2% | 2% | -72% | -96% | 2 min |
+| eFootball Game | ✘ | 1012 | 3 | 2% | 2% | -72% | -96% | 2 min |
 | College Football Game | partly | 782 | 5 | 11% | 5% | -40% | -81% | 23 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 495 | 2 | 6% | 3% | -62% | -90% | 8 min |
@@ -253,9 +253,9 @@
 | BNXT League Game | ✘ | 45 | 0 | 4% | 2% | -100% | -92% | 10 min |
 | Slovakia SBL Game | ✘ | 43 | 0 | 2% | 0% | -100% | -96% | 15 min |
 | England Super League Basketball Game | ✘ | 42 | 0 | 0% | 0% | -100% | -100% | 7 min |
+| UAE Pro League | ✘ | 42 | 0 | 5% | 5% | -100% | -92% | 15 min |
 | Canadian Premier League | ✘ | 40 | 1 | 15% | 12% | +133% | -74% | 17 min |
 | Faroe Islands Premier League Game | ✘ | 40 | 0 | 2% | 0% | -100% | -96% | 31 min |
-| UAE Pro League | ✘ | 40 | 0 | 5% | 5% | -100% | -91% | 15 min |
 | EFL Trophy Game | ✘ | 39 | 0 | 10% | 5% | -100% | -82% | 46 min |
 | FIBA Champions League Game | ✘ | 39 | 0 | 0% | 0% | -100% | -100% | 10 min |
 | Croatia Premijer Liga Game | ✘ | 38 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -394,36 +394,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-05 14:53 | La Liga Game | Tie | ✔ | 90'+6' · DEP 2 - RAC 1 | — | In play | — |
+| 12-05 14:52 | Ligue 2 Game | Tie | ✘ | — | — | In play | — |
+| 12-05 14:52 | GBL Basketball Game | Promitheas Patras BC | ✘ | — | — | In play | — |
+| 12-05 14:52 | Bulgaria First League Game | Tie | ✘ | — | — | In play | — |
+| 12-05 14:52 | Turkish Super Lig Game | Amed | ✘ | — | — | In play | — |
+| 12-05 14:52 | Turkish Super Lig Game | Alanyaspor | ✘ | — | — | In play | — |
+| 12-05 14:52 | German 3. Liga Game | Ingolstadt | ✘ | — | — | In play | — |
+| 12-05 14:51 | TFF 1. Lig Game | Bandirma | ✘ | — | — | In play | — |
+| 12-05 14:51 | TFF 1. Lig Game | Manisa | ✘ | — | — | In play | — |
+| 12-05 14:51 | Serie C Game | Sassari | ✘ | — | — | In play | — |
+| 12-05 14:51 | German 3. Liga Game | Tie | ✘ | — | — | In play | — |
+| 12-05 14:49 | Bulgaria First League Game | CSKA 1948 | ✘ | — | — | In play | — |
+| 12-05 14:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 14:49 | eSoccer Game | FC Bayern (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 14:47 | Ligue 2 Game | Red Star | ✘ | — | — | In play | — |
+| 12-05 14:47 | eFootball Game | Baltimore (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 14:47 | LaLiga 2 Game | Tie | ✘ | — | — | In play | — |
+| 12-05 14:47 | Israeli Premier League Game | Tie | ✘ | — | — | In play | — |
+| 12-05 14:46 | eSoccer Game | Spurs (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 14:46 | eSoccer Game | Manchester City (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 14:46 | eSoccer Game | AS Monaco (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 14:46 | eSoccer Game | Nantes (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 14:46 | La Liga Game | Santander | ✔ | 89' · DEP 2 - RAC 1 | — | In play | — |
+| 12-05 14:45 | German 3. Liga Game | Meppen | ✘ | — | — | In play | — |
+| 12-05 14:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 14:45 | eSoccer Game | Stade Brestois 29 (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 14:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 14:43 | eBasketball Game | Indiana Pacers (Tatum) | ✘ | — | — | In play | — |
-| 12-05 14:43 | eBasketball Game | Denver Nuggets (Jalen) | ✘ | — | — | In play | — |
-| 12-05 14:42 | UAE Pro League | Tie | ✘ | — | — | In play | — |
-| 12-05 14:42 | Counter-Strike 2 Game | Team Falcons | ✘ | — | — | In play | — |
-| 12-05 14:42 | eSoccer Game | Arsenal (Alicia) | ✘ | — | — | In play | — |
-| 12-05 14:40 | UAE Pro League | Ittihad Kalba | ✘ | — | — | In play | — |
-| 12-05 14:40 | German 3. Liga Game | Tie | ✘ | — | — | In play | — |
-| 12-05 14:40 | German 3. Liga Game | Fortuna Cologne | ✘ | — | — | In play | — |
-| 12-05 14:35 | Men's ODI Cricket Match | Mid West Rhinos | ✘ | — | — | In play | — |
-| 12-05 14:34 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 14:34 | eSoccer Game | Werder Bremen (Krocs) | ✘ | — | — | In play | — |
-| 12-05 14:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 14:32 | eSoccer Game | Manchester City (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 14:31 | German 3. Liga Game | Stuttgart II | ✘ | — | — | In play | — |
-| 12-05 14:31 | eSoccer Game | Rennes (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 14:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 14:30 | eSoccer Game | Toulouse FC (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 14:30 | eSoccer Game | AS Monaco (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 14:29 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 14:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 14:26 | EFL Championship Game | Derby | ✔ | 90'+4' · DER 1 - MID 1 | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 14:26 | English National League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 14:25 | eFootball Game | Philadelphia (Mace) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 14:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 14:24 | English National League Game | Hornchurch | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 14:22 | eSoccer Game | Hoffenheim (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 14:22 | Russia VTB United Game | Avtodor Saratov | ✘ | — | — | In play | — |
-| 12-05 14:21 | EFL Championship Game | Tie | ✔ | 90'+5' · MIL 2 - WAT 1 | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 14:21 | KHL Game | SKA St. Petersburg | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 14:19 | Turkey BSL Game | Petkim Spor Aliaga | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
+| 12-05 14:43 | eBasketball Game | Denver Nuggets (Jalen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 14:42 | UAE Pro League | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
