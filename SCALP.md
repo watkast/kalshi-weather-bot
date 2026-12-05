@@ -1,6 +1,6 @@
 # Range-Scalp Bot
 
-*Updated Sat Dec 05 04:54 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
+*Updated Sat Dec 05 05:05 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
@@ -10,16 +10,26 @@
 
 | Sell at | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **+5¢** | 79376 | 69239 | 10137 (182) | 2 | $-21501.14 | -4.3% |
-| **+10¢** | 59015 | 47149 | 11866 (228) | 3 | $-20343.56 | -5.5% |
-| **+15¢** | 49428 | 36654 | 12774 (289) | 3 | $-18311.91 | -5.9% |
-| **+20¢** | 43992 | 30547 | 13445 (363) | 3 | $-16595.63 | -6.0% |
-| **+10¢ (15¢ stop)** | 96479 | 96238 | 241 (144) | 0 | $-35721.19 | -5.9% |
+| **+5¢** | 79379 | 69240 | 10139 (182) | 1 | $-21512.08 | -4.3% |
+| **+10¢** | 59019 | 47150 | 11869 (228) | 1 | $-20360.38 | -5.5% |
+| **+15¢** | 49432 | 36655 | 12777 (289) | 1 | $-18328.63 | -5.9% |
+| **+20¢** | 43996 | 30548 | 13448 (363) | 1 | $-16612.42 | -6.0% |
+| **+10¢ (15¢ stop)** | 96481 | 96240 | 241 (144) | 0 | $-35723.38 | -5.9% |
 
 ## Latest trades
 
 | Time (UTC) | Version | Coin | Side | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|
+| 12-05 05:01 | +10 stop | BTC | DOWN | 0.53 | 0.27 | -2.92 |
+| 12-05 05:01 | +20 | BTC | DOWN | 0.53 | open |  |
+| 12-05 05:01 | +15 | BTC | DOWN | 0.53 | open |  |
+| 12-05 05:01 | +10 | BTC | DOWN | 0.53 | open |  |
+| 12-05 05:01 | +5 | BTC | DOWN | 0.52 | open |  |
+| 12-05 04:58 | +10 stop | ZEC | DOWN | 0.59 | 0.70 | 0.73 |
+| 12-05 04:58 | +20 | ZEC | DOWN | 0.70 | 0.92 | 2.02 |
+| 12-05 04:58 | +15 | ZEC | DOWN | 0.69 | 0.92 | 2.09 |
+| 12-05 04:58 | +10 | ZEC | DOWN | 0.69 | 0.92 | 2.09 |
+| 12-05 04:58 | +5 | ZEC | DOWN | 0.69 | 0.92 | 2.09 |
 | 12-05 04:52 | +10 stop | DOGE | UP | 0.60 | 0.30 | -3.32 |
 | 12-05 04:52 | +10 stop | ZEC | DOWN | 0.68 | 0.86 | 1.55 |
 | 12-05 04:52 | +20 | ZEC | DOWN | 0.67 | 0.87 | 1.76 |
@@ -33,30 +43,20 @@
 | 12-05 04:50 | +10 stop | DOGE | DOWN | 0.61 | 0.45 | -1.95 |
 | 12-05 04:50 | +10 | DOGE | DOWN | 0.61 | 0.84 | 2.03 |
 | 12-05 04:50 | +5 | DOGE | DOWN | 0.61 | 0.69 | 0.48 |
-| 12-05 04:50 | +5 | NEAR | DOWN | 0.70 | open |  |
+| 12-05 04:50 | +5 | NEAR | DOWN | 0.70 | yes | -7.15 |
 | 12-05 04:48 | +5 | BNB | DOWN | 0.50 | 0.58 | 0.44 |
 | 12-05 04:48 | +5 | ZEC | DOWN | 0.68 | 0.75 | 0.40 |
 | 12-05 04:48 | +10 stop | NEAR | DOWN | 0.68 | 0.53 | -1.84 |
-| 12-05 04:48 | +20 | NEAR | DOWN | 0.68 | open |  |
-| 12-05 04:48 | +15 | NEAR | DOWN | 0.68 | open |  |
-| 12-05 04:48 | +10 | NEAR | DOWN | 0.68 | open |  |
+| 12-05 04:48 | +20 | NEAR | DOWN | 0.68 | yes | -6.96 |
+| 12-05 04:48 | +15 | NEAR | DOWN | 0.68 | yes | -6.96 |
+| 12-05 04:48 | +10 | NEAR | DOWN | 0.68 | yes | -6.96 |
 | 12-05 04:48 | +5 | NEAR | DOWN | 0.68 | 0.73 | 0.20 |
 | 12-05 04:48 | +5 | DOGE | DOWN | 0.64 | 0.75 | 0.79 |
 | 12-05 04:48 | +5 | ZEC | DOWN | 0.58 | 0.64 | 0.25 |
 | 12-05 04:47 | +5 | DOGE | DOWN | 0.56 | 0.61 | 0.15 |
 | 12-05 04:47 | +10 stop | BNB | DOWN | 0.58 | 0.41 | -2.05 |
-| 12-05 04:47 | +20 | BNB | DOWN | 0.59 | open |  |
-| 12-05 04:47 | +15 | BNB | DOWN | 0.59 | open |  |
-| 12-05 04:47 | +10 | BNB | DOWN | 0.59 | open |  |
+| 12-05 04:47 | +20 | BNB | DOWN | 0.59 | yes | -6.07 |
+| 12-05 04:47 | +15 | BNB | DOWN | 0.59 | yes | -6.07 |
+| 12-05 04:47 | +10 | BNB | DOWN | 0.59 | yes | -6.07 |
 | 12-05 04:47 | +5 | BNB | DOWN | 0.58 | 0.63 | 0.15 |
 | 12-05 04:46 | +5 | SOL | DOWN | 0.71 | 0.82 | 0.84 |
-| 12-05 04:46 | +10 stop | XRP | DOWN | 0.71 | 0.82 | 0.84 |
-| 12-05 04:46 | +20 | XRP | DOWN | 0.71 | 0.91 | 1.79 |
-| 12-05 04:46 | +15 | XRP | DOWN | 0.71 | 0.86 | 1.26 |
-| 12-05 04:46 | +10 | XRP | DOWN | 0.71 | 0.82 | 0.84 |
-| 12-05 04:46 | +5 | XRP | DOWN | 0.71 | 0.78 | 0.42 |
-| 12-05 04:46 | +10 stop | HYPE | UP | 0.56 | 0.31 | -2.83 |
-| 12-05 04:46 | +20 | HYPE | UP | 0.56 | open |  |
-| 12-05 04:46 | +15 | HYPE | UP | 0.56 | open |  |
-| 12-05 04:46 | +10 | HYPE | UP | 0.57 | open |  |
-| 12-05 04:46 | +5 | HYPE | UP | 0.57 | open |  |
