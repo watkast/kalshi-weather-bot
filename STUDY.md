@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 5, 4:54 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 5, 5:05 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 83506 | 4531 | 21 (0%) | 1.1% | -$385.65 (-57%) | Hold to the end: -$385.65 (-57%) |
+| 83513 | 4531 | 21 (0%) | 1.1% | -$385.65 (-57%) | Hold to the end: -$385.65 (-57%) |
 
-*In play right now: 50. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 43. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4531 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 78925 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 78939 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40371 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40379 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4025 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2275 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2166 | 5 | 14% | 6% | -78% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2065 | 4 | 6% | 3% | -82% | -90% | 11 min |
-| Challenger ATP  | ✘ | 1516 | 6 | 13% | 5% | -63% | -78% | 5 min |
+| Challenger ATP  | ✘ | 1519 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1202 | 5 | 19% | 8% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1135 | 4 | 14% | 6% | -67% | -75% | 28 min |
@@ -115,7 +115,7 @@
 | NBA Game | partly | 336 | 0 | 20% | 8% | -100% | -66% | 10 min |
 | College Hockey Game | ✘ | 325 | 0 | 1% | 0% | -100% | -99% | 17 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
-| Valorant game winner | ✘ | 274 | 0 | 4% | 3% | -100% | -94% | 22 min |
+| Valorant game winner | ✘ | 275 | 0 | 4% | 3% | -100% | -94% | 22 min |
 | Major League Soccer Game | partly | 246 | 1 | 11% | 5% | -62% | -82% | 8 min |
 | Japan J2 League Game | ✘ | 223 | 1 | 11% | 4% | -58% | -81% | 7 min |
 | UEFA Nations League Game | ✔ | 215 | 0 | 13% | 7% | -100% | -78% | 10 min |
@@ -209,9 +209,9 @@
 | Spanish Liga F Game | ✘ | 78 | 0 | 10% | 6% | -100% | -82% | 14 min |
 | Coupe de France Game | ✘ | 78 | 0 | 3% | 3% | -100% | -96% | 105 min |
 | Serie A Femminile Game | ✘ | 77 | 1 | 8% | 4% | +21% | -86% | 15 min |
+| Vietnam V-League 1 Game | ✘ | 74 | 1 | 4% | 3% | +26% | -93% | 11 min |
 | Taca de Portugal Game | ✘ | 73 | 0 | 16% | 5% | -100% | -72% | 14 min |
 | Finland Korisliiga Game | ✘ | 72 | 1 | 6% | 3% | +30% | -90% | 9 min |
-| Vietnam V-League 1 Game | ✘ | 72 | 1 | 4% | 3% | +30% | -93% | 10 min |
 | Adriatic ABA Game | ✘ | 69 | 1 | 6% | 3% | +35% | -90% | 9 min |
 | LNBP Basketball Game | ✘ | 68 | 0 | 10% | 3% | -100% | -82% | 12 min |
 | Spain Liga ACB Game | ✘ | 67 | 0 | 6% | 3% | -100% | -90% | 14 min |
@@ -394,36 +394,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-05 12:05 | eSoccer Game | Mönchengladbach (Holis) | ✘ | — | — | In play | — |
+| 12-05 12:04 | eSoccer Game | France (Gigi) | ✘ | — | — | In play | — |
+| 12-05 12:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 12:03 | eFootball Game | Green Bay (Walter) | ✘ | — | — | In play | — |
+| 12-05 12:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 12:02 | eSoccer Game | United States (Demi) | ✘ | — | — | In play | — |
+| 12-05 11:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-05 11:53 | Counter-Strike 2 Game | Lilmix | ✘ | — | — | In play | — |
 | 12-05 11:53 | eSoccer Game | Everton (Nyvex) | ✘ | — | — | In play | — |
-| 12-05 11:52 | eSoccer Game | Stuttgart (Hurricane) | ✘ | — | — | In play | — |
-| 12-05 11:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 11:52 | eSoccer Game | Stuttgart (Hurricane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 11:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 11:51 | Counter-Strike 2 Game | Animus Victoria | ✘ | — | — | In play | — |
-| 12-05 11:51 | Challenger ATP  | Ioannis Xilas | ✘ | — | — | In play | — |
-| 12-05 11:51 | Challenger ATP  | Kilian Feldbausch | ✘ | — | — | In play | — |
-| 12-05 11:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 11:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 11:50 | eSoccer Game | Frankfurt (Holis) | ✘ | — | — | In play | — |
-| 12-05 11:50 | Vietnam V-League 1 Game | Tie | ✘ | — | — | In play | — |
-| 12-05 11:49 | Valorant game winner | SCARZ | ✘ | — | — | In play | — |
-| 12-05 11:49 | eSoccer Game | France (Gigi) | ✘ | — | — | In play | — |
-| 12-05 11:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 11:48 | eSoccer Game | United States (Demi) | ✘ | — | — | In play | — |
-| 12-05 11:42 | Challenger ATP  | Peter Makk | ✘ | — | — | In play | — |
+| 12-05 11:51 | Challenger ATP  | Ioannis Xilas | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 11:51 | Challenger ATP  | Kilian Feldbausch | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 11:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 11:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 11:50 | eSoccer Game | Frankfurt (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 11:50 | Vietnam V-League 1 Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 11:49 | Valorant game winner | SCARZ | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 11:49 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 11:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 11:48 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 11:42 | Challenger ATP  | Peter Makk | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 11:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 11:41 | eSoccer Game | Manchester Utd (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 11:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 11:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 11:38 | eSoccer Game | Mönchengladbach (Antonio) | ✘ | — | 14¢ | ❌ Lost | -$0.15 |
 | 12-05 11:37 | eSoccer Game | RB Leipzig (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 11:35 | Vietnam V-League 1 Game | Gia Lai | ✘ | — | — | In play | — |
-| 12-05 11:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 11:35 | eSoccer Game | Spain (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 11:32 | Challenger ATP  | Oleksii Krutykh | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 11:30 | Women's T20 Match | Perth Scorchers Women | ✘ | — | — | In play | — |
-| 12-05 11:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 11:27 | eSoccer Game | Chelsea (Zaroth) | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
-| 12-05 11:26 | eBasketball Game | Los Angeles Lakers (Jimmy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 11:35 | Vietnam V-League 1 Game | Gia Lai | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
