@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 5, 5:05 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 5, 5:15 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 83513 | 4531 | 21 (0%) | 1.1% | -$385.65 (-57%) | Hold to the end: -$385.65 (-57%) |
+| 83522 | 4531 | 21 (0%) | 1.1% | -$385.65 (-57%) | Hold to the end: -$385.65 (-57%) |
 
-*In play right now: 43. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 44. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4531 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 78939 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 78947 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,17 +92,17 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40379 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40385 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4025 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2275 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2166 | 5 | 14% | 6% | -78% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 2065 | 4 | 6% | 3% | -82% | -90% | 11 min |
+| Counter-Strike 2 Game | ✘ | 2066 | 4 | 6% | 3% | -82% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1519 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1202 | 5 | 19% | 8% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1135 | 4 | 14% | 6% | -67% | -75% | 28 min |
-| eFootball Game | ✘ | 1005 | 3 | 2% | 2% | -72% | -96% | 2 min |
+| eFootball Game | ✘ | 1006 | 3 | 2% | 2% | -72% | -96% | 2 min |
 | College Football Game | partly | 782 | 5 | 11% | 5% | -40% | -81% | 23 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 495 | 2 | 6% | 3% | -62% | -90% | 8 min |
@@ -394,18 +394,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-05 12:15 | eSoccer Game | Spain (Lotta) | ✘ | — | — | In play | — |
+| 12-05 12:13 | Portugal LPB Game | Portimonense SC | ✘ | — | — | In play | — |
+| 12-05 12:12 | Turkey BSL Game | Esenler Erokspor | ✘ | — | — | In play | — |
+| 12-05 12:09 | Turkish Super Lig Game | Gaziantep | ✘ | — | — | In play | — |
+| 12-05 12:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 12:08 | eSoccer Game | Chelsea (Zaroth) | ✘ | — | — | In play | — |
+| 12-05 12:06 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 12:05 | eSoccer Game | Frankfurt (Antonio) | ✘ | — | — | In play | — |
+| 12-05 12:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-05 12:05 | eSoccer Game | Mönchengladbach (Holis) | ✘ | — | — | In play | — |
-| 12-05 12:04 | eSoccer Game | France (Gigi) | ✘ | — | — | In play | — |
-| 12-05 12:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 12:03 | eFootball Game | Green Bay (Walter) | ✘ | — | — | In play | — |
-| 12-05 12:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 12:02 | eSoccer Game | United States (Demi) | ✘ | — | — | In play | — |
-| 12-05 11:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 12:04 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 12:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 12:03 | eFootball Game | Green Bay (Walter) | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
+| 12-05 12:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 12:02 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 11:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 11:53 | Counter-Strike 2 Game | Lilmix | ✘ | — | — | In play | — |
-| 12-05 11:53 | eSoccer Game | Everton (Nyvex) | ✘ | — | — | In play | — |
+| 12-05 11:53 | eSoccer Game | Everton (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 11:52 | eSoccer Game | Stuttgart (Hurricane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 11:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 11:51 | Counter-Strike 2 Game | Animus Victoria | ✘ | — | — | In play | — |
+| 12-05 11:51 | Counter-Strike 2 Game | Animus Victoria | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 11:51 | Challenger ATP  | Ioannis Xilas | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 11:51 | Challenger ATP  | Kilian Feldbausch | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 11:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -415,15 +424,6 @@
 | 12-05 11:49 | Valorant game winner | SCARZ | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 11:49 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 11:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 11:48 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 11:42 | Challenger ATP  | Peter Makk | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 11:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 11:41 | eSoccer Game | Manchester Utd (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 11:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 11:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 11:38 | eSoccer Game | Mönchengladbach (Antonio) | ✘ | — | 14¢ | ❌ Lost | -$0.15 |
-| 12-05 11:37 | eSoccer Game | RB Leipzig (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 11:35 | Vietnam V-League 1 Game | Gia Lai | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
