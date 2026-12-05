@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 4, 11:07 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 4, 11:18 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 83376 | 4530 | 21 (0%) | 1.1% | -$385.50 (-57%) | Hold to the end: -$385.50 (-57%) |
+| 83389 | 4530 | 21 (0%) | 1.1% | -$385.50 (-57%) | Hold to the end: -$385.50 (-57%) |
 
 *In play right now: 45. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4530 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 78801 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 78814 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40301 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40311 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4017 | 8 | 4% | 2% | -81% | -90% | 3 min |
+| eBasketball Game | ✘ | 4018 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2274 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2166 | 5 | 14% | 6% | -78% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2063 | 4 | 6% | 3% | -82% | -90% | 11 min |
@@ -133,7 +133,7 @@
 | EFL League One Game | ✔ | 167 | 1 | 9% | 2% | -44% | -84% | 9 min |
 | League of Legends Game | ✘ | 165 | 0 | 7% | 2% | -100% | -87% | 12 min |
 | LaLiga 2 Game | partly | 163 | 1 | 18% | 9% | -43% | -69% | 9 min |
-| Japan J League Game | ✘ | 160 | 2 | 17% | 6% | +17% | -71% | 11 min |
+| Japan J League Game | ✘ | 162 | 2 | 17% | 7% | +15% | -70% | 11 min |
 | Serie B Game | ✘ | 160 | 0 | 11% | 4% | -100% | -80% | 10 min |
 | CONCACAF Nations League Game | partly | 156 | 2 | 20% | 8% | +20% | -66% | 20 min |
 | ATP Tennis Match | ✘ | 155 | 0 | 15% | 6% | -100% | -73% | 4 min |
@@ -394,36 +394,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-05 06:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 06:05 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
-| 12-05 06:05 | eSoccer Game | Girona (Bony) | ✘ | — | — | In play | — |
-| 12-05 06:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 06:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 06:04 | eSoccer Game | RC Celta (Antonio) | ✘ | — | — | In play | — |
+| 12-05 06:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 06:17 | eSoccer Game | Girona (Holis) | ✘ | — | — | In play | — |
+| 12-05 06:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 06:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 06:15 | eSoccer Game | Chelsea (Millie) | ✘ | — | — | In play | — |
+| 12-05 06:15 | Korea K League Game | Bucheon | ✘ | — | — | In play | — |
+| 12-05 06:14 | eSoccer Game | RC Celta (Eder) | ✘ | — | — | In play | — |
+| 12-05 06:13 | eBasketball Game | Denver Nuggets (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 06:13 | Australian Baseball League (ABL) | Adelaide Giants | ✘ | — | — | In play | — |
+| 12-05 06:12 | College Football Game | North Dakota St. | ✔ | 0:27 - 4th · NDSU 27 - UNM 30 | — | In play | — |
+| 12-05 06:09 | eSoccer Game | Rennes (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 06:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 06:08 | Korea K League Game | Pohang Steelers | ✘ | — | — | In play | — |
+| 12-05 06:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 06:05 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 06:05 | eSoccer Game | Girona (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 06:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 06:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 06:04 | eSoccer Game | RC Celta (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 06:04 | eBasketball Game | Indiana Pacers (Shaq) | ✘ | — | — | In play | — |
-| 12-05 06:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 06:02 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
-| 12-05 06:01 | Japan J League Game | Tie | ✘ | — | — | In play | — |
+| 12-05 06:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 06:02 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 06:01 | Japan J League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 05:56 | College Hockey Game | Alaska | ✘ | — | — | In play | — |
-| 12-05 05:50 | Japan J League Game | Kashima | ✘ | — | — | In play | — |
+| 12-05 05:50 | Japan J League Game | Kashima | ✘ | — | 7¢ | ❌ Lost | -$0.15 |
 | 12-05 05:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 05:48 | eFootball Game | Houston (Dexy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 05:48 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 05:48 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 05:47 | Overwatch Game | Weibo Gaming | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 05:47 | Japan J2 League Game | Ventforet | ✘ | — | — | In play | — |
-| 12-05 05:46 | eBasketball Game | New Orleans Pelicans (Clyde) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 05:46 | eBasketball Game | Dallas Mavericks (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 05:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 05:45 | eSoccer Game | Manchester Utd (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 05:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 05:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 05:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 05:40 | eSoccer Game | Real Sociedad (Elastico) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-05 05:36 | AHL Game | Texas Stars | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 05:35 | eSoccer Game | Villarreal CF (Nate) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-05 05:35 | AHL Game | Coachella Valley Firebirds | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 05:34 | Men's T20 Cricket Match | Bhutan | ✘ | — | — | In play | — |
 
 ## Raw data
 
