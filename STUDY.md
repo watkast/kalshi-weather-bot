@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 4, 11:38 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 4, 11:49 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 83413 | 4531 | 21 (0%) | 1.1% | -$385.65 (-57%) | Hold to the end: -$385.65 (-57%) |
+| 83430 | 4531 | 21 (0%) | 1.1% | -$385.65 (-57%) | Hold to the end: -$385.65 (-57%) |
 
-*In play right now: 54. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 61. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4531 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 78828 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 78838 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40321 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40331 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4019 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2274 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -394,36 +394,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-05 06:49 | Korea KBL (W) Game | Busan BNK Sum | ✘ | — | — | In play | — |
+| 12-05 06:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 06:47 | Japan J2 League Game | Sapporo | ✘ | — | — | In play | — |
+| 12-05 06:46 | Korea K League Game | Gwangju | ✘ | — | — | In play | — |
+| 12-05 06:46 | Japan J League Game | Kyoto Sanga | ✘ | — | — | In play | — |
+| 12-05 06:45 | eBasketball Game | Indiana Pacers (Tyler) | ✘ | — | — | In play | — |
+| 12-05 06:45 | eSoccer Game | Stade Brestois 29 (Zaroth) | ✘ | — | — | In play | — |
+| 12-05 06:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 06:45 | eSoccer Game | Getafe CF (Hurricane) | ✘ | — | — | In play | — |
+| 12-05 06:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 06:43 | Korea K League Game | Tie | ✘ | — | — | In play | — |
+| 12-05 06:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 06:43 | eSoccer Game | FC Barcelona (Bony) | ✘ | — | — | In play | — |
+| 12-05 06:42 | Japan J2 League Game | Tie | ✘ | — | — | In play | — |
+| 12-05 06:42 | Japan J2 League Game | Tochigi City FC | ✘ | — | — | In play | — |
+| 12-05 06:42 | Japan J2 League Game | Blaublitz A | ✘ | — | — | In play | — |
+| 12-05 06:41 | Japan B.League One Game | Iwate Bigbulls | ✘ | — | — | In play | — |
 | 12-05 06:37 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
 | 12-05 06:37 | eBasketball Game | Dallas Mavericks (Jimmy) | ✘ | — | — | In play | — |
 | 12-05 06:37 | Japan J2 League Game | Tie | ✘ | — | — | In play | — |
-| 12-05 06:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 06:35 | eSoccer Game | Rennes (Nyvex) | ✘ | — | — | In play | — |
+| 12-05 06:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 06:35 | eSoccer Game | Rennes (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 06:34 | Mexican Pacific League | Mayos de Navojoa | ✘ | — | — | In play | — |
-| 12-05 06:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 06:31 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
-| 12-05 06:31 | eSoccer Game | Getafe CF (Bony) | ✘ | — | — | In play | — |
-| 12-05 06:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 06:31 | eSoccer Game | RC Celta (Eder) | ✘ | — | — | In play | — |
-| 12-05 06:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 06:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 06:31 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 06:31 | eSoccer Game | Getafe CF (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 06:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 06:31 | eSoccer Game | RC Celta (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 06:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 06:31 | Korea KBL Game | Goyang Skygunners | ✘ | — | — | In play | — |
-| 12-05 06:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 06:30 | Japan B.League One Game | Yamagata Wyverns | ✘ | — | — | In play | — |
-| 12-05 06:30 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | — | In play | — |
-| 12-05 06:29 | eFootball Game | Philadelphia (Joey) | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
-| 12-05 06:26 | Japan B.League One Game | Gifu Swoops | ✘ | — | — | In play | — |
-| 12-05 06:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 06:22 | Korea K League Game | Tie | ✘ | — | — | In play | — |
-| 12-05 06:21 | eSoccer Game | Nantes (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 06:21 | Japan J2 League Game | Vanraure Hachinohe | ✘ | — | — | In play | — |
-| 12-05 06:18 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 06:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 06:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 06:17 | eSoccer Game | Girona (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 06:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 06:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 06:15 | eSoccer Game | Chelsea (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 06:15 | Korea K League Game | Bucheon | ✘ | — | — | In play | — |
 
 ## Raw data
 
