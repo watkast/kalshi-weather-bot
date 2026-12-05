@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 5, 6:07 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 5, 6:17 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 83589 | 4531 | 21 (0%) | 1.1% | -$385.65 (-57%) | Hold to the end: -$385.65 (-57%) |
+| 83603 | 4531 | 21 (0%) | 1.1% | -$385.65 (-57%) | Hold to the end: -$385.65 (-57%) |
 
-*In play right now: 45. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 53. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4531 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 79013 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 79019 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40421 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40425 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4029 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2276 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -276,10 +276,10 @@
 | Men's Iceland Basketball Premier League Game | ✘ | 30 | 1 | 17% | 10% | +211% | -71% | 8 min |
 | Malaysia Super League Game | ✘ | 30 | 0 | 7% | 0% | -100% | -88% | 9 min |
 | EuroLeague (W) Game | ✘ | 26 | 0 | 8% | 0% | -100% | -87% | 17 min |
+| Ukrainian Premier League Game | ✘ | 26 | 0 | 4% | 0% | -100% | -93% | 14 min |
 | Venezuelan Winter League (LVBP) | ✘ | 25 | 0 | 0% | 0% | -100% | -100% | 50 min |
 | Belgium Challenger Pro League Game | ✘ | 25 | 1 | 8% | 4% | +273% | -86% | 7 min |
 | Mexican Pacific League | ✘ | 24 | 0 | 0% | 0% | -100% | -100% | 2 min |
-| Ukrainian Premier League Game | ✘ | 24 | 0 | 4% | 0% | -100% | -93% | 14 min |
 | Professional Baseball Game | partly | 22 | 0 | 14% | 9% | -100% | -76% | 2 min |
 | USL Super League Women Game | ✘ | 22 | 0 | 9% | 5% | -100% | -84% | 8 min |
 | Dominican Winter League (LIDOM) | ✘ | 22 | 0 | 0% | 0% | -100% | -100% | 52 min |
@@ -394,15 +394,29 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-05 13:16 | eFootball Game | Tampa Bay (Joey) | ✘ | — | — | In play | — |
+| 12-05 13:15 | eSoccer Game | Hoffenheim (Holis) | ✘ | — | — | In play | — |
+| 12-05 13:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 13:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 13:15 | eSoccer Game | Leverkusen (Eder) | ✘ | — | — | In play | — |
+| 12-05 13:14 | Indian Super League Game | Mumbai | ✘ | — | — | In play | — |
+| 12-05 13:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 13:13 | EFL Championship Game | Blackburn | ✔ | 43' · BLK 0 - BOL 3 | — | In play | — |
+| 12-05 13:13 | eSoccer Game | France (Gigi) | ✘ | — | — | In play | — |
+| 12-05 13:12 | Thai League 1 Game | Pattani FC | ✘ | — | — | In play | — |
+| 12-05 13:10 | Dota 2 Game | Aurora | ✘ | — | — | In play | — |
+| 12-05 13:09 | eSoccer Game | United States (Demi) | ✘ | — | — | In play | — |
+| 12-05 13:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 13:07 | Women's T20 Match | Sohar Smashers Women | ✘ | — | — | In play | — |
 | 12-05 13:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-05 13:05 | eSoccer Game | Manchester Utd (Zaroth) | ✘ | — | — | In play | — |
 | 12-05 13:03 | Chinese Basketball Association Game  | Guangzhou Loong Lions | ✘ | — | — | In play | — |
-| 12-05 13:01 | eSoccer Game | 1. FC Köln (Antonio) | ✘ | — | — | In play | — |
-| 12-05 13:01 | eSoccer Game | Leverkusen (Eder) | ✘ | — | — | In play | — |
-| 12-05 13:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-05 13:00 | eSoccer Game | Werder Bremen (Holis) | ✘ | — | — | In play | — |
+| 12-05 13:01 | eSoccer Game | 1. FC Köln (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 13:01 | eSoccer Game | Leverkusen (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 13:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 13:00 | eSoccer Game | Werder Bremen (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 12:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 12:58 | Ukrainian Premier League Game | Tie | ✘ | — | — | In play | — |
+| 12-05 12:58 | Ukrainian Premier League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 12:58 | Dota 2 Game | PlayTime | ✘ | — | — | In play | — |
 | 12-05 12:58 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 12:57 | eSoccer Game | Spain (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -410,20 +424,6 @@
 | 12-05 12:55 | Liga Portugal 2 Game | Tondela | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 12:55 | Vietnam V-League 1 Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 12:54 | Dota 2 Game | RISE | ✘ | — | — | In play | — |
-| 12-05 12:54 | Liga Portugal 2 Game | Penafiel | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-05 12:53 | eFootball Game | Pittsburgh (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 12:51 | Thai League 1 Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 12:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 12:50 | eSoccer Game | Newcastle Utd (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 12:50 | Thai League 1 Game | Tie | ✘ | — | — | In play | — |
-| 12-05 12:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 12:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 12:49 | Ukrainian Premier League Game | Obolon | ✘ | — | — | In play | — |
-| 12-05 12:47 | eSoccer Game | Hoffenheim (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 12:47 | Valorant game winner | EDward Gaming | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-05 12:46 | eSoccer Game | Leverkusen (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 12:46 | eBasketball Game | Indiana Pacers (Walt) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 12:45 | Thai League 1 Game | Rasisalai United | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
