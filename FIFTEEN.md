@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Fri Dec 4, 9:48 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Fri Dec 4, 9:58 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 73853 | 73802 | 269 (0%) | 1.07% | -$5,163.35 (-58%) | Hold to the close: -$5,163.35 (-58%) |
+| 73857 | 73802 | 269 (0%) | 1.07% | -$5,163.35 (-58%) | Hold to the close: -$5,163.35 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 10. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,10 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/4 9:58:22 PM | DOGE | UP | 1.6 min | -0.517% | — | In play | — |
+| 12/4 9:58:06 PM | BNB | DOWN | 1.9 min | +0.519% | — | In play | — |
+| 12/4 9:57:34 PM | NEAR | DOWN | 2.4 min | +0.581% | — | In play | — |
+| 12/4 9:56:27 PM | ETH | UP | 3.5 min | -0.654% | — | In play | — |
 | 12/4 9:44:51 PM | DOGE | DOWN | 9 sec | +0.178% | 0¢ | ❌ Lost | $0.00 |
 | 12/4 9:44:51 PM | SOL | UP | 9 sec | -0.054% | 0¢ | ❌ Lost | $0.00 |
 | 12/4 9:44:31 PM | WTI | DOWN | 29 sec | — | 1¢ | ❌ Lost | -$0.15 |
@@ -216,10 +220,6 @@
 | 12/4 9:10:14 PM | SOL | DOWN | 4.8 min | +1.299% | 1¢ | ❌ Lost | -$0.15 |
 | 12/4 9:10:14 PM | BNB | DOWN | 4.8 min | +1.119% | 2¢ | ❌ Lost | -$0.15 |
 | 12/4 9:10:14 PM | ZEC | DOWN | 4.8 min | +2.006% | 2¢ | ❌ Lost | -$0.15 |
-| 12/4 9:10:14 PM | ETH | DOWN | 4.8 min | +1.217% | 1¢ | ❌ Lost | $0.00 |
-| 12/4 8:59:57 PM | HYPE | UP | 3 sec | -0.015% | 0¢ | ❌ Lost | $0.00 |
-| 12/4 8:59:57 PM | NATGAS | UP | 3 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/4 8:59:57 PM | BNB | DOWN | 3 sec | -0.026% | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
