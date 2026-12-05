@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 4, 9:01 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 4, 9:12 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 83253 | 4525 | 21 (0%) | 1.1% | -$384.75 (-57%) | Hold to the end: -$384.75 (-57%) |
+| 83265 | 4525 | 21 (0%) | 1.1% | -$384.75 (-57%) | Hold to the end: -$384.75 (-57%) |
 
-*In play right now: 42. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 45. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4525 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 78686 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 78695 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,17 +92,17 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40223 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40229 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4009 | 8 | 4% | 2% | -81% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2274 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2166 | 5 | 14% | 6% | -78% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 2058 | 4 | 6% | 3% | -82% | -90% | 11 min |
+| Counter-Strike 2 Game | ✘ | 2059 | 4 | 6% | 3% | -82% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1515 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Men's College Basketball Game | partly | 1201 | 5 | 19% | 8% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1134 | 4 | 14% | 6% | -67% | -75% | 28 min |
-| eFootball Game | ✘ | 996 | 2 | 2% | 2% | -81% | -97% | 2 min |
+| eFootball Game | ✘ | 998 | 3 | 2% | 2% | -72% | -97% | 2 min |
 | College Football Game | partly | 779 | 5 | 11% | 5% | -40% | -81% | 23 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 495 | 2 | 6% | 3% | -62% | -90% | 8 min |
@@ -394,9 +394,21 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-05 03:58 | eFootball Game | Atlanta (Joshua) | ✘ | — | — | In play | — |
-| 12-05 03:55 | eSoccer Game | Everton (Dzen) | ✘ | — | — | In play | — |
-| 12-05 03:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 04:09 | eSoccer Game | Arsenal (Dzen) | ✘ | — | — | In play | — |
+| 12-05 04:09 | eSoccer Game | Chelsea (SilentShooter) | ✘ | — | — | In play | — |
+| 12-05 04:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 04:04 | Valorant game winner | Oafs | ✘ | — | — | In play | — |
+| 12-05 04:04 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
+| 12-05 04:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 04:04 | eSoccer Game | FC Augsburg (Rendeto) | ✘ | — | — | In play | — |
+| 12-05 04:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-05 04:04 | eSoccer Game | Portugal (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 04:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 04:03 | eFootball Game | Green Bay (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 04:03 | eSoccer Game | Dortmund (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 03:58 | eFootball Game | Atlanta (Joshua) | ✘ | — | 99¢ | ✅ Won | $13.85 |
+| 12-05 03:55 | eSoccer Game | Everton (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-05 03:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 03:55 | Counter-Strike 2 Game | Club 333 | ✘ | — | — | In play | — |
 | 12-05 03:51 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 03:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -409,21 +421,9 @@
 | 12-05 03:49 | eSoccer Game | United States (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 03:47 | Women's College Basketball Game | Boise St. | ✘ | — | — | In play | — |
 | 12-05 03:43 | Counter-Strike 2 Game | regain | ✘ | — | — | In play | — |
-| 12-05 03:43 | Counter-Strike 2 Game | Desi Boyz | ✘ | — | — | In play | — |
+| 12-05 03:43 | Counter-Strike 2 Game | Desi Boyz | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 03:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-05 03:41 | eSoccer Game | Manchester City (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 03:40 | Counter-Strike 2 Game | NuTorious | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 03:37 | Counter-Strike 2 Game | Detonate | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 03:37 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 03:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 03:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 03:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 03:36 | eSoccer Game | Dortmund (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 03:35 | eSoccer Game | FSV Mainz 05 (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 03:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 03:34 | College Hockey Game | St. Thomas | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-05 03:34 | eSoccer Game | Portugal (Olive) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-05 03:28 | eBasketball Game | Los Angeles Lakers (Steph) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
