@@ -1,6 +1,8 @@
 {
- "saved_at": "2026-12-06T03:48:59+00:00",
+ "saved_at": "2026-12-06T03:59:11+00:00",
  "windows_watched": 9,
- "trades": 331737,
- "errors": []
+ "trades": 331741,
+ "errors": [
+  "2026-12-06T03:57:36+00:00 Response ended prematurely"
+ ]
 }
