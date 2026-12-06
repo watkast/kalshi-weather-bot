@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 6, 1:25 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 6, 1:36 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 84919 | 4630 | 23 (0%) | 1.1% | -$372.50 (-54%) | Hold to the end: -$372.50 (-54%) |
+| 84923 | 4630 | 23 (0%) | 1.1% | -$372.50 (-54%) | Hold to the end: -$372.50 (-54%) |
 
-*In play right now: 36. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4630 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 80253 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 80265 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40981 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40991 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4087 | 9 | 5% | 2% | -79% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -145,8 +145,8 @@
 | Liga MX Game | ✔ | 143 | 0 | 15% | 7% | -100% | -73% | 6 min |
 | English Premier League Game | ✔ | 140 | 2 | 12% | 8% | +33% | -79% | 10 min |
 | Tweede Divisie Game | ✘ | 132 | 0 | 2% | 1% | -100% | -97% | 8 min |
+| Japan B League Game | ✘ | 131 | 1 | 8% | 2% | -29% | -87% | 12 min |
 | National League Game | ✘ | 130 | 1 | 1% | 1% | -28% | -99% | 6 min |
-| Japan B League Game | ✘ | 130 | 1 | 8% | 2% | -28% | -87% | 13 min |
 | La Liga Game | ✔ | 129 | 0 | 18% | 10% | -100% | -69% | 7 min |
 | ELH Game | ✘ | 125 | 0 | 1% | 1% | -100% | -99% | 5 min |
 | Peru Liga 1 Game | ✘ | 122 | 0 | 15% | 7% | -100% | -74% | 14 min |
@@ -293,7 +293,7 @@
 | Israel Super League Game | ✘ | 21 | 0 | 5% | 5% | -100% | -92% | 5 min |
 | CFL Game | ✘ | 20 | 0 | 5% | 0% | -100% | -91% | 8 min |
 | GBL Basketball Game | ✘ | 20 | 0 | 0% | 0% | -100% | -100% | 12 min |
-| ITF Women's Singles Match | ✘ | 19 | 0 | 21% | 11% | -100% | -64% | 10 min |
+| ITF Women's Singles Match | ✘ | 20 | 0 | 20% | 10% | -100% | -65% | 13 min |
 | Women's Pro Basketball Game | ✔ | 18 | 0 | 22% | 6% | -100% | -61% | 6 min |
 | Powerslap Match Winner | ✘ | 18 | 0 | 6% | 6% | -100% | -90% | 6 min |
 | Philippines PBA Game | ✘ | 18 | 0 | 6% | 0% | -100% | -90% | 12 min |
@@ -397,19 +397,23 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-06 08:25 | eSoccer Game | Nantes (Moana) | ✘ | — | — | In play | — |
-| 12-06 08:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 08:23 | eSoccer Game | Slavia Praha (Hurricane) | ✘ | — | — | In play | — |
-| 12-06 08:23 | eSoccer Game | Arsenal (Antonio) | ✘ | — | — | In play | — |
-| 12-06 08:23 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 08:23 | eSoccer Game | Strasbourg (Skillz) | ✘ | — | — | In play | — |
-| 12-06 08:22 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 08:22 | eSoccer Game | Real Madrid (Fede) | ✘ | — | — | In play | — |
+| 12-06 08:33 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | — | In play | — |
+| 12-06 08:33 | eBasketball Game | New York Knicks (Davis) | ✘ | — | — | In play | — |
+| 12-06 08:29 | Japan B League Game | Utsunomiya Brex | ✘ | — | — | In play | — |
+| 12-06 08:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 08:25 | eSoccer Game | Nantes (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 08:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 08:23 | eSoccer Game | Slavia Praha (Hurricane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 08:23 | eSoccer Game | Arsenal (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 08:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 08:23 | eSoccer Game | Strasbourg (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 08:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 08:22 | eSoccer Game | Real Madrid (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 08:21 | Valorant game winner | Fennel | ✘ | — | — | In play | — |
-| 12-06 08:20 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | — | In play | — |
+| 12-06 08:20 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 08:18 | eFootball Game | Detroit (Joey) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 08:17 | Japan B League Game | Levanga Hokkaido | ✘ | — | — | In play | — |
-| 12-06 08:17 | ITF Women's Singles Match | Amodini Naik | ✘ | — | — | In play | — |
+| 12-06 08:17 | Japan B League Game | Levanga Hokkaido | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 08:17 | ITF Women's Singles Match | Amodini Naik | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-06 08:15 | ATP Challenger Singles Match  | Brian Dal Zilio | ✘ | — | — | In play | — |
 | 12-06 08:14 | ITF Women's Singles Match | Kokoa Nakao | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 08:13 | eSoccer Game | AS Monaco (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -423,10 +427,6 @@
 | 12-06 08:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 08:06 | eSoccer Game | OL Lyonnes (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 08:05 | eBasketball Game | Los Angeles Lakers (Wemby) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 08:04 | Japan J League Game | Marinos | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 08:04 | Japan J League Game | Gamba | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 08:03 | Australia NBL Game | Sydney Kings | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 08:03 | ATP Challenger Singles Match  | Eric Padgham | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
