@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 5, 11:09 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 5, 11:19 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 84756 | 4629 | 23 (0%) | 1.1% | -$372.35 (-54%) | Hold to the end: -$372.35 (-54%) |
+| 84770 | 4629 | 23 (0%) | 1.1% | -$372.35 (-54%) | Hold to the end: -$372.35 (-54%) |
 
-*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4629 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 80101 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 80112 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40885 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40895 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4076 | 8 | 4% | 2% | -82% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -352,6 +352,7 @@
 | England Women League Cup Game | ✘ | 4 | 0 | 25% | 25% | -100% | -57% | 75 min |
 | Denmark Basketligaen Game | ✘ | 3 | 0 | 33% | 0% | -100% | -42% | 38 min |
 | Women's PPL Match | ✘ | 3 | 0 | 0% | 0% | -100% | -100% | 17 min |
+| ATP Challenger Singles Match  | ✘ | 3 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | Club Friendlies | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 12 min |
 | USL Cup Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 2 min |
 | National League Cup Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 122 min |
@@ -364,7 +365,6 @@
 | Peru League Cup Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 87 min |
 | Sweden Superettan Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 121 min |
 | Men's Test Cricket Match | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 2598 min |
-| ATP Challenger Singles Match  | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 12 min |
 | England Super League Rugby Match | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Rugby NRL Match | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Europe Adriatic League 2 Game | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 10 min |
@@ -397,36 +397,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-06 06:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 06:08 | eSoccer Game | Rennes (Krocs) | ✘ | — | — | In play | — |
-| 12-06 06:05 | eSoccer Game | Spurs (Kitana) | ✘ | — | — | In play | — |
+| 12-06 06:17 | eSoccer Game | Spurs (Kitana) | ✘ | — | — | In play | — |
+| 12-06 06:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 06:17 | Japan J2 League Game | Shonan | ✘ | — | — | In play | — |
+| 12-06 06:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 06:16 | eSoccer Game | RC Celta (Antonio) | ✘ | — | — | In play | — |
+| 12-06 06:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 06:16 | eSoccer Game | Girona (Fede) | ✘ | — | — | In play | — |
+| 12-06 06:15 | eSoccer Game | Chelsea (Lexi) | ✘ | — | — | In play | — |
+| 12-06 06:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 06:13 | College Football Game | Northern Arizona | ✘ | — | — | In play | — |
+| 12-06 06:11 | eBasketball Game | Indiana Pacers (Shaq) | ✘ | — | — | In play | — |
+| 12-06 06:09 | AHL Game | Bakersfield Condors | ✘ | — | — | In play | — |
+| 12-06 06:09 | eSoccer Game | CA Osasuna (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 06:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 06:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 06:08 | eSoccer Game | Rennes (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 06:05 | eSoccer Game | Spurs (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 06:05 | eBasketball Game | Denver Nuggets (Barry) | ✘ | — | — | In play | — |
-| 12-06 06:04 | eSoccer Game | RC Celta (Hurricane) | ✘ | — | — | In play | — |
-| 12-06 06:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 06:03 | eSoccer Game | Manchester City (Maddy) | ✘ | — | — | In play | — |
-| 12-06 06:03 | ATP Challenger Singles Match  | Nitin Kumar Sinha | ✘ | — | — | In play | — |
-| 12-06 06:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 06:01 | eSoccer Game | Arsenal (Alicia) | ✘ | — | — | In play | — |
+| 12-06 06:04 | eSoccer Game | RC Celta (Hurricane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 06:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 06:03 | eSoccer Game | Manchester City (Maddy) | ✘ | — | 22¢ | ❌ Lost | -$0.15 |
+| 12-06 06:03 | ATP Challenger Singles Match  | Nitin Kumar Sinha | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 06:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 06:01 | eSoccer Game | Arsenal (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 05:55 | ITF Women's Singles Match | Giulia Alessia Monteleone | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-06 05:54 | Japan J2 League Game | Iwaki FC | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 05:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 05:51 | ATP Challenger Singles Match  | Grigoriy Lomakin | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-06 05:50 | eSoccer Game | Manchester City (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 05:49 | ITF Women's Singles Match | Su Jin Kim | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-06 05:47 | Australia NBL Game | Brisbane Bullets | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:47 | Valorant game winner | DetonatioN FocusMe | ✘ | — | — | In play | — |
-| 12-06 05:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:45 | NBL Australia (W) Game | Tasmania Jewels | ✘ | — | — | In play | — |
-| 12-06 05:44 | eBasketball Game | Dallas Mavericks (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:44 | eFootball Game | Denver (Dexy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:44 | ATP Challenger Singles Match  | Parth Aggarwal | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:42 | eBasketball Game | New Orleans Pelicans (Clyde) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:42 | eSoccer Game | Athletic Club (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:41 | eSoccer Game | Sevilla FC (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:40 | eSoccer Game | Spurs (Dzen) | ✘ | — | 7¢ | ❌ Lost | -$0.15 |
-| 12-06 05:35 | Japan J2 League Game | Montedio | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
