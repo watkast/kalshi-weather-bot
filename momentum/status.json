@@ -1,7 +1,7 @@
 {
- "saved_at": "2026-12-06T03:56:52+00:00",
+ "saved_at": "2026-12-06T04:06:59+00:00",
  "windows_watched": 9,
- "trades": 91220,
+ "trades": 91222,
  "errors": [
   "2026-12-06T03:16:49+00:00 refresh KXADA15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXADA15M&status=open&limit=1000"
  ]
