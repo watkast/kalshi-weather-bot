@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Dec 6, 4:16 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Dec 6, 4:27 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 74752 | 74701 | 274 (0%) | 1.07% | -$5,188.45 (-57%) | Hold to the close: -$5,188.45 (-57%) |
+| 74757 | 74701 | 274 (0%) | 1.07% | -$5,188.45 (-57%) | Hold to the close: -$5,188.45 (-57%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 11. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,11 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/6 4:27:04 PM | USDCAD | DOWN | 2.9 min | — | — | In play | — |
+| 12/6 4:26:32 PM | PALLADIUM | DOWN | 3.5 min | — | — | In play | — |
+| 12/6 4:25:58 PM | WTI | DOWN | 4.0 min | — | — | In play | — |
+| 12/6 4:25:58 PM | BRENT | DOWN | 4.0 min | — | — | In play | — |
+| 12/6 4:24:34 PM | ZEC | UP | 5.4 min | -1.538% | — | In play | — |
 | 12/6 4:14:45 PM | USDCAD | UP | 14 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/6 4:14:45 PM | USDJPY | UP | 14 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/6 4:14:09 PM | NEAR | DOWN | 51 sec | +0.350% | 0¢ | ❌ Lost | $0.00 |
@@ -215,11 +220,6 @@
 | 12/6 3:58:11 PM | ZEC | UP | 1.8 min | -0.579% | 1¢ | ❌ Lost | -$0.15 |
 | 12/6 3:57:39 PM | AUDUSD | UP | 2.4 min | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/6 3:57:06 PM | ETH | UP | 2.9 min | -0.355% | 1¢ | ❌ Lost | -$0.15 |
-| 12/6 3:55:09 PM | NEAR | UP | 4.8 min | -0.830% | 1¢ | ❌ Lost | -$0.15 |
-| 12/6 3:43:49 PM | GBPUSD | UP | 70 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/6 3:43:14 PM | USDCAD | DOWN | 1.8 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/6 3:41:18 PM | BTC | UP | 3.7 min | -0.781% | 4¢ | ❌ Lost | -$0.15 |
-| 12/6 3:39:20 PM | BNB | UP | 5.7 min | -1.098% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
