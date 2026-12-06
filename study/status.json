@@ -1,9 +1,9 @@
 {
- "saved_at": "2026-12-06T19:23:33+00:00",
+ "saved_at": "2026-12-06T19:33:53+00:00",
  "series_watched": 430,
  "markets_in_or_near_play": 415,
  "batch_lookup": true,
- "espn_games_linked": 37,
+ "espn_games_linked": 39,
  "espn_check": {
   "at": "2026-12-06T19:13:35+00:00",
   "started_games": 73,
@@ -21,7 +21,7 @@
    "KXNCAAMBGAME-26DEC06MRSTIONA"
   ]
  },
- "bets": 85569,
- "open": 52,
+ "bets": 85583,
+ "open": 51,
  "errors": []
 }
