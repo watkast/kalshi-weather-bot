@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 6, 3:38 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 6, 3:49 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 85663 | 4678 | 23 (0%) | 1.1% | -$379.70 (-54%) | Hold to the end: -$379.70 (-54%) |
+| 85679 | 4679 | 23 (0%) | 1.1% | -$379.85 (-54%) | Hold to the end: -$379.85 (-54%) |
 
-*In play right now: 44. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 50. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 4678 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 80941 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 4679 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 80950 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 23 | 0% | -$379.70 | -54% |
-| Sell at 2¢ | 666 | 14% | -$528.54 | -75% |
-| Sell at 3¢ | 476 | 10% | -$516.06 | -74% |
-| Sell at 5¢ | 317 | 7% | -$495.65 | -71% |
-| Sell at 10¢ | 139 | 3% | -$519.61 | -74% |
-| Sell at 25¢ | 54 | 1% | -$522.96 | -75% |
-| Sell at 50¢ | 38 | 1% | -$445.20 | -63% |
+| Hold to the end | 23 | 0% | -$379.85 | -54% |
+| Sell at 2¢ | 666 | 14% | -$528.69 | -75% |
+| Sell at 3¢ | 476 | 10% | -$516.21 | -74% |
+| Sell at 5¢ | 317 | 7% | -$495.80 | -71% |
+| Sell at 10¢ | 139 | 3% | -$519.76 | -74% |
+| Sell at 25¢ | 54 | 1% | -$523.11 | -75% |
+| Sell at 50¢ | 38 | 1% | -$445.35 | -63% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 41269 | 35 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 41277 | 35 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4114 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -109,9 +109,9 @@
 | Dota 2 Game | ✘ | 503 | 1 | 1% | 1% | -81% | -98% | 31 min |
 | Women's College Volleyball Match | ✘ | 492 | 2 | 3% | 2% | -62% | -94% | 63 min |
 | Men's T20 Cricket Match | ✘ | 476 | 2 | 14% | 6% | -61% | -75% | 27 min |
-| NHL Game | ✔ | 427 | 4 | 15% | 8% | -13% | -74% | 5 min |
+| NHL Game | ✔ | 428 | 4 | 15% | 8% | -13% | -74% | 5 min |
 | College Hockey Game | ✘ | 350 | 0 | 1% | 0% | -100% | -99% | 18 min |
-| AHL Game | ✘ | 348 | 0 | 4% | 2% | -100% | -94% | 6 min |
+| AHL Game | ✘ | 349 | 0 | 4% | 2% | -100% | -94% | 6 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | NBA Game | partly | 337 | 0 | 20% | 8% | -100% | -66% | 10 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
@@ -378,7 +378,7 @@
 
 | Time left in game | Bets | ≥2¢ | ≥5¢ | Won | Sell@2¢ return |
 |---|---|---|---|---|---|
-| Under 5 min | 1672 | 4% | 1% | 0% | -93% |
+| Under 5 min | 1673 | 4% | 1% | 0% | -93% |
 | 5–15 min | 1057 | 16% | 8% | 1% | -71% |
 | 15–30 min | 746 | 24% | 12% | 1% | -58% |
 | 30–60 min | 583 | 20% | 12% | 1% | -65% |
@@ -400,36 +400,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-06 22:49 | eSoccer Game | RCD Mallorca (Dzen) | ✘ | — | — | In play | — |
+| 12-06 22:48 | Men's College Basketball Game | Pacific | ✘ | — | — | In play | — |
+| 12-06 22:46 | NFL Game | Miami | ✔ | 13:24 - 3rd · MIA 3 - DEN 20 | — | In play | — |
+| 12-06 22:46 | eBasketball Game | Denver Nuggets (Jalen) | ✘ | — | — | In play | — |
+| 12-06 22:46 | eSoccer Game | Spurs (Mei) | ✘ | — | — | In play | — |
+| 12-06 22:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 22:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 22:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 22:45 | eBasketball Game | New Orleans Pelicans (Conor) | ✘ | — | — | In play | — |
+| 12-06 22:44 | eSoccer Game | Palmeiras (Leo) | ✘ | — | — | In play | — |
+| 12-06 22:44 | eSoccer Game | Universitario (Nazario) | ✘ | — | — | In play | — |
+| 12-06 22:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 22:44 | eSoccer Game | Chelsea (Adri) | ✘ | — | — | In play | — |
+| 12-06 22:44 | eFootball Game | Philadelphia (Charlie) | ✘ | — | — | In play | — |
+| 12-06 22:40 | Chile Liga de Primera Game | Colo-Colo | ✘ | — | — | In play | — |
+| 12-06 22:40 | Major League Soccer Game | Reg Time: Tie | ✔ | 86' · STL 2 - DAL 0 | — | In play | — |
 | 12-06 22:38 | Chile Liga de Primera Game | Coquimbo | ✘ | — | — | In play | — |
-| 12-06 22:36 | NHL Game | San Jose | ✔ | 1:55 - OT · SJ 2 - PIT 2 | — | In play | — |
-| 12-06 22:34 | eSoccer Game | Real Betis (Dzen) | ✘ | — | — | In play | — |
-| 12-06 22:34 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 22:36 | NHL Game | San Jose | ✔ | 1:55 - OT · SJ 2 - PIT 2 | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 22:34 | eSoccer Game | Real Betis (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 22:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 22:33 | Argentina Primera Division Game | Independiente Avellaneda | ✘ | — | — | In play | — |
-| 12-06 22:32 | eSoccer Game | Boca Juniors (Francesco) | ✘ | — | — | In play | — |
-| 12-06 22:32 | eSoccer Game | Flamengo (Nazario) | ✘ | — | — | In play | — |
+| 12-06 22:32 | eSoccer Game | Boca Juniors (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 22:32 | eSoccer Game | Flamengo (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 22:31 | Men's College Basketball Game | Georgia Tech | ✘ | — | — | In play | — |
-| 12-06 22:31 | eSoccer Game | Palmeiras (Leo) | ✘ | — | — | In play | — |
-| 12-06 22:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 22:31 | eSoccer Game | Palmeiras (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 22:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 22:31 | Major League Soccer Game | Reg Time: Dallas | ✔ | 76' · STL 1 - DAL 0 | — | In play | — |
-| 12-06 22:31 | eSoccer Game | Manchester City (Annie) | ✘ | — | — | In play | — |
-| 12-06 22:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 22:31 | eSoccer Game | Manchester City (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 22:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 22:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 22:30 | AHL Game | Lehigh Valley Phantoms | ✘ | — | — | In play | — |
-| 12-06 22:29 | eSoccer Game | Arsenal (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 22:28 | Men's College Basketball Game | Jacksonville St. | ✘ | — | — | In play | — |
-| 12-06 22:28 | Women's College Basketball Game | Gardner-Webb | ✘ | — | — | In play | — |
-| 12-06 22:26 | eFootball Game | Baltimore (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 22:23 | Liga Portugal Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 22:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 22:22 | eSoccer Game | Real Sociedad (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 22:18 | eSoccer Game | Spurs (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 22:18 | eSoccer Game | Manchester City (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 22:18 | eSoccer Game | Tie | ✘ | — | 99¢ | ✅ Won | $13.85 |
-| 12-06 22:17 | eSoccer Game | Universitario (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 22:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 22:17 | eSoccer Game | Flamengo (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 22:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 22:17 | ATP Challenger Singles Match  | Lorenzo Sverzut Corsini | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
