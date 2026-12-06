@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 5, 10:58 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 5, 11:09 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 84746 | 4629 | 23 (0%) | 1.1% | -$372.35 (-54%) | Hold to the end: -$372.35 (-54%) |
+| 84756 | 4629 | 23 (0%) | 1.1% | -$372.35 (-54%) | Hold to the end: -$372.35 (-54%) |
 
-*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4629 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 80090 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 80101 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40883 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40885 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4076 | 8 | 4% | 2% | -82% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -110,14 +110,14 @@
 | Women's College Volleyball Match | ✘ | 492 | 2 | 3% | 2% | -62% | -94% | 63 min |
 | Men's T20 Cricket Match | ✘ | 472 | 2 | 14% | 6% | -60% | -75% | 27 min |
 | NHL Game | ✔ | 427 | 4 | 15% | 8% | -13% | -74% | 5 min |
-| College Hockey Game | ✘ | 349 | 0 | 1% | 0% | -100% | -99% | 18 min |
+| College Hockey Game | ✘ | 350 | 0 | 1% | 0% | -100% | -99% | 18 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | AHL Game | ✘ | 346 | 0 | 4% | 2% | -100% | -93% | 6 min |
 | NBA Game | partly | 337 | 0 | 20% | 8% | -100% | -66% | 10 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
 | Valorant game winner | ✘ | 278 | 0 | 4% | 3% | -100% | -93% | 22 min |
 | Major League Soccer Game | partly | 248 | 1 | 10% | 5% | -62% | -82% | 8 min |
-| Japan J2 League Game | ✘ | 223 | 1 | 11% | 4% | -58% | -81% | 7 min |
+| Japan J2 League Game | ✘ | 225 | 1 | 11% | 4% | -59% | -81% | 7 min |
 | EFL Championship Game | ✔ | 217 | 1 | 9% | 6% | -57% | -85% | 8 min |
 | UEFA Nations League Game | ✔ | 215 | 0 | 13% | 7% | -100% | -78% | 10 min |
 | English National League Game | ✘ | 208 | 1 | 8% | 5% | -55% | -87% | 11 min |
@@ -125,7 +125,7 @@
 | KHL Game | ✘ | 202 | 0 | 3% | 1% | -100% | -95% | 6 min |
 | Liga DIMAYOR Game | ✘ | 197 | 1 | 10% | 3% | -53% | -83% | 8 min |
 | Argentina Primera Division Game | ✘ | 193 | 2 | 16% | 8% | -3% | -73% | 9 min |
-| Women's T20 Match | ✘ | 189 | 0 | 16% | 7% | -100% | -72% | 28 min |
+| Women's T20 Match | ✘ | 190 | 0 | 16% | 7% | -100% | -72% | 29 min |
 | Ettan Game | ✘ | 177 | 0 | 5% | 1% | -100% | -92% | 10 min |
 | League of Legends Game | ✘ | 170 | 0 | 7% | 2% | -100% | -88% | 12 min |
 | Brasileiro Serie B Game | ✘ | 170 | 1 | 8% | 3% | -45% | -87% | 10 min |
@@ -225,9 +225,9 @@
 | Hungarian NB I Game | ✘ | 64 | 0 | 8% | 6% | -100% | -86% | 9 min |
 | Croatia HNL Game | ✘ | 63 | 0 | 8% | 3% | -100% | -86% | 13 min |
 | Slovenian Prva Liga Game | ✘ | 63 | 0 | 8% | 2% | -100% | -86% | 12 min |
+| Australia NBL Game | ✘ | 62 | 0 | 6% | 5% | -100% | -89% | 10 min |
 | Czech NBL Game | ✘ | 62 | 0 | 3% | 2% | -100% | -94% | 15 min |
 | Chinese Super League Game | ✘ | 62 | 1 | 11% | 6% | +51% | -80% | 19 min |
-| Australia NBL Game | ✘ | 61 | 0 | 7% | 5% | -100% | -89% | 10 min |
 | Bundesliga Basketball Game | ✘ | 61 | 0 | 7% | 3% | -100% | -89% | 13 min |
 | LNB Elite Game | ✘ | 61 | 0 | 2% | 0% | -100% | -97% | 9 min |
 | Italy Serie A Game | ✘ | 60 | 0 | 3% | 2% | -100% | -94% | 7 min |
@@ -318,6 +318,7 @@
 | China CBA (W) Game | ✘ | 11 | 0 | 0% | 0% | -100% | -100% | 10 min |
 | Israel National League Game | ✘ | 11 | 1 | 18% | 9% | +748% | -68% | 14 min |
 | Italy Serie A (W) Game | ✘ | 11 | 0 | 9% | 0% | -100% | -84% | 8 min |
+| ITF Women's Singles Match | ✘ | 11 | 0 | 27% | 18% | -100% | -53% | 21 min |
 | CONMEBOL Sudamericana Game | ✘ | 10 | 0 | 0% | 0% | -100% | -100% | 10 min |
 | SAFF Championship Game | ✘ | 10 | 0 | 30% | 10% | -100% | -48% | 31 min |
 | Scottish Women Premier League Game | ✘ | 10 | 0 | 10% | 0% | -100% | -83% | 8 min |
@@ -326,7 +327,6 @@
 | CONMEBOL Libertadores Game | ✘ | 9 | 0 | 33% | 0% | -100% | -42% | 11 min |
 | Latvian-Estonian Basketball League Game | ✘ | 9 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Australian Baseball League (ABL) | ✘ | 9 | 0 | 0% | 0% | -100% | -100% | 6 min |
-| ITF Women's Singles Match | ✘ | 9 | 0 | 33% | 22% | -100% | -42% | 21 min |
 | PREM Rugby Match | ✘ | 8 | 0 | 0% | 0% | -100% | -100% | 9 min |
 | Copa do Brasil Game | ✘ | 8 | 0 | 12% | 0% | -100% | -78% | 17 min |
 | Liga MX Women Game | ✘ | 8 | 0 | 12% | 0% | -100% | -78% | 12 min |
@@ -364,6 +364,7 @@
 | Peru League Cup Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 87 min |
 | Sweden Superettan Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 121 min |
 | Men's Test Cricket Match | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 2598 min |
+| ATP Challenger Singles Match  | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 12 min |
 | England Super League Rugby Match | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Rugby NRL Match | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Europe Adriatic League 2 Game | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 10 min |
@@ -396,36 +397,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-06 05:55 | ITF Women's Singles Match | Giulia Alessia Monteleone | ✘ | — | — | In play | — |
-| 12-06 05:54 | Japan J2 League Game | Iwaki FC | ✘ | — | — | In play | — |
-| 12-06 05:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 05:51 | ATP Challenger Singles Match  | Grigoriy Lomakin | ✘ | — | — | In play | — |
-| 12-06 05:50 | eSoccer Game | Manchester City (Maddy) | ✘ | — | — | In play | — |
-| 12-06 05:49 | ITF Women's Singles Match | Su Jin Kim | ✘ | — | — | In play | — |
-| 12-06 05:47 | Australia NBL Game | Brisbane Bullets | ✘ | — | — | In play | — |
+| 12-06 06:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 06:08 | eSoccer Game | Rennes (Krocs) | ✘ | — | — | In play | — |
+| 12-06 06:05 | eSoccer Game | Spurs (Kitana) | ✘ | — | — | In play | — |
+| 12-06 06:05 | eBasketball Game | Denver Nuggets (Barry) | ✘ | — | — | In play | — |
+| 12-06 06:04 | eSoccer Game | RC Celta (Hurricane) | ✘ | — | — | In play | — |
+| 12-06 06:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 06:03 | eSoccer Game | Manchester City (Maddy) | ✘ | — | — | In play | — |
+| 12-06 06:03 | ATP Challenger Singles Match  | Nitin Kumar Sinha | ✘ | — | — | In play | — |
+| 12-06 06:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 06:01 | eSoccer Game | Arsenal (Alicia) | ✘ | — | — | In play | — |
+| 12-06 05:55 | ITF Women's Singles Match | Giulia Alessia Monteleone | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
+| 12-06 05:54 | Japan J2 League Game | Iwaki FC | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 05:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 05:51 | ATP Challenger Singles Match  | Grigoriy Lomakin | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
+| 12-06 05:50 | eSoccer Game | Manchester City (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 05:49 | ITF Women's Singles Match | Su Jin Kim | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
+| 12-06 05:47 | Australia NBL Game | Brisbane Bullets | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 05:47 | Valorant game winner | DetonatioN FocusMe | ✘ | — | — | In play | — |
 | 12-06 05:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 05:45 | NBL Australia (W) Game | Tasmania Jewels | ✘ | — | — | In play | — |
 | 12-06 05:44 | eBasketball Game | Dallas Mavericks (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 05:44 | eFootball Game | Denver (Dexy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:44 | ATP Challenger Singles Match  | Parth Aggarwal | ✘ | — | — | In play | — |
+| 12-06 05:44 | ATP Challenger Singles Match  | Parth Aggarwal | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 05:42 | eBasketball Game | New Orleans Pelicans (Clyde) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 05:42 | eSoccer Game | Athletic Club (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 05:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 05:41 | eSoccer Game | Sevilla FC (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 05:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 05:40 | eSoccer Game | Spurs (Dzen) | ✘ | — | 7¢ | ❌ Lost | -$0.15 |
-| 12-06 05:35 | Japan J2 League Game | Montedio | ✘ | — | — | In play | — |
-| 12-06 05:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:33 | eSoccer Game | Nottingham Forest (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:31 | Mexican Pacific League | Mayos de Navojoa | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:29 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:29 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:28 | eSoccer Game | Real Sociedad (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:28 | eSoccer Game | Athletic Club (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 05:28 | ITF Women's Singles Match | Kamonwan Yodpetch | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
+| 12-06 05:35 | Japan J2 League Game | Montedio | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
