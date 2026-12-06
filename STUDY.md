@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 5, 7:30 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 5, 7:41 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 84565 | 4617 | 23 (0%) | 1.1% | -$370.55 (-54%) | Hold to the end: -$370.55 (-54%) |
+| 84576 | 4617 | 23 (0%) | 1.1% | -$370.55 (-54%) | Hold to the end: -$370.55 (-54%) |
 
-*In play right now: 45. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 34. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4617 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 79903 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 79925 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,15 +92,15 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40783 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40789 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4066 | 8 | 5% | 2% | -82% | -90% | 3 min |
+| eBasketball Game | ✘ | 4068 | 8 | 4% | 2% | -82% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2276 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2092 | 4 | 6% | 3% | -82% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| Men's College Basketball Game | partly | 1272 | 5 | 19% | 8% | -63% | -67% | 22 min |
+| Men's College Basketball Game | partly | 1276 | 5 | 19% | 8% | -63% | -67% | 22 min |
 | Women's College Basketball Game | partly | 1187 | 4 | 14% | 6% | -69% | -76% | 27 min |
 | eFootball Game | ✘ | 1024 | 3 | 2% | 2% | -73% | -96% | 2 min |
 | College Football Game | partly | 788 | 5 | 11% | 5% | -41% | -81% | 23 min |
@@ -111,8 +111,8 @@
 | Men's T20 Cricket Match | ✘ | 472 | 2 | 14% | 6% | -60% | -75% | 27 min |
 | NHL Game | ✔ | 422 | 4 | 15% | 8% | -12% | -74% | 5 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
-| College Hockey Game | ✘ | 340 | 0 | 1% | 0% | -100% | -99% | 18 min |
-| AHL Game | ✘ | 339 | 0 | 4% | 2% | -100% | -93% | 6 min |
+| College Hockey Game | ✘ | 344 | 0 | 1% | 0% | -100% | -99% | 18 min |
+| AHL Game | ✘ | 340 | 0 | 4% | 2% | -100% | -93% | 6 min |
 | NBA Game | partly | 336 | 0 | 20% | 8% | -100% | -66% | 10 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
 | Valorant game winner | ✘ | 277 | 0 | 4% | 3% | -100% | -93% | 22 min |
@@ -262,8 +262,8 @@
 | LKL Lithuania Game | ✘ | 39 | 0 | 3% | 0% | -100% | -96% | 10 min |
 | EFL Trophy Game | ✘ | 39 | 0 | 10% | 5% | -100% | -82% | 46 min |
 | FIBA Champions League Game | ✘ | 39 | 0 | 0% | 0% | -100% | -100% | 10 min |
+| Call of Duty Games | ✘ | 39 | 0 | 0% | 0% | -100% | -100% | 37 min |
 | Slovakia Niké liga Game | ✘ | 39 | 0 | 8% | 3% | -100% | -87% | 15 min |
-| Call of Duty Games | ✘ | 38 | 0 | 0% | 0% | -100% | -100% | 37 min |
 | Singapore Premier League Game | ✘ | 37 | 0 | 11% | 3% | -100% | -81% | 20 min |
 | Japan NPB Game | ✘ | 36 | 0 | 0% | 0% | -100% | -100% | 2 min |
 | Slovenia 1. SKL Game | ✘ | 34 | 0 | 3% | 3% | -100% | -95% | 15 min |
@@ -275,12 +275,12 @@
 | EuroBasket (W) Game | ✘ | 31 | 0 | 10% | 0% | -100% | -83% | 11 min |
 | Slovakian Cup Game | ✘ | 30 | 0 | 7% | 3% | -100% | -88% | 16 min |
 | Men's Iceland Basketball Premier League Game | ✘ | 30 | 1 | 17% | 10% | +211% | -71% | 8 min |
+| Mexican Pacific League | ✘ | 29 | 0 | 0% | 0% | -100% | -100% | 2 min |
 | Belgium Challenger Pro League Game | ✘ | 29 | 1 | 10% | 7% | +222% | -82% | 6 min |
-| Mexican Pacific League | ✘ | 28 | 0 | 0% | 0% | -100% | -100% | 3 min |
 | Ukrainian Premier League Game | ✘ | 28 | 0 | 4% | 0% | -100% | -94% | 14 min |
+| Venezuelan Winter League (LVBP) | ✘ | 28 | 0 | 0% | 0% | -100% | -100% | 51 min |
 | FA Cup Game | ✘ | 28 | 0 | 11% | 4% | -100% | -81% | 19 min |
 | EuroLeague (W) Game | ✘ | 26 | 0 | 8% | 0% | -100% | -87% | 17 min |
-| Venezuelan Winter League (LVBP) | ✘ | 26 | 0 | 0% | 0% | -100% | -100% | 50 min |
 | Scottish Championship Game | ✘ | 24 | 0 | 12% | 8% | -100% | -78% | 20 min |
 | Professional Baseball Game | partly | 22 | 0 | 14% | 9% | -100% | -76% | 2 min |
 | Bulgaria First League Game | ✘ | 22 | 0 | 14% | 9% | -100% | -76% | 7 min |
@@ -338,8 +338,8 @@
 | Bosnia Division I Game | ✘ | 6 | 0 | 0% | 0% | -100% | -100% | 166 min |
 | Japan J League Cup Game | ✘ | 6 | 0 | 0% | 0% | -100% | -100% | 4 min |
 | Davis Cup Match | ✘ | 6 | 0 | 33% | 0% | -100% | -42% | 11 min |
+| Colombian Winter League (LPB) | ✘ | 6 | 0 | 0% | 0% | -100% | -100% | 18 min |
 | Womens TGL Match | ✘ | 5 | 0 | 0% | 0% | -100% | -100% | 51 min |
-| Colombian Winter League (LPB) | ✘ | 5 | 0 | 0% | 0% | -100% | -100% | 15 min |
 | Men's Rugby Union Nations Championship Match | ✘ | 5 | 0 | 0% | 0% | -100% | -100% | 52 min |
 | France Top 14 Rugby Match | ✘ | 5 | 0 | 0% | 0% | -100% | -100% | 25 min |
 | Hungary NB I. A Game | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 9 min |
@@ -395,36 +395,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-06 02:30 | eBasketball Game | New Orleans Pelicans (Barry) | ✘ | — | — | In play | — |
-| 12-06 02:30 | College Hockey Game | Michigan | ✘ | — | — | In play | — |
-| 12-06 02:30 | College Hockey Game | Niagara | ✘ | — | — | In play | — |
-| 12-06 02:29 | eSoccer Game | Manchester Utd (Dzen) | ✘ | — | — | In play | — |
-| 12-06 02:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 02:27 | eSoccer Game | Montpellier (Mei) | ✘ | — | — | In play | — |
-| 12-06 02:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 02:25 | eSoccer Game | RC Lens (Florie) | ✘ | — | — | In play | — |
-| 12-06 02:25 | Men's College Basketball Game | Lamar | ✘ | — | — | In play | — |
-| 12-06 02:24 | AHL Game | Henderson Silver Knights | ✘ | — | — | In play | — |
-| 12-06 02:24 | College Hockey Game | Princeton | ✘ | — | — | In play | — |
+| 12-06 02:40 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 02:40 | Mexican Pacific League | Tomateros de Culiacan | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 02:39 | AHL Game | Manitoba Moose | ✘ | — | — | In play | — |
+| 12-06 02:39 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | — | In play | — |
+| 12-06 02:38 | College Hockey Game | St. Thomas | ✘ | — | — | In play | — |
+| 12-06 02:37 | AHL Game | Providence Bruins | ✘ | — | — | In play | — |
+| 12-06 02:35 | Women's College Volleyball Match | Stanford | ✘ | — | — | In play | — |
+| 12-06 02:35 | ITF Women's Match | Zi Xuan Yang | ✘ | — | — | In play | — |
+| 12-06 02:33 | Major League Soccer Game | Reg Time: Columbus | ✔ | 89' · CLB 1 - NE 1 | — | In play | — |
+| 12-06 02:33 | College Hockey Game | Bowling Green | ✘ | — | — | In play | — |
+| 12-06 02:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 02:30 | eBasketball Game | New Orleans Pelicans (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 02:30 | College Hockey Game | Michigan | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 02:30 | College Hockey Game | Niagara | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 02:29 | eSoccer Game | Manchester Utd (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 02:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 02:27 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 02:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 02:25 | eSoccer Game | RC Lens (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 02:25 | Men's College Basketball Game | Lamar | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 02:24 | AHL Game | Henderson Silver Knights | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 02:24 | College Hockey Game | Princeton | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 02:20 | Men's College Basketball Game | Montana St. | ✘ | — | — | In play | — |
-| 12-06 02:19 | eBasketball Game | Denver Nuggets (Mick) | ✘ | — | — | In play | — |
+| 12-06 02:19 | eBasketball Game | Denver Nuggets (Mick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 02:18 | eSoccer Game | Crystal Palace (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 02:17 | College Hockey Game | Yale | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 02:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 02:17 | NHL Game | Tampa Bay | ✔ | 12:52 - 3rd · TB 0 - OTT 3 | — | In play | — |
 | 12-06 02:14 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 02:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 02:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 02:13 | Puerto Rico BSN (W) Game | Criollos de Caguas Women | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 02:12 | eSoccer Game | Paris Saint-Germain (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 02:12 | eSoccer Game | São Paulo (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 02:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 02:12 | AHL Game | Grand Rapids Griffins | ✘ | — | — | In play | — |
-| 12-06 02:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 02:11 | Men's College Basketball Game | Charleston Southern | ✘ | — | — | In play | — |
-| 12-06 02:11 | College Hockey Game | Bemidji State | ✘ | — | — | In play | — |
-| 12-06 02:09 | College Hockey Game | Arizona State | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 02:08 | eSoccer Game | Universitario (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
