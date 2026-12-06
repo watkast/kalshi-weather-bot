@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 5, 9:13 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 5, 9:24 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 84634 | 4622 | 23 (0%) | 1.1% | -$371.30 (-54%) | Hold to the end: -$371.30 (-54%) |
+| 84652 | 4622 | 23 (0%) | 1.1% | -$371.30 (-54%) | Hold to the end: -$371.30 (-54%) |
 
-*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 43. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4622 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 79980 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 79987 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40817 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40821 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4068 | 8 | 4% | 2% | -82% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -100,7 +100,7 @@
 | Counter-Strike 2 Game | ✘ | 2094 | 4 | 6% | 3% | -82% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| Men's College Basketball Game | partly | 1283 | 5 | 19% | 8% | -64% | -67% | 22 min |
+| Men's College Basketball Game | partly | 1286 | 5 | 19% | 8% | -64% | -67% | 22 min |
 | Women's College Basketball Game | partly | 1188 | 4 | 14% | 6% | -69% | -76% | 27 min |
 | eFootball Game | ✘ | 1025 | 3 | 2% | 2% | -73% | -96% | 2 min |
 | College Football Game | partly | 788 | 5 | 11% | 5% | -41% | -81% | 23 min |
@@ -396,36 +396,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-06 04:22 | eSoccer Game | Newcastle Utd (Dzen) | ✘ | — | — | In play | — |
+| 12-06 04:22 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 04:21 | eBasketball Game | Brooklyn Nets (Mick) | ✘ | — | — | In play | — |
+| 12-06 04:20 | ITF Women's Singles Match | Samantha Ong | ✘ | — | — | In play | — |
+| 12-06 04:19 | College Football Game | UCLA | ✔ | 2:57 - 4th · UCLA 21 - IU 30 | — | In play | — |
+| 12-06 04:19 | Counter-Strike 2 Game | Villainous | ✘ | — | — | In play | — |
+| 12-06 04:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 04:19 | eSoccer Game | England (Mei) | ✘ | — | — | In play | — |
+| 12-06 04:19 | ITF Women's Singles Match | Saumrita Jagatdeo Verma | ✘ | — | — | In play | — |
+| 12-06 04:19 | eSoccer Game | Mönchengladbach (Ricardo) | ✘ | — | — | In play | — |
+| 12-06 04:19 | eSoccer Game | Frankfurt (Thomas) | ✘ | — | — | In play | — |
+| 12-06 04:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 04:18 | eBasketball Game | New York Knicks (Barry) | ✘ | — | — | In play | — |
+| 12-06 04:18 | eSoccer Game | RB Leipzig (Nazario) | ✘ | — | — | In play | — |
+| 12-06 04:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 04:17 | eSoccer Game | Spain (Florie) | ✘ | — | — | In play | — |
+| 12-06 04:16 | Women's T20 Match | Eastern Lioness | ✘ | — | — | In play | — |
+| 12-06 04:14 | Counter-Strike 2 Game | EMPIRE | ✘ | — | — | In play | — |
 | 12-06 04:13 | Australian Baseball League (ABL) | Brisbane Bandits | ✘ | — | — | In play | — |
-| 12-06 04:10 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 04:09 | eSoccer Game | Arsenal (Kovboj) | ✘ | — | — | In play | — |
+| 12-06 04:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 04:09 | eSoccer Game | Arsenal (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 04:08 | eFootball Game | Tampa Bay (Dexy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 04:05 | ITF Women's Singles Match | Yana Kim | ✘ | — | — | In play | — |
 | 12-06 04:05 | eSoccer Game | United States (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 04:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 04:05 | eSoccer Game | England (Mei) | ✘ | — | — | In play | — |
-| 12-06 04:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 04:05 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 04:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 04:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 04:05 | eSoccer Game | Leverkusen (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 04:05 | eSoccer Game | FC Augsburg (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 04:02 | Men's College Basketball Game | UC Riverside | ✘ | — | — | In play | — |
-| 12-06 04:01 | eSoccer Game | 1. FC Köln (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 03:58 | Men's College Basketball Game | Southern Miss | ✘ | — | — | In play | — |
-| 12-06 03:58 | Mexican Pacific League | Venados de Mazatlan | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 03:54 | eSoccer Game | Crystal Palace (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 03:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 03:52 | Australian A League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 03:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 03:51 | Men's College Basketball Game | San Jose St. | ✘ | — | — | In play | — |
-| 12-06 03:51 | eSoccer Game | Dortmund (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 03:50 | eSoccer Game | Leverkusen (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 03:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 03:48 | eSoccer Game | United States (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 03:48 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 03:48 | Men's College Basketball Game | Hampton | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 03:48 | Mexican Pacific League | Naranjeros de Hermosillo | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 03:47 | Men's College Basketball Game | Idaho St. | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 03:46 | AHL Game | Cleveland Monsters | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
