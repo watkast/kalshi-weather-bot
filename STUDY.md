@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 5, 8:42 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 5, 8:52 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 84602 | 4622 | 23 (0%) | 1.1% | -$371.30 (-54%) | Hold to the end: -$371.30 (-54%) |
+| 84616 | 4622 | 23 (0%) | 1.1% | -$371.30 (-54%) | Hold to the end: -$371.30 (-54%) |
 
 *In play right now: 37. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4622 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 79943 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 79957 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,15 +92,15 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40793 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40803 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4068 | 8 | 4% | 2% | -82% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 2093 | 4 | 6% | 3% | -82% | -90% | 11 min |
+| Counter-Strike 2 Game | ✘ | 2094 | 4 | 6% | 3% | -82% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| Men's College Basketball Game | partly | 1279 | 5 | 19% | 8% | -64% | -67% | 22 min |
+| Men's College Basketball Game | partly | 1280 | 5 | 19% | 8% | -64% | -67% | 22 min |
 | Women's College Basketball Game | partly | 1188 | 4 | 14% | 6% | -69% | -76% | 27 min |
 | eFootball Game | ✘ | 1024 | 3 | 2% | 2% | -73% | -96% | 2 min |
 | College Football Game | partly | 788 | 5 | 11% | 5% | -41% | -81% | 23 min |
@@ -112,7 +112,7 @@
 | NHL Game | ✔ | 425 | 4 | 15% | 8% | -12% | -74% | 5 min |
 | College Hockey Game | ✘ | 348 | 0 | 1% | 0% | -100% | -99% | 18 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
-| AHL Game | ✘ | 343 | 0 | 4% | 2% | -100% | -93% | 6 min |
+| AHL Game | ✘ | 344 | 0 | 4% | 2% | -100% | -93% | 6 min |
 | NBA Game | partly | 336 | 0 | 20% | 8% | -100% | -66% | 10 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
 | Valorant game winner | ✘ | 278 | 0 | 4% | 3% | -100% | -93% | 22 min |
@@ -275,7 +275,7 @@
 | EuroBasket (W) Game | ✘ | 31 | 0 | 10% | 0% | -100% | -83% | 11 min |
 | Slovakian Cup Game | ✘ | 30 | 0 | 7% | 3% | -100% | -88% | 16 min |
 | Men's Iceland Basketball Premier League Game | ✘ | 30 | 1 | 17% | 10% | +211% | -71% | 8 min |
-| Mexican Pacific League | ✘ | 29 | 0 | 0% | 0% | -100% | -100% | 2 min |
+| Mexican Pacific League | ✘ | 30 | 0 | 0% | 0% | -100% | -100% | 2 min |
 | Belgium Challenger Pro League Game | ✘ | 29 | 1 | 10% | 7% | +222% | -82% | 6 min |
 | Ukrainian Premier League Game | ✘ | 28 | 0 | 4% | 0% | -100% | -94% | 14 min |
 | Venezuelan Winter League (LVBP) | ✘ | 28 | 0 | 0% | 0% | -100% | -100% | 51 min |
@@ -395,36 +395,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-06 03:41 | eSoccer Game | Manchester Utd (Dzen) | ✘ | — | — | In play | — |
-| 12-06 03:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 03:37 | Men's College Basketball Game | Southern Utah | ✘ | — | — | In play | — |
+| 12-06 03:52 | Australian A League Game | Tie | ✘ | — | — | In play | — |
+| 12-06 03:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 03:51 | Men's College Basketball Game | San Jose St. | ✘ | — | — | In play | — |
+| 12-06 03:51 | eSoccer Game | Dortmund (Ricardo) | ✘ | — | — | In play | — |
+| 12-06 03:50 | eSoccer Game | Leverkusen (Leo) | ✘ | — | — | In play | — |
+| 12-06 03:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 03:48 | eSoccer Game | United States (Mia) | ✘ | — | — | In play | — |
+| 12-06 03:48 | eSoccer Game | England (Mei) | ✘ | — | — | In play | — |
+| 12-06 03:48 | Men's College Basketball Game | Hampton | ✘ | — | — | In play | — |
+| 12-06 03:48 | Mexican Pacific League | Naranjeros de Hermosillo | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 03:47 | Men's College Basketball Game | Idaho St. | ✘ | — | — | In play | — |
+| 12-06 03:46 | AHL Game | Cleveland Monsters | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 03:43 | ITF Women's Singles Match | Sukritta Sukkaew | ✘ | — | — | In play | — |
+| 12-06 03:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 03:41 | eSoccer Game | Manchester Utd (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 03:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 03:37 | Men's College Basketball Game | Southern Utah | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 03:36 | Women's College Volleyball Match | Illinois | ✘ | — | — | In play | — |
-| 12-06 03:36 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 03:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 03:35 | eSoccer Game | FSV Mainz 05 (Nazario) | ✘ | — | — | In play | — |
+| 12-06 03:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 03:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 03:35 | eSoccer Game | FSV Mainz 05 (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 03:35 | College Hockey Game | North Dakota | ✘ | — | — | In play | — |
 | 12-06 03:35 | Australian A League Game | Adelaide | ✘ | — | — | In play | — |
-| 12-06 03:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 03:35 | eSoccer Game | Dortmund (Thomas) | ✘ | — | — | In play | — |
-| 12-06 03:34 | eSoccer Game | England (Mei) | ✘ | — | — | In play | — |
+| 12-06 03:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 03:35 | eSoccer Game | Dortmund (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 03:34 | eSoccer Game | England (Mei) | ✘ | — | 23¢ | ❌ Lost | -$0.15 |
 | 12-06 03:33 | Women's College Volleyball Match | Texas Christian | ✘ | — | — | In play | — |
 | 12-06 03:33 | Women's College Volleyball Match | Vanderbilt | ✘ | — | — | In play | — |
 | 12-06 03:33 | NBL Australia (W) Game | Canberra Capitals | ✘ | — | — | In play | — |
 | 12-06 03:33 | National Lacrosse League Game | Saskatchewan Rush | ✘ | — | — | In play | — |
-| 12-06 03:33 | eSoccer Game | Spain (Florie) | ✘ | — | — | In play | — |
-| 12-06 03:33 | Men's College Basketball Game | Santa Clara | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 03:33 | Counter-Strike 2 Game | Kodex Esports | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 03:33 | Counter-Strike 2 Game | Desi Boyz | ✘ | — | — | In play | — |
-| 12-06 02:43 | NHL Game | Winnipeg | ✔ | 0:10 - 3rd · WPG 2 - VGK 3 | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 02:43 | NHL Game | New York R | ✔ | 1:51 - OT · COL 3 - NYR 3 | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 02:42 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 02:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 02:42 | Major League Soccer Game | Reg Time: Tie | ✔ | 90'+8' · CLB 1 - NE 2 | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 02:42 | Men's College Basketball Game | Cal Poly | ✘ | — | — | In play | — |
-| 12-06 02:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 02:40 | Mexican Pacific League | Tomateros de Culiacan | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 02:39 | AHL Game | Manitoba Moose | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 02:39 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
