@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 5, 6:38 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 5, 6:49 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 84502 | 4617 | 23 (0%) | 1.1% | -$370.55 (-54%) | Hold to the end: -$370.55 (-54%) |
+| 84514 | 4617 | 23 (0%) | 1.1% | -$370.55 (-54%) | Hold to the end: -$370.55 (-54%) |
 
 *In play right now: 37. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4617 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 79848 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 79860 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,17 +92,17 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 40751 | 34 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 40759 | 34 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4062 | 8 | 4% | 2% | -82% | -90% | 3 min |
+| eBasketball Game | ✘ | 4064 | 8 | 5% | 2% | -82% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2276 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2092 | 4 | 6% | 3% | -82% | -90% | 11 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| Men's College Basketball Game | partly | 1265 | 5 | 19% | 8% | -63% | -67% | 22 min |
+| Men's College Basketball Game | partly | 1266 | 5 | 19% | 8% | -63% | -67% | 22 min |
 | Women's College Basketball Game | partly | 1187 | 4 | 14% | 6% | -69% | -76% | 27 min |
-| eFootball Game | ✘ | 1023 | 3 | 2% | 2% | -73% | -96% | 2 min |
+| eFootball Game | ✘ | 1024 | 3 | 2% | 2% | -73% | -96% | 2 min |
 | College Football Game | partly | 788 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 505 | 2 | 6% | 3% | -63% | -90% | 8 min |
@@ -395,36 +395,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-06 01:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 01:45 | Men's College Basketball Game | Purdue | ✘ | — | — | In play | — |
+| 12-06 01:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 01:44 | Men's College Basketball Game | Boise St. | ✘ | — | — | In play | — |
+| 12-06 01:43 | Men's College Basketball Game | South Dakota | ✘ | — | — | In play | — |
+| 12-06 01:43 | College Hockey Game | RIT | ✘ | — | — | In play | — |
+| 12-06 01:43 | eSoccer Game | Estudiantes (Thomas) | ✘ | — | — | In play | — |
+| 12-06 01:42 | Women's College Volleyball Match | Minnesota | ✘ | — | — | In play | — |
+| 12-06 01:40 | eSoccer Game | Flamengo (Nazario) | ✘ | — | — | In play | — |
+| 12-06 01:40 | eSoccer Game | Real Betis (Dzen) | ✘ | — | — | In play | — |
+| 12-06 01:40 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-06 01:40 | eFootball Game | New England (Joshua) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 01:36 | Venezuelan Winter League (LVBP) | Caribes de Anzoategui | ✘ | — | — | In play | — |
 | 12-06 01:36 | Women's College Basketball Game | Northern Arizona | ✘ | — | — | In play | — |
-| 12-06 01:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 01:33 | eSoccer Game | Montpellier (Mei) | ✘ | — | — | In play | — |
-| 12-06 01:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 01:32 | eSoccer Game | Estudiantes (Leo) | ✘ | — | — | In play | — |
-| 12-06 01:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 01:31 | eBasketball Game | Indiana Pacers (Barry) | ✘ | — | — | In play | — |
-| 12-06 01:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-06 01:31 | eSoccer Game | São Paulo (Nazario) | ✘ | — | — | In play | — |
+| 12-06 01:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 01:33 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 01:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 01:32 | eSoccer Game | Estudiantes (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 01:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 01:31 | eBasketball Game | Indiana Pacers (Barry) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
+| 12-06 01:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 01:31 | eSoccer Game | São Paulo (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 01:31 | Venezuelan Winter League (LVBP) | Bravos de Margarita | ✘ | — | — | In play | — |
-| 12-06 01:28 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | — | In play | — |
-| 12-06 01:23 | eBasketball Game | Dallas Mavericks (Mick) | ✘ | — | — | In play | — |
+| 12-06 01:28 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-06 01:23 | eBasketball Game | Dallas Mavericks (Mick) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-06 01:22 | College Hockey Game | Miami | ✘ | — | — | In play | — |
 | 12-06 01:22 | College Hockey Game | Northern Michigan | ✘ | — | — | In play | — |
 | 12-06 01:21 | Colombian Winter League (LPB) | Leones de Barranquilla | ✘ | — | — | In play | — |
 | 12-06 01:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-06 01:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 01:17 | eSoccer Game | RC Lens (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 01:17 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 01:17 | eSoccer Game | Estudiantes (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 01:16 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 01:15 | Venezuelan Winter League (LVBP) | Cardenales de Lara | ✘ | — | — | In play | — |
-| 12-06 01:12 | College Hockey Game | Northeastern | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 01:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 01:04 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 01:04 | College Hockey Game | Massachusetts Lowell | ✘ | — | — | In play | — |
-| 12-06 01:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 01:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-06 01:04 | eBasketball Game | New York Knicks (Mick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
