@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sat Dec 5, 8:46 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sat Dec 5, 8:57 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 74320 | 74269 | 270 (0%) | 1.07% | -$5,200.80 (-58%) | Hold to the close: -$5,200.80 (-58%) |
+| 74322 | 74269 | 270 (0%) | 1.07% | -$5,200.80 (-58%) | Hold to the close: -$5,200.80 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 8. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,8 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/5 8:55:20 PM | DOGE | UP | 4.7 min | -0.670% | — | In play | — |
+| 12/5 8:54:48 PM | BNB | UP | 5.2 min | -0.565% | — | In play | — |
 | 12/5 8:44:52 PM | HYPE | UP | 7 sec | -0.083% | 0¢ | ❌ Lost | $0.00 |
 | 12/5 8:44:36 PM | SOL | UP | 23 sec | -0.165% | 0¢ | ❌ Lost | $0.00 |
 | 12/5 8:44:19 PM | ZEC | DOWN | 40 sec | +0.192% | 0¢ | ❌ Lost | $0.00 |
@@ -218,8 +220,6 @@
 | 12/5 6:43:28 PM | HYPE | UP | 1.5 min | -0.500% | 0¢ | ❌ Lost | $0.00 |
 | 12/5 6:42:40 PM | BNB | DOWN | 2.3 min | +0.460% | 0¢ | ❌ Lost | $0.00 |
 | 12/5 6:29:54 PM | HYPE | UP | 5 sec | -0.173% | 0¢ | ❌ Lost | $0.00 |
-| 12/5 6:29:54 PM | ZEC | UP | 5 sec | -0.079% | 0¢ | ❌ Lost | -$0.15 |
-| 12/5 6:29:04 PM | ZEC | DOWN | 55 sec | +0.092% | 99¢ | ✅ Won | $13.85 |
 
 ## Raw data
 
