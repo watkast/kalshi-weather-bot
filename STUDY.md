@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 6, 9:10 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 6, 9:20 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 85984 | 4705 | 23 (0%) | 1.1% | -$383.75 (-54%) | Hold to the end: -$383.75 (-54%) |
+| 85999 | 4708 | 23 (0%) | 1.1% | -$384.20 (-54%) | Hold to the end: -$384.20 (-54%) |
 
 *In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -46,7 +46,7 @@
 
 | Model | Bets scored | Avg chance it gave | Actual win rate | Accuracy vs market | Verdict |
 |---|---|---|---|---|---|
-| ESPN win probability | 1283 | 2.8% | 0.3% (4) | -164% | ❌ Worse |
+| ESPN win probability | 1284 | 2.8% | 0.3% (4) | -164% | ❌ Worse |
 
 *Accuracy vs market compares the model's predictions with Kalshi's 1¢ price (log-loss skill). Positive = the model predicted outcomes better than the market.*
 
@@ -54,7 +54,7 @@
 
 | Buy only when… | Bets | Won | Hold return | Sell@2¢ | Sell@3¢ | Sell@5¢ |
 |---|---|---|---|---|---|---|
-| **Any 1¢ (no model)** | 1283 | 4 | -71% | -71% | -69% | -70% |
+| **Any 1¢ (no model)** | 1284 | 4 | -71% | -71% | -69% | -70% |
 | ESPN win probability ≥ 2% | 243 | 2 | -23% | -59% | -57% | -61% |
 | ESPN win probability ≥ 5% | 99 | 1 | -6% | -84% | -87% | -87% |
 | ESPN win probability ≥ 10% | 66 | 1 | +41% | -84% | -84% | -87% |
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 4705 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 81249 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 4708 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 81261 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 23 | 0% | -$383.75 | -54% |
-| Sell at 2¢ | 667 | 14% | -$532.33 | -75% |
-| Sell at 3¢ | 476 | 10% | -$520.11 | -74% |
-| Sell at 5¢ | 317 | 7% | -$499.70 | -71% |
-| Sell at 10¢ | 139 | 3% | -$523.66 | -74% |
-| Sell at 25¢ | 54 | 1% | -$527.01 | -75% |
-| Sell at 50¢ | 38 | 1% | -$449.25 | -64% |
+| Hold to the end | 23 | 0% | -$384.20 | -54% |
+| Sell at 2¢ | 667 | 14% | -$532.78 | -75% |
+| Sell at 3¢ | 476 | 10% | -$520.56 | -74% |
+| Sell at 5¢ | 317 | 7% | -$500.15 | -71% |
+| Sell at 10¢ | 139 | 3% | -$524.11 | -74% |
+| Sell at 25¢ | 54 | 1% | -$527.46 | -75% |
+| Sell at 50¢ | 38 | 1% | -$449.70 | -64% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 41459 | 35 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 41469 | 35 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4136 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -102,7 +102,7 @@
 | Men's College Basketball Game | partly | 1311 | 5 | 19% | 8% | -64% | -67% | 22 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Women's College Basketball Game | partly | 1227 | 4 | 14% | 6% | -70% | -76% | 28 min |
-| eFootball Game | ✘ | 1057 | 3 | 2% | 2% | -74% | -96% | 2 min |
+| eFootball Game | ✘ | 1058 | 3 | 2% | 2% | -74% | -96% | 2 min |
 | College Football Game | partly | 791 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 529 | 2 | 6% | 3% | -65% | -90% | 8 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -142,15 +142,15 @@
 | Serie A Game | ✔ | 151 | 0 | 11% | 6% | -100% | -80% | 12 min |
 | Liiga Game | ✘ | 149 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Overwatch Game | ✘ | 146 | 0 | 2% | 1% | -100% | -96% | 6 min |
+| Liga MX Game | ✔ | 145 | 0 | 15% | 7% | -100% | -74% | 6 min |
 | English Premier League Game | ✔ | 145 | 2 | 12% | 8% | +29% | -78% | 9 min |
-| Liga MX Game | ✔ | 143 | 0 | 15% | 7% | -100% | -73% | 6 min |
 | La Liga Game | ✔ | 135 | 0 | 17% | 10% | -100% | -70% | 8 min |
 | National League Game | ✘ | 133 | 1 | 1% | 1% | -30% | -99% | 6 min |
 | ELH Game | ✘ | 132 | 0 | 1% | 1% | -100% | -99% | 5 min |
 | Tweede Divisie Game | ✘ | 132 | 0 | 2% | 1% | -100% | -97% | 8 min |
 | Japan B League Game | ✘ | 132 | 1 | 8% | 2% | -29% | -87% | 12 min |
+| NFL Game | ✔ | 126 | 2 | 17% | 7% | +48% | -70% | 9 min |
 | TFF 1. Lig Game | ✘ | 126 | 0 | 10% | 6% | -100% | -83% | 12 min |
-| NFL Game | ✔ | 125 | 2 | 18% | 7% | +49% | -69% | 9 min |
 | Bundesliga Game | ✔ | 124 | 1 | 14% | 7% | -25% | -76% | 9 min |
 | Polish Ekstraklasa Game | ✘ | 123 | 0 | 11% | 5% | -100% | -80% | 13 min |
 | Peru Liga 1 Game | ✘ | 122 | 0 | 15% | 7% | -100% | -74% | 14 min |
@@ -249,8 +249,8 @@
 | BNXT League Game | ✘ | 49 | 0 | 6% | 2% | -100% | -89% | 10 min |
 | Russia VTB United Game | ✘ | 48 | 0 | 4% | 0% | -100% | -93% | 16 min |
 | Eredivisie Vrouwen Game | ✘ | 48 | 0 | 4% | 4% | -100% | -93% | 8 min |
+| ITF Women's Singles Match | ✘ | 48 | 0 | 21% | 12% | -100% | -64% | 10 min |
 | KNVB Cup Game | ✘ | 47 | 0 | 17% | 11% | -100% | -70% | 13 min |
-| ITF Women's Singles Match | ✘ | 47 | 0 | 21% | 13% | -100% | -63% | 10 min |
 | England Super League Basketball Game | ✘ | 45 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | Latvian Virsliga Game | ✘ | 45 | 0 | 16% | 7% | -100% | -73% | 22 min |
 | Lithuania NKL Game | ✘ | 45 | 0 | 4% | 2% | -100% | -92% | 71 min |
@@ -379,7 +379,7 @@
 
 | Time left in game | Bets | ≥2¢ | ≥5¢ | Won | Sell@2¢ return |
 |---|---|---|---|---|---|
-| Under 5 min | 1683 | 4% | 1% | 0% | -94% |
+| Under 5 min | 1686 | 4% | 1% | 0% | -94% |
 | 5–15 min | 1059 | 16% | 8% | 1% | -72% |
 | 15–30 min | 754 | 24% | 12% | 1% | -58% |
 | 30–60 min | 587 | 20% | 12% | 1% | -65% |
@@ -401,36 +401,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-07 04:09 | NFL Game | Houston | ✔ | 0:03 - 4th · HOU 10 - PIT 13 | — | In play | — |
-| 12-07 04:08 | eSoccer Game | Chelsea (Dzen) | ✘ | — | — | In play | — |
-| 12-07 04:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 04:05 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
-| 12-07 04:05 | eSoccer Game | England (Mei) | ✘ | — | — | In play | — |
-| 12-07 04:03 | eSoccer Game | Dortmund (Leo) | ✘ | — | — | In play | — |
-| 12-07 04:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 04:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 04:03 | eSoccer Game | FC Augsburg (Nazario) | ✘ | — | — | In play | — |
-| 12-07 04:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 04:02 | eSoccer Game | Portugal (Adri) | ✘ | — | — | In play | — |
-| 12-07 04:01 | ITF Women's Singles Match | Tarita Hongsyok | ✘ | — | — | In play | — |
+| 12-07 04:20 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 04:20 | eBasketball Game | Golden State Warriors (Tim) | ✘ | — | — | In play | — |
+| 12-07 04:20 | eBasketball Game | Los Angeles Lakers (Dirk) | ✘ | — | — | In play | — |
+| 12-07 04:19 | eSoccer Game | Stuttgart (Francesco) | ✘ | — | — | In play | — |
+| 12-07 04:19 | eSoccer Game | RB Leipzig (Nazario) | ✘ | — | — | In play | — |
+| 12-07 04:17 | eSoccer Game | Portugal (Adri) | ✘ | — | — | In play | — |
+| 12-07 04:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 04:17 | eSoccer Game | Frankfurt (Thomas) | ✘ | — | — | In play | — |
+| 12-07 04:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 04:16 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
+| 12-07 04:15 | ITF Women's Singles Match | Jinyu Zhou | ✘ | — | — | In play | — |
+| 12-07 04:15 | eSoccer Game | Spain (Rose) | ✘ | — | — | In play | — |
+| 12-07 04:10 | eFootball Game | Buffalo (Marlon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 04:10 | Liga MX Game | Reg Time: Guadalajara | ✔ | 90'+4' · MTY 1 - GDL 1 | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 04:10 | Liga MX Game | Reg Time: Monterrey | ✔ | 90'+4' · MTY 1 - GDL 1 | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 04:09 | NFL Game | Houston | ✔ | 0:03 - 4th · HOU 10 - PIT 13 | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 04:08 | eSoccer Game | Chelsea (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 04:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 04:05 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 04:05 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 04:03 | eSoccer Game | Dortmund (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 04:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 04:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 04:03 | eSoccer Game | FC Augsburg (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 04:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 04:02 | eSoccer Game | Portugal (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 04:01 | ITF Women's Singles Match | Tarita Hongsyok | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 04:01 | NBA Game | Sacramento | ✔ | 5:49 - 4th · SAC 86 - DEN 100 | — | In play | — |
 | 12-07 03:55 | eSoccer Game | Everton (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 03:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:51 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:50 | ITF Men's Singles Match | Matthew Browning | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:49 | eSoccer Game | Leverkusen (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:48 | eSoccer Game | Spain (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:40 | NHL Game | Buffalo | ✔ | 0:06 - 3rd · BUF 3 - SEA 4 | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:37 | eFootball Game | Houston (Marlon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:37 | eSoccer Game | Dortmund (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:36 | eSoccer Game | FC Augsburg (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:36 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:35 | eSoccer Game | FSV Mainz 05 (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
