@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 7, 1:43 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 7, 1:53 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 86230 | 4709 | 23 (0%) | 1.1% | -$384.35 (-54%) | Hold to the end: -$384.35 (-54%) |
+| 86239 | 4709 | 23 (0%) | 1.1% | -$384.35 (-54%) | Hold to the end: -$384.35 (-54%) |
 
-*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4709 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 81494 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 81505 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 41642 | 36 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 41652 | 36 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4156 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -266,9 +266,9 @@
 | Croatia Premijer Liga Game | ✘ | 39 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | EFL Trophy Game | ✘ | 39 | 0 | 10% | 5% | -100% | -82% | 46 min |
 | FIBA Champions League Game | ✘ | 39 | 0 | 0% | 0% | -100% | -100% | 10 min |
+| ATP Challenger Singles Match  | ✘ | 38 | 0 | 8% | 3% | -100% | -86% | 8 min |
 | Singapore Premier League Game | ✘ | 37 | 0 | 11% | 3% | -100% | -81% | 20 min |
 | Mexican Pacific League | ✘ | 37 | 0 | 0% | 0% | -100% | -100% | 3 min |
-| ATP Challenger Singles Match  | ✘ | 37 | 0 | 8% | 3% | -100% | -86% | 8 min |
 | Japan NPB Game | ✘ | 36 | 0 | 0% | 0% | -100% | -100% | 2 min |
 | FA Cup Game | ✘ | 36 | 0 | 14% | 6% | -100% | -76% | 26 min |
 | Slovenia 1. SKL Game | ✘ | 34 | 0 | 3% | 3% | -100% | -95% | 15 min |
@@ -401,17 +401,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-07 08:40 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 08:40 | eSoccer Game | Paris Saint-Germain (Arkon) | ✘ | — | — | In play | — |
+| 12-07 08:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 08:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 08:51 | eSoccer Game | Montpellier (July) | ✘ | — | — | In play | — |
+| 12-07 08:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 08:51 | eSoccer Game | Slavia Praha (Declan) | ✘ | — | — | In play | — |
+| 12-07 08:50 | eSoccer Game | Arsenal (Pedri) | ✘ | — | — | In play | — |
+| 12-07 08:50 | eSoccer Game | OL Lyonnes (Alicia) | ✘ | — | — | In play | — |
+| 12-07 08:50 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | — | In play | — |
+| 12-07 08:44 | ATP Challenger Singles Match  | Markus Malaszszak | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 08:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 08:40 | eSoccer Game | Paris Saint-Germain (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 08:38 | eBasketball Game | Los Angeles Lakers (Donovan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 08:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 08:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 08:37 | eSoccer Game | Nantes (Lucy) | ✘ | — | — | In play | — |
-| 12-07 08:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 08:36 | eSoccer Game | Juventus (Rooney) | ✘ | — | — | In play | — |
-| 12-07 08:36 | eSoccer Game | Slavia Praha (Kylian) | ✘ | — | — | In play | — |
-| 12-07 08:36 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 08:35 | eSoccer Game | RC Lens (Nicol) | ✘ | — | — | In play | — |
+| 12-07 08:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 08:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 08:37 | eSoccer Game | Nantes (Lucy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 08:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 08:36 | eSoccer Game | Juventus (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 08:36 | eSoccer Game | Slavia Praha (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 08:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 08:35 | eSoccer Game | RC Lens (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 08:35 | eBasketball Game | Golden State Warriors (Rodzilla) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 08:33 | eFootball Game | Denver (Joey) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 08:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -422,15 +431,6 @@
 | 12-07 08:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 08:22 | eSoccer Game | Arsenal (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 08:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 08:21 | eSoccer Game | Nantes (Lucy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 08:19 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 08:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 08:13 | eSoccer Game | Stade Brestois 29 (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 08:11 | eBasketball Game | Los Angeles Lakers (Wemby) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 08:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 08:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 08:10 | eSoccer Game | RCD Mallorca (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 08:10 | eSoccer Game | Olympique de Marseille (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
