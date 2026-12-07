@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 7, 1:53 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 7, 2:03 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 86608 | 4716 | 23 (0%) | 1.1% | -$385.40 (-54%) | Hold to the end: -$385.40 (-54%) |
+| 86623 | 4717 | 23 (0%) | 1.1% | -$385.55 (-54%) | Hold to the end: -$385.55 (-54%) |
 
-*In play right now: 42. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 34. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 4716 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 81850 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 4717 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 81872 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 23 | 0% | -$385.40 | -54% |
-| Sell at 2¢ | 668 | 14% | -$533.72 | -75% |
-| Sell at 3¢ | 477 | 10% | -$521.37 | -74% |
-| Sell at 5¢ | 317 | 7% | -$501.35 | -71% |
-| Sell at 10¢ | 139 | 3% | -$525.31 | -74% |
-| Sell at 25¢ | 54 | 1% | -$528.66 | -75% |
-| Sell at 50¢ | 38 | 1% | -$450.90 | -64% |
+| Hold to the end | 23 | 0% | -$385.55 | -54% |
+| Sell at 2¢ | 668 | 14% | -$533.87 | -75% |
+| Sell at 3¢ | 477 | 10% | -$521.52 | -74% |
+| Sell at 5¢ | 317 | 7% | -$501.50 | -71% |
+| Sell at 10¢ | 139 | 3% | -$525.46 | -74% |
+| Sell at 25¢ | 54 | 1% | -$528.81 | -75% |
+| Sell at 50¢ | 38 | 1% | -$451.05 | -64% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 41862 | 37 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 41873 | 38 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4175 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -102,20 +102,20 @@
 | Men's College Basketball Game | partly | 1312 | 5 | 19% | 8% | -64% | -67% | 22 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Women's College Basketball Game | partly | 1230 | 4 | 14% | 6% | -70% | -76% | 28 min |
-| eFootball Game | ✘ | 1072 | 3 | 3% | 2% | -74% | -96% | 2 min |
+| eFootball Game | ✘ | 1073 | 3 | 3% | 2% | -74% | -96% | 2 min |
 | College Football Game | partly | 791 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 529 | 2 | 6% | 3% | -65% | -90% | 8 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Dota 2 Game | ✘ | 509 | 1 | 1% | 1% | -82% | -98% | 31 min |
 | Women's College Volleyball Match | ✘ | 492 | 2 | 3% | 2% | -62% | -94% | 63 min |
 | Men's T20 Cricket Match | ✘ | 478 | 2 | 14% | 6% | -61% | -75% | 27 min |
-| NHL Game | ✔ | 433 | 4 | 15% | 8% | -14% | -74% | 5 min |
+| NHL Game | ✔ | 434 | 4 | 15% | 8% | -14% | -74% | 5 min |
 | AHL Game | ✘ | 355 | 0 | 4% | 2% | -100% | -94% | 6 min |
 | College Hockey Game | ✘ | 351 | 0 | 1% | 0% | -100% | -99% | 18 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | NBA Game | partly | 344 | 0 | 19% | 8% | -100% | -67% | 10 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
-| Valorant game winner | ✘ | 288 | 0 | 4% | 3% | -100% | -93% | 22 min |
+| Valorant game winner | ✘ | 289 | 0 | 4% | 3% | -100% | -93% | 22 min |
 | Major League Soccer Game | partly | 254 | 1 | 10% | 5% | -63% | -82% | 8 min |
 | Japan J2 League Game | ✘ | 229 | 1 | 11% | 4% | -59% | -80% | 8 min |
 | EFL Championship Game | ✔ | 217 | 1 | 9% | 6% | -57% | -85% | 8 min |
@@ -136,10 +136,10 @@
 | Brasileiro Serie A Game | partly | 168 | 1 | 12% | 6% | -44% | -79% | 9 min |
 | EFL League One Game | ✔ | 167 | 1 | 9% | 2% | -44% | -84% | 9 min |
 | German 3. Liga Game | ✘ | 167 | 0 | 10% | 5% | -100% | -82% | 11 min |
+| Eerste Divisie Game | ✘ | 160 | 0 | 10% | 5% | -100% | -83% | 12 min |
 | CONCACAF Nations League Game | partly | 156 | 2 | 20% | 8% | +20% | -66% | 20 min |
 | ATP Tennis Match | ✘ | 155 | 0 | 15% | 6% | -100% | -73% | 4 min |
 | Serie A Game | ✔ | 153 | 0 | 11% | 6% | -100% | -81% | 12 min |
-| Eerste Divisie Game | ✘ | 152 | 0 | 10% | 5% | -100% | -83% | 12 min |
 | Liiga Game | ✘ | 149 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Overwatch Game | ✘ | 146 | 0 | 2% | 1% | -100% | -96% | 6 min |
 | Liga MX Game | ✔ | 145 | 0 | 15% | 7% | -100% | -74% | 6 min |
@@ -224,7 +224,7 @@
 | Slovenian Prva Liga Game | ✘ | 67 | 0 | 9% | 1% | -100% | -84% | 12 min |
 | EFL League Two Game | ✔ | 67 | 0 | 7% | 3% | -100% | -87% | 5 min |
 | Bundesliga Basketball Game | ✘ | 66 | 0 | 6% | 3% | -100% | -89% | 13 min |
-| Italy Serie A Game | ✘ | 65 | 0 | 3% | 2% | -100% | -95% | 8 min |
+| Italy Serie A Game | ✘ | 66 | 0 | 3% | 2% | -100% | -95% | 8 min |
 | Venezuela Liga FUTVE game | ✘ | 64 | 0 | 19% | 11% | -100% | -68% | 8 min |
 | Egyptian Premier League Game | ✘ | 64 | 0 | 14% | 6% | -100% | -76% | 8 min |
 | Austrian Bundesliga Game | ✘ | 64 | 0 | 11% | 5% | -100% | -81% | 12 min |
@@ -379,7 +379,7 @@
 
 | Time left in game | Bets | ≥2¢ | ≥5¢ | Won | Sell@2¢ return |
 |---|---|---|---|---|---|
-| Under 5 min | 1688 | 4% | 1% | 0% | -94% |
+| Under 5 min | 1689 | 4% | 1% | 0% | -94% |
 | 5–15 min | 1061 | 16% | 8% | 1% | -72% |
 | 15–30 min | 756 | 24% | 12% | 1% | -59% |
 | 30–60 min | 588 | 20% | 12% | 1% | -65% |
@@ -401,36 +401,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-07 20:53 | eFootball Game | Tampa Bay (Mace) | ✘ | — | — | In play | — |
-| 12-07 20:52 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
-| 12-07 20:52 | eSoccer Game | Leverkusen (Mantis) | ✘ | — | — | In play | — |
-| 12-07 20:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 20:49 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
-| 12-07 20:49 | eSoccer Game | Benfica (Mavi) | ✘ | — | — | In play | — |
-| 12-07 20:48 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
+| 12-07 21:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 21:02 | eSoccer Game | France (Gigi) | ✘ | — | — | In play | — |
+| 12-07 21:02 | Counter-Strike 2 Game | Nice Try | ✘ | — | — | In play | — |
+| 12-07 21:01 | eSoccer Game | Manchester City (Antonio) | ✘ | — | — | In play | — |
+| 12-07 21:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 21:01 | Counter-Strike 2 Game | Inner Circle Academy | ✘ | — | — | In play | — |
+| 12-07 21:01 | eSoccer Game | Chelsea (Fede) | ✘ | — | — | In play | — |
+| 12-07 21:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 21:01 | eSoccer Game | Portugal (Millie) | ✘ | — | — | In play | — |
+| 12-07 21:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 20:59 | Dota 2 Game | PARIVISION | ✘ | — | — | In play | — |
+| 12-07 20:56 | NHL Game | New York I | ✔ | In SO · COL 1 - NYI 1 | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 20:55 | Eerste Divisie Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 20:54 | ITF Women's Singles Match | Laura Goncalves Portela Borges | ✘ | — | — | In play | — |
+| 12-07 20:54 | Counter-Strike 2 Game | Lazer Cats | ✘ | — | — | In play | — |
+| 12-07 20:53 | eFootball Game | Tampa Bay (Mace) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 20:52 | Eerste Divisie Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 20:52 | eSoccer Game | Leverkusen (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 20:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 20:49 | Eerste Divisie Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 20:49 | eSoccer Game | Benfica (Mavi) | ✘ | — | 99¢ | ✅ Won | $13.85 |
+| 12-07 20:48 | Eerste Divisie Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 20:48 | eBasketball Game | Denver Nuggets (Jimmy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 20:47 | Eerste Divisie Game | Oss | ✘ | — | — | In play | — |
-| 12-07 20:47 | Eerste Divisie Game | Vitesse | ✘ | — | — | In play | — |
-| 12-07 20:47 | eSoccer Game | France (Gigi) | ✘ | — | — | In play | — |
-| 12-07 20:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 20:47 | Eerste Divisie Game | Almere | ✘ | — | — | In play | — |
-| 12-07 20:46 | eSoccer Game | Everton (Antonio) | ✘ | — | — | In play | — |
-| 12-07 20:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 20:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 20:46 | eSoccer Game | Sunderland (Holis) | ✘ | — | — | In play | — |
-| 12-07 20:46 | eBasketball Game | Indiana Pacers (Walt) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 20:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 20:45 | Poland PLK Game | MKS Dabrowa Gornicza | ✘ | — | — | In play | — |
-| 12-07 20:45 | eSoccer Game | United States (Demi) | ✘ | — | — | In play | — |
-| 12-07 20:40 | Italy Serie A Game | Universo Treviso Basket | ✘ | — | — | In play | — |
-| 12-07 20:40 | Valorant game winner | HooK Esport | ✘ | — | — | In play | — |
-| 12-07 20:39 | Israel Super League Game | Maccabi Ashdod | ✘ | — | — | In play | — |
-| 12-07 20:38 | Eerste Divisie Game | De Graafschap | ✘ | — | — | In play | — |
-| 12-07 20:36 | eSoccer Game | Paris Saint-Germain (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 20:35 | ATP Challenger Singles Match  | Radu David Turcanu | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 20:34 | eSoccer Game | Tie | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
-| 12-07 20:33 | eSoccer Game | Everton (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 20:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 20:47 | Eerste Divisie Game | Oss | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
+| 12-07 20:47 | Eerste Divisie Game | Vitesse | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
+| 12-07 20:47 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 20:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 20:47 | Eerste Divisie Game | Almere | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 20:46 | eSoccer Game | Everton (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 20:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
