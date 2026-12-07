@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 7, 2:56 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 7, 3:06 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 86680 | 4719 | 23 (0%) | 1.1% | -$385.85 (-55%) | Hold to the end: -$385.85 (-55%) |
+| 86689 | 4721 | 23 (0%) | 1.1% | -$386.15 (-55%) | Hold to the end: -$386.15 (-55%) |
 
-*In play right now: 36. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 4719 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 81925 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 4721 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 81940 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 23 | 0% | -$385.85 | -55% |
-| Sell at 2¢ | 668 | 14% | -$534.17 | -75% |
-| Sell at 3¢ | 477 | 10% | -$521.82 | -74% |
-| Sell at 5¢ | 317 | 7% | -$501.80 | -71% |
-| Sell at 10¢ | 139 | 3% | -$525.76 | -74% |
-| Sell at 25¢ | 54 | 1% | -$529.11 | -75% |
-| Sell at 50¢ | 38 | 1% | -$451.35 | -64% |
+| Hold to the end | 23 | 0% | -$386.15 | -55% |
+| Sell at 2¢ | 668 | 14% | -$534.47 | -75% |
+| Sell at 3¢ | 477 | 10% | -$522.12 | -74% |
+| Sell at 5¢ | 317 | 7% | -$502.10 | -71% |
+| Sell at 10¢ | 139 | 3% | -$526.06 | -74% |
+| Sell at 25¢ | 54 | 1% | -$529.41 | -75% |
+| Sell at 50¢ | 38 | 1% | -$451.65 | -64% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,12 +92,12 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 41903 | 38 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 41913 | 38 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4178 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 2136 | 4 | 6% | 3% | -83% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2137 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1312 | 5 | 19% | 8% | -64% | -67% | 22 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
@@ -106,7 +106,7 @@
 | College Football Game | partly | 791 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 531 | 2 | 6% | 3% | -65% | -90% | 8 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
-| Dota 2 Game | ✘ | 511 | 1 | 1% | 1% | -82% | -98% | 31 min |
+| Dota 2 Game | ✘ | 512 | 1 | 1% | 1% | -82% | -98% | 31 min |
 | Women's College Volleyball Match | ✘ | 492 | 2 | 3% | 2% | -62% | -94% | 63 min |
 | Men's T20 Cricket Match | ✘ | 478 | 2 | 14% | 6% | -61% | -75% | 27 min |
 | NHL Game | ✔ | 434 | 4 | 15% | 8% | -14% | -74% | 5 min |
@@ -144,7 +144,7 @@
 | Overwatch Game | ✘ | 146 | 0 | 2% | 1% | -100% | -96% | 6 min |
 | Liga MX Game | ✔ | 145 | 0 | 15% | 7% | -100% | -74% | 6 min |
 | English Premier League Game | ✔ | 145 | 2 | 12% | 8% | +29% | -78% | 9 min |
-| La Liga Game | ✔ | 135 | 0 | 17% | 10% | -100% | -70% | 8 min |
+| La Liga Game | ✔ | 137 | 0 | 17% | 9% | -100% | -71% | 8 min |
 | National League Game | ✘ | 133 | 1 | 1% | 1% | -30% | -99% | 6 min |
 | ELH Game | ✘ | 132 | 0 | 1% | 1% | -100% | -99% | 5 min |
 | Tweede Divisie Game | ✘ | 132 | 0 | 2% | 1% | -100% | -97% | 8 min |
@@ -194,8 +194,8 @@
 | Belgian Pro League Game | ✘ | 93 | 0 | 13% | 3% | -100% | -78% | 19 min |
 | Thai League 1 Game | ✘ | 92 | 0 | 12% | 5% | -100% | -79% | 15 min |
 | Liga Portugal Game | ✘ | 91 | 0 | 8% | 2% | -100% | -87% | 14 min |
+| Scottish Premiership Game | ✘ | 91 | 0 | 9% | 1% | -100% | -85% | 13 min |
 | China League 1 Game | ✘ | 89 | 0 | 9% | 4% | -100% | -84% | 12 min |
-| Scottish Premiership Game | ✘ | 89 | 0 | 8% | 1% | -100% | -86% | 13 min |
 | Korea K League Game | ✘ | 88 | 1 | 14% | 6% | +6% | -76% | 9 min |
 | Israeli Premier League Game | ✘ | 86 | 0 | 7% | 2% | -100% | -88% | 13 min |
 | LNB Elite 2 Game | ✘ | 85 | 0 | 2% | 1% | -100% | -96% | 7 min |
@@ -304,12 +304,12 @@
 | Ukraine SuperLeague Game | ✘ | 18 | 0 | 6% | 0% | -100% | -90% | 12 min |
 | NBL Australia (W) Game | ✘ | 17 | 0 | 0% | 0% | -100% | -100% | 16 min |
 | Bare Knuckle Fight Match | ✘ | 17 | 0 | 12% | 0% | -100% | -80% | 23 min |
+| ITF Men's Singles Match | ✘ | 17 | 0 | 6% | 0% | -100% | -90% | 5 min |
 | Brasileiro Serie C Game | ✘ | 16 | 0 | 19% | 12% | -100% | -68% | 5 min |
 | Portugal LPB Game | ✘ | 16 | 0 | 6% | 6% | -100% | -89% | 9 min |
 | EFL Cup Game | ✘ | 16 | 0 | 19% | 0% | -100% | -68% | 15 min |
 | Coppa Italia Lega Pro Game | ✘ | 16 | 0 | 6% | 6% | -100% | -89% | 9 min |
 | RAF Match Result | ✘ | 16 | 0 | 0% | 0% | -100% | -100% | 2815 min |
-| ITF Men's Singles Match | ✘ | 16 | 0 | 6% | 0% | -100% | -89% | 5 min |
 | Greek Cup Game | ✘ | 15 | 0 | 7% | 0% | -100% | -88% | 12 min |
 | Italy Serie A (W) Game | ✘ | 15 | 0 | 7% | 0% | -100% | -88% | 11 min |
 | Puerto Rican Winter League (LBPRC) | ✘ | 15 | 0 | 0% | 0% | -100% | -100% | 48 min |
@@ -381,8 +381,8 @@
 |---|---|---|---|---|---|
 | Under 5 min | 1690 | 4% | 1% | 0% | -94% |
 | 5–15 min | 1062 | 16% | 8% | 1% | -72% |
-| 15–30 min | 756 | 24% | 12% | 1% | -59% |
-| 30–60 min | 588 | 20% | 12% | 1% | -65% |
+| 15–30 min | 757 | 24% | 11% | 1% | -59% |
+| 30–60 min | 589 | 20% | 12% | 1% | -65% |
 | Over 60 min | 592 | 22% | 10% | 0% | -61% |
 
 ## Speed & liquidity
@@ -401,36 +401,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-07 21:51 | Counter-Strike 2 Game | Alliance | ✘ | — | — | In play | — |
-| 12-07 21:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 21:50 | eSoccer Game | Manchester City (Maddy) | ✘ | — | — | In play | — |
-| 12-07 21:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 22:04 | eSoccer Game | Boca Juniors (Endrick) | ✘ | — | — | In play | — |
+| 12-07 22:03 | eSoccer Game | River Plate (Luis) | ✘ | — | — | In play | — |
+| 12-07 22:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 22:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 22:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 22:03 | eSoccer Game | Manchester City (Maddy) | ✘ | — | — | In play | — |
+| 12-07 22:01 | eSoccer Game | Flamengo (Bradley) | ✘ | — | — | In play | — |
+| 12-07 22:01 | eSoccer Game | Chelsea (Adri) | ✘ | — | — | In play | — |
+| 12-07 21:59 | ITF Men's Singles Match | Diego Giraldo | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 21:51 | Counter-Strike 2 Game | Alliance | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 21:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 21:50 | eSoccer Game | Manchester City (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 21:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:47 | ITF Women's Singles Match | Ashleigh Harvey | ✘ | — | — | In play | — |
-| 12-07 21:47 | eSoccer Game | Chelsea (Adri) | ✘ | — | — | In play | — |
-| 12-07 21:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 21:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 21:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 21:47 | eSoccer Game | Chelsea (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 21:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 21:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 21:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:44 | eBasketball Game | Indiana Pacers (Tyler) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 21:44 | eSoccer Game | Sunderland (Bony) | ✘ | — | — | In play | — |
-| 12-07 21:43 | eSoccer Game | Manchester City (Eder) | ✘ | — | — | In play | — |
+| 12-07 21:44 | eSoccer Game | Sunderland (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 21:43 | eSoccer Game | Manchester City (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:42 | ITF Men's Singles Match | Rodrigo Varillas | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:41 | Serie A Game | Tie | ✔ | 90'+2' · CAG 1 - FIO 2 | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 21:41 | eSoccer Game | FC Bayern (Mantis) | ✘ | — | — | In play | — |
+| 12-07 21:41 | eSoccer Game | FC Bayern (Mantis) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-07 21:38 | Serie C Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:37 | Ligue 2 Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:32 | eSoccer Game | Leverkusen (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:32 | eBasketball Game | Denver Nuggets (Jimmy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:30 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 21:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 21:30 | Serie A Game | Cagliari | ✔ | 81' · CAG 1 - FIO 2 | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 21:30 | Dota 2 Game | Amaru Gaming | ✘ | — | — | In play | — |
-| 12-07 21:29 | eSoccer Game | Manchester City (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 21:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 21:29 | eSoccer Game | Chelsea (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 21:29 | eSoccer Game | Everton (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 21:29 | La Liga Game | Tie | ✔ | 68' · MCF 1 - SEV 3 | — | In play | — |
-| 12-07 21:29 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
