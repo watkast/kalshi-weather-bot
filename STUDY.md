@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 6, 6:26 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 6, 6:37 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 85837 | 4693 | 23 (0%) | 1.1% | -$381.95 (-54%) | Hold to the end: -$381.95 (-54%) |
+| 85851 | 4693 | 23 (0%) | 1.1% | -$381.95 (-54%) | Hold to the end: -$381.95 (-54%) |
 
-*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 37. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4693 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 81119 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 81121 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -97,7 +97,7 @@
 | eBasketball Game | ✘ | 4126 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 2110 | 4 | 6% | 3% | -82% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2111 | 4 | 6% | 3% | -82% | -90% | 12 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1308 | 5 | 19% | 8% | -64% | -67% | 22 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
@@ -277,9 +277,9 @@
 | DFB Pokal Game | ✘ | 32 | 0 | 16% | 6% | -100% | -73% | 18 min |
 | Belgium Challenger Pro League Game | ✘ | 32 | 2 | 16% | 9% | +483% | -73% | 7 min |
 | EuroBasket (W) Game | ✘ | 31 | 0 | 10% | 0% | -100% | -83% | 11 min |
+| Venezuelan Winter League (LVBP) | ✘ | 31 | 0 | 0% | 0% | -100% | -100% | 52 min |
 | Slovakian Cup Game | ✘ | 30 | 0 | 7% | 3% | -100% | -88% | 16 min |
 | Men's Iceland Basketball Premier League Game | ✘ | 30 | 1 | 17% | 10% | +211% | -71% | 8 min |
-| Venezuelan Winter League (LVBP) | ✘ | 30 | 0 | 0% | 0% | -100% | -100% | 51 min |
 | ATP Challenger Singles Match  | ✘ | 29 | 0 | 7% | 0% | -100% | -88% | 9 min |
 | Ukrainian Premier League Game | ✘ | 28 | 0 | 4% | 0% | -100% | -94% | 14 min |
 | EuroLeague (W) Game | ✘ | 26 | 0 | 8% | 0% | -100% | -87% | 17 min |
@@ -401,6 +401,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-07 01:37 | eFootball Game | Chicago (Charlie) | ✘ | — | — | In play | — |
+| 12-07 01:34 | Men's College Basketball Game | Missouri St. | ✘ | — | — | In play | — |
+| 12-07 01:33 | eBasketball Game | Dallas Mavericks (Tatum) | ✘ | — | — | In play | — |
+| 12-07 01:32 | eSoccer Game | São Paulo (Nazario) | ✘ | — | — | In play | — |
+| 12-07 01:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 01:32 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | — | In play | — |
+| 12-07 01:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 01:31 | NBA Game | New York | ✔ | 22.0 - 4th · WSH 111 - NY 105 | — | In play | — |
+| 12-07 01:31 | Liga Nacional de Basquetbol Game | CA San Lorenzo de Almagro | ✘ | — | — | In play | — |
+| 12-07 01:31 | eSoccer Game | Estudiantes (Leo) | ✘ | — | — | In play | — |
+| 12-07 01:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 01:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 01:31 | eBasketball Game | New Orleans Pelicans (Jalen) | ✘ | — | — | In play | — |
+| 12-07 01:29 | eSoccer Game | Paris Saint-Germain (Adri) | ✘ | — | — | In play | — |
 | 12-07 01:24 | Liga DIMAYOR Game | Tie | ✘ | — | — | In play | — |
 | 12-07 01:23 | Major League Soccer Game | Reg Time: Tie | ✔ | 82' · SJ 2 - VAN 4 | — | In play | — |
 | 12-07 01:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -411,26 +425,12 @@
 | 12-07 01:18 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 01:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 01:16 | ITF Men's Singles Match | Leo Hsu | ✘ | — | — | In play | — |
-| 12-07 01:14 | Counter-Strike 2 Game | Procyon Gaming | ✘ | — | — | In play | — |
+| 12-07 01:14 | Counter-Strike 2 Game | Procyon Gaming | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 01:12 | Liga DIMAYOR Game | Atletico Nacional | ✘ | — | — | In play | — |
 | 12-07 01:12 | eFootball Game | Chicago (Marlon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 01:11 | Colombian Winter League (LPB) | Vaqueros de Montería | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 01:10 | NBA Game | Cleveland | ✔ | 6:26 - 4th · ORL 98 - CLE 82 | — | In play | — |
 | 12-07 01:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 01:05 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 01:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 01:04 | eSoccer Game | Universitario (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 01:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 01:04 | eBasketball Game | New York Knicks (Tatum) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 01:04 | eSoccer Game | Botafogo (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 01:04 | eBasketball Game | Golden State Warriors (Dirk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 01:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 01:02 | eSoccer Game | Paris Saint-Germain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 00:55 | eSoccer Game | Getafe CF (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 00:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 00:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 00:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 00:51 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
