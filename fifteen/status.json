@@ -1,9 +1,9 @@
 {
- "saved_at": "2026-12-07T17:08:46+00:00",
+ "saved_at": "2026-12-07T17:19:20+00:00",
  "series": 51,
  "markets_watched": 28,
  "batch_lookup": true,
- "bets": 75533,
+ "bets": 75552,
  "open": 0,
  "coinbase_spot": {
   "ZEC": true,
