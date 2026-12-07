@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Mon Dec 7, 1:31 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Mon Dec 7, 1:42 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 75436 | 75385 | 274 (0%) | 1.07% | -$5,272.00 (-58%) | Hold to the close: -$5,272.00 (-58%) |
+| 75440 | 75385 | 274 (0%) | 1.07% | -$5,272.00 (-58%) | Hold to the close: -$5,272.00 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 10. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,10 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/7 1:42:20 AM | USDJPY | UP | 2.6 min | — | — | In play | — |
+| 12/7 1:41:16 AM | BNB | DOWN | 3.7 min | +0.329% | — | In play | — |
+| 12/7 1:39:24 AM | DOGE | DOWN | 5.6 min | +0.838% | — | In play | — |
+| 12/7 1:36:56 AM | XRP | DOWN | 8.1 min | +1.267% | — | In play | — |
 | 12/7 1:29:45 AM | GOLD | DOWN | 14 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/7 1:29:45 AM | SILVER | UP | 14 sec | — | 1¢ | ❌ Lost | -$0.15 |
 | 12/7 1:29:27 AM | DOGE | DOWN | 32 sec | +0.217% | 0¢ | ❌ Lost | $0.00 |
@@ -216,10 +220,6 @@
 | 12/7 1:14:49 AM | USDJPY | UP | 10 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/7 1:14:49 AM | 2YRRATE | UP | 10 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/7 1:14:15 AM | NATGAS | UP | 44 sec | — | 1¢ | ❌ Lost | -$0.15 |
-| 12/7 1:13:23 AM | NEAR | DOWN | 1.6 min | +0.422% | 1¢ | ❌ Lost | -$0.15 |
-| 12/7 1:12:51 AM | HYPE | DOWN | 2.1 min | +0.397% | 1¢ | ❌ Lost | -$0.15 |
-| 12/7 1:12:36 AM | PALLADIUM | DOWN | 2.4 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/7 1:12:36 AM | BNB | DOWN | 2.4 min | +0.313% | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
