@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Dec 6, 6:01 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Dec 6, 6:12 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 74884 | 74833 | 274 (0%) | 1.07% | -$5,205.55 (-58%) | Hold to the close: -$5,205.55 (-58%) |
+| 74888 | 74833 | 274 (0%) | 1.07% | -$5,205.55 (-58%) | Hold to the close: -$5,205.55 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 10. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,10 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/6 6:11:51 PM | SILVER | UP | 3.1 min | — | — | In play | — |
+| 12/6 6:09:54 PM | ETH | UP | 5.1 min | -0.871% | — | In play | — |
+| 12/6 6:09:22 PM | COPPER | UP | 5.6 min | — | — | In play | — |
+| 12/6 6:06:34 PM | EURUSD | DOWN | 8.4 min | — | — | In play | — |
 | 12/6 5:59:55 PM | NATGAS | DOWN | 4 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/6 5:58:48 PM | COPPER | UP | 71 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/6 5:58:48 PM | AUDUSD | UP | 71 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -216,10 +220,6 @@
 | 12/6 5:44:38 PM | PALLADIUM | UP | 22 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/6 5:44:18 PM | WTI | DOWN | 42 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/6 5:44:18 PM | NATGAS | UP | 42 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/6 5:44:18 PM | BRENT | DOWN | 42 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/6 5:44:02 PM | ZEC | DOWN | 58 sec | +0.358% | 0¢ | ❌ Lost | $0.00 |
-| 12/6 5:44:02 PM | DOGE | DOWN | 58 sec | +0.199% | 1¢ | ❌ Lost | -$0.15 |
-| 12/6 5:43:31 PM | BNB | DOWN | 88 sec | +0.150% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
