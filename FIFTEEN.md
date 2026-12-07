@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Dec 6, 7:46 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Dec 6, 7:57 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 75019 | 74968 | 274 (0%) | 1.07% | -$5,221.45 (-58%) | Hold to the close: -$5,221.45 (-58%) |
+| 75022 | 74968 | 274 (0%) | 1.07% | -$5,221.45 (-58%) | Hold to the close: -$5,221.45 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/6 7:56:37 PM | XRP | DOWN | 3.4 min | +0.490% | — | In play | — |
+| 12/6 7:56:21 PM | DOGE | DOWN | 3.6 min | +0.550% | — | In play | — |
+| 12/6 7:55:44 PM | ETH | DOWN | 4.3 min | +0.535% | — | In play | — |
 | 12/6 7:44:59 PM | GOLD | UP | 0 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/6 7:44:59 PM | DOGE | UP | 0 sec | -0.053% | 0¢ | ❌ Lost | $0.00 |
 | 12/6 7:44:59 PM | ETH | DOWN | 0 sec | +0.033% | 0¢ | ❌ Lost | $0.00 |
@@ -217,9 +220,6 @@
 | 12/6 7:29:47 PM | SILVER | UP | 12 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/6 7:29:47 PM | BTC | DOWN | 12 sec | -0.044% | 1¢ | ❌ Lost | -$0.15 |
 | 12/6 7:29:29 PM | DOGE | UP | 31 sec | -0.095% | 1¢ | ❌ Lost | -$0.15 |
-| 12/6 7:29:29 PM | BNB | UP | 31 sec | -0.164% | 1¢ | ❌ Lost | -$0.15 |
-| 12/6 7:29:29 PM | WTI | DOWN | 31 sec | — | 0¢ | ❌ Lost | $0.00 |
-| 12/6 7:29:13 PM | NEAR | UP | 47 sec | -0.420% | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
