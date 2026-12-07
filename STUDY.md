@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 7, 11:36 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 7, 11:47 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 86431 | 4711 | 23 (0%) | 1.1% | -$384.65 (-54%) | Hold to the end: -$384.65 (-54%) |
+| 86443 | 4711 | 23 (0%) | 1.1% | -$384.65 (-54%) | Hold to the end: -$384.65 (-54%) |
 
-*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 41. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4711 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 81685 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 81691 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,12 +92,12 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 41778 | 37 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 41780 | 37 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4167 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 2123 | 4 | 6% | 3% | -82% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2124 | 4 | 6% | 3% | -82% | -90% | 12 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1312 | 5 | 19% | 8% | -64% | -67% | 22 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
@@ -106,7 +106,7 @@
 | College Football Game | partly | 791 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 529 | 2 | 6% | 3% | -65% | -90% | 8 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
-| Dota 2 Game | ✘ | 506 | 1 | 1% | 1% | -82% | -98% | 31 min |
+| Dota 2 Game | ✘ | 507 | 1 | 1% | 1% | -82% | -98% | 31 min |
 | Women's College Volleyball Match | ✘ | 492 | 2 | 3% | 2% | -62% | -94% | 63 min |
 | Men's T20 Cricket Match | ✘ | 477 | 2 | 14% | 6% | -61% | -75% | 27 min |
 | NHL Game | ✔ | 433 | 4 | 15% | 8% | -14% | -74% | 5 min |
@@ -229,10 +229,10 @@
 | Egyptian Premier League Game | ✘ | 64 | 0 | 14% | 6% | -100% | -76% | 8 min |
 | Austrian Bundesliga Game | ✘ | 64 | 0 | 11% | 5% | -100% | -81% | 12 min |
 | Australia NBL Game | ✘ | 63 | 0 | 6% | 5% | -100% | -89% | 10 min |
+| ITF Women's Singles Match | ✘ | 63 | 0 | 19% | 11% | -100% | -67% | 10 min |
 | Czech NBL Game | ✘ | 62 | 0 | 3% | 2% | -100% | -94% | 15 min |
 | LNB Elite Game | ✘ | 62 | 0 | 2% | 0% | -100% | -97% | 9 min |
 | Chinese Super League Game | ✘ | 62 | 1 | 11% | 6% | +51% | -80% | 19 min |
-| ITF Women's Singles Match | ✘ | 61 | 0 | 18% | 11% | -100% | -69% | 10 min |
 | Indian Super League Game | ✘ | 60 | 0 | 13% | 5% | -100% | -77% | 10 min |
 | Korea KBL Game | ✘ | 59 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Liga Nacional de Basquetbol Game | ✘ | 59 | 0 | 2% | 0% | -100% | -97% | 7 min |
@@ -401,9 +401,21 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-07 18:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 18:45 | Super League Greece Game | Atromitos Athinon | ✘ | — | — | In play | — |
+| 12-07 18:45 | Liga Leumit Game | Hapoel Kfar Shelem | ✘ | — | — | In play | — |
+| 12-07 18:44 | Czech NBL Game | BK Olomoucko | ✘ | — | — | In play | — |
+| 12-07 18:44 | eSoccer Game | Real Madrid (Mantis) | ✘ | — | — | In play | — |
+| 12-07 18:44 | Romanian Liga I Game | Otelul Galati | ✘ | — | — | In play | — |
+| 12-07 18:43 | Liga Leumit Game | M. Herzliya | ✘ | — | — | In play | — |
+| 12-07 18:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 18:43 | TFF 1. Lig Game | Pendik | ✘ | — | — | In play | — |
+| 12-07 18:43 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
+| 12-07 18:42 | TFF 1. Lig Game | Tie | ✘ | — | — | In play | — |
+| 12-07 18:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-07 18:35 | Danish Superliga Game | Soenderjyske | ✘ | — | — | In play | — |
 | 12-07 18:34 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | — | In play | — |
-| 12-07 18:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 18:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 18:30 | Croatia HNL Game | Tie | ✘ | — | — | In play | — |
 | 12-07 18:30 | AFC Champions League Game | Al Quwa Al Jawiya | ✘ | — | — | In play | — |
 | 12-07 18:29 | ATP Challenger Singles Match  | Guillermo Tunas | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -413,24 +425,12 @@
 | 12-07 18:28 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 18:28 | eSoccer Game | RC Lens (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 18:26 | Croatia HNL Game | Lokomotiva | ✘ | — | — | In play | — |
-| 12-07 18:25 | eSoccer Game | Liverpool (NINJA) | ✘ | — | — | In play | — |
+| 12-07 18:25 | eSoccer Game | Liverpool (NINJA) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-07 18:22 | Israel Super League Game | Hapoel Tel-Aviv | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:21 | Counter-Strike 2 Game | BakS eSports | ✘ | — | — | In play | — |
-| 12-07 18:19 | ITF Women's Singles Match | Eleonora Doneda | ✘ | — | — | In play | — |
+| 12-07 18:21 | Counter-Strike 2 Game | BakS eSports | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 18:19 | ITF Women's Singles Match | Eleonora Doneda | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 18:17 | eSoccer Game | Arsenal (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 18:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:16 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:16 | eSoccer Game | Manchester Utd (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:16 | eSoccer Game | Spurs (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:16 | eSoccer Game | Chelsea (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:16 | eSoccer Game | Crystal Palace (Hurricane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:14 | Italy Serie A (W) Game | Famila Wuber Schio | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:14 | eSoccer Game | Paris Saint-Germain (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:14 | Liga Leumit Game | Tie | ✘ | — | — | In play | — |
-| 12-07 18:12 | TFF 1. Lig Game | Van | ✘ | — | — | In play | — |
-| 12-07 18:12 | Liga Leumit Game | Kabilio Jaffa | ✘ | — | — | In play | — |
 
 ## Raw data
 
