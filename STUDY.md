@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 7, 2:14 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 7, 2:24 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 86633 | 4717 | 23 (0%) | 1.1% | -$385.55 (-54%) | Hold to the end: -$385.55 (-54%) |
+| 86643 | 4717 | 23 (0%) | 1.1% | -$385.55 (-54%) | Hold to the end: -$385.55 (-54%) |
 
-*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 34. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4717 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 81885 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 81892 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 41881 | 38 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 41885 | 38 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4175 | 9 | 5% | 2% | -80% | -90% | 3 min |
+| eBasketball Game | ✘ | 4176 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2134 | 4 | 6% | 3% | -83% | -90% | 12 min |
@@ -102,7 +102,7 @@
 | Men's College Basketball Game | partly | 1312 | 5 | 19% | 8% | -64% | -67% | 22 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Women's College Basketball Game | partly | 1230 | 4 | 14% | 6% | -70% | -76% | 28 min |
-| eFootball Game | ✘ | 1073 | 3 | 3% | 2% | -74% | -96% | 2 min |
+| eFootball Game | ✘ | 1074 | 3 | 3% | 2% | -74% | -96% | 2 min |
 | College Football Game | partly | 791 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 529 | 2 | 6% | 3% | -65% | -90% | 8 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -225,10 +225,10 @@
 | Slovenian Prva Liga Game | ✘ | 67 | 0 | 9% | 1% | -100% | -84% | 12 min |
 | EFL League Two Game | ✔ | 67 | 0 | 7% | 3% | -100% | -87% | 5 min |
 | Italy Serie A Game | ✘ | 66 | 0 | 3% | 2% | -100% | -95% | 8 min |
+| ITF Women's Singles Match | ✘ | 65 | 0 | 18% | 11% | -100% | -68% | 10 min |
 | Venezuela Liga FUTVE game | ✘ | 64 | 0 | 19% | 11% | -100% | -68% | 8 min |
 | Egyptian Premier League Game | ✘ | 64 | 0 | 14% | 6% | -100% | -76% | 8 min |
 | Austrian Bundesliga Game | ✘ | 64 | 0 | 11% | 5% | -100% | -81% | 12 min |
-| ITF Women's Singles Match | ✘ | 64 | 0 | 19% | 11% | -100% | -68% | 10 min |
 | Australia NBL Game | ✘ | 63 | 0 | 6% | 5% | -100% | -89% | 10 min |
 | Czech NBL Game | ✘ | 63 | 0 | 3% | 2% | -100% | -94% | 15 min |
 | LNB Elite Game | ✘ | 62 | 0 | 2% | 0% | -100% | -97% | 9 min |
@@ -401,14 +401,24 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-07 21:13 | eSoccer Game | United States (Demi) | ✘ | — | — | In play | — |
-| 12-07 21:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 21:12 | eBasketball Game | Indiana Pacers (Walt) | ✘ | — | — | In play | — |
+| 12-07 21:24 | Liga Portugal Game | Moreirense | ✘ | — | — | In play | — |
+| 12-07 21:23 | ITF Women's Singles Match | Mia chang yuk shan | ✘ | — | — | In play | — |
+| 12-07 21:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 21:19 | eSoccer Game | Benfica (NINJA) | ✘ | — | — | In play | — |
+| 12-07 21:16 | eSoccer Game | Sunderland (Eder) | ✘ | — | — | In play | — |
+| 12-07 21:15 | eSoccer Game | Chelsea (Hurricane) | ✘ | — | — | In play | — |
+| 12-07 21:14 | eSoccer Game | Everton (Holis) | ✘ | — | — | In play | — |
+| 12-07 21:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 21:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 21:14 | eSoccer Game | England (Trinity) | ✘ | — | — | In play | — |
+| 12-07 21:13 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 21:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 21:12 | eBasketball Game | Indiana Pacers (Walt) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:11 | La Liga Game | Malaga | ✔ | 49' · MCF 1 - SEV 2 | — | In play | — |
-| 12-07 21:10 | eFootball Game | Atlanta (Mace) | ✘ | — | — | In play | — |
+| 12-07 21:10 | eFootball Game | Atlanta (Mace) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:09 | Dota 2 Game | CyberHero | ✘ | — | — | In play | — |
-| 12-07 21:05 | eSoccer Game | Manchester City (NINJA) | ✘ | — | — | In play | — |
-| 12-07 21:05 | eSoccer Game | FC Bayern (Mantis) | ✘ | — | — | In play | — |
+| 12-07 21:05 | eSoccer Game | Manchester City (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 21:05 | eSoccer Game | FC Bayern (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:04 | Counter-Strike 2 Game | FORZE Reload | ✘ | — | — | In play | — |
 | 12-07 21:04 | Counter-Strike 2 Game | RED Canids Academy | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -421,16 +431,6 @@
 | 12-07 21:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:01 | eSoccer Game | Portugal (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 20:59 | Dota 2 Game | PARIVISION | ✘ | — | — | In play | — |
-| 12-07 20:56 | NHL Game | New York I | ✔ | In SO · COL 1 - NYI 1 | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 20:55 | Eerste Divisie Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 20:54 | ITF Women's Singles Match | Laura Goncalves Portela Borges | ✘ | — | — | In play | — |
-| 12-07 20:54 | Counter-Strike 2 Game | Lazer Cats | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 20:53 | eFootball Game | Tampa Bay (Mace) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 20:52 | Eerste Divisie Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 20:52 | eSoccer Game | Leverkusen (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 20:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 20:49 | Eerste Divisie Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
