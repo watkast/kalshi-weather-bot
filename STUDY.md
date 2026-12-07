@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 6, 6:47 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 6, 6:58 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 85862 | 4697 | 23 (0%) | 1.1% | -$382.55 (-54%) | Hold to the end: -$382.55 (-54%) |
+| 85866 | 4697 | 23 (0%) | 1.1% | -$382.55 (-54%) | Hold to the end: -$382.55 (-54%) |
 
-*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4697 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 81139 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 81144 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 41385 | 35 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 41389 | 35 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4128 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -110,7 +110,7 @@
 | Women's College Volleyball Match | ✘ | 492 | 2 | 3% | 2% | -62% | -94% | 63 min |
 | Men's T20 Cricket Match | ✘ | 476 | 2 | 14% | 6% | -61% | -75% | 27 min |
 | NHL Game | ✔ | 429 | 4 | 15% | 8% | -13% | -74% | 5 min |
-| AHL Game | ✘ | 353 | 0 | 4% | 2% | -100% | -94% | 6 min |
+| AHL Game | ✘ | 354 | 0 | 4% | 2% | -100% | -94% | 6 min |
 | College Hockey Game | ✘ | 351 | 0 | 1% | 0% | -100% | -99% | 18 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | NBA Game | partly | 341 | 0 | 19% | 8% | -100% | -66% | 10 min |
@@ -401,11 +401,15 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-07 01:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 01:44 | eSoccer Game | Estudiantes (Thomas) | ✘ | — | — | In play | — |
-| 12-07 01:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 01:44 | eSoccer Game | Botafogo (Francesco) | ✘ | — | — | In play | — |
-| 12-07 01:43 | AHL Game | Ontario Reign | ✘ | — | — | In play | — |
+| 12-07 01:56 | Mexican Pacific League | Aguilas de Mexicali | ✘ | — | — | In play | — |
+| 12-07 01:53 | eSoccer Game | Sevilla FC (Dzen) | ✘ | — | — | In play | — |
+| 12-07 01:53 | eSoccer Game | Real Madrid (Ryft) | ✘ | — | — | In play | — |
+| 12-07 01:48 | Valorant game winner | Fuego | ✘ | — | — | In play | — |
+| 12-07 01:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 01:44 | eSoccer Game | Estudiantes (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 01:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 01:44 | eSoccer Game | Botafogo (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 01:43 | AHL Game | Ontario Reign | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 01:40 | ITF Women's Singles Match | Sarah Munroe | ✘ | — | — | In play | — |
 | 12-07 01:40 | ITF Men's Singles Match | Riley Breen | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 01:38 | eSoccer Game | Real Betis (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -427,10 +431,6 @@
 | 12-07 01:31 | eBasketball Game | New Orleans Pelicans (Jalen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 01:29 | eSoccer Game | Paris Saint-Germain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 01:24 | Liga DIMAYOR Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 01:23 | Major League Soccer Game | Reg Time: Tie | ✔ | 82' · SJ 2 - VAN 4 | 1¢ | ❌ Lost | -$0.15 |
-| 12-07 01:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 01:19 | Major League Soccer Game | Reg Time: San Jose | ✔ | 77' · SJ 2 - VAN 3 | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 01:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
