@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 6, 6:16 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 6, 6:26 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 85827 | 4693 | 23 (0%) | 1.1% | -$381.95 (-54%) | Hold to the end: -$381.95 (-54%) |
+| 85837 | 4693 | 23 (0%) | 1.1% | -$381.95 (-54%) | Hold to the end: -$381.95 (-54%) |
 
-*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4693 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 81110 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 81119 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 41369 | 35 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 41375 | 35 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4126 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -279,7 +279,7 @@
 | EuroBasket (W) Game | ✘ | 31 | 0 | 10% | 0% | -100% | -83% | 11 min |
 | Slovakian Cup Game | ✘ | 30 | 0 | 7% | 3% | -100% | -88% | 16 min |
 | Men's Iceland Basketball Premier League Game | ✘ | 30 | 1 | 17% | 10% | +211% | -71% | 8 min |
-| Venezuelan Winter League (LVBP) | ✘ | 29 | 0 | 0% | 0% | -100% | -100% | 52 min |
+| Venezuelan Winter League (LVBP) | ✘ | 30 | 0 | 0% | 0% | -100% | -100% | 51 min |
 | ATP Challenger Singles Match  | ✘ | 29 | 0 | 7% | 0% | -100% | -88% | 9 min |
 | Ukrainian Premier League Game | ✘ | 28 | 0 | 4% | 0% | -100% | -94% | 14 min |
 | EuroLeague (W) Game | ✘ | 26 | 0 | 8% | 0% | -100% | -87% | 17 min |
@@ -336,11 +336,11 @@
 | Romania Division A Game | ✘ | 8 | 0 | 0% | 0% | -100% | -100% | 16 min |
 | Padel Match | ✘ | 8 | 0 | 0% | 0% | -100% | -100% | 2 min |
 | France National Division 1 Game | ✘ | 8 | 0 | 0% | 0% | -100% | -100% | 6 min |
+| Colombian Winter League (LPB) | ✘ | 8 | 0 | 0% | 0% | -100% | -100% | 18 min |
 | Professional Football Game | ✔ | 6 | 0 | 17% | 0% | -100% | -71% | 6 min |
 | Bosnia Division I Game | ✘ | 6 | 0 | 0% | 0% | -100% | -100% | 166 min |
 | Japan J League Cup Game | ✘ | 6 | 0 | 0% | 0% | -100% | -100% | 4 min |
 | Davis Cup Match | ✘ | 6 | 0 | 33% | 0% | -100% | -42% | 11 min |
-| Colombian Winter League (LPB) | ✘ | 6 | 0 | 0% | 0% | -100% | -100% | 18 min |
 | National Lacrosse League Game | ✘ | 6 | 0 | 0% | 0% | -100% | -100% | 107 min |
 | Womens TGL Match | ✘ | 5 | 0 | 0% | 0% | -100% | -100% | 51 min |
 | Men's Rugby Union Nations Championship Match | ✘ | 5 | 0 | 0% | 0% | -100% | -100% | 52 min |
@@ -401,10 +401,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-07 01:24 | Liga DIMAYOR Game | Tie | ✘ | — | — | In play | — |
+| 12-07 01:23 | Major League Soccer Game | Reg Time: Tie | ✔ | 82' · SJ 2 - VAN 4 | — | In play | — |
+| 12-07 01:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 01:19 | Major League Soccer Game | Reg Time: San Jose | ✔ | 77' · SJ 2 - VAN 3 | — | In play | — |
+| 12-07 01:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 01:18 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 01:18 | eSoccer Game | Estudiantes (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 01:18 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 01:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 01:16 | ITF Men's Singles Match | Leo Hsu | ✘ | — | — | In play | — |
 | 12-07 01:14 | Counter-Strike 2 Game | Procyon Gaming | ✘ | — | — | In play | — |
 | 12-07 01:12 | Liga DIMAYOR Game | Atletico Nacional | ✘ | — | — | In play | — |
 | 12-07 01:12 | eFootball Game | Chicago (Marlon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 01:11 | Colombian Winter League (LPB) | Vaqueros de Montería | ✘ | — | — | In play | — |
+| 12-07 01:11 | Colombian Winter League (LPB) | Vaqueros de Montería | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 01:10 | NBA Game | Cleveland | ✔ | 6:26 - 4th · ORL 98 - CLE 82 | — | In play | — |
 | 12-07 01:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 01:05 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -421,16 +431,6 @@
 | 12-07 00:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 00:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 00:51 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 00:51 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 00:51 | NHL Game | Nashville | ✔ | 3:14 - OT · NSH 4 - STL 4 | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 00:50 | eSoccer Game | Universitario (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 00:49 | eSoccer Game | Paris Saint-Germain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 00:49 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 00:49 | Colombian Winter League (LPB) | Toros de Sincelejo | ✘ | — | — | In play | — |
-| 12-07 00:46 | eSoccer Game | Flamengo (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 00:46 | Mexican Pacific League | Charros de Jalisco | ✘ | — | — | In play | — |
-| 12-07 00:41 | ITF Women's Singles Match | Elena Tiutrina | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 00:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
