@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 7, 12:30 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 7, 12:40 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 86167 | 4709 | 23 (0%) | 1.1% | -$384.35 (-54%) | Hold to the end: -$384.35 (-54%) |
+| 86172 | 4709 | 23 (0%) | 1.1% | -$384.35 (-54%) | Hold to the end: -$384.35 (-54%) |
 
-*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 22. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4709 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 81433 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 81441 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 41592 | 36 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 41600 | 36 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4150 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -401,15 +401,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-07 07:40 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | — | In play | — |
+| 12-07 07:40 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 07:39 | eBasketball Game | New Orleans Pelicans (Wemby) | ✘ | — | — | In play | — |
+| 12-07 07:33 | eFootball Game | Detroit (Lamar) | ✘ | — | — | In play | — |
+| 12-07 07:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-07 07:29 | eSoccer Game | Stade Brestois 29 (Nyvex) | ✘ | — | — | In play | — |
-| 12-07 07:29 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | — | In play | — |
-| 12-07 07:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 07:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 07:26 | eSoccer Game | Real Betis (Pedri) | ✘ | — | — | In play | — |
-| 12-07 07:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 07:25 | eSoccer Game | Sevilla FC (Declan) | ✘ | — | — | In play | — |
-| 12-07 07:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 07:24 | eSoccer Game | Arsenal (Alicia) | ✘ | — | — | In play | — |
+| 12-07 07:29 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 07:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 07:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 07:26 | eSoccer Game | Real Betis (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 07:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 07:25 | eSoccer Game | Sevilla FC (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 07:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 07:24 | eSoccer Game | Arsenal (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 07:17 | eSoccer Game | Rennes (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 07:17 | eSoccer Game | Nantes (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 07:14 | eBasketball Game | Dallas Mavericks (Rodzilla) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
@@ -426,11 +431,6 @@
 | 12-07 07:05 | ITF Women's Singles Match | Jiho Shin | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-07 07:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 07:02 | eSoccer Game | AS Monaco (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 07:00 | eSoccer Game | Everton (Lucy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 07:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 06:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 06:59 | ITF Women's Singles Match | Sreemanya Reddy Anugonda | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-07 06:59 | eSoccer Game | Getafe CF (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
