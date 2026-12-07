@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 7, 1:01 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 7, 1:11 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 86194 | 4709 | 23 (0%) | 1.1% | -$384.35 (-54%) | Hold to the end: -$384.35 (-54%) |
+| 86205 | 4709 | 23 (0%) | 1.1% | -$384.35 (-54%) | Hold to the end: -$384.35 (-54%) |
 
-*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4709 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 81458 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 81468 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 41614 | 36 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 41622 | 36 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4152 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -102,7 +102,7 @@
 | Men's College Basketball Game | partly | 1311 | 5 | 19% | 8% | -64% | -67% | 22 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Women's College Basketball Game | partly | 1227 | 4 | 14% | 6% | -70% | -76% | 28 min |
-| eFootball Game | ✘ | 1065 | 3 | 3% | 2% | -74% | -96% | 2 min |
+| eFootball Game | ✘ | 1066 | 3 | 3% | 2% | -74% | -96% | 2 min |
 | College Football Game | partly | 791 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 529 | 2 | 6% | 3% | -65% | -90% | 8 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -270,7 +270,7 @@
 | Mexican Pacific League | ✘ | 37 | 0 | 0% | 0% | -100% | -100% | 3 min |
 | Japan NPB Game | ✘ | 36 | 0 | 0% | 0% | -100% | -100% | 2 min |
 | FA Cup Game | ✘ | 36 | 0 | 14% | 6% | -100% | -76% | 26 min |
-| ATP Challenger Singles Match  | ✘ | 35 | 0 | 9% | 3% | -100% | -85% | 9 min |
+| ATP Challenger Singles Match  | ✘ | 36 | 0 | 8% | 3% | -100% | -86% | 9 min |
 | Slovenia 1. SKL Game | ✘ | 34 | 0 | 3% | 3% | -100% | -95% | 15 min |
 | Malaysia Super League Game | ✘ | 34 | 0 | 6% | 0% | -100% | -90% | 9 min |
 | Liga Portugal 2 Game | ✘ | 34 | 0 | 9% | 6% | -100% | -85% | 12 min |
@@ -401,16 +401,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-07 08:01 | eFootball Game | Detroit (Lamar) | ✘ | — | — | In play | — |
-| 12-07 07:59 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 07:59 | ATP Challenger Singles Match  | Karan (IND) Singh | ✘ | — | — | In play | — |
-| 12-07 07:59 | eSoccer Game | Rennes (Arkon) | ✘ | — | — | In play | — |
-| 12-07 07:56 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 07:56 | eSoccer Game | Nantes (Lucy) | ✘ | — | — | In play | — |
-| 12-07 07:56 | eSoccer Game | Olympique de Marseille (Quinnie) | ✘ | — | — | In play | — |
-| 12-07 07:55 | eSoccer Game | Sevilla FC (Declan) | ✘ | — | — | In play | — |
-| 12-07 07:55 | eSoccer Game | Real Sociedad (Kylian) | ✘ | — | — | In play | — |
-| 12-07 07:54 | eSoccer Game | RCD Mallorca (Rooney) | ✘ | — | — | In play | — |
+| 12-07 08:11 | eBasketball Game | Los Angeles Lakers (Wemby) | ✘ | — | — | In play | — |
+| 12-07 08:10 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 08:10 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 08:10 | eSoccer Game | RCD Mallorca (Frenkie) | ✘ | — | — | In play | — |
+| 12-07 08:10 | eSoccer Game | Olympique de Marseille (Quinnie) | ✘ | — | — | In play | — |
+| 12-07 08:09 | eBasketball Game | Golden State Warriors (Rodzilla) | ✘ | — | — | In play | — |
+| 12-07 08:09 | ATP Challenger Singles Match  | Robert Strombachs | ✘ | — | — | In play | — |
+| 12-07 08:09 | eSoccer Game | Real Betis (Pedri) | ✘ | — | — | In play | — |
+| 12-07 08:09 | eSoccer Game | Real Madrid (Rooney) | ✘ | — | — | In play | — |
+| 12-07 08:09 | eSoccer Game | OL Lyonnes (Alicia) | ✘ | — | — | In play | — |
+| 12-07 08:09 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | — | In play | — |
+| 12-07 08:01 | eFootball Game | Detroit (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 07:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 07:59 | ATP Challenger Singles Match  | Karan (IND) Singh | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 07:59 | eSoccer Game | Rennes (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 07:56 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 07:56 | eSoccer Game | Nantes (Lucy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 07:56 | eSoccer Game | Olympique de Marseille (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 07:55 | eSoccer Game | Sevilla FC (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 07:55 | eSoccer Game | Real Sociedad (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 07:54 | eSoccer Game | RCD Mallorca (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 07:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 07:54 | eSoccer Game | OL Lyonnes (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 07:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -420,17 +431,6 @@
 | 12-07 07:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 07:41 | eSoccer Game | Real Madrid (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 07:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 07:41 | eSoccer Game | Spurs (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 07:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 07:41 | eSoccer Game | Sevilla FC (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 07:40 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 07:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 07:39 | eBasketball Game | New Orleans Pelicans (Wemby) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 07:33 | eFootball Game | Detroit (Lamar) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-07 07:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 07:29 | eSoccer Game | Stade Brestois 29 (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 07:29 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 07:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
