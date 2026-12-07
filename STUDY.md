@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 7, 2:45 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 7, 2:56 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 86674 | 4718 | 23 (0%) | 1.1% | -$385.70 (-55%) | Hold to the end: -$385.70 (-55%) |
+| 86680 | 4719 | 23 (0%) | 1.1% | -$385.85 (-55%) | Hold to the end: -$385.85 (-55%) |
 
 *In play right now: 36. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 4718 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 81920 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 4719 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 81925 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 23 | 0% | -$385.70 | -55% |
-| Sell at 2¢ | 668 | 14% | -$534.02 | -75% |
-| Sell at 3¢ | 477 | 10% | -$521.67 | -74% |
-| Sell at 5¢ | 317 | 7% | -$501.65 | -71% |
-| Sell at 10¢ | 139 | 3% | -$525.61 | -74% |
-| Sell at 25¢ | 54 | 1% | -$528.96 | -75% |
-| Sell at 50¢ | 38 | 1% | -$451.20 | -64% |
+| Hold to the end | 23 | 0% | -$385.85 | -55% |
+| Sell at 2¢ | 668 | 14% | -$534.17 | -75% |
+| Sell at 3¢ | 477 | 10% | -$521.82 | -74% |
+| Sell at 5¢ | 317 | 7% | -$501.80 | -71% |
+| Sell at 10¢ | 139 | 3% | -$525.76 | -74% |
+| Sell at 25¢ | 54 | 1% | -$529.11 | -75% |
+| Sell at 50¢ | 38 | 1% | -$451.35 | -64% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -94,7 +94,7 @@
 |---|---|---|---|---|---|---|---|---|
 | eSoccer Game | ✘ | 41903 | 38 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4176 | 9 | 5% | 2% | -80% | -90% | 3 min |
+| eBasketball Game | ✘ | 4178 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2136 | 4 | 6% | 3% | -83% | -90% | 12 min |
@@ -104,7 +104,7 @@
 | Women's College Basketball Game | partly | 1230 | 4 | 14% | 6% | -70% | -76% | 28 min |
 | eFootball Game | ✘ | 1075 | 3 | 3% | 2% | -74% | -95% | 2 min |
 | College Football Game | partly | 791 | 5 | 11% | 5% | -41% | -81% | 23 min |
-| Serie C Game | ✘ | 529 | 2 | 6% | 3% | -65% | -90% | 8 min |
+| Serie C Game | ✘ | 531 | 2 | 6% | 3% | -65% | -90% | 8 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Dota 2 Game | ✘ | 511 | 1 | 1% | 1% | -82% | -98% | 31 min |
 | Women's College Volleyball Match | ✘ | 492 | 2 | 3% | 2% | -62% | -94% | 63 min |
@@ -139,7 +139,7 @@
 | Eerste Divisie Game | ✘ | 160 | 0 | 10% | 5% | -100% | -83% | 12 min |
 | CONCACAF Nations League Game | partly | 156 | 2 | 20% | 8% | +20% | -66% | 20 min |
 | ATP Tennis Match | ✘ | 155 | 0 | 15% | 6% | -100% | -73% | 4 min |
-| Serie A Game | ✔ | 154 | 0 | 11% | 6% | -100% | -81% | 12 min |
+| Serie A Game | ✔ | 155 | 0 | 11% | 6% | -100% | -81% | 12 min |
 | Liiga Game | ✘ | 149 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Overwatch Game | ✘ | 146 | 0 | 2% | 1% | -100% | -96% | 6 min |
 | Liga MX Game | ✔ | 145 | 0 | 15% | 7% | -100% | -74% | 6 min |
@@ -309,10 +309,10 @@
 | EFL Cup Game | ✘ | 16 | 0 | 19% | 0% | -100% | -68% | 15 min |
 | Coppa Italia Lega Pro Game | ✘ | 16 | 0 | 6% | 6% | -100% | -89% | 9 min |
 | RAF Match Result | ✘ | 16 | 0 | 0% | 0% | -100% | -100% | 2815 min |
+| ITF Men's Singles Match | ✘ | 16 | 0 | 6% | 0% | -100% | -89% | 5 min |
 | Greek Cup Game | ✘ | 15 | 0 | 7% | 0% | -100% | -88% | 12 min |
 | Italy Serie A (W) Game | ✘ | 15 | 0 | 7% | 0% | -100% | -88% | 11 min |
 | Puerto Rican Winter League (LBPRC) | ✘ | 15 | 0 | 0% | 0% | -100% | -100% | 48 min |
-| ITF Men's Singles Match | ✘ | 15 | 0 | 7% | 0% | -100% | -88% | 6 min |
 | Australia A League Women Game | ✘ | 14 | 0 | 7% | 0% | -100% | -88% | 5 min |
 | Latvian-Estonian Basketball League Game | ✘ | 14 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | T10 Match | ✘ | 13 | 0 | 8% | 0% | -100% | -87% | 11 min |
@@ -380,7 +380,7 @@
 | Time left in game | Bets | ≥2¢ | ≥5¢ | Won | Sell@2¢ return |
 |---|---|---|---|---|---|
 | Under 5 min | 1690 | 4% | 1% | 0% | -94% |
-| 5–15 min | 1061 | 16% | 8% | 1% | -72% |
+| 5–15 min | 1062 | 16% | 8% | 1% | -72% |
 | 15–30 min | 756 | 24% | 12% | 1% | -59% |
 | 30–60 min | 588 | 20% | 12% | 1% | -65% |
 | Over 60 min | 592 | 22% | 10% | 0% | -61% |
@@ -401,23 +401,29 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-07 21:51 | Counter-Strike 2 Game | Alliance | ✘ | — | — | In play | — |
+| 12-07 21:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 21:50 | eSoccer Game | Manchester City (Maddy) | ✘ | — | — | In play | — |
+| 12-07 21:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 21:47 | ITF Women's Singles Match | Ashleigh Harvey | ✘ | — | — | In play | — |
+| 12-07 21:47 | eSoccer Game | Chelsea (Adri) | ✘ | — | — | In play | — |
 | 12-07 21:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-07 21:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-07 21:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 21:44 | eBasketball Game | Indiana Pacers (Tyler) | ✘ | — | — | In play | — |
+| 12-07 21:44 | eBasketball Game | Indiana Pacers (Tyler) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:44 | eSoccer Game | Sunderland (Bony) | ✘ | — | — | In play | — |
 | 12-07 21:43 | eSoccer Game | Manchester City (Eder) | ✘ | — | — | In play | — |
-| 12-07 21:42 | ITF Men's Singles Match | Rodrigo Varillas | ✘ | — | — | In play | — |
+| 12-07 21:42 | ITF Men's Singles Match | Rodrigo Varillas | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:41 | Serie A Game | Tie | ✔ | 90'+2' · CAG 1 - FIO 2 | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:41 | eSoccer Game | FC Bayern (Mantis) | ✘ | — | — | In play | — |
-| 12-07 21:38 | Serie C Game | Tie | ✘ | — | — | In play | — |
+| 12-07 21:38 | Serie C Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:37 | Ligue 2 Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:32 | eSoccer Game | Leverkusen (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 21:32 | eBasketball Game | Denver Nuggets (Jimmy) | ✘ | — | — | In play | — |
+| 12-07 21:32 | eBasketball Game | Denver Nuggets (Jimmy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:30 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 21:30 | Serie A Game | Cagliari | ✔ | 81' · CAG 1 - FIO 2 | — | In play | — |
+| 12-07 21:30 | Serie A Game | Cagliari | ✔ | 81' · CAG 1 - FIO 2 | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:30 | Dota 2 Game | Amaru Gaming | ✘ | — | — | In play | — |
 | 12-07 21:29 | eSoccer Game | Manchester City (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -425,12 +431,6 @@
 | 12-07 21:29 | eSoccer Game | Everton (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 21:29 | La Liga Game | Tie | ✔ | 68' · MCF 1 - SEV 3 | — | In play | — |
 | 12-07 21:29 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 21:29 | eSoccer Game | Portugal (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 21:29 | eFootball Game | Green Bay (Cooper) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-07 21:28 | Ligue 2 Game | Rodez | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-07 21:27 | Scottish Premiership Game | Tie | ✘ | — | — | In play | — |
-| 12-07 21:27 | Liga Portugal Game | Tie | ✘ | — | — | In play | — |
-| 12-07 21:27 | Serie C Game | Giugliano | ✘ | — | — | In play | — |
 
 ## Raw data
 
