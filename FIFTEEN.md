@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Mon Dec 7, 12:47 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Mon Dec 7, 12:58 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 75866 | 75815 | 274 (0%) | 1.07% | -$5,326.00 (-58%) | Hold to the close: -$5,326.00 (-58%) |
+| 75869 | 75815 | 274 (0%) | 1.07% | -$5,326.00 (-58%) | Hold to the close: -$5,326.00 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/7 12:57:58 PM | EURUSD | DOWN | 2.0 min | — | — | In play | — |
+| 12/7 12:57:07 PM | XRP | UP | 2.9 min | -0.303% | — | In play | — |
+| 12/7 12:56:51 PM | ETH | UP | 3.1 min | -0.361% | — | In play | — |
 | 12/7 12:44:45 PM | USDJPY | UP | 14 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/7 12:44:26 PM | GOLD | DOWN | 33 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/7 12:44:26 PM | SILVER | DOWN | 33 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 12/7 12:29:21 PM | ZEC | DOWN | 39 sec | +0.283% | 0¢ | ❌ Lost | $0.00 |
 | 12/7 12:29:21 PM | GBPUSD | UP | 39 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/7 12:29:21 PM | HYPE | DOWN | 39 sec | +0.025% | 1¢ | ❌ Lost | -$0.15 |
-| 12/7 12:29:21 PM | 5YRRATE | UP | 39 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/7 12:29:21 PM | 30YRRATE | UP | 39 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/7 12:28:44 PM | USDJPY | UP | 76 sec | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
