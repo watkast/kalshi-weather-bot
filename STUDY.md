@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 6, 8:53 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 6, 9:10 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 85969 | 4705 | 23 (0%) | 1.1% | -$383.75 (-54%) | Hold to the end: -$383.75 (-54%) |
+| 85984 | 4705 | 23 (0%) | 1.1% | -$383.75 (-54%) | Hold to the end: -$383.75 (-54%) |
 
-*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4705 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 81239 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 81249 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 41451 | 35 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 41459 | 35 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4136 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -275,9 +275,9 @@
 | Liga Portugal 2 Game | ✘ | 34 | 0 | 9% | 6% | -100% | -85% | 12 min |
 | Women's ODI Cricket Match | ✘ | 33 | 0 | 15% | 6% | -100% | -74% | 40 min |
 | DFB Pokal Game | ✘ | 32 | 0 | 16% | 6% | -100% | -73% | 18 min |
+| Venezuelan Winter League (LVBP) | ✘ | 32 | 0 | 0% | 0% | -100% | -100% | 51 min |
 | Belgium Challenger Pro League Game | ✘ | 32 | 2 | 16% | 9% | +483% | -73% | 7 min |
 | EuroBasket (W) Game | ✘ | 31 | 0 | 10% | 0% | -100% | -83% | 11 min |
-| Venezuelan Winter League (LVBP) | ✘ | 31 | 0 | 0% | 0% | -100% | -100% | 52 min |
 | Slovakian Cup Game | ✘ | 30 | 0 | 7% | 3% | -100% | -88% | 16 min |
 | Men's Iceland Basketball Premier League Game | ✘ | 30 | 1 | 17% | 10% | +211% | -71% | 8 min |
 | ATP Challenger Singles Match  | ✘ | 29 | 0 | 7% | 0% | -100% | -88% | 9 min |
@@ -345,6 +345,7 @@
 | National Lacrosse League Game | ✘ | 6 | 0 | 0% | 0% | -100% | -100% | 107 min |
 | Men's Rugby Union Nations Championship Match | ✘ | 5 | 0 | 0% | 0% | -100% | -100% | 52 min |
 | France Top 14 Rugby Match | ✘ | 5 | 0 | 0% | 0% | -100% | -100% | 25 min |
+| ITF Men's Singles Match | ✘ | 5 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Hungary NB I. A Game | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 9 min |
 | State Cup Game | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 137 min |
 | Scottish Cup Game | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 6 min |
@@ -352,7 +353,6 @@
 | Serbian Cup Game | ✘ | 4 | 0 | 25% | 25% | -100% | -57% | 12 min |
 | England Women League Cup Game | ✘ | 4 | 0 | 25% | 25% | -100% | -57% | 75 min |
 | Women's PPL Match | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 16 min |
-| ITF Men's Singles Match | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Denmark Basketligaen Game | ✘ | 3 | 0 | 33% | 0% | -100% | -42% | 38 min |
 | Club Friendlies | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 12 min |
 | USL Cup Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 2 min |
@@ -401,13 +401,28 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-07 03:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 03:51 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
-| 12-07 03:50 | ITF Men's Singles Match | Matthew Browning | ✘ | — | — | In play | — |
-| 12-07 03:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 03:49 | eSoccer Game | Leverkusen (Leo) | ✘ | — | — | In play | — |
-| 12-07 03:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 03:48 | eSoccer Game | Spain (Rose) | ✘ | — | — | In play | — |
+| 12-07 04:09 | NFL Game | Houston | ✔ | 0:03 - 4th · HOU 10 - PIT 13 | — | In play | — |
+| 12-07 04:08 | eSoccer Game | Chelsea (Dzen) | ✘ | — | — | In play | — |
+| 12-07 04:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 04:05 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
+| 12-07 04:05 | eSoccer Game | England (Mei) | ✘ | — | — | In play | — |
+| 12-07 04:03 | eSoccer Game | Dortmund (Leo) | ✘ | — | — | In play | — |
+| 12-07 04:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 04:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 04:03 | eSoccer Game | FC Augsburg (Nazario) | ✘ | — | — | In play | — |
+| 12-07 04:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 04:02 | eSoccer Game | Portugal (Adri) | ✘ | — | — | In play | — |
+| 12-07 04:01 | ITF Women's Singles Match | Tarita Hongsyok | ✘ | — | — | In play | — |
+| 12-07 04:01 | NBA Game | Sacramento | ✔ | 5:49 - 4th · SAC 86 - DEN 100 | — | In play | — |
+| 12-07 03:55 | eSoccer Game | Everton (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 03:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 03:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 03:51 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 03:50 | ITF Men's Singles Match | Matthew Browning | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 03:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 03:49 | eSoccer Game | Leverkusen (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 03:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 03:48 | eSoccer Game | Spain (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 03:40 | NHL Game | Buffalo | ✔ | 0:06 - 3rd · BUF 3 - SEA 4 | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 03:37 | eFootball Game | Houston (Marlon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 03:37 | eSoccer Game | Dortmund (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -416,21 +431,6 @@
 | 12-07 03:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 03:35 | eSoccer Game | FSV Mainz 05 (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 03:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:35 | eSoccer Game | Portugal (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:35 | eSoccer Game | Spain (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:33 | NHL Game | Winnipeg | ✔ | End of 3rd · WPG 3 - ANA 4 | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:33 | ITF Men's Singles Match | Ashwin Ryan Sharma | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:30 | ITF Women's Singles Match | Pei-Chi Lee | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:27 | eSoccer Game | Chelsea (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:26 | eBasketball Game | Los Angeles Lakers (Dirk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:24 | Counter-Strike 2 Game | Iowa Stormboar | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:22 | eSoccer Game | FSV Mainz 05 (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:22 | eBasketball Game | Brooklyn Nets (Conor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:21 | eSoccer Game | FC Augsburg (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 03:19 | ITF Women's Singles Match | Yuka Hosoki | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
