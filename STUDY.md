@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 6, 10:03 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 6, 10:14 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 86034 | 4709 | 23 (0%) | 1.1% | -$384.35 (-54%) | Hold to the end: -$384.35 (-54%) |
+| 86041 | 4709 | 23 (0%) | 1.1% | -$384.35 (-54%) | Hold to the end: -$384.35 (-54%) |
 
 *In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4709 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 81301 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 81308 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 41494 | 36 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 41500 | 36 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4140 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -278,9 +278,9 @@
 | Venezuelan Winter League (LVBP) | ✘ | 32 | 0 | 0% | 0% | -100% | -100% | 51 min |
 | Belgium Challenger Pro League Game | ✘ | 32 | 2 | 16% | 9% | +483% | -73% | 7 min |
 | EuroBasket (W) Game | ✘ | 31 | 0 | 10% | 0% | -100% | -83% | 11 min |
+| ATP Challenger Singles Match  | ✘ | 31 | 0 | 6% | 0% | -100% | -89% | 8 min |
 | Slovakian Cup Game | ✘ | 30 | 0 | 7% | 3% | -100% | -88% | 16 min |
 | Men's Iceland Basketball Premier League Game | ✘ | 30 | 1 | 17% | 10% | +211% | -71% | 8 min |
-| ATP Challenger Singles Match  | ✘ | 30 | 0 | 7% | 0% | -100% | -88% | 9 min |
 | Ukrainian Premier League Game | ✘ | 28 | 0 | 4% | 0% | -100% | -94% | 14 min |
 | EuroLeague (W) Game | ✘ | 26 | 0 | 8% | 0% | -100% | -87% | 17 min |
 | Bulgaria First League Game | ✘ | 26 | 0 | 15% | 12% | -100% | -73% | 8 min |
@@ -401,14 +401,21 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-07 05:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 05:01 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
-| 12-07 05:00 | eSoccer Game | Frankfurt (Thomas) | ✘ | — | — | In play | — |
-| 12-07 05:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 04:59 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 04:59 | eSoccer Game | Portugal (Adri) | ✘ | — | — | In play | — |
+| 12-07 05:13 | ATP Challenger Singles Match  | Yan Cheng Chen | ✘ | — | — | In play | — |
+| 12-07 05:13 | eSoccer Game | Portugal (Adri) | ✘ | — | — | In play | — |
+| 12-07 05:13 | eSoccer Game | Spain (Rose) | ✘ | — | — | In play | — |
+| 12-07 05:11 | eFootball Game | Dallas (Charlie) | ✘ | — | — | In play | — |
+| 12-07 05:10 | eBasketball Game | Indiana Pacers (Conor) | ✘ | — | — | In play | — |
+| 12-07 05:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 05:04 | eSoccer Game | Manchester Utd (Dzen) | ✘ | — | — | In play | — |
+| 12-07 05:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 05:01 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 05:00 | eSoccer Game | Frankfurt (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 05:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 04:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 04:59 | eSoccer Game | Portugal (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 04:59 | ITF Men's Singles Match | Eric Tripathi | ✘ | — | — | In play | — |
-| 12-07 04:56 | ATP Challenger Singles Match  | Veerawit Kamput | ✘ | — | — | In play | — |
+| 12-07 04:56 | ATP Challenger Singles Match  | Veerawit Kamput | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 04:54 | ITF Women's Singles Match | Yatawee Chimcham | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 04:53 | Counter-Strike 2 Game | Without a Roof | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 04:52 | ITF Women's Singles Match | Florentine Dekkers | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -424,13 +431,6 @@
 | 12-07 04:44 | Counter-Strike 2 Game | Overtake | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 04:44 | ATP Challenger Singles Match  | Corban Crowther | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 04:41 | eBasketball Game | Dallas Mavericks (Jalen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 04:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 04:36 | Women's T20 Match | Southern Jaguars | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 04:36 | eSoccer Game | Nottingham Forest (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 04:36 | Counter-Strike 2 Game | Detonate | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 04:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 04:33 | eSoccer Game | Stuttgart (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 04:32 | eSoccer Game | Mönchengladbach (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
