@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Mon Dec 07 04:49 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Mon Dec 07 04:59 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **20¢+ jump, sell +5¢** | 56601 | 49209 | 7392 (232) | 3 | $-914.39 | -0.3% |
-| **20¢+ jump, ride past +5¢** | 34351 | 18823 | 15528 (6914) | 3 | $-11314.72 | -5.2% |
+| **20¢+ jump, sell +5¢** | 56604 | 49212 | 7392 (232) | 0 | $-912.95 | -0.3% |
+| **20¢+ jump, ride past +5¢** | 34352 | 18824 | 15528 (6914) | 2 | $-11314.32 | -5.2% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -19,11 +19,11 @@
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
 | 12-07 04:46 | J20R | ETH | UP | 26¢ | 0.91 | open |  |
-| 12-07 04:46 | J20 | ETH | UP | 26¢ | 0.91 | open |  |
-| 12-07 04:46 | J20R | DOGE | UP | 20¢ | 0.87 | open |  |
-| 12-07 04:46 | J20 | DOGE | UP | 20¢ | 0.87 | open |  |
+| 12-07 04:46 | J20 | ETH | UP | 26¢ | 0.91 | 0.96 | 0.48 |
+| 12-07 04:46 | J20R | DOGE | UP | 20¢ | 0.87 | 0.92 | 0.40 |
+| 12-07 04:46 | J20 | DOGE | UP | 20¢ | 0.87 | 0.94 | 0.54 |
 | 12-07 04:46 | J20R | BNB | UP | 23¢ | 0.90 | open |  |
-| 12-07 04:46 | J20 | BNB | UP | 23¢ | 0.90 | open |  |
+| 12-07 04:46 | J20 | BNB | UP | 23¢ | 0.90 | 0.95 | 0.42 |
 | 12-07 04:43 | J20R | ZEC | UP | 38¢ | 0.56 | no | -5.76 |
 | 12-07 04:43 | J20 | ZEC | UP | 38¢ | 0.56 | no | -5.78 |
 | 12-07 04:42 | J20R | HYPE | UP | 21¢ | 0.79 | yes | 1.96 |
