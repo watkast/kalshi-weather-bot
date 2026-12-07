@@ -1,6 +1,6 @@
 # Range-Scalp Bot
 
-*Updated Mon Dec 07 21:51 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
+*Updated Mon Dec 07 21:53 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
@@ -12,8 +12,8 @@
 |---|---|---|---|---|---|---|
 | **+5¢** | 82145 | 71632 | 10513 (195) | 2 | $-22375.73 | -4.3% |
 | **+10¢** | 61059 | 48757 | 12302 (243) | 2 | $-21161.96 | -5.5% |
-| **+15¢** | 51131 | 37894 | 13237 (307) | 3 | $-19070.56 | -5.9% |
-| **+20¢** | 45504 | 31576 | 13928 (382) | 4 | $-17287.93 | -6.1% |
+| **+15¢** | 51132 | 37895 | 13237 (307) | 2 | $-19068.81 | -5.9% |
+| **+20¢** | 45506 | 31578 | 13928 (382) | 2 | $-17284.20 | -6.1% |
 | **+10¢ (15¢ stop)** | 99780 | 99518 | 262 (156) | 0 | $-36862.97 | -5.9% |
 
 ## Latest trades
@@ -21,7 +21,7 @@
 | Time (UTC) | Version | Coin | Side | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|
 | 12-07 21:49 | +10 stop | DOGE | UP | 0.66 | 0.78 | 0.91 |
-| 12-07 21:49 | +15 | DOGE | UP | 0.66 | open |  |
+| 12-07 21:49 | +15 | DOGE | UP | 0.66 | 0.86 | 1.75 |
 | 12-07 21:49 | +10 | DOGE | UP | 0.66 | 0.78 | 0.91 |
 | 12-07 21:49 | +5 | DOGE | UP | 0.66 | 0.78 | 0.91 |
 | 12-07 21:49 | +10 stop | SOL | UP | 0.61 | 0.71 | 0.68 |
@@ -34,7 +34,7 @@
 | 12-07 21:47 | +10 | DOGE | UP | 0.52 | 0.67 | 1.16 |
 | 12-07 21:47 | +5 | DOGE | UP | 0.53 | 0.67 | 1.06 |
 | 12-07 21:47 | +10 stop | ETH | UP | 0.58 | 0.71 | 0.97 |
-| 12-07 21:47 | +20 | ETH | UP | 0.58 | open |  |
+| 12-07 21:47 | +20 | ETH | UP | 0.58 | 0.79 | 1.80 |
 | 12-07 21:47 | +15 | ETH | UP | 0.58 | 0.73 | 1.18 |
 | 12-07 21:47 | +10 | ETH | UP | 0.58 | 0.71 | 0.98 |
 | 12-07 21:47 | +5 | ETH | UP | 0.58 | 0.71 | 0.97 |
@@ -55,7 +55,7 @@
 | 12-07 21:46 | +10 | BTC | UP | 0.61 | 0.76 | 1.20 |
 | 12-07 21:46 | +5 | BTC | UP | 0.61 | 0.67 | 0.27 |
 | 12-07 21:46 | +10 stop | SOL | UP | 0.62 | 0.46 | -1.95 |
-| 12-07 21:46 | +20 | SOL | UP | 0.62 | open |  |
+| 12-07 21:46 | +20 | SOL | UP | 0.62 | 0.84 | 1.93 |
 | 12-07 21:46 | +15 | SOL | UP | 0.62 | 0.81 | 1.62 |
 | 12-07 21:46 | +10 | SOL | UP | 0.62 | 0.81 | 1.62 |
 | 12-07 21:46 | +5 | SOL | UP | 0.62 | 0.71 | 0.58 |
