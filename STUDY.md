@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 7, 12:18 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 7, 12:29 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 86490 | 4712 | 23 (0%) | 1.1% | -$384.80 (-54%) | Hold to the end: -$384.80 (-54%) |
+| 86503 | 4712 | 23 (0%) | 1.1% | -$384.80 (-54%) | Hold to the end: -$384.80 (-54%) |
 
-*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 41. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4712 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 81743 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 81750 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 41802 | 37 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 41806 | 37 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4169 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -252,9 +252,9 @@
 | Eredivisie Vrouwen Game | ✘ | 48 | 0 | 4% | 4% | -100% | -93% | 8 min |
 | KNVB Cup Game | ✘ | 47 | 0 | 17% | 11% | -100% | -70% | 13 min |
 | Lithuania NKL Game | ✘ | 46 | 0 | 4% | 2% | -100% | -92% | 70 min |
+| ATP Challenger Singles Match  | ✘ | 46 | 0 | 7% | 2% | -100% | -89% | 7 min |
 | England Super League Basketball Game | ✘ | 45 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | Latvian Virsliga Game | ✘ | 45 | 0 | 16% | 7% | -100% | -73% | 22 min |
-| ATP Challenger Singles Match  | ✘ | 45 | 0 | 7% | 2% | -100% | -88% | 7 min |
 | South African Premiership Game | ✘ | 44 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Slovakia SBL Game | ✘ | 43 | 0 | 2% | 0% | -100% | -96% | 15 min |
 | UAE Pro League | ✘ | 43 | 0 | 5% | 5% | -100% | -92% | 15 min |
@@ -301,9 +301,9 @@
 | Powerslap Match Winner | ✘ | 18 | 0 | 6% | 6% | -100% | -90% | 6 min |
 | Women's Bundesliga Basketball Game | ✘ | 18 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Ukraine SuperLeague Game | ✘ | 18 | 0 | 6% | 0% | -100% | -90% | 12 min |
+| Poland PLK Game | ✘ | 18 | 0 | 0% | 0% | -100% | -100% | 13 min |
 | NBL Australia (W) Game | ✘ | 17 | 0 | 0% | 0% | -100% | -100% | 16 min |
 | Bare Knuckle Fight Match | ✘ | 17 | 0 | 12% | 0% | -100% | -80% | 23 min |
-| Poland PLK Game | ✘ | 17 | 0 | 0% | 0% | -100% | -100% | 14 min |
 | Brasileiro Serie C Game | ✘ | 16 | 0 | 19% | 12% | -100% | -68% | 5 min |
 | Portugal LPB Game | ✘ | 16 | 0 | 6% | 6% | -100% | -89% | 9 min |
 | EFL Cup Game | ✘ | 16 | 0 | 19% | 0% | -100% | -68% | 15 min |
@@ -315,9 +315,9 @@
 | Australia A League Women Game | ✘ | 14 | 0 | 7% | 0% | -100% | -88% | 5 min |
 | Latvian-Estonian Basketball League Game | ✘ | 14 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | T10 Match | ✘ | 13 | 0 | 8% | 0% | -100% | -87% | 11 min |
+| ITF Men's Singles Match | ✘ | 13 | 0 | 8% | 0% | -100% | -87% | 6 min |
 | United Rugby Championship Match | ✘ | 12 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Champions League Hockey | ✘ | 12 | 0 | 0% | 0% | -100% | -100% | 6 min |
-| ITF Men's Singles Match | ✘ | 12 | 0 | 8% | 0% | -100% | -86% | 6 min |
 | Serbia KLS Game | ✘ | 11 | 0 | 9% | 9% | -100% | -84% | 6 min |
 | Uruguay LUB Basketball Game | ✘ | 11 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | China CBA (W) Game | ✘ | 11 | 0 | 0% | 0% | -100% | -100% | 10 min |
@@ -401,36 +401,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-07 19:17 | ATP Challenger Singles Match  | Manuel Mouilleron Salvo | ✘ | — | — | In play | — |
+| 12-07 19:28 | Serie A Game | Tie | ✔ | 90'+6' · SAS 1 - VEN 2 | — | In play | — |
+| 12-07 19:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 19:27 | Israeli Premier League Game | Maccabi Petah Tikva | ✘ | — | — | In play | — |
+| 12-07 19:24 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 19:24 | eSoccer Game | Fulham (Fede) | ✘ | — | — | In play | — |
+| 12-07 19:24 | eSoccer Game | Nottingham Forest (Holis) | ✘ | — | — | In play | — |
+| 12-07 19:22 | FIDE World Chess Championship Match | Draw | ✘ | — | — | In play | — |
+| 12-07 19:22 | eBasketball Game | Los Angeles Lakers (Jimmy) | ✘ | — | — | In play | — |
+| 12-07 19:21 | eSoccer Game | Aston Villa (Antonio) | ✘ | — | — | In play | — |
+| 12-07 19:21 | eSoccer Game | Real Madrid (Mantis) | ✘ | — | — | In play | — |
+| 12-07 19:21 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | — | In play | — |
+| 12-07 19:21 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 19:19 | Men's ODI Cricket Match | Bangladesh | ✘ | — | — | In play | — |
+| 12-07 19:17 | ATP Challenger Singles Match  | Manuel Mouilleron Salvo | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 19:16 | ITF Men's Singles Match | Nicolas Eduardo Barros Corredor | ✘ | — | — | In play | — |
 | 12-07 19:14 | Romanian Liga I Game | Tie | ✘ | — | — | In play | — |
-| 12-07 19:14 | ITF Men's Singles Match | Marcel Hornung | ✘ | — | — | In play | — |
+| 12-07 19:14 | ITF Men's Singles Match | Marcel Hornung | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-07 19:14 | LaLiga 2 Game | Tie | ✔ | 86' · LPA 1 - COR 3 | — | In play | — |
-| 12-07 19:13 | eSoccer Game | Slavia Praha (NINJA) | ✘ | — | — | In play | — |
-| 12-07 19:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-07 19:13 | eSoccer Game | Slavia Praha (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 19:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 19:13 | Adriatic ABA Game | KK Mega Basket Belgrade | ✘ | — | — | In play | — |
-| 12-07 19:10 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-07 19:10 | eSoccer Game | Montpellier (Trinity) | ✘ | — | — | In play | — |
+| 12-07 19:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 19:10 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 19:08 | eSoccer Game | Aston Villa (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 19:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 19:08 | eSoccer Game | Arsenal (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 19:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 19:08 | eSoccer Game | RC Lens (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-07 19:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 19:07 | Poland PLK Game | GTK Gliwice | ✘ | — | — | In play | — |
-| 12-07 19:05 | Serie A Game | Sassuolo | ✔ | 73' · SAS 1 - VEN 2 | — | In play | — |
-| 12-07 19:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 19:00 | eSoccer Game | Arsenal (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:59 | ITF Women's Singles Match | Maria Augusta Viana | ✘ | — | — | In play | — |
-| 12-07 18:58 | ATP Challenger Singles Match  | Lewie Lane | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:58 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:58 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:57 | AFC Champions League Game | Tie | ✘ | — | — | In play | — |
-| 12-07 18:56 | eSoccer Game | Spurs (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:56 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:56 | eSoccer Game | Chelsea (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:56 | eSoccer Game | Manchester Utd (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-07 18:56 | Counter-Strike 2 Game | Vitality Academy | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-07 19:07 | Poland PLK Game | GTK Gliwice | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
