@@ -1,18 +1,22 @@
 {
- "saved_at": "2026-12-08T22:45:36+00:00",
+ "saved_at": "2026-12-08T22:56:01+00:00",
  "series_watched": 436,
- "markets_in_or_near_play": 118,
+ "markets_in_or_near_play": 151,
  "batch_lookup": true,
  "espn_games_linked": 17,
  "espn_check": {
-  "at": "2026-12-08T22:14:56+00:00",
-  "started_games": 1,
+  "at": "2026-12-08T22:46:07+00:00",
+  "started_games": 5,
   "matched": 0,
   "unmatched_sample": [
+   "KXNCAAMBGAME-26DEC08BUCKUMBC",
+   "KXNCAAWBGAME-26DEC08LMDGW",
+   "KXNCAAWBGAME-26DEC08MRMKBRY",
+   "KXNCAAWBGAME-26DEC08HALLRUTG",
    "KXNCAAWBGAME-26DEC08FORDSU"
   ]
  },
- "bets": 87325,
- "open": 24,
+ "bets": 87332,
+ "open": 16,
  "errors": []
 }

@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 8, 3:45 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 8, 3:56 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 87325 | 4756 | 24 (1%) | 1.1% | -$377.40 (-53%) | Hold to the end: -$377.40 (-53%) |
+| 87332 | 4756 | 24 (1%) | 1.1% | -$377.40 (-53%) | Hold to the end: -$377.40 (-53%) |
 
-*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 16. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4756 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 82545 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 82560 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 42288 | 38 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 42299 | 38 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4214 | 9 | 5% | 2% | -80% | -90% | 3 min |
+| eBasketball Game | ✘ | 4216 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2143 | 4 | 6% | 3% | -83% | -90% | 12 min |
@@ -102,7 +102,7 @@
 | Men's College Basketball Game | partly | 1312 | 5 | 19% | 8% | -64% | -67% | 22 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Women's College Basketball Game | partly | 1231 | 4 | 14% | 6% | -70% | -76% | 28 min |
-| eFootball Game | ✘ | 1094 | 3 | 3% | 2% | -74% | -96% | 2 min |
+| eFootball Game | ✘ | 1095 | 3 | 3% | 2% | -74% | -96% | 2 min |
 | College Football Game | partly | 791 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 531 | 2 | 6% | 3% | -65% | -90% | 8 min |
 | Darts Match | ✘ | 522 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -250,7 +250,7 @@
 | Rugby French 14 Match | ✘ | 50 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | BNXT League Game | ✘ | 50 | 0 | 6% | 2% | -100% | -90% | 10 min |
 | German Women's Bundesliga Game | ✘ | 50 | 0 | 6% | 2% | -100% | -90% | 22 min |
-| ITF Men's Singles Match | ✘ | 49 | 0 | 12% | 8% | -100% | -79% | 6 min |
+| ITF Men's Singles Match | ✘ | 50 | 0 | 14% | 8% | -100% | -76% | 6 min |
 | Russia VTB United Game | ✘ | 48 | 0 | 4% | 0% | -100% | -93% | 16 min |
 | Eredivisie Vrouwen Game | ✘ | 48 | 0 | 4% | 4% | -100% | -93% | 8 min |
 | KNVB Cup Game | ✘ | 47 | 0 | 17% | 11% | -100% | -70% | 13 min |
@@ -401,16 +401,23 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-08 22:45 | eSoccer Game | River Plate (Luis) | ✘ | — | — | In play | — |
-| 12-08 22:45 | eBasketball Game | New Orleans Pelicans (Walt) | ✘ | — | — | In play | — |
-| 12-08 22:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-08 22:44 | eSoccer Game | Flamengo (Bradley) | ✘ | — | — | In play | — |
-| 12-08 22:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-08 22:42 | eSoccer Game | Chelsea (Adri) | ✘ | — | — | In play | — |
-| 12-08 22:41 | eBasketball Game | Dallas Mavericks (Jimmy) | ✘ | — | — | In play | — |
-| 12-08 22:35 | eSoccer Game | Real Madrid (SilentShooter) | ✘ | — | — | In play | — |
-| 12-08 22:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-08 22:33 | ITF Men's Singles Match | Lachlan Vickery | ✘ | — | — | In play | — |
+| 12-08 22:55 | ITF Men's Singles Match | Jacob Brumm | ✘ | — | — | In play | — |
+| 12-08 22:52 | eFootball Game | Baltimore (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 22:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 22:48 | eSoccer Game | RCD Mallorca (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 22:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 22:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 22:47 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 22:45 | eSoccer Game | River Plate (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 22:45 | eBasketball Game | New Orleans Pelicans (Walt) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 22:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 22:44 | eSoccer Game | Flamengo (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 22:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 22:42 | eSoccer Game | Chelsea (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 22:41 | eBasketball Game | Dallas Mavericks (Jimmy) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
+| 12-08 22:35 | eSoccer Game | Real Madrid (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 22:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 22:33 | ITF Men's Singles Match | Lachlan Vickery | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-08 22:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 22:32 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 22:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -424,13 +431,6 @@
 | 12-08 22:20 | eSoccer Game | Real Sociedad (SilentShooter) | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
 | 12-08 22:18 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 22:18 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 22:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 22:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 22:16 | ITF Men's Singles Match | Mustafa Ege Sik | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 22:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 22:16 | eSoccer Game | Universitario (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 22:16 | eSoccer Game | Flamengo (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 22:14 | eSoccer Game | Arsenal (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
