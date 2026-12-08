@@ -1,6 +1,6 @@
 # Range-Scalp Bot
 
-*Updated Tue Dec 08 07:13 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
+*Updated Tue Dec 08 07:23 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
@@ -11,9 +11,9 @@
 | Sell at | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
 | **+5¢** | 82279 | 71750 | 10529 (195) | 0 | $-22400.67 | -4.3% |
-| **+10¢** | 61149 | 48829 | 12320 (243) | 1 | $-21185.26 | -5.5% |
-| **+15¢** | 51208 | 37953 | 13255 (307) | 1 | $-19079.63 | -5.9% |
-| **+20¢** | 45576 | 31629 | 13947 (382) | 2 | $-17290.60 | -6.0% |
+| **+10¢** | 61150 | 48830 | 12320 (243) | 0 | $-21184.45 | -5.5% |
+| **+15¢** | 51209 | 37953 | 13256 (307) | 0 | $-19086.29 | -5.9% |
+| **+20¢** | 45578 | 31630 | 13948 (382) | 0 | $-17293.95 | -6.0% |
 | **+10¢ (15¢ stop)** | 99940 | 99678 | 262 (156) | 0 | $-36904.38 | -5.9% |
 
 ## Latest trades
@@ -45,9 +45,9 @@
 | 12-08 07:04 | +5 | HYPE | UP | 0.66 | 0.71 | 0.19 |
 | 12-08 07:03 | +10 stop | BTC | UP | 0.65 | 0.47 | -2.14 |
 | 12-08 07:03 | +10 stop | DOGE | UP | 0.65 | 0.49 | -1.94 |
-| 12-08 07:03 | +20 | DOGE | UP | 0.65 | open |  |
-| 12-08 07:03 | +15 | DOGE | UP | 0.65 | open |  |
-| 12-08 07:03 | +10 | DOGE | UP | 0.65 | open |  |
+| 12-08 07:03 | +20 | DOGE | UP | 0.65 | no | -6.66 |
+| 12-08 07:03 | +15 | DOGE | UP | 0.65 | no | -6.66 |
+| 12-08 07:03 | +10 | DOGE | UP | 0.65 | 0.76 | 0.81 |
 | 12-08 07:03 | +5 | DOGE | UP | 0.65 | 0.74 | 0.60 |
 | 12-08 07:02 | +10 stop | BNB | DOWN | 0.57 | 0.81 | 2.11 |
 | 12-08 07:02 | +20 | BNB | DOWN | 0.57 | 0.81 | 2.11 |
