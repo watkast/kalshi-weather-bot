@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 8, 2:22 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 8, 2:32 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 87210 | 4725 | 23 (0%) | 1.1% | -$386.75 (-55%) | Hold to the end: -$386.75 (-55%) |
+| 87235 | 4725 | 23 (0%) | 1.1% | -$386.75 (-55%) | Hold to the end: -$386.75 (-55%) |
 
-*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 44. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4725 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 82450 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 82466 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,16 +92,16 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 42227 | 38 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 42240 | 38 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4209 | 9 | 5% | 2% | -80% | -90% | 3 min |
+| eBasketball Game | ✘ | 4210 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2142 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1312 | 5 | 19% | 8% | -64% | -67% | 22 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| Women's College Basketball Game | partly | 1230 | 4 | 14% | 6% | -70% | -76% | 28 min |
+| Women's College Basketball Game | partly | 1231 | 4 | 14% | 6% | -70% | -76% | 28 min |
 | eFootball Game | ✘ | 1092 | 3 | 3% | 2% | -74% | -96% | 2 min |
 | College Football Game | partly | 791 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 531 | 2 | 6% | 3% | -65% | -90% | 8 min |
@@ -191,9 +191,9 @@
 | Serbian SuperLiga Game | ✘ | 95 | 0 | 6% | 1% | -100% | -89% | 17 min |
 | Super League Greece Game | ✘ | 95 | 0 | 14% | 3% | -100% | -76% | 15 min |
 | Saudi Pro League Game | ✘ | 94 | 2 | 17% | 12% | +99% | -70% | 14 min |
+| LNB Elite 2 Game | ✘ | 93 | 0 | 2% | 1% | -100% | -96% | 7 min |
 | Liga Portugal Game | ✘ | 93 | 0 | 10% | 3% | -100% | -83% | 14 min |
 | Belgian Pro League Game | ✘ | 93 | 0 | 13% | 3% | -100% | -78% | 19 min |
-| LNB Elite 2 Game | ✘ | 92 | 0 | 2% | 1% | -100% | -96% | 7 min |
 | Thai League 1 Game | ✘ | 92 | 0 | 12% | 5% | -100% | -79% | 15 min |
 | Scottish Premiership Game | ✘ | 91 | 0 | 9% | 1% | -100% | -85% | 13 min |
 | China League 1 Game | ✘ | 89 | 0 | 9% | 4% | -100% | -84% | 12 min |
@@ -401,36 +401,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-08 21:32 | English National League Game | Tie | ✘ | — | — | In play | — |
+| 12-08 21:31 | English National League Game | Harrogate | ✘ | — | — | In play | — |
+| 12-08 21:31 | EFL Championship Game | Tie | ✔ | 89' · CHA 0 - WXM 1 | — | In play | — |
+| 12-08 21:31 | EFL Championship Game | West Ham | ✔ | 74' · MID 2 - WHU 0 | — | In play | — |
+| 12-08 21:30 | English National League Game | Altrincham | ✘ | — | — | In play | — |
+| 12-08 21:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 21:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 21:29 | eSoccer Game | Chelsea (Fede) | ✘ | — | — | In play | — |
+| 12-08 21:29 | eSoccer Game | Manchester City (Antonio) | ✘ | — | — | In play | — |
+| 12-08 21:29 | English National League Game | Worthing | ✘ | — | — | In play | — |
+| 12-08 21:29 | eSoccer Game | United States (Demi) | ✘ | — | — | In play | — |
+| 12-08 21:29 | eSoccer Game | France (Quinnie) | ✘ | — | — | In play | — |
+| 12-08 21:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 21:28 | eSoccer Game | Portugal (Millie) | ✘ | — | — | In play | — |
+| 12-08 21:28 | ATP Challenger Singles Match  | Pedro Boscardin Dias | ✘ | — | — | In play | — |
+| 12-08 21:26 | EFL Championship Game | QPR | ✔ | 84' · WOL 1 - QPR 0 | — | In play | — |
+| 12-08 21:26 | English National League Game | Hornchurch | ✘ | — | — | In play | — |
+| 12-08 21:25 | English National League Game | Tie | ✘ | — | — | In play | — |
+| 12-08 21:24 | English National League Game | Boston | ✘ | — | — | In play | — |
+| 12-08 21:23 | LNB Elite 2 Game | Rouen Metropole Basket | ✘ | — | — | In play | — |
+| 12-08 21:23 | LNB Elite 2 Game | Champagne Basketball | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 21:22 | eSoccer Game | Bonanno (Bonanno) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 21:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 21:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 21:22 | eSoccer Game | Xmozaaa (Xmozaaa) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 21:21 | English National League Game | Kidderminster | ✘ | — | — | In play | — |
 | 12-08 21:21 | EFL Championship Game | Swansea | ✔ | 79' · BOL 2 - SWA 0 | — | In play | — |
-| 12-08 21:18 | eSoccer Game | Paris Saint-Germain (Mordor) | ✘ | — | — | In play | — |
-| 12-08 21:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 21:18 | eSoccer Game | Paris Saint-Germain (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 21:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 21:18 | EFL Championship Game | Charlton | ✔ | 76' · CHA 0 - WXM 1 | — | In play | — |
-| 12-08 21:18 | eBasketball Game | Dallas Mavericks (Cade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 21:17 | EFL Championship Game | Sheffield United | ✔ | 73' · SHU 0 - MIL 1 | — | In play | — |
-| 12-08 21:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-08 21:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-08 21:15 | eSoccer Game | Everton (Holis) | ✘ | — | — | In play | — |
-| 12-08 21:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-08 21:15 | eSoccer Game | England (Lucy) | ✘ | — | — | In play | — |
-| 12-08 21:15 | eFootball Game | Houston (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 21:14 | League of Legends Game | Babos Gaming | ✘ | — | — | In play | — |
-| 12-08 21:14 | eSoccer Game | Paulo Neto (Paulo Neto) | ✘ | — | — | In play | — |
-| 12-08 21:14 | eBasketball Game | New Orleans Pelicans (Donovan) | ✘ | — | — | In play | — |
-| 12-08 21:14 | eSoccer Game | Sunderland (Eder) | ✘ | — | — | In play | — |
-| 12-08 21:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 21:13 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 21:10 | Dota 2 Game | Red John | ✘ | — | — | In play | — |
-| 12-08 21:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 21:03 | eSoccer Game | FC Bayern (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 21:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 21:02 | eSoccer Game | Argentina (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 21:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 21:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 21:02 | LNB Elite 2 Game | Levallois Basketball | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 21:01 | eSoccer Game | Crystal Palace (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 21:01 | eSoccer Game | Sunderland (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 21:00 | Austria BSL Game | BK Dukes Klosterneuburg | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
