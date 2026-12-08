@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Mon Dec 7, 11:47 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Mon Dec 7, 11:58 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 76061 | 76010 | 274 (0%) | 1.07% | -$5,348.35 (-58%) | Hold to the close: -$5,348.35 (-58%) |
+| 76064 | 76010 | 274 (0%) | 1.07% | -$5,348.35 (-58%) | Hold to the close: -$5,348.35 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/7 11:57:47 PM | BNB | UP | 2.2 min | -0.215% | — | In play | — |
+| 12/7 11:56:39 PM | WTI | UP | 3.3 min | — | — | In play | — |
+| 12/7 11:56:39 PM | BRENT | UP | 3.3 min | — | — | In play | — |
 | 12/7 11:44:53 PM | XRP | UP | 7 sec | -0.088% | 0¢ | ❌ Lost | $0.00 |
 | 12/7 11:44:53 PM | SILVER | DOWN | 7 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/7 11:44:34 PM | BTC | DOWN | 25 sec | +0.068% | 1¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 12/7 11:28:11 PM | BRENT | UP | 1.8 min | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/7 11:28:11 PM | AUDUSD | UP | 1.8 min | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/7 11:27:55 PM | DOGE | DOWN | 2.1 min | +0.201% | 1¢ | ❌ Lost | -$0.15 |
-| 12/7 11:27:38 PM | HYPE | DOWN | 2.4 min | +0.311% | 0¢ | ❌ Lost | $0.00 |
-| 12/7 11:27:38 PM | ETH | DOWN | 2.4 min | +0.208% | 0¢ | ❌ Lost | $0.00 |
-| 12/7 11:27:38 PM | SOL | DOWN | 2.4 min | +0.207% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
