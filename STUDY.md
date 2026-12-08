@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 8, 4:48 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 8, 4:59 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 87382 | 4756 | 24 (1%) | 1.1% | -$377.40 (-53%) | Hold to the end: -$377.40 (-53%) |
+| 87395 | 4756 | 24 (1%) | 1.1% | -$377.40 (-53%) | Hold to the end: -$377.40 (-53%) |
 
-*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4756 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 82596 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 82607 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,17 +92,17 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 42328 | 38 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 42336 | 38 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4218 | 9 | 5% | 2% | -80% | -90% | 3 min |
+| eBasketball Game | ✘ | 4219 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 2143 | 4 | 6% | 3% | -83% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2144 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1312 | 5 | 19% | 8% | -64% | -67% | 22 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Women's College Basketball Game | partly | 1231 | 4 | 14% | 6% | -70% | -76% | 28 min |
-| eFootball Game | ✘ | 1097 | 3 | 3% | 2% | -74% | -96% | 2 min |
+| eFootball Game | ✘ | 1098 | 3 | 3% | 2% | -74% | -96% | 2 min |
 | College Football Game | partly | 791 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 531 | 2 | 6% | 3% | -65% | -90% | 8 min |
 | Darts Match | ✘ | 522 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -401,14 +401,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-08 23:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-08 23:44 | eSoccer Game | FC Barcelona (Ryft) | ✘ | — | — | In play | — |
-| 12-08 23:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-08 23:41 | eSoccer Game | Manchester City (Gigi) | ✘ | — | — | In play | — |
-| 12-08 23:40 | eSoccer Game | Flamengo (Hector) | ✘ | — | — | In play | — |
-| 12-08 23:40 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-08 23:40 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-08 23:40 | eSoccer Game | Palmeiras (Luis) | ✘ | — | — | In play | — |
+| 12-08 23:58 | Men's Global Lacrosse Games Game | United States | ✘ | — | — | In play | — |
+| 12-08 23:57 | eSoccer Game | RC Celta (SilentShooter) | ✘ | — | — | In play | — |
+| 12-08 23:56 | Counter-Strike 2 Game | paiN | ✘ | — | — | In play | — |
+| 12-08 23:55 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
+| 12-08 23:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 23:54 | eSoccer Game | Palmeiras (Vini) | ✘ | — | — | In play | — |
+| 12-08 23:54 | eSoccer Game | River Plate (Endrick) | ✘ | — | — | In play | — |
+| 12-08 23:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 23:53 | eSoccer Game | Chelsea (Adri) | ✘ | — | — | In play | — |
+| 12-08 23:53 | eSoccer Game | Arsenal (Rose) | ✘ | — | — | In play | — |
+| 12-08 23:52 | eSoccer Game | Universitario (Hector) | ✘ | — | — | In play | — |
+| 12-08 23:52 | Women's College Basketball Game | UNC Asheville | ✘ | — | — | In play | — |
+| 12-08 23:51 | eFootball Game | Denver (Marlon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 23:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 23:44 | eSoccer Game | FC Barcelona (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 23:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 23:41 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 23:40 | eSoccer Game | Flamengo (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 23:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 23:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 23:40 | eSoccer Game | Palmeiras (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 23:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 23:39 | Women's College Basketball Game | Delaware St. | ✘ | — | — | In play | — |
 | 12-08 23:38 | eSoccer Game | Chelsea (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -416,21 +429,8 @@
 | 12-08 23:32 | eFootball Game | Detroit (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 23:32 | Men's College Basketball Game | Wagner | ✔ | 19:37 - 1st · WAG 3 - SJU 2 | — | In play | — |
 | 12-08 23:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:31 | eBasketball Game | Indiana Pacers (Larry) | ✘ | — | — | In play | — |
+| 12-08 23:31 | eBasketball Game | Indiana Pacers (Larry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 23:31 | eSoccer Game | RC Celta (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:28 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:28 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:28 | Women's College Basketball Game | North Carolina Central | ✘ | — | — | In play | — |
-| 12-08 23:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:26 | eSoccer Game | Boca Juniors (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:25 | eSoccer Game | Arsenal (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:24 | eSoccer Game | Flamengo (Castle) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-08 23:23 | Counter-Strike 2 Game | BARCA | ✘ | — | — | In play | — |
-| 12-08 23:18 | eSoccer Game | Getafe CF (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:15 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
