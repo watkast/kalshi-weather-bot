@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 8, 4:38 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 8, 4:48 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 87371 | 4756 | 24 (1%) | 1.1% | -$377.40 (-53%) | Hold to the end: -$377.40 (-53%) |
+| 87382 | 4756 | 24 (1%) | 1.1% | -$377.40 (-53%) | Hold to the end: -$377.40 (-53%) |
 
-*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4756 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 82592 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 82596 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 42324 | 38 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 42328 | 38 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4218 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -401,12 +401,23 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-08 23:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 23:44 | eSoccer Game | FC Barcelona (Ryft) | ✘ | — | — | In play | — |
+| 12-08 23:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 23:41 | eSoccer Game | Manchester City (Gigi) | ✘ | — | — | In play | — |
+| 12-08 23:40 | eSoccer Game | Flamengo (Hector) | ✘ | — | — | In play | — |
+| 12-08 23:40 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 23:40 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 23:40 | eSoccer Game | Palmeiras (Luis) | ✘ | — | — | In play | — |
+| 12-08 23:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 23:39 | Women's College Basketball Game | Delaware St. | ✘ | — | — | In play | — |
+| 12-08 23:38 | eSoccer Game | Chelsea (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 23:37 | Women's College Basketball Game | Western Illinois | ✘ | — | — | In play | — |
 | 12-08 23:32 | eFootball Game | Detroit (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 23:32 | Men's College Basketball Game | Wagner | ✔ | 19:37 - 1st · WAG 3 - SJU 2 | — | In play | — |
-| 12-08 23:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 23:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 23:31 | eBasketball Game | Indiana Pacers (Larry) | ✘ | — | — | In play | — |
-| 12-08 23:31 | eSoccer Game | RC Celta (Elmatador) | ✘ | — | — | In play | — |
+| 12-08 23:31 | eSoccer Game | RC Celta (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 23:28 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 23:28 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 23:28 | Women's College Basketball Game | North Carolina Central | ✘ | — | — | In play | — |
@@ -420,17 +431,6 @@
 | 12-08 23:18 | eSoccer Game | Getafe CF (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 23:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 23:15 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:15 | ITF Men's Singles Match | Zachary Sands | ✘ | — | — | In play | — |
-| 12-08 23:15 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:13 | eBasketball Game | Indiana Pacers (Larry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:13 | eSoccer Game | River Plate (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:13 | eSoccer Game | Boca Juniors (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:13 | eSoccer Game | Flamengo (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:13 | eBasketball Game | Denver Nuggets (Devin) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:11 | eFootball Game | Philadelphia (Fred) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 23:10 | eSoccer Game | Arsenal (Rose) | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
