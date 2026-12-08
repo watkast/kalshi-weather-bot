@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 8, 2:43 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 8, 2:53 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 86890 | 4721 | 23 (0%) | 1.1% | -$386.15 (-55%) | Hold to the end: -$386.15 (-55%) |
+| 86904 | 4721 | 23 (0%) | 1.1% | -$386.15 (-55%) | Hold to the end: -$386.15 (-55%) |
 
-*In play right now: 17. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4721 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 82152 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 82156 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -209,9 +209,9 @@
 | FIBA Europe Cup Game | ✘ | 78 | 0 | 6% | 3% | -100% | -89% | 9 min |
 | Spanish Liga F Game | ✘ | 78 | 0 | 10% | 6% | -100% | -82% | 14 min |
 | Coupe de France Game | ✘ | 78 | 0 | 3% | 3% | -100% | -96% | 105 min |
+| ITF Women's Singles Match | ✘ | 78 | 0 | 18% | 10% | -100% | -69% | 10 min |
 | Serie A Femminile Game | ✘ | 77 | 1 | 8% | 4% | +21% | -86% | 15 min |
 | Danish Superliga Game | ✘ | 77 | 0 | 8% | 5% | -100% | -86% | 13 min |
-| ITF Women's Singles Match | ✘ | 77 | 0 | 18% | 10% | -100% | -68% | 10 min |
 | Finland Korisliiga Game | ✘ | 73 | 1 | 5% | 3% | +28% | -91% | 9 min |
 | Taca de Portugal Game | ✘ | 73 | 0 | 16% | 5% | -100% | -72% | 14 min |
 | FIFA Women's Game | ✘ | 72 | 1 | 12% | 7% | +30% | -78% | 43 min |
@@ -279,9 +279,9 @@
 | Venezuelan Winter League (LVBP) | ✘ | 32 | 0 | 0% | 0% | -100% | -100% | 51 min |
 | Belgium Challenger Pro League Game | ✘ | 32 | 2 | 16% | 9% | +483% | -73% | 7 min |
 | EuroBasket (W) Game | ✘ | 31 | 0 | 10% | 0% | -100% | -83% | 11 min |
+| ITF Men's Singles Match | ✘ | 31 | 0 | 10% | 6% | -100% | -83% | 5 min |
 | Slovakian Cup Game | ✘ | 30 | 0 | 7% | 3% | -100% | -88% | 16 min |
 | Men's Iceland Basketball Premier League Game | ✘ | 30 | 1 | 17% | 10% | +211% | -71% | 8 min |
-| ITF Men's Singles Match | ✘ | 29 | 0 | 10% | 7% | -100% | -82% | 5 min |
 | Bulgaria First League Game | ✘ | 28 | 0 | 14% | 11% | -100% | -75% | 10 min |
 | Ukrainian Premier League Game | ✘ | 28 | 0 | 4% | 0% | -100% | -94% | 14 min |
 | EuroLeague (W) Game | ✘ | 26 | 0 | 8% | 0% | -100% | -87% | 17 min |
@@ -302,8 +302,8 @@
 | Women's Pro Basketball Game | ✔ | 18 | 0 | 22% | 6% | -100% | -61% | 6 min |
 | Powerslap Match Winner | ✘ | 18 | 0 | 6% | 6% | -100% | -90% | 6 min |
 | Women's Bundesliga Basketball Game | ✘ | 18 | 0 | 0% | 0% | -100% | -100% | 7 min |
+| NBL Australia (W) Game | ✘ | 18 | 0 | 0% | 0% | -100% | -100% | 16 min |
 | Ukraine SuperLeague Game | ✘ | 18 | 0 | 6% | 0% | -100% | -90% | 12 min |
-| NBL Australia (W) Game | ✘ | 17 | 0 | 0% | 0% | -100% | -100% | 16 min |
 | Bare Knuckle Fight Match | ✘ | 17 | 0 | 12% | 0% | -100% | -80% | 23 min |
 | Brasileiro Serie C Game | ✘ | 16 | 0 | 19% | 12% | -100% | -68% | 5 min |
 | Portugal LPB Game | ✘ | 16 | 0 | 6% | 6% | -100% | -89% | 9 min |
@@ -401,7 +401,21 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-08 09:42 | ITF Men's Singles Match | Filippo Pecorini | ✘ | — | — | In play | — |
+| 12-08 09:53 | eFootball Game | Chicago (Joey) | ✘ | — | — | In play | — |
+| 12-08 09:51 | Darts Match | Aidan O'Hara | ✘ | — | — | In play | — |
+| 12-08 09:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 09:47 | eSoccer Game | Benfica (Danny) | ✘ | — | — | In play | — |
+| 12-08 09:47 | eSoccer Game | Leverkusen (Frenkie) | ✘ | — | — | In play | — |
+| 12-08 09:47 | ITF Women's Singles Match | Riko Kikawada | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 09:47 | eSoccer Game | Manchester City (Kylian) | ✘ | — | — | In play | — |
+| 12-08 09:47 | eSoccer Game | FC Bayern (Pedri) | ✘ | — | — | In play | — |
+| 12-08 09:47 | eSoccer Game | Montpellier (Mei) | ✘ | — | — | In play | — |
+| 12-08 09:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 09:46 | ITF Men's Singles Match | Oleg Kolninov | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 09:46 | eSoccer Game | Paris Saint-Germain (Florie) | ✘ | — | — | In play | — |
+| 12-08 09:45 | Women's T20 Match | Pamba Women | ✘ | — | — | In play | — |
+| 12-08 09:44 | NBL Australia (W) Game | Perth Lynx | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 09:42 | ITF Men's Singles Match | Filippo Pecorini | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 09:38 | ITF Women's Singles Match | Andzhelina Kostova | ✘ | — | — | In play | — |
 | 12-08 09:35 | ITF Men's Singles Match | Egor Shcherbakov | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 09:34 | ITF Men's Singles Match | Maurice-Noel Kaserer | ✘ | — | — | In play | — |
@@ -417,20 +431,6 @@
 | 12-08 09:31 | eFootball Game | Chicago (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 09:30 | ITF Men's Singles Match | Koray Kirci | ✘ | — | 22¢ | ❌ Lost | -$0.15 |
 | 12-08 09:30 | eSoccer Game | Paris Saint-Germain (Florie) | ✘ | — | 20¢ | ❌ Lost | -$0.15 |
-| 12-08 09:30 | eBasketball Game | Dallas Mavericks (Zach) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 09:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 09:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 09:20 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 09:19 | eSoccer Game | Olympique Lyon (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 09:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 09:16 | eSoccer Game | Paris Saint-Germain (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 09:11 | ITF Women's Singles Match | Maria Azizyan | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-08 09:09 | eSoccer Game | Paris Saint-Germain (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 09:09 | ITF Men's Singles Match | Piet Luis Pinter | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 09:09 | eSoccer Game | Strasbourg (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 09:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 09:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 09:04 | eSoccer Game | Slavia Praha (Pedri) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
