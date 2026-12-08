@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 7, 11:22 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 7, 11:33 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 86731 | 4721 | 23 (0%) | 1.1% | -$386.15 (-55%) | Hold to the end: -$386.15 (-55%) |
+| 86741 | 4721 | 23 (0%) | 1.1% | -$386.15 (-55%) | Hold to the end: -$386.15 (-55%) |
 
 *In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4721 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 81986 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 81996 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 41943 | 38 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 41951 | 38 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4182 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -294,8 +294,8 @@
 | Finnish Ykkosliiga Game | ✘ | 21 | 1 | 10% | 5% | +344% | -83% | 6 min |
 | Colombia LBP Basketball Game | ✘ | 21 | 0 | 0% | 0% | -100% | -100% | 15 min |
 | GBL Basketball Game | ✘ | 21 | 0 | 5% | 0% | -100% | -92% | 12 min |
+| ITF Men's Singles Match | ✘ | 21 | 0 | 5% | 0% | -100% | -92% | 5 min |
 | CFL Game | ✘ | 20 | 0 | 5% | 0% | -100% | -91% | 8 min |
-| ITF Men's Singles Match | ✘ | 20 | 0 | 5% | 0% | -100% | -91% | 5 min |
 | Philippines PBA Game | ✘ | 19 | 0 | 5% | 0% | -100% | -91% | 11 min |
 | Poland PLK Game | ✘ | 19 | 0 | 0% | 0% | -100% | -100% | 14 min |
 | Turkey TBL Game | ✘ | 19 | 0 | 16% | 11% | -100% | -73% | 14 min |
@@ -315,7 +315,7 @@
 | Puerto Rican Winter League (LBPRC) | ✘ | 15 | 0 | 0% | 0% | -100% | -100% | 48 min |
 | Australia A League Women Game | ✘ | 14 | 0 | 7% | 0% | -100% | -88% | 5 min |
 | Latvian-Estonian Basketball League Game | ✘ | 14 | 0 | 0% | 0% | -100% | -100% | 8 min |
-| T10 Match | ✘ | 13 | 0 | 8% | 0% | -100% | -87% | 11 min |
+| T10 Match | ✘ | 14 | 0 | 7% | 0% | -100% | -88% | 13 min |
 | United Rugby Championship Match | ✘ | 12 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Champions League Hockey | ✘ | 12 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | FIDE World Chess Championship Match | ✘ | 12 | 0 | 8% | 0% | -100% | -86% | 100 min |
@@ -401,16 +401,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-08 06:22 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-08 06:20 | eSoccer Game | Toulouse FC (Arkon) | ✘ | — | — | In play | — |
-| 12-08 06:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-08 06:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-08 06:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 06:32 | eFootball Game | Baltimore (Walter) | ✘ | — | — | In play | — |
+| 12-08 06:32 | eSoccer Game | Manchester City (Annie) | ✘ | — | — | In play | — |
+| 12-08 06:32 | eSoccer Game | Rennes (Zaroth) | ✘ | — | — | In play | — |
+| 12-08 06:31 | eSoccer Game | Spurs (Mei) | ✘ | — | — | In play | — |
+| 12-08 06:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 06:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 06:29 | eSoccer Game | RC Celta (Kylian) | ✘ | — | — | In play | — |
+| 12-08 06:28 | eSoccer Game | Chelsea (Florie) | ✘ | — | — | In play | — |
+| 12-08 06:28 | ITF Women's Singles Match | Ekaterina Kuznetsova | ✘ | — | — | In play | — |
+| 12-08 06:25 | ITF Men's Singles Match | Ryo Minakata | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 06:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 06:20 | eSoccer Game | Toulouse FC (Arkon) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
+| 12-08 06:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 06:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 06:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 06:16 | ITF Men's Singles Match | Barkat Ullah | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 06:16 | eSoccer Game | RC Celta (Kylian) | ✘ | — | — | In play | — |
-| 12-08 06:16 | eSoccer Game | Arsenal (Mia) | ✘ | — | — | In play | — |
+| 12-08 06:16 | eSoccer Game | RC Celta (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 06:16 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 06:16 | ITF Men's Singles Match | Duckhee Lee | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 06:15 | eSoccer Game | Manchester City (Annie) | ✘ | — | — | In play | — |
+| 12-08 06:15 | eSoccer Game | Manchester City (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 06:10 | eBasketball Game | New Orleans Pelicans (Tatum) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 06:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 06:09 | eSoccer Game | Rennes (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -421,16 +431,6 @@
 | 12-08 06:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 06:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 06:04 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 06:04 | eSoccer Game | Chelsea (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 06:03 | eSoccer Game | FC Barcelona (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 06:03 | T10 Match | Western Warriors | ✘ | — | — | In play | — |
-| 12-08 06:00 | ITF Men's Singles Match | Dmitrii Shirokii | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-08 05:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 05:50 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 05:49 | eSoccer Game | Manchester City (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 05:49 | eSoccer Game | Chelsea (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 05:48 | ITF Women's Singles Match | Sevil Yuldasheva | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 05:46 | ATP Challenger Singles Match  | Hiroki Moriya | ✘ | — | — | In play | — |
 
 ## Raw data
 
