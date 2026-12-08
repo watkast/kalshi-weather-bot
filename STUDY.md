@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 8, 2:11 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 8, 2:22 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 86867 | 4721 | 23 (0%) | 1.1% | -$386.15 (-55%) | Hold to the end: -$386.15 (-55%) |
+| 86873 | 4721 | 23 (0%) | 1.1% | -$386.15 (-55%) | Hold to the end: -$386.15 (-55%) |
 
-*In play right now: 18. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4721 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 82128 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 82131 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 42050 | 38 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 42051 | 38 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4194 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -115,7 +115,7 @@
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | NBA Game | partly | 344 | 0 | 19% | 8% | -100% | -67% | 10 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
-| Valorant game winner | ✘ | 289 | 0 | 4% | 3% | -100% | -93% | 22 min |
+| Valorant game winner | ✘ | 290 | 0 | 4% | 3% | -100% | -93% | 22 min |
 | Major League Soccer Game | partly | 254 | 1 | 10% | 5% | -63% | -82% | 8 min |
 | Japan J2 League Game | ✘ | 229 | 1 | 11% | 4% | -59% | -80% | 8 min |
 | EFL Championship Game | ✔ | 217 | 1 | 9% | 6% | -57% | -85% | 8 min |
@@ -283,8 +283,8 @@
 | Men's Iceland Basketball Premier League Game | ✘ | 30 | 1 | 17% | 10% | +211% | -71% | 8 min |
 | Bulgaria First League Game | ✘ | 28 | 0 | 14% | 11% | -100% | -75% | 10 min |
 | Ukrainian Premier League Game | ✘ | 28 | 0 | 4% | 0% | -100% | -94% | 14 min |
+| ITF Men's Singles Match | ✘ | 27 | 0 | 7% | 4% | -100% | -87% | 5 min |
 | EuroLeague (W) Game | ✘ | 26 | 0 | 8% | 0% | -100% | -87% | 17 min |
-| ITF Men's Singles Match | ✘ | 26 | 0 | 8% | 4% | -100% | -87% | 6 min |
 | Israel Super League Game | ✘ | 25 | 0 | 8% | 8% | -100% | -86% | 5 min |
 | Scottish Championship Game | ✘ | 24 | 0 | 12% | 8% | -100% | -78% | 20 min |
 | Professional Baseball Game | partly | 22 | 0 | 14% | 9% | -100% | -76% | 2 min |
@@ -401,12 +401,18 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-08 09:22 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 09:20 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 09:20 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | — | In play | — |
+| 12-08 09:19 | eSoccer Game | Olympique Lyon (Zaroth) | ✘ | — | — | In play | — |
+| 12-08 09:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 09:16 | eSoccer Game | Paris Saint-Germain (Florie) | ✘ | — | — | In play | — |
 | 12-08 09:11 | ITF Women's Singles Match | Maria Azizyan | ✘ | — | — | In play | — |
 | 12-08 09:09 | eSoccer Game | Paris Saint-Germain (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 09:09 | ITF Men's Singles Match | Piet Luis Pinter | ✘ | — | — | In play | — |
+| 12-08 09:09 | ITF Men's Singles Match | Piet Luis Pinter | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 09:09 | eSoccer Game | Strasbourg (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 09:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 09:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 09:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 09:04 | eSoccer Game | Slavia Praha (Pedri) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
 | 12-08 09:04 | eSoccer Game | Real Madrid (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 09:04 | eBasketball Game | Los Angeles Lakers (IceKimi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -425,12 +431,6 @@
 | 12-08 08:45 | ITF Men's Singles Match | Carlo Cataldi | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 08:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 08:40 | eSoccer Game | Olympique Lyon (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 08:40 | ITF Men's Singles Match | Raffael Gasanov | ✘ | — | 41¢ | ❌ Lost | -$0.15 |
-| 12-08 08:38 | eBasketball Game | Los Angeles Lakers (IceKimi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 08:38 | Valorant game winner | M&M | ✘ | — | — | In play | — |
-| 12-08 08:37 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 08:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 08:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
