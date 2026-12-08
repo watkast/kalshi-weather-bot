@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Mon Dec 7, 11:16 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Mon Dec 7, 11:27 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 76027 | 75976 | 274 (0%) | 1.07% | -$5,344.75 (-58%) | Hold to the close: -$5,344.75 (-58%) |
+| 76031 | 75976 | 274 (0%) | 1.07% | -$5,344.75 (-58%) | Hold to the close: -$5,344.75 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 10. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,10 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/7 11:26:52 PM | XRP | DOWN | 3.1 min | +0.277% | — | In play | — |
+| 12/7 11:26:52 PM | BNB | DOWN | 3.1 min | +0.257% | — | In play | — |
+| 12/7 11:26:36 PM | ZEC | DOWN | 3.4 min | +0.684% | — | In play | — |
+| 12/7 11:25:30 PM | NEAR | DOWN | 4.5 min | +0.845% | — | In play | — |
 | 12/7 11:14:44 PM | ETH | UP | 16 sec | -0.090% | 0¢ | ❌ Lost | $0.00 |
 | 12/7 11:14:44 PM | COPPER | DOWN | 16 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/7 11:14:44 PM | DOGE | DOWN | 16 sec | +0.041% | 0¢ | ❌ Lost | $0.00 |
@@ -216,10 +220,6 @@
 | 12/7 10:57:50 PM | USDJPY | DOWN | 2.1 min | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/7 10:57:34 PM | ETH | DOWN | 2.4 min | +0.213% | 1¢ | ❌ Lost | -$0.15 |
 | 12/7 10:56:41 PM | PLATINUM | DOWN | 3.3 min | — | 41¢ | ❌ Lost | -$0.15 |
-| 12/7 10:56:41 PM | BTC | DOWN | 3.3 min | +0.453% | 1¢ | ❌ Lost | -$0.15 |
-| 12/7 10:56:25 PM | AUDUSD | DOWN | 3.6 min | — | 2¢ | ❌ Lost | -$0.15 |
-| 12/7 10:56:10 PM | HYPE | DOWN | 3.8 min | +0.387% | 3¢ | ❌ Lost | -$0.15 |
-| 12/7 10:54:57 PM | PALLADIUM | DOWN | 5.0 min | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
