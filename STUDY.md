@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 8, 12:35 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 8, 12:46 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 86786 | 4721 | 23 (0%) | 1.1% | -$386.15 (-55%) | Hold to the end: -$386.15 (-55%) |
+| 86800 | 4721 | 23 (0%) | 1.1% | -$386.15 (-55%) | Hold to the end: -$386.15 (-55%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4721 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 82044 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 82050 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 41988 | 38 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 41993 | 38 | 1% | 1% | -92% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4186 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -102,7 +102,7 @@
 | Men's College Basketball Game | partly | 1312 | 5 | 19% | 8% | -64% | -67% | 22 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Women's College Basketball Game | partly | 1230 | 4 | 14% | 6% | -70% | -76% | 28 min |
-| eFootball Game | ✘ | 1078 | 3 | 3% | 2% | -74% | -95% | 2 min |
+| eFootball Game | ✘ | 1079 | 3 | 3% | 2% | -74% | -96% | 2 min |
 | College Football Game | partly | 791 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 531 | 2 | 6% | 3% | -65% | -90% | 8 min |
 | Darts Match | ✘ | 516 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -401,13 +401,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-08 07:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-08 07:30 | eFootball Game | Buffalo (Lamar) | ✘ | — | — | In play | — |
-| 12-08 07:30 | eSoccer Game | Toulouse FC (Zaroth) | ✘ | — | — | In play | — |
-| 12-08 07:28 | eSoccer Game | Spurs (Mei) | ✘ | — | — | In play | — |
-| 12-08 07:28 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 07:44 | eSoccer Game | AS Monaco (Arkon) | ✘ | — | — | In play | — |
+| 12-08 07:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 07:42 | eSoccer Game | Manchester City (Annie) | ✘ | — | — | In play | — |
+| 12-08 07:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 07:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 07:41 | eBasketball Game | Indiana Pacers (IceKimi) | ✘ | — | — | In play | — |
+| 12-08 07:41 | eSoccer Game | Sevilla FC (Kylian) | ✘ | — | — | In play | — |
+| 12-08 07:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 07:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-08 07:40 | eSoccer Game | Arsenal (Mia) | ✘ | — | — | In play | — |
+| 12-08 07:40 | eSoccer Game | Real Sociedad (Rooney) | ✘ | — | — | In play | — |
+| 12-08 07:38 | eBasketball Game | Dallas Mavericks (Ray) | ✘ | — | — | In play | — |
+| 12-08 07:38 | ITF Women's Singles Match | Ines Delaloye | ✘ | — | — | In play | — |
+| 12-08 07:37 | Men's T20 Cricket Match | Nepal A | ✘ | — | — | In play | — |
+| 12-08 07:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 07:30 | eFootball Game | Buffalo (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 07:30 | eSoccer Game | Toulouse FC (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 07:28 | eSoccer Game | Spurs (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-08 07:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 07:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 07:26 | eSoccer Game | Real Sociedad (Rooney) | ✘ | — | — | In play | — |
+| 12-08 07:26 | eSoccer Game | Real Sociedad (Rooney) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-08 07:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 07:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 07:25 | eSoccer Game | Sevilla FC (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -417,20 +431,6 @@
 | 12-08 07:15 | eSoccer Game | Nantes (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 07:14 | ITF Men's Singles Match | Ty Host | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-08 07:13 | eBasketball Game | Dallas Mavericks (Ray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 07:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 07:13 | eSoccer Game | Spurs (Mei) | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
-| 12-08 07:12 | eSoccer Game | Real Madrid (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 07:12 | eSoccer Game | Chelsea (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 07:12 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 07:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 07:11 | eSoccer Game | Real Betis (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 07:07 | eBasketball Game | New Orleans Pelicans (Jason) | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
-| 12-08 07:03 | eSoccer Game | Toulouse FC (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 07:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 07:01 | ITF Men's Singles Match | Nikita Ianin | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 06:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 06:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-08 06:58 | eSoccer Game | Chelsea (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
