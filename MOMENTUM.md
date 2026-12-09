@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Wed Dec 09 21:49 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Wed Dec 09 22:00 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **20¢+ jump, sell +5¢** | 57987 | 50416 | 7571 (238) | 0 | $-933.14 | -0.3% |
-| **20¢+ jump, ride past +5¢** | 35171 | 19261 | 15910 (7096) | 0 | $-11499.11 | -5.1% |
+| **20¢+ jump, sell +5¢** | 57994 | 50423 | 7571 (238) | 2 | $-929.84 | -0.3% |
+| **20¢+ jump, ride past +5¢** | 35172 | 19262 | 15910 (7096) | 3 | $-11498.90 | -5.1% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -18,6 +18,19 @@
 
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
+| 12-09 21:57 | J20R | XRP | UP | 34¢ | 0.83 | open |  |
+| 12-09 21:57 | J20 | XRP | UP | 34¢ | 0.83 | 0.93 | 0.83 |
+| 12-09 21:57 | J20 | ZEC | DOWN | 46¢ | 0.43 | open |  |
+| 12-09 21:57 | J20 | ZEC | DOWN | 46¢ | 0.38 | 0.56 | 1.45 |
+| 12-09 21:57 | J20R | ZEC | DOWN | 46¢ | 0.51 | open |  |
+| 12-09 21:57 | J20 | ZEC | DOWN | 46¢ | 0.51 | 0.56 | 0.14 |
+| 12-09 21:54 | J20R | NEAR | DOWN | 24¢ | 0.69 | 0.74 | 0.21 |
+| 12-09 21:54 | J20 | NEAR | DOWN | 24¢ | 0.69 | 0.76 | 0.42 |
+| 12-09 21:52 | J20 | DOGE | UP | 20¢ | 0.49 | open |  |
+| 12-09 21:52 | J20 | DOGE | UP | 20¢ | 0.55 | 0.60 | 0.15 |
+| 12-09 21:52 | J20 | DOGE | UP | 20¢ | 0.55 | 0.60 | 0.15 |
+| 12-09 21:52 | J20R | DOGE | UP | 20¢ | 0.54 | open |  |
+| 12-09 21:52 | J20 | DOGE | UP | 20¢ | 0.55 | 0.60 | 0.16 |
 | 12-09 21:42 | J20 | ETH | UP | 36¢ | 0.25 | no | -2.64 |
 | 12-09 21:42 | J20 | ETH | UP | 36¢ | 0.21 | 0.44 | 2.00 |
 | 12-09 21:42 | J20 | ETH | UP | 36¢ | 0.34 | 0.44 | 0.71 |
@@ -45,16 +58,3 @@
 | 12-09 21:33 | J20 | XRP | UP | 33¢ | 0.51 | 0.59 | 0.45 |
 | 12-09 21:33 | J20 | XRP | UP | 33¢ | 0.49 | 0.59 | 0.65 |
 | 12-09 21:33 | J20 | XRP | UP | 33¢ | 0.48 | 0.59 | 0.75 |
-| 12-09 21:33 | J20R | ETH | UP | 34¢ | 0.61 | 0.83 | 1.93 |
-| 12-09 21:33 | J20 | ETH | UP | 34¢ | 0.62 | 0.79 | 1.41 |
-| 12-09 21:33 | J20 | DOGE | UP | 31¢ | 0.67 | 0.72 | 0.19 |
-| 12-09 21:33 | J20R | NEAR | UP | 21¢ | 0.86 | 0.95 | 0.79 |
-| 12-09 21:33 | J20 | NEAR | UP | 21¢ | 0.86 | 0.93 | 0.51 |
-| 12-09 21:33 | J20R | XRP | UP | 25¢ | 0.49 | 0.70 | 1.77 |
-| 12-09 21:33 | J20 | XRP | UP | 25¢ | 0.48 | 0.59 | 0.75 |
-| 12-09 21:33 | J20 | DOGE | UP | 40¢ | 0.72 | 0.80 | 0.54 |
-| 12-09 21:33 | J20 | SOL | UP | 37¢ | 0.73 | 0.79 | 0.34 |
-| 12-09 21:33 | J20 | DOGE | UP | 40¢ | 0.74 | 0.80 | 0.35 |
-| 12-09 21:33 | J20 | SOL | UP | 37¢ | 0.72 | 0.77 | 0.22 |
-| 12-09 21:33 | J20R | BNB | UP | 41¢ | 0.71 | 0.79 | 0.54 |
-| 12-09 21:33 | J20 | BNB | UP | 41¢ | 0.70 | 0.76 | 0.32 |
