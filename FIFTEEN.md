@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Wed Dec 9, 1:22 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Wed Dec 9, 1:32 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -14,17 +14,17 @@
 
 | Rule | Based on | Hit rate | P&L (14 per buy) | Return | Avg per bet | Earlier half / later half |
 |---|---|---|---|---|---|---|
-| Volatility model ≥ 5%, hold to the close | 5511 finished bets | 1% | $203.55 | +34% | +3.69¢ | $79.25 / $124.30 |
+| Volatility model ≥ 5%, hold to the close | 5512 finished bets | 1% | $203.55 | +34% | +3.69¢ | $79.25 / $124.30 |
 
-*Expect about **76 buys a day** (~$11.47/day at risk); max loss per buy **15¢**.*
+*Expect about **77 buys a day** (~$11.48/day at risk); max loss per buy **15¢**.*
 
 <details><summary>Runner-up rules</summary>
 
 | Rule | Bets | P&L | Return |
 |---|---|---|---|
-| Momentum model ≥ 5%, hold to the close | 5263 | $101.80 | +18% |
-| Volatility model ≥ 2%, hold to the close | 10364 | -$24.95 | -2% |
-| Volatility model ≥ 5%, sell at 50¢ | 5511 | -$55.70 | -9% |
+| Momentum model ≥ 5%, hold to the close | 5264 | $101.80 | +18% |
+| Volatility model ≥ 2%, hold to the close | 10365 | -$24.95 | -2% |
+| Volatility model ≥ 5%, sell at 50¢ | 5512 | -$55.70 | -9% |
 
 </details>
 
@@ -34,7 +34,7 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 77094 | 77043 | 277 (0%) | 1.07% | -$5,428.60 (-58%) | Hold to the close: -$5,428.60 (-58%) |
+| 77107 | 77056 | 277 (0%) | 1.07% | -$5,429.65 (-58%) | Hold to the close: -$5,429.65 (-58%) |
 
 *In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
 
@@ -52,9 +52,9 @@
 
 | Model | Bets scored | Avg chance it gave | Actual win rate | Accuracy vs market | Verdict |
 |---|---|---|---|---|---|
-| Volatility model | 45421 | 4.5% | 0.4% (181) | -655% | ❌ Worse |
-| Momentum model | 45421 | 4.4% | 0.4% (181) | -679% | ❌ Worse |
-| Mean-reversion model | 45421 | 7.9% | 0.4% (181) | -798% | ❌ Worse |
+| Volatility model | 45430 | 4.5% | 0.4% (181) | -655% | ❌ Worse |
+| Momentum model | 45430 | 4.4% | 0.4% (181) | -679% | ❌ Worse |
+| Mean-reversion model | 45430 | 7.9% | 0.4% (181) | -798% | ❌ Worse |
 
 *Accuracy vs market compares the model's predictions with Kalshi's 1¢ price (log-loss skill). Positive = the model predicted outcomes better than the market.*
 
@@ -62,16 +62,16 @@
 
 | Buy only when… | Bets | Won | Hold return | Sell@2¢ | Sell@3¢ | Sell@5¢ |
 |---|---|---|---|---|---|---|
-| **Any 1¢ (no model)** | 45421 | 181 | -48% | -86% | -86% | -84% |
-| Volatility model ≥ 2% | 10364 | 86 | -2% | -76% | -76% | -72% |
-| Volatility model ≥ 5% | 5511 | 57 | +34% | -71% | -70% | -67% |
-| Volatility model ≥ 10% | 3184 | 35 | +65% | -62% | -61% | -57% |
-| Momentum model ≥ 2% | 8628 | 65 | -7% | -78% | -78% | -75% |
-| Momentum model ≥ 5% | 5263 | 47 | +18% | -74% | -73% | -70% |
-| Momentum model ≥ 10% | 3418 | 31 | +32% | -66% | -66% | -61% |
-| Mean-reversion model ≥ 2% | 18671 | 122 | -28% | -81% | -81% | -79% |
-| Mean-reversion model ≥ 5% | 12992 | 100 | -14% | -79% | -79% | -76% |
-| Mean-reversion model ≥ 10% | 8584 | 73 | -2% | -76% | -76% | -74% |
+| **Any 1¢ (no model)** | 45430 | 181 | -48% | -86% | -86% | -84% |
+| Volatility model ≥ 2% | 10365 | 86 | -2% | -76% | -76% | -72% |
+| Volatility model ≥ 5% | 5512 | 57 | +34% | -71% | -70% | -67% |
+| Volatility model ≥ 10% | 3185 | 35 | +65% | -62% | -61% | -57% |
+| Momentum model ≥ 2% | 8629 | 65 | -7% | -78% | -78% | -75% |
+| Momentum model ≥ 5% | 5264 | 47 | +18% | -74% | -73% | -70% |
+| Momentum model ≥ 10% | 3419 | 31 | +32% | -66% | -66% | -61% |
+| Mean-reversion model ≥ 2% | 18673 | 122 | -28% | -81% | -81% | -79% |
+| Mean-reversion model ≥ 5% | 12994 | 100 | -14% | -79% | -79% | -76% |
+| Mean-reversion model ≥ 10% | 8586 | 73 | -2% | -76% | -76% | -74% |
 
 *Compare each row with the first one: a model helps if its filtered bets earn more.*
 
@@ -83,10 +83,10 @@
 
 | Market type | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Crypto | 45633 | 5% | 3% | 2% | 1% | 1% | 1% |
-| Commodities | 18291 | 3% | 2% | 1% | 1% | 0% | 0% |
-| Financials | 13119 | 3% | 2% | 1% | 1% | 0% | 0% |
-| **All** | 77043 | 4% | 3% | 2% | 1% | 1% | 0% |
+| Crypto | 45642 | 5% | 3% | 2% | 1% | 1% | 1% |
+| Commodities | 18294 | 3% | 2% | 1% | 1% | 0% | 0% |
+| Financials | 13120 | 3% | 2% | 1% | 1% | 0% | 0% |
+| **All** | 77056 | 4% | 3% | 2% | 1% | 1% | 0% |
 
 ## Exit strategies
 
@@ -94,13 +94,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return | Typical wait |
 |---|---|---|---|---|---|
-| Hold to the close | 277 | 0% | -$5,428.60 | -58% | — |
-| Sell at 2¢ | 3212 | 4% | -$8,149.48 | -88% | 47 sec |
-| Sell at 3¢ | 2153 | 3% | -$8,144.93 | -88% | 49 sec |
-| Sell at 5¢ | 1446 | 2% | -$8,016.70 | -86% | 63 sec |
-| Sell at 10¢ | 872 | 1% | -$7,730.28 | -83% | 65 sec |
-| Sell at 25¢ | 470 | 1% | -$7,148.90 | -77% | 80 sec |
-| Sell at 50¢ | 298 | 0% | -$6,497.10 | -70% | 1.6 min |
+| Hold to the close | 277 | 0% | -$5,429.65 | -58% | — |
+| Sell at 2¢ | 3214 | 4% | -$8,150.01 | -88% | 47 sec |
+| Sell at 3¢ | 2155 | 3% | -$8,145.20 | -88% | 49 sec |
+| Sell at 5¢ | 1447 | 2% | -$8,017.10 | -86% | 63 sec |
+| Sell at 10¢ | 872 | 1% | -$7,731.33 | -83% | 65 sec |
+| Sell at 25¢ | 470 | 1% | -$7,149.95 | -77% | 80 sec |
+| Sell at 50¢ | 298 | 0% | -$6,498.15 | -70% | 1.6 min |
 
 ![Exit strategies](fifteen/charts/exits.png)
 
@@ -109,36 +109,36 @@
 | Time left in window | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ | Sell@3¢ |
 |---|---|---|---|---|---|---|---|
 | Over 10 min | 13 | 0 | 31% | 23% | -100% | -47% | -20% |
-| 5–10 min | 4165 | 19 | 10% | 4% | -57% | -82% | -83% |
-| 2–5 min | 25093 | 124 | 8% | 3% | -51% | -86% | -86% |
-| 1–2 min | 19034 | 63 | 3% | 2% | -63% | -92% | -92% |
-| Under 1 min | 28738 | 71 | 1% | 0% | -64% | -87% | -87% |
+| 5–10 min | 4166 | 19 | 10% | 4% | -57% | -82% | -83% |
+| 2–5 min | 25095 | 124 | 8% | 3% | -51% | -86% | -86% |
+| 1–2 min | 19036 | 63 | 3% | 2% | -63% | -92% | -92% |
+| Under 1 min | 28746 | 71 | 1% | 0% | -64% | -87% | -87% |
 
 ## By market
 
 | Market | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ | Sell@3¢ |
 |---|---|---|---|---|---|---|---|
-| ZEC | 5104 | 24 | 5% | 2% | -37% | -87% | -87% |
-| HYPE | 5093 | 17 | 5% | 2% | -56% | -89% | -88% |
-| SOL | 5084 | 21 | 5% | 2% | -46% | -87% | -86% |
-| DOGE | 5082 | 15 | 5% | 2% | -62% | -86% | -86% |
-| BNB | 5076 | 23 | 5% | 2% | -41% | -86% | -85% |
-| ETH | 5071 | 21 | 7% | 3% | -47% | -82% | -82% |
-| BTC | 5042 | 25 | 5% | 2% | -32% | -86% | -87% |
-| XRP | 5041 | 17 | 4% | 2% | -57% | -88% | -88% |
-| NEAR | 5040 | 20 | 5% | 2% | -48% | -86% | -87% |
+| ZEC | 5105 | 24 | 5% | 2% | -37% | -87% | -87% |
+| HYPE | 5094 | 17 | 5% | 2% | -56% | -89% | -88% |
+| SOL | 5085 | 21 | 5% | 2% | -46% | -87% | -86% |
+| DOGE | 5083 | 15 | 5% | 2% | -62% | -86% | -86% |
+| BNB | 5077 | 23 | 5% | 2% | -41% | -86% | -85% |
+| ETH | 5072 | 21 | 7% | 3% | -47% | -82% | -82% |
+| BTC | 5043 | 25 | 5% | 2% | -32% | -86% | -87% |
+| XRP | 5042 | 17 | 4% | 2% | -57% | -88% | -88% |
+| NEAR | 5041 | 20 | 5% | 2% | -48% | -86% | -87% |
 | WTI | 2682 | 9 | 4% | 2% | -58% | -86% | -87% |
-| GOLD | 2669 | 9 | 6% | 2% | -58% | -83% | -84% |
+| GOLD | 2670 | 9 | 6% | 2% | -58% | -83% | -84% |
 | SILVER | 2618 | 10 | 5% | 2% | -54% | -83% | -84% |
 | PLATINUM | 2377 | 5 | 3% | 1% | -80% | -95% | -95% |
 | EURUSD | 2336 | 7 | 3% | 1% | -72% | -91% | -91% |
 | GBPUSD | 2283 | 8 | 3% | 1% | -67% | -96% | -95% |
-| COPPER | 2244 | 6 | 2% | 1% | -75% | -80% | -80% |
+| COPPER | 2245 | 6 | 2% | 1% | -75% | -80% | -80% |
 | USDJPY | 2231 | 6 | 2% | 1% | -75% | -97% | -96% |
-| NATGAS | 2220 | 11 | 3% | 1% | -54% | -79% | -78% |
+| NATGAS | 2221 | 11 | 3% | 1% | -54% | -79% | -78% |
 | PALLADIUM | 2148 | 4 | 2% | 1% | -83% | -93% | -93% |
 | AUDUSD | 1821 | 7 | 2% | 1% | -64% | -91% | -90% |
-| USDCAD | 1711 | 1 | 2% | 1% | -95% | -96% | -96% |
+| USDCAD | 1712 | 1 | 2% | 1% | -95% | -96% | -96% |
 | BRENT | 1333 | 2 | 2% | 1% | -86% | -96% | -96% |
 | 10YRRATE | 616 | 2 | 3% | 1% | -70% | -79% | -78% |
 | 30YRRATE | 597 | 0 | 3% | 1% | -100% | -96% | -94% |
@@ -151,8 +151,8 @@
 
 | Side | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ | Sell@3¢ |
 |---|---|---|---|---|---|---|---|
-| UP (bought YES) | 39130 | 145 | 4% | 2% | -57% | -88% | -88% |
-| DOWN (bought NO) | 37913 | 132 | 4% | 2% | -60% | -87% | -87% |
+| UP (bought YES) | 39139 | 145 | 4% | 2% | -57% | -88% | -88% |
+| DOWN (bought NO) | 37917 | 132 | 4% | 2% | -60% | -87% | -87% |
 
 ## By how far price had to move (crypto)
 
@@ -160,17 +160,17 @@
 
 | Gap to target at buy | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ | Sell@3¢ |
 |---|---|---|---|---|---|---|---|
-| Under 0.05% | 6339 | 25 | 2% | 1% | -26% | -80% | -79% |
-| 0.05–0.1% | 7008 | 29 | 3% | 1% | -32% | -89% | -88% |
-| 0.1–0.2% | 10990 | 39 | 4% | 2% | -52% | -89% | -89% |
-| 0.2–0.5% | 14513 | 62 | 7% | 3% | -51% | -86% | -85% |
-| Over 0.5% | 6768 | 28 | 7% | 3% | -57% | -86% | -87% |
+| Under 0.05% | 6341 | 25 | 2% | 1% | -26% | -80% | -79% |
+| 0.05–0.1% | 7009 | 29 | 3% | 1% | -32% | -89% | -88% |
+| 0.1–0.2% | 10993 | 39 | 4% | 2% | -52% | -89% | -89% |
+| 0.2–0.5% | 14514 | 62 | 7% | 3% | -51% | -86% | -85% |
+| Over 0.5% | 6770 | 28 | 7% | 3% | -57% | -86% | -87% |
 
 ## By time of day
 
 | When (MT) | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ | Sell@3¢ |
 |---|---|---|---|---|---|---|---|
-| Night (12–6am MT) | 19159 | 58 | 4% | 2% | -65% | -88% | -88% |
+| Night (12–6am MT) | 19172 | 58 | 4% | 2% | -65% | -88% | -88% |
 | Morning (6am–12pm) | 17922 | 82 | 5% | 2% | -48% | -86% | -86% |
 | Afternoon (12–6pm) | 18729 | 80 | 4% | 2% | -49% | -87% | -87% |
 | Evening (6pm–12am) | 21233 | 57 | 4% | 2% | -69% | -89% | -89% |
@@ -190,6 +190,19 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/9 1:29:46 AM | SOL | UP | 14 sec | -0.020% | 0¢ | ❌ Lost | $0.00 |
+| 12/9 1:29:46 AM | XRP | UP | 14 sec | -0.050% | 0¢ | ❌ Lost | -$0.15 |
+| 12/9 1:29:46 AM | USDCAD | DOWN | 14 sec | — | 0¢ | ❌ Lost | -$0.15 |
+| 12/9 1:29:31 AM | BNB | DOWN | 28 sec | -0.029% | 0¢ | ❌ Lost | $0.00 |
+| 12/9 1:29:31 AM | COPPER | UP | 28 sec | — | 0¢ | ❌ Lost | -$0.15 |
+| 12/9 1:29:13 AM | HYPE | UP | 46 sec | -0.188% | 0¢ | ❌ Lost | $0.00 |
+| 12/9 1:29:13 AM | GOLD | UP | 46 sec | — | 1¢ | ❌ Lost | -$0.15 |
+| 12/9 1:29:13 AM | ETH | DOWN | 46 sec | +0.115% | 0¢ | ❌ Lost | $0.00 |
+| 12/9 1:28:57 AM | DOGE | UP | 62 sec | -0.122% | 5¢ | ❌ Lost | $0.00 |
+| 12/9 1:28:25 AM | NATGAS | DOWN | 1.6 min | — | 0¢ | ❌ Lost | -$0.15 |
+| 12/9 1:27:51 AM | BTC | UP | 2.1 min | -0.252% | 0¢ | ❌ Lost | $0.00 |
+| 12/9 1:26:59 AM | ZEC | UP | 3.0 min | -0.588% | 4¢ | ❌ Lost | -$0.15 |
+| 12/9 1:24:32 AM | NEAR | UP | 5.5 min | -1.471% | 1¢ | ❌ Lost | -$0.15 |
 | 12/9 1:14:55 AM | GBPUSD | DOWN | 4 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/9 1:14:55 AM | BRENT | DOWN | 4 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/9 1:14:37 AM | 5YRRATE | UP | 22 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -207,19 +220,6 @@
 | 12/9 1:11:17 AM | ZEC | UP | 3.7 min | -0.894% | 1¢ | ❌ Lost | -$0.15 |
 | 12/9 1:11:17 AM | ETH | UP | 3.7 min | -0.447% | 0¢ | ❌ Lost | $0.00 |
 | 12/9 1:10:45 AM | GOLD | UP | 4.2 min | — | 1¢ | ❌ Lost | -$0.15 |
-| 12/9 1:10:45 AM | DOGE | UP | 4.2 min | -0.403% | 1¢ | ❌ Lost | -$0.15 |
-| 12/9 1:10:29 AM | NEAR | UP | 4.5 min | -0.856% | 0¢ | ❌ Lost | -$0.15 |
-| 12/9 1:10:09 AM | SILVER | UP | 4.8 min | — | 1¢ | ❌ Lost | -$0.15 |
-| 12/9 12:59:57 AM | 30YRRATE | UP | 2 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/9 12:59:57 AM | 5YRRATE | UP | 2 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/9 12:59:57 AM | WTI | UP | 2 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/9 12:59:57 AM | PALLADIUM | UP | 2 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/9 12:59:57 AM | USDCAD | DOWN | 2 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/9 12:59:39 AM | SILVER | DOWN | 20 sec | — | 1¢ | ❌ Lost | -$0.15 |
-| 12/9 12:59:23 AM | HYPE | UP | 36 sec | -0.186% | 0¢ | ❌ Lost | $0.00 |
-| 12/9 12:59:23 AM | BTC | UP | 36 sec | -0.077% | 0¢ | ❌ Lost | $0.00 |
-| 12/9 12:59:23 AM | ETH | UP | 36 sec | -0.099% | 0¢ | ❌ Lost | -$0.15 |
-| 12/9 12:59:07 AM | SOL | UP | 52 sec | -0.098% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
