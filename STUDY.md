@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 9, 2:56 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 9, 3:06 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 87794 | 4763 | 24 (1%) | 1.1% | -$378.45 (-53%) | Hold to the end: -$378.45 (-53%) |
+| 87807 | 4782 | 24 (1%) | 1.1% | -$381.30 (-53%) | Hold to the end: -$381.30 (-53%) |
 
-*In play right now: 41. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 4763 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 82990 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 4782 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 82995 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 24 | 1% | -$378.45 | -53% |
-| Sell at 2¢ | 680 | 14% | -$537.65 | -75% |
-| Sell at 3¢ | 484 | 10% | -$525.69 | -74% |
-| Sell at 5¢ | 321 | 7% | -$505.80 | -71% |
-| Sell at 10¢ | 143 | 3% | -$527.12 | -74% |
-| Sell at 25¢ | 56 | 1% | -$529.09 | -74% |
-| Sell at 50¢ | 40 | 1% | -$444.45 | -62% |
+| Hold to the end | 24 | 1% | -$381.30 | -53% |
+| Sell at 2¢ | 680 | 14% | -$540.50 | -75% |
+| Sell at 3¢ | 484 | 10% | -$528.54 | -74% |
+| Sell at 5¢ | 321 | 7% | -$508.65 | -71% |
+| Sell at 10¢ | 143 | 3% | -$529.97 | -74% |
+| Sell at 25¢ | 56 | 1% | -$531.94 | -74% |
+| Sell at 50¢ | 40 | 1% | -$447.30 | -62% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,12 +92,12 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 42572 | 39 | 1% | 1% | -91% | -98% | 3 min |
+| eSoccer Game | ✘ | 42574 | 39 | 1% | 1% | -91% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4245 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 2147 | 4 | 6% | 3% | -83% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2148 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1324 | 5 | 19% | 8% | -65% | -67% | 22 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
@@ -117,7 +117,7 @@
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
 | Valorant game winner | ✘ | 293 | 0 | 4% | 3% | -100% | -93% | 22 min |
 | Major League Soccer Game | partly | 254 | 1 | 10% | 5% | -63% | -82% | 8 min |
-| EFL Championship Game | ✔ | 233 | 1 | 10% | 6% | -60% | -82% | 8 min |
+| EFL Championship Game | ✔ | 234 | 1 | 10% | 6% | -60% | -82% | 8 min |
 | Japan J2 League Game | ✘ | 229 | 1 | 11% | 4% | -59% | -80% | 8 min |
 | English National League Game | ✘ | 224 | 1 | 8% | 5% | -58% | -87% | 10 min |
 | UEFA Nations League Game | ✔ | 215 | 0 | 13% | 7% | -100% | -78% | 10 min |
@@ -126,7 +126,7 @@
 | Liga DIMAYOR Game | ✘ | 199 | 1 | 10% | 3% | -53% | -83% | 8 min |
 | Argentina Primera Division Game | ✘ | 197 | 2 | 16% | 8% | -5% | -73% | 9 min |
 | Women's T20 Match | ✘ | 197 | 0 | 16% | 7% | -100% | -73% | 28 min |
-| LaLiga 2 Game | partly | 179 | 1 | 18% | 8% | -48% | -69% | 9 min |
+| LaLiga 2 Game | partly | 185 | 1 | 17% | 8% | -50% | -70% | 9 min |
 | Ettan Game | ✘ | 177 | 0 | 5% | 1% | -100% | -92% | 10 min |
 | Japan J League Game | ✘ | 174 | 2 | 16% | 6% | +7% | -72% | 10 min |
 | Serie B Game | ✘ | 174 | 0 | 11% | 4% | -100% | -81% | 10 min |
@@ -141,12 +141,12 @@
 | ATP Tennis Match | ✘ | 155 | 0 | 15% | 6% | -100% | -73% | 4 min |
 | Serie A Game | ✔ | 155 | 0 | 11% | 6% | -100% | -81% | 12 min |
 | Liiga Game | ✘ | 149 | 0 | 0% | 0% | -100% | -100% | 6 min |
+| UEFA Champions League Game | partly | 147 | 2 | 13% | 5% | +27% | -78% | 8 min |
 | Overwatch Game | ✘ | 146 | 0 | 2% | 1% | -100% | -96% | 6 min |
 | Liga MX Game | ✔ | 145 | 0 | 15% | 7% | -100% | -74% | 6 min |
 | English Premier League Game | ✔ | 145 | 2 | 12% | 8% | +29% | -78% | 9 min |
 | La Liga Game | ✔ | 137 | 0 | 17% | 9% | -100% | -71% | 8 min |
 | National League Game | ✘ | 133 | 1 | 1% | 1% | -30% | -99% | 6 min |
-| UEFA Champions League Game | partly | 133 | 2 | 14% | 6% | +40% | -75% | 10 min |
 | ELH Game | ✘ | 132 | 0 | 1% | 1% | -100% | -99% | 5 min |
 | Tweede Divisie Game | ✘ | 132 | 0 | 2% | 1% | -100% | -97% | 8 min |
 | Japan B League Game | ✘ | 132 | 1 | 8% | 2% | -29% | -87% | 12 min |
@@ -382,8 +382,8 @@
 
 | Time left in game | Bets | ≥2¢ | ≥5¢ | Won | Sell@2¢ return |
 |---|---|---|---|---|---|
-| Under 5 min | 1709 | 4% | 1% | 0% | -93% |
-| 5–15 min | 1070 | 17% | 8% | 1% | -71% |
+| Under 5 min | 1719 | 4% | 1% | 0% | -93% |
+| 5–15 min | 1079 | 16% | 8% | 1% | -72% |
 | 15–30 min | 764 | 24% | 11% | 1% | -58% |
 | 30–60 min | 590 | 20% | 12% | 1% | -65% |
 | Over 60 min | 599 | 23% | 10% | 1% | -61% |
@@ -404,36 +404,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-09 21:55 | LaLiga 2 Game | Tie | ✔ | 90'+5' · MLL 0 - AND 1 | — | In play | — |
-| 12-09 21:54 | UEFA Champions League Game | Atletico | ✔ | 90'+4' · ATM 1 - PSV 1 | — | In play | — |
-| 12-09 21:53 | UEFA Champions League Game | Eindhoven | ✔ | 90'+3' · ATM 1 - PSV 1 | — | In play | — |
-| 12-09 21:51 | UEFA Champions League Game | Tie | ✔ | 90'+3' · FCP 2 - LIV 1 | — | In play | — |
-| 12-09 21:51 | eSoccer Game | Manchester City (Gigi) | ✘ | — | — | In play | — |
-| 12-09 21:51 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
-| 12-09 21:51 | UEFA Champions League Game | Tie | ✔ | 90'+5' · LILL 1 - VFB 0 | — | In play | — |
-| 12-09 21:51 | UEFA Champions League Game | Fenerbahce | ✔ | 90'+3' · FEN 2 - LAS 2 | — | In play | — |
-| 12-09 21:50 | UEFA Champions League Game | LASK | ✔ | 90'+3' · FEN 2 - LAS 2 | — | In play | — |
+| 12-09 22:06 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-09 22:05 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
+| 12-09 22:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-09 22:04 | ITF Men's Singles Match | Nicolas Baena | ✘ | — | — | In play | — |
+| 12-09 22:04 | eSoccer Game | Boca Juniors (Holis) | ✘ | — | — | In play | — |
+| 12-09 22:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-09 22:03 | eSoccer Game | Flamengo (Antonio) | ✘ | — | — | In play | — |
+| 12-09 22:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-09 22:00 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
+| 12-09 21:58 | Women's College Basketball Game | Saint Peter's | ✘ | — | — | In play | — |
+| 12-09 21:57 | UEFA Champions League Game | Tie | ✔ | 90'+5' · INT 1 - DOR 1 | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 21:56 | Morocco Botola Pro Game | Tie | ✘ | — | — | In play | — |
+| 12-09 21:56 | UEFA Champions League Game | Inter | ✔ | 90'+4' · INT 1 - DOR 1 | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 21:55 | LaLiga 2 Game | Tie | ✔ | 90'+5' · MLL 0 - AND 1 | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 21:54 | UEFA Champions League Game | Atletico | ✔ | 90'+4' · ATM 1 - PSV 1 | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 21:53 | UEFA Champions League Game | Eindhoven | ✔ | 90'+3' · ATM 1 - PSV 1 | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 21:51 | UEFA Champions League Game | Tie | ✔ | 90'+3' · FCP 2 - LIV 1 | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 21:51 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 21:51 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 21:51 | UEFA Champions League Game | Tie | ✔ | 90'+5' · LILL 1 - VFB 0 | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 21:51 | UEFA Champions League Game | Fenerbahce | ✔ | 90'+3' · FEN 2 - LAS 2 | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 21:50 | UEFA Champions League Game | LASK | ✔ | 90'+3' · FEN 2 - LAS 2 | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 21:49 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 21:49 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 21:48 | LaLiga 2 Game | Tie | ✔ | 90'+1' · TEN 2 - GRA 0 | — | In play | — |
-| 12-09 21:48 | UEFA Champions League Game | Tie | ✔ | 87' · RMA 4 - ARS 2 | — | In play | — |
-| 12-09 21:48 | UEFA Champions League Game | Liverpool | ✔ | 88' · FCP 1 - LIV 1 | — | In play | — |
+| 12-09 21:48 | LaLiga 2 Game | Tie | ✔ | 90'+1' · TEN 2 - GRA 0 | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 21:48 | UEFA Champions League Game | Tie | ✔ | 87' · RMA 4 - ARS 2 | 1¢ | ❌ Lost | -$0.15 |
+| 12-09 21:48 | UEFA Champions League Game | Liverpool | ✔ | 88' · FCP 1 - LIV 1 | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 21:47 | ATP Singles Match | Joel Schwaerzler | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 21:46 | Rocket League Game | FUT Esports | ✘ | — | — | In play | — |
 | 12-09 21:46 | Rocket League Game | Karmine Corp | ✘ | — | — | In play | — |
-| 12-09 21:46 | eSoccer Game | Paris Saint-Germain (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 21:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 21:46 | Men's College Basketball Game | Dillard | ✘ | — | — | In play | — |
-| 12-09 21:46 | eBasketball Game | Indiana Pacers (Wemby) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 21:46 | eBasketball Game | Dallas Mavericks (Kyle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 21:46 | EFL Championship Game | Burnley | ✔ | 88' · BUR 0 - SOU 1 | — | In play | — |
-| 12-09 21:46 | Morocco Botola Pro Game | FAR Rabat | ✘ | — | — | In play | — |
-| 12-09 21:46 | Counter-Strike 2 Game | 33 | ✘ | — | — | In play | — |
-| 12-09 21:46 | LaLiga 2 Game | Granada | ✔ | 89' · TEN 2 - GRA 0 | — | In play | — |
-| 12-09 21:46 | LaLiga 2 Game | Eibar | ✔ | 84' · EIB 0 - CAS 2 | — | In play | — |
-| 12-09 21:46 | LaLiga 2 Game | Tie | ✔ | 84' · EIB 0 - CAS 2 | — | In play | — |
-| 12-09 21:46 | LaLiga 2 Game | Mallorca | ✔ | 87' · MLL 0 - AND 1 | — | In play | — |
-| 12-09 21:46 | UEFA Champions League Game | Stuttgart | ✔ | 90' · LILL 1 - VFB 0 | — | In play | — |
 
 ## Raw data
 
