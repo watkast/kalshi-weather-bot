@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 9, 2:50 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 9, 3:01 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 87697 | 4763 | 24 (1%) | 1.1% | -$378.45 (-53%) | Hold to the end: -$378.45 (-53%) |
+| 87708 | 4763 | 24 (1%) | 1.1% | -$378.45 (-53%) | Hold to the end: -$378.45 (-53%) |
 
-*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4763 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 82909 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 82915 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 42532 | 39 | 1% | 1% | -91% | -98% | 3 min |
+| eSoccer Game | ✘ | 42536 | 39 | 1% | 1% | -91% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4240 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -174,9 +174,9 @@
 | Eredivisie Game | ✔ | 111 | 1 | 11% | 7% | -16% | -81% | 5 min |
 | AFCON Game Winner | ✘ | 109 | 1 | 17% | 6% | -14% | -71% | 20 min |
 | Allsvenskan Game | ✘ | 109 | 1 | 12% | 6% | -14% | -79% | 12 min |
+| ITF Women's Singles Match | ✘ | 109 | 0 | 15% | 8% | -100% | -75% | 10 min |
 | UEFA Conference League Game | partly | 108 | 0 | 13% | 8% | -100% | -78% | 13 min |
 | SHL Game | ✘ | 107 | 0 | 3% | 2% | -100% | -95% | 6 min |
-| ITF Women's Singles Match | ✘ | 107 | 0 | 15% | 8% | -100% | -74% | 10 min |
 | International Friendly Game | partly | 106 | 1 | 16% | 5% | -12% | -72% | 17 min |
 | Euroleague Game | ✘ | 106 | 0 | 20% | 6% | -100% | -66% | 13 min |
 | Ecuador Liga Pro Game | ✘ | 105 | 0 | 10% | 3% | -100% | -83% | 11 min |
@@ -403,13 +403,24 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-09 10:01 | eSoccer Game | Leverkusen (Elastico) | ✘ | — | — | In play | — |
+| 12-09 10:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-09 10:00 | eSoccer Game | Montpellier (Mei) | ✘ | — | — | In play | — |
+| 12-09 10:00 | ITF Women's Singles Match | Nadia Affelt | ✘ | — | — | In play | — |
+| 12-09 10:00 | eSoccer Game | Paris Saint-Germain (Florie) | ✘ | — | — | In play | — |
+| 12-09 10:00 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | — | In play | — |
+| 12-09 10:00 | eBasketball Game | Dallas Mavericks (IceKimi) | ✘ | — | — | In play | — |
+| 12-09 09:58 | Men's T20 Cricket Match | Camp Swahili Men | ✘ | — | — | In play | — |
+| 12-09 09:58 | Indonesia Super League Game | Arema FC | ✘ | — | — | In play | — |
+| 12-09 09:52 | ITF Women's Singles Match | Lisa Claeys | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 09:52 | Indonesia Super League Game | PSS Sleman | ✘ | — | — | In play | — |
 | 12-09 09:49 | Darts Match | Arthur Allston | ✘ | — | — | In play | — |
-| 12-09 09:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-09 09:48 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | — | In play | — |
+| 12-09 09:48 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 09:48 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 09:47 | Men's ODI Cricket Match | Canada | ✘ | — | — | In play | — |
-| 12-09 09:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-09 09:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 09:45 | ITF Women's Singles Match | Julia Szczerek | ✘ | — | — | In play | — |
-| 12-09 09:44 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | — | In play | — |
+| 12-09 09:44 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 09:44 | ITF Men's Singles Match | Ali Yazdani | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 09:36 | ITF Women's Singles Match | Yasmin Ezzat | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 09:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -420,19 +431,8 @@
 | 12-09 09:32 | eSoccer Game | Paris Saint-Germain (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 09:30 | eFootball Game | Dallas (Sheerpy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 09:27 | ITF Women's Singles Match | Alice Soulie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 09:26 | ITF Women's Singles Match | Sara Husar | ✘ | — | — | In play | — |
+| 12-09 09:26 | ITF Women's Singles Match | Sara Husar | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 09:24 | ITF Men's Singles Match | Mehluli Don Ayanda Sibanda | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 09:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 09:21 | ITF Men's Singles Match | Miroslav Morozov | ✘ | — | — | In play | — |
-| 12-09 09:21 | eSoccer Game | Olympique Lyon (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 09:19 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 09:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 09:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 09:18 | eSoccer Game | Paris Saint-Germain (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 09:11 | ITF Men's Singles Match | Makar Elesin | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 09:11 | eFootball Game | San Francisco (Dray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 09:09 | eSoccer Game | Strasbourg (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 09:09 | eSoccer Game | Paris Saint-Germain (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
