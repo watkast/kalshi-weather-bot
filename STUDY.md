@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 9, 1:47 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 9, 1:58 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 87653 | 4763 | 24 (1%) | 1.1% | -$378.45 (-53%) | Hold to the end: -$378.45 (-53%) |
+| 87662 | 4763 | 24 (1%) | 1.1% | -$378.45 (-53%) | Hold to the end: -$378.45 (-53%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4763 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 82869 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 82874 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 42512 | 39 | 1% | 1% | -91% | -98% | 3 min |
+| eSoccer Game | ✘ | 42514 | 39 | 1% | 1% | -91% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4237 | 9 | 5% | 2% | -80% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -183,8 +183,8 @@
 | UEFA Europa League Game | partly | 104 | 1 | 15% | 8% | -10% | -73% | 12 min |
 | APF Division de Honor Game | ✘ | 103 | 0 | 17% | 5% | -100% | -70% | 12 min |
 | Liga Expansion Game | ✘ | 103 | 0 | 7% | 3% | -100% | -88% | 13 min |
+| ITF Women's Singles Match | ✘ | 103 | 0 | 16% | 9% | -100% | -73% | 10 min |
 | Bolivia Premier Division Game | ✘ | 102 | 0 | 6% | 1% | -100% | -90% | 11 min |
-| ITF Women's Singles Match | ✘ | 101 | 0 | 16% | 9% | -100% | -73% | 10 min |
 | Slovakian 2. Liga Game | ✘ | 100 | 0 | 5% | 4% | -100% | -91% | 44 min |
 | Chinese Basketball Association Game  | ✘ | 99 | 0 | 8% | 2% | -100% | -86% | 10 min |
 | Uruguay Primera Division Game | ✘ | 98 | 0 | 12% | 6% | -100% | -79% | 10 min |
@@ -222,11 +222,11 @@
 | Hungarian NB I Game | ✘ | 70 | 0 | 10% | 6% | -100% | -83% | 9 min |
 | Qatar Stars League | ✘ | 69 | 0 | 14% | 9% | -100% | -75% | 10 min |
 | LNBP Basketball Game | ✘ | 68 | 0 | 10% | 3% | -100% | -82% | 12 min |
+| ITF Men's Singles Match | ✘ | 68 | 0 | 18% | 9% | -100% | -69% | 7 min |
 | Bundesliga Basketball Game | ✘ | 67 | 0 | 6% | 3% | -100% | -90% | 13 min |
 | Slovenian Prva Liga Game | ✘ | 67 | 0 | 9% | 1% | -100% | -84% | 12 min |
 | Egyptian Premier League Game | ✘ | 67 | 0 | 15% | 7% | -100% | -74% | 7 min |
 | EFL League Two Game | ✔ | 67 | 0 | 7% | 3% | -100% | -87% | 5 min |
-| ITF Men's Singles Match | ✘ | 67 | 0 | 16% | 9% | -100% | -72% | 7 min |
 | Italy Serie A Game | ✘ | 66 | 0 | 3% | 2% | -100% | -95% | 8 min |
 | Venezuela Liga FUTVE game | ✘ | 64 | 0 | 19% | 11% | -100% | -68% | 8 min |
 | Austrian Bundesliga Game | ✘ | 64 | 0 | 11% | 5% | -100% | -81% | 12 min |
@@ -403,11 +403,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-09 08:44 | ITF Women's Singles Match | Yuno Kitahara | ✘ | — | — | In play | — |
+| 12-09 08:55 | eSoccer Game | OGC Nice (Arkon) | ✘ | — | — | In play | — |
+| 12-09 08:55 | eSoccer Game | Olympique de Marseille (Skillz) | ✘ | — | — | In play | — |
+| 12-09 08:54 | ITF Men's Singles Match | Jan Werblinski | ✘ | — | — | In play | — |
+| 12-09 08:53 | Men's T20 Cricket Match | Maldives | ✘ | — | — | In play | — |
+| 12-09 08:51 | eSoccer Game | Montpellier (Mei) | ✘ | — | — | In play | — |
+| 12-09 08:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-09 08:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-09 08:50 | eSoccer Game | Paris Saint-Germain (Florie) | ✘ | — | — | In play | — |
+| 12-09 08:50 | eFootball Game | San Francisco (Dray) | ✘ | — | — | In play | — |
+| 12-09 08:44 | ITF Women's Singles Match | Yuno Kitahara | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 08:44 | T10 Match | Western Warriors | ✘ | — | — | In play | — |
-| 12-09 08:42 | ITF Men's Singles Match | Ahmad Nael Qureshi | ✘ | — | — | In play | — |
-| 12-09 08:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-09 08:41 | eSoccer Game | Paris Saint-Germain (Skillz) | ✘ | — | — | In play | — |
+| 12-09 08:42 | ITF Men's Singles Match | Ahmad Nael Qureshi | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
+| 12-09 08:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 08:41 | eSoccer Game | Paris Saint-Germain (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 08:41 | ITF Women's Singles Match | Kseniia Vodolazhenko | ✘ | — | — | In play | — |
 | 12-09 08:40 | ITF Women's Singles Match | Merel Hoedt | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 08:40 | ITF Women's Singles Match | Siyun Xiao | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -424,15 +433,6 @@
 | 12-09 08:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 08:21 | ITF Men's Singles Match | Heorhii Shylov | ✘ | — | 7¢ | ❌ Lost | -$0.15 |
 | 12-09 08:20 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 08:20 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 08:13 | eSoccer Game | Stade Brestois 29 (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 08:13 | eSoccer Game | AS Monaco (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 08:13 | ITF Women's Singles Match | defne cavus | ✘ | — | — | In play | — |
-| 12-09 08:11 | eFootball Game | Seattle (Dray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 08:10 | eBasketball Game | Golden State Warriors (Gavi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 08:10 | eBasketball Game | New York Knicks (Jason) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 08:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 08:09 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
