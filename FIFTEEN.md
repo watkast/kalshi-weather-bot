@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Wed Dec 9, 1:31 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Wed Dec 9, 1:42 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 77408 | 77338 | 278 (0%) | 1.07% | -$5,451.80 (-58%) | Hold to the close: -$5,451.80 (-58%) |
+| 77411 | 77338 | 278 (0%) | 1.07% | -$5,451.80 (-58%) | Hold to the close: -$5,451.80 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/9 1:40:17 PM | SILVER | DOWN | 4.7 min | — | — | In play | — |
+| 12/9 1:40:17 PM | PLATINUM | DOWN | 4.7 min | — | — | In play | — |
+| 12/9 1:39:45 PM | GOLD | DOWN | 5.2 min | — | — | In play | — |
 | 12/9 1:29:56 PM | USDMXN | DOWN | 4 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/9 1:29:56 PM | EURUSD | UP | 4 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/9 1:29:40 PM | 5YRRATE | UP | 20 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 12/9 1:14:53 PM | PALLADIUM | UP | 6 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/9 1:14:53 PM | BRENT | UP | 6 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/9 1:14:53 PM | WTI | UP | 6 sec | — | 0¢ | ❌ Lost | $0.00 |
-| 12/9 1:14:37 PM | ETH | UP | 22 sec | -0.087% | 1¢ | ❌ Lost | -$0.15 |
-| 12/9 1:14:37 PM | EURUSD | UP | 22 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/9 1:14:37 PM | SILVER | UP | 22 sec | — | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
