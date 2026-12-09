@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 9, 3:18 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 9, 3:28 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 87821 | 4782 | 24 (1%) | 1.1% | -$381.30 (-53%) | Hold to the end: -$381.30 (-53%) |
+| 87827 | 4782 | 24 (1%) | 1.1% | -$381.30 (-53%) | Hold to the end: -$381.30 (-53%) |
 
-*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4782 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 83008 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 83019 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 42584 | 39 | 1% | 1% | -91% | -98% | 3 min |
+| eSoccer Game | ✘ | 42592 | 39 | 1% | 1% | -91% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4246 | 9 | 5% | 2% | -80% | -89% | 3 min |
+| eBasketball Game | ✘ | 4247 | 9 | 5% | 2% | -80% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2148 | 4 | 6% | 3% | -83% | -90% | 12 min |
@@ -344,6 +344,7 @@
 | Japan J League Cup Game | ✘ | 6 | 0 | 0% | 0% | -100% | -100% | 4 min |
 | Davis Cup Match | ✘ | 6 | 0 | 33% | 0% | -100% | -42% | 11 min |
 | National Lacrosse League Game | ✘ | 6 | 0 | 0% | 0% | -100% | -100% | 107 min |
+| Morocco Botola Pro Game | ✘ | 6 | 0 | 17% | 0% | -100% | -71% | 263 min |
 | Hungary NB I. A Game | ✘ | 5 | 0 | 0% | 0% | -100% | -100% | 10 min |
 | Men's Rugby Union Nations Championship Match | ✘ | 5 | 0 | 0% | 0% | -100% | -100% | 52 min |
 | France Top 14 Rugby Match | ✘ | 5 | 0 | 0% | 0% | -100% | -100% | 25 min |
@@ -353,7 +354,6 @@
 | Serbian Cup Game | ✘ | 4 | 0 | 25% | 25% | -100% | -57% | 12 min |
 | England Women League Cup Game | ✘ | 4 | 0 | 25% | 25% | -100% | -57% | 75 min |
 | Women's PPL Match | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 16 min |
-| Morocco Botola Pro Game | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 978 min |
 | Denmark Basketligaen Game | ✘ | 3 | 0 | 33% | 0% | -100% | -42% | 38 min |
 | Club Friendlies | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 12 min |
 | USL Cup Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 2 min |
@@ -405,20 +405,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-09 22:18 | eSoccer Game | Boca Juniors (Fede) | ✘ | — | — | In play | — |
-| 12-09 22:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-09 22:18 | eSoccer Game | Manchester City (Gigi) | ✘ | — | — | In play | — |
+| 12-09 22:28 | Men's College Basketball Game | Wheaton College (MA) | ✘ | — | — | In play | — |
+| 12-09 22:28 | Women's College Basketball Game | American | ✘ | — | — | In play | — |
+| 12-09 22:27 | eFootball Game | Baltimore (Fred) | ✘ | — | — | In play | — |
+| 12-09 22:22 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-09 22:20 | eSoccer Game | Real Sociedad (Elmatador) | ✘ | — | — | In play | — |
+| 12-09 22:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 22:18 | eSoccer Game | Boca Juniors (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 22:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 22:18 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 22:16 | Rocket League Game | Shopify Rebellion | ✘ | — | — | In play | — |
-| 12-09 22:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-09 22:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-09 22:15 | eSoccer Game | River Plate (Antonio) | ✘ | — | — | In play | — |
-| 12-09 22:14 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | — | In play | — |
+| 12-09 22:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 22:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 22:15 | eSoccer Game | River Plate (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 22:14 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 22:13 | Dota 2 Game | MODUS | ✘ | — | — | In play | — |
 | 12-09 22:11 | eBasketball Game | Denver Nuggets (Rodzilla) | ✘ | — | 18¢ | ❌ Lost | -$0.15 |
 | 12-09 22:09 | eSoccer Game | Real Madrid (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 22:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 22:08 | Women's College Basketball Game | Southern Utah | ✘ | — | — | In play | — |
-| 12-09 22:08 | eBasketball Game | Indiana Pacers (Davis) | ✘ | — | — | In play | — |
+| 12-09 22:08 | eBasketball Game | Indiana Pacers (Davis) | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
 | 12-09 22:06 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 22:05 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 22:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -429,12 +435,6 @@
 | 12-09 22:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 22:00 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 21:58 | Women's College Basketball Game | Saint Peter's | ✘ | — | — | In play | — |
-| 12-09 21:57 | UEFA Champions League Game | Tie | ✔ | 90'+5' · INT 1 - DOR 1 | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 21:56 | Morocco Botola Pro Game | Tie | ✘ | — | — | In play | — |
-| 12-09 21:56 | UEFA Champions League Game | Inter | ✔ | 90'+4' · INT 1 - DOR 1 | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 21:55 | LaLiga 2 Game | Tie | ✔ | 90'+5' · MLL 0 - AND 1 | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 21:54 | UEFA Champions League Game | Atletico | ✔ | 90'+4' · ATM 1 - PSV 1 | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 21:53 | UEFA Champions League Game | Eindhoven | ✔ | 90'+3' · ATM 1 - PSV 1 | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
