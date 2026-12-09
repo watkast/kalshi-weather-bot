@@ -1,6 +1,6 @@
 # Range-Scalp Bot
 
-*Updated Wed Dec 09 08:33 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
+*Updated Wed Dec 09 08:44 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
@@ -13,7 +13,7 @@
 | **+5¢** | 83182 | 72538 | 10644 (197) | 0 | $-22653.77 | -4.3% |
 | **+10¢** | 61790 | 49323 | 12467 (245) | 0 | $-21540.52 | -5.5% |
 | **+15¢** | 51743 | 38324 | 13419 (311) | 0 | $-19470.07 | -6.0% |
-| **+20¢** | 46065 | 31948 | 14117 (386) | 1 | $-17636.93 | -6.1% |
+| **+20¢** | 46066 | 31949 | 14117 (386) | 0 | $-17635.11 | -6.1% |
 | **+10¢ (15¢ stop)** | 101011 | 100744 | 267 (161) | 0 | $-37402.39 | -5.9% |
 
 ## Latest trades
@@ -21,7 +21,7 @@
 | Time (UTC) | Version | Coin | Side | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|
 | 12-09 08:31 | +10 stop | NEAR | UP | 0.60 | 0.74 | 1.09 |
-| 12-09 08:31 | +20 | NEAR | UP | 0.60 | open |  |
+| 12-09 08:31 | +20 | NEAR | UP | 0.60 | 0.81 | 1.82 |
 | 12-09 08:31 | +15 | NEAR | UP | 0.60 | 0.75 | 1.19 |
 | 12-09 08:31 | +10 | NEAR | UP | 0.60 | 0.74 | 1.09 |
 | 12-09 08:31 | +5 | NEAR | UP | 0.60 | 0.67 | 0.37 |
