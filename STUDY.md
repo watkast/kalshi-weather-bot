@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 9, 3:22 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 9, 3:33 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 87729 | 4763 | 24 (1%) | 1.1% | -$378.45 (-53%) | Hold to the end: -$378.45 (-53%) |
+| 87745 | 4763 | 24 (1%) | 1.1% | -$378.45 (-53%) | Hold to the end: -$378.45 (-53%) |
 
-*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4763 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 82937 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 82951 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 42546 | 39 | 1% | 1% | -91% | -98% | 3 min |
+| eSoccer Game | ✘ | 42552 | 39 | 1% | 1% | -91% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4242 | 9 | 5% | 2% | -80% | -90% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -102,7 +102,7 @@
 | Men's College Basketball Game | partly | 1324 | 5 | 19% | 8% | -65% | -67% | 22 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Women's College Basketball Game | partly | 1239 | 4 | 14% | 6% | -70% | -76% | 28 min |
-| eFootball Game | ✘ | 1110 | 3 | 3% | 2% | -75% | -96% | 2 min |
+| eFootball Game | ✘ | 1111 | 3 | 3% | 2% | -75% | -96% | 2 min |
 | College Football Game | partly | 791 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 531 | 2 | 6% | 3% | -65% | -90% | 8 min |
 | Darts Match | ✘ | 524 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -167,12 +167,12 @@
 | Liga Leumit Game | ✘ | 114 | 0 | 4% | 3% | -100% | -92% | 17 min |
 | Men's ODI Cricket Match | ✘ | 114 | 3 | 20% | 8% | +146% | -65% | 53 min |
 | Czech First League Game | ✘ | 114 | 0 | 10% | 2% | -100% | -83% | 12 min |
+| ITF Women's Singles Match | ✘ | 114 | 0 | 14% | 8% | -100% | -76% | 10 min |
 | EuroCup Basketball Game | ✘ | 113 | 0 | 5% | 4% | -100% | -91% | 11 min |
 | AFC Champions League Game | ✘ | 113 | 1 | 12% | 5% | -17% | -79% | 14 min |
 | Ligue 2 Game | ✘ | 112 | 0 | 8% | 4% | -100% | -86% | 11 min |
 | Chile Liga de Primera Game | ✘ | 111 | 0 | 15% | 5% | -100% | -73% | 13 min |
 | Eredivisie Game | ✔ | 111 | 1 | 11% | 7% | -16% | -81% | 5 min |
-| ITF Women's Singles Match | ✘ | 111 | 0 | 14% | 8% | -100% | -75% | 10 min |
 | AFCON Game Winner | ✘ | 109 | 1 | 17% | 6% | -14% | -71% | 20 min |
 | Allsvenskan Game | ✘ | 109 | 1 | 12% | 6% | -14% | -79% | 12 min |
 | UEFA Conference League Game | partly | 108 | 0 | 13% | 8% | -100% | -78% | 13 min |
@@ -210,9 +210,9 @@
 | Spanish Liga F Game | ✘ | 80 | 0 | 10% | 6% | -100% | -83% | 15 min |
 | Vietnam V-League 1 Game | ✘ | 78 | 1 | 4% | 3% | +20% | -93% | 11 min |
 | Coupe de France Game | ✘ | 78 | 0 | 3% | 3% | -100% | -96% | 105 min |
+| ITF Men's Singles Match | ✘ | 78 | 0 | 17% | 9% | -100% | -71% | 8 min |
 | Serie A Femminile Game | ✘ | 77 | 1 | 8% | 4% | +21% | -86% | 15 min |
 | Danish Superliga Game | ✘ | 77 | 0 | 8% | 5% | -100% | -86% | 13 min |
-| ITF Men's Singles Match | ✘ | 75 | 0 | 17% | 9% | -100% | -70% | 8 min |
 | Finland Korisliiga Game | ✘ | 73 | 1 | 5% | 3% | +28% | -91% | 9 min |
 | Taca de Portugal Game | ✘ | 73 | 0 | 16% | 5% | -100% | -72% | 14 min |
 | Adriatic ABA Game | ✘ | 72 | 1 | 7% | 4% | +30% | -88% | 9 min |
@@ -228,9 +228,9 @@
 | Egyptian Premier League Game | ✘ | 67 | 0 | 15% | 7% | -100% | -74% | 7 min |
 | EFL League Two Game | ✔ | 67 | 0 | 7% | 3% | -100% | -87% | 5 min |
 | Italy Serie A Game | ✘ | 66 | 0 | 3% | 2% | -100% | -95% | 8 min |
+| Australia NBL Game | ✘ | 64 | 0 | 6% | 5% | -100% | -89% | 10 min |
 | Venezuela Liga FUTVE game | ✘ | 64 | 0 | 19% | 11% | -100% | -68% | 8 min |
 | Austrian Bundesliga Game | ✘ | 64 | 0 | 11% | 5% | -100% | -81% | 12 min |
-| Australia NBL Game | ✘ | 63 | 0 | 6% | 5% | -100% | -89% | 10 min |
 | Czech NBL Game | ✘ | 63 | 0 | 3% | 2% | -100% | -94% | 15 min |
 | ATP Challenger Singles Match  | ✘ | 63 | 0 | 6% | 3% | -100% | -89% | 7 min |
 | LNB Elite Game | ✘ | 62 | 0 | 2% | 0% | -100% | -97% | 9 min |
@@ -403,36 +403,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-09 10:18 | eSoccer Game | Manchester City (Arkon) | ✘ | — | — | In play | — |
-| 12-09 10:18 | eSoccer Game | Crystal Palace (Zaroth) | ✘ | — | — | In play | — |
+| 12-09 10:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-09 10:31 | eSoccer Game | Manchester Utd (Zaroth) | ✘ | — | — | In play | — |
+| 12-09 10:31 | ITF Women's Singles Match | Astrid Cirotte | ✘ | — | — | In play | — |
+| 12-09 10:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-09 10:29 | eSoccer Game | Leverkusen (Ousmane) | ✘ | — | — | In play | — |
+| 12-09 10:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-09 10:28 | Men's Test Cricket Match | CSA Invitation XI | ✘ | — | — | In play | — |
+| 12-09 10:28 | eFootball Game | New England (Dray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 10:28 | eSoccer Game | Benfica (Rendeto) | ✘ | — | — | In play | — |
+| 12-09 10:26 | ITF Women's Singles Match | Ninon Carpentier | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 10:26 | Counter-Strike 2 Game | Esport Academy Copenhagen | ✘ | — | — | In play | — |
+| 12-09 10:25 | ITF Women's Singles Match | Anna Snigireva | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 10:24 | Darts Match | Aidan O'Hara | ✘ | — | — | In play | — |
+| 12-09 10:24 | ITF Men's Singles Match | Filip Cristian Jianu | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 10:23 | ITF Men's Singles Match | Benoit Torcq | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 10:23 | ITF Women's Singles Match | Kristina Belkova | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 10:18 | eSoccer Game | Manchester City (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 10:18 | eSoccer Game | Crystal Palace (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 10:18 | Women's T20 Match | Sudur Paschim Province Women | ✘ | — | — | In play | — |
-| 12-09 10:17 | Australia NBL Game | Adelaide 36ers | ✘ | — | — | In play | — |
+| 12-09 10:17 | Australia NBL Game | Adelaide 36ers | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 10:17 | Indonesia Super League Game | Tie | ✘ | — | — | In play | — |
-| 12-09 10:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-09 10:15 | eSoccer Game | Manchester City (Elastico) | ✘ | — | — | In play | — |
-| 12-09 10:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-09 10:14 | eSoccer Game | FC Bayern (Ousmane) | ✘ | — | — | In play | — |
+| 12-09 10:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 10:15 | eSoccer Game | Manchester City (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 10:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 10:14 | eSoccer Game | FC Bayern (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 10:11 | Indonesia Super League Game | Tie | ✘ | — | — | In play | — |
 | 12-09 10:09 | ITF Men's Singles Match | Karim Mabrouk | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 10:08 | ITF Men's Singles Match | Facundo Grasso | ✘ | — | — | In play | — |
+| 12-09 10:08 | ITF Men's Singles Match | Facundo Grasso | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 10:07 | eFootball Game | Chicago (Sheerpy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 10:07 | Darts Match | Zachary Meeks | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 10:06 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 10:05 | Men's ODI Cricket Match | Jersey | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 10:04 | eBasketball Game | New Orleans Pelicans (Miles) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 10:04 | eSoccer Game | Everton (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 10:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 10:01 | eSoccer Game | Benfica (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 10:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 10:01 | eSoccer Game | Leverkusen (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 10:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 10:00 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 10:00 | ITF Women's Singles Match | Nadia Affelt | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-09 10:00 | eSoccer Game | Paris Saint-Germain (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 10:00 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 10:00 | eBasketball Game | Dallas Mavericks (IceKimi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 09:58 | Men's T20 Cricket Match | Camp Swahili Men | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 09:58 | Indonesia Super League Game | Arema FC | ✘ | — | — | In play | — |
 
 ## Raw data
 
