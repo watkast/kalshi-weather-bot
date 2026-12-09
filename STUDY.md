@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 9, 12:12 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 9, 12:23 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 87576 | 4763 | 24 (1%) | 1.1% | -$378.45 (-53%) | Hold to the end: -$378.45 (-53%) |
+| 87587 | 4763 | 24 (1%) | 1.1% | -$378.45 (-53%) | Hold to the end: -$378.45 (-53%) |
 
 *In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4763 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 82793 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 82804 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 42459 | 38 | 1% | 1% | -92% | -98% | 3 min |
+| eSoccer Game | ✘ | 42468 | 39 | 1% | 1% | -91% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4230 | 9 | 5% | 2% | -80% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -108,7 +108,7 @@
 | Darts Match | ✘ | 522 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Dota 2 Game | ✘ | 514 | 1 | 1% | 1% | -82% | -98% | 31 min |
 | Women's College Volleyball Match | ✘ | 492 | 2 | 3% | 2% | -62% | -94% | 63 min |
-| Men's T20 Cricket Match | ✘ | 481 | 2 | 15% | 6% | -61% | -74% | 27 min |
+| Men's T20 Cricket Match | ✘ | 482 | 2 | 15% | 6% | -61% | -74% | 27 min |
 | NHL Game | ✔ | 435 | 4 | 15% | 8% | -14% | -74% | 5 min |
 | AHL Game | ✘ | 356 | 0 | 4% | 2% | -100% | -93% | 6 min |
 | College Hockey Game | ✘ | 351 | 0 | 1% | 0% | -100% | -99% | 18 min |
@@ -237,8 +237,8 @@
 | Sweden SBL Game | ✘ | 61 | 0 | 5% | 5% | -100% | -91% | 14 min |
 | Korea KBL Game | ✘ | 60 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Indian Super League Game | ✘ | 60 | 0 | 13% | 5% | -100% | -77% | 10 min |
+| ITF Men's Singles Match | ✘ | 60 | 0 | 15% | 7% | -100% | -74% | 7 min |
 | Liga Nacional de Basquetbol Game | ✘ | 59 | 0 | 2% | 0% | -100% | -97% | 7 min |
-| ITF Men's Singles Match | ✘ | 59 | 0 | 15% | 7% | -100% | -74% | 6 min |
 | KBO Game | ✘ | 57 | 0 | 11% | 5% | -100% | -82% | 6 min |
 | Australian A League Game | ✘ | 55 | 1 | 15% | 7% | +70% | -75% | 10 min |
 | French Women's Première Ligue Game | ✘ | 55 | 0 | 11% | 7% | -100% | -81% | 14 min |
@@ -403,9 +403,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-09 07:12 | eSoccer Game | Chelsea (Florie) | ✘ | — | — | In play | — |
-| 12-09 07:12 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-09 07:09 | eSoccer Game | Arsenal (Mia) | ✘ | — | — | In play | — |
+| 12-09 07:22 | ITF Men's Singles Match | Muhammad Shoaib | ✘ | — | — | In play | — |
+| 12-09 07:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-09 07:17 | eSoccer Game | Rennes (Skillz) | ✘ | — | — | In play | — |
+| 12-09 07:16 | eBasketball Game | Dallas Mavericks (Ray) | ✘ | — | — | In play | — |
+| 12-09 07:15 | eBasketball Game | Indiana Pacers (IceKimi) | ✘ | — | — | In play | — |
+| 12-09 07:14 | eSoccer Game | RCD Mallorca (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 07:14 | eSoccer Game | Real Sociedad (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 07:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 07:14 | eSoccer Game | Sevilla FC (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 07:13 | eSoccer Game | Spurs (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 07:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 07:12 | eSoccer Game | Chelsea (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 07:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-09 07:09 | eSoccer Game | Arsenal (Mia) | ✘ | — | 99¢ | ✅ Won | $13.85 |
 | 12-09 07:04 | ITF Women's Singles Match | Yuhan Liu | ✘ | — | — | In play | — |
 | 12-09 07:03 | eSoccer Game | Toulouse FC (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 07:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -419,20 +430,9 @@
 | 12-09 06:57 | ITF Women's Singles Match | Zeel Desai | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 06:57 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 06:57 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 06:54 | ITF Men's Singles Match | Dmitry Dolzhenkov | ✘ | — | — | In play | — |
+| 12-09 06:54 | ITF Men's Singles Match | Dmitry Dolzhenkov | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 06:49 | eSoccer Game | Stade Brestois 29 (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-09 06:47 | eSoccer Game | Nantes (Skillz) | ✘ | — | 28¢ | ❌ Lost | -$0.15 |
-| 12-09 06:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 06:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 06:44 | eBasketball Game | Dallas Mavericks (Gavi) | ✘ | — | 9¢ | ❌ Lost | -$0.15 |
-| 12-09 06:43 | eSoccer Game | RC Celta (Elastico) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-09 06:43 | eSoccer Game | FC Barcelona (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 06:42 | eBasketball Game | New Orleans Pelicans (Jason) | ✘ | — | 15¢ | ❌ Lost | -$0.15 |
-| 12-09 06:35 | eSoccer Game | Rennes (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 06:35 | eSoccer Game | AS Monaco (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 06:34 | eFootball Game | Baltimore (Dray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 06:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 06:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
