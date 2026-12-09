@@ -1,10 +1,10 @@
 {
- "saved_at": "2026-12-09T22:25:55+00:00",
+ "saved_at": "2026-12-09T22:36:17+00:00",
  "series": 51,
  "markets_watched": 15,
  "batch_lookup": true,
- "bets": 77442,
- "open": 1,
+ "bets": 77450,
+ "open": 0,
  "coinbase_spot": {
   "ETH": true,
   "NEAR": true,
@@ -16,5 +16,7 @@
   "BTC": true,
   "ZEC": true
  },
- "errors": []
+ "errors": [
+  "2026-12-09T22:30:05+00:00 tape KXBTC15M-26DEC091730-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets/trades?ticker=KXBTC15M-26DEC091730-30&limit=1000&min_ts=1796855327&max_ts=1796855405&cursor=EhIKEAcrL19CAY2HsF2SEkxbQuAaDAjArOfYBhCo7a_mAQ"
+ ]
 }
