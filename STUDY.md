@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 9, 6:16 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 9, 6:27 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 87999 | 4786 | 24 (1%) | 1.1% | -$381.90 (-53%) | Hold to the end: -$381.90 (-53%) |
+| 88013 | 4786 | 24 (1%) | 1.1% | -$381.90 (-53%) | Hold to the end: -$381.90 (-53%) |
 
-*In play right now: 37. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4786 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 83176 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 83192 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,17 +92,17 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 42708 | 40 | 1% | 1% | -91% | -98% | 3 min |
+| eSoccer Game | ✘ | 42716 | 40 | 1% | 1% | -91% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4257 | 9 | 5% | 2% | -80% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2149 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
-| Men's College Basketball Game | partly | 1326 | 5 | 19% | 8% | -65% | -67% | 22 min |
+| Men's College Basketball Game | partly | 1329 | 5 | 19% | 8% | -65% | -67% | 22 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| Women's College Basketball Game | partly | 1247 | 4 | 14% | 6% | -70% | -76% | 28 min |
-| eFootball Game | ✘ | 1120 | 3 | 2% | 2% | -75% | -96% | 2 min |
+| Women's College Basketball Game | partly | 1251 | 4 | 14% | 6% | -70% | -76% | 28 min |
+| eFootball Game | ✘ | 1121 | 3 | 2% | 2% | -75% | -96% | 2 min |
 | College Football Game | partly | 791 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 531 | 2 | 6% | 3% | -65% | -90% | 8 min |
 | Darts Match | ✘ | 526 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -405,8 +405,22 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-10 01:27 | NHL Game | Detroit | ✔ | 9:30 - 2nd · DET 1 - NJ 6 | — | In play | — |
+| 12-10 01:23 | Women's College Basketball Game | Bellarmine | ✘ | — | — | In play | — |
+| 12-10 01:22 | eBasketball Game | Indiana Pacers (Jimmy) | ✘ | — | — | In play | — |
+| 12-10 01:21 | Men's College Basketball Game | Eastern Illinois | ✘ | — | — | In play | — |
+| 12-10 01:20 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-10 01:19 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-10 01:19 | eSoccer Game | Universitario (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-10 01:18 | AHL Game | Laval Rocket | ✘ | — | — | In play | — |
+| 12-10 01:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-10 01:18 | eSoccer Game | São Paulo (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-10 01:18 | eFootball Game | Chicago (Marlon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-10 01:17 | eSoccer Game | Botafogo (Hurricane) | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
+| 12-10 01:17 | Women's Global Lacrosse Games Game | Australia | ✘ | — | — | In play | — |
+| 12-10 01:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-10 01:16 | Counter-Strike 2 Game | paiN | ✘ | — | — | In play | — |
-| 12-10 01:16 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | — | In play | — |
+| 12-10 01:16 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-10 01:14 | Men's College Basketball Game | Eastern Michigan | ✘ | — | — | In play | — |
 | 12-10 01:13 | Men's College Basketball Game | North Carolina A&T | ✘ | — | — | In play | — |
 | 12-10 01:09 | Brazil NBB Basketball Game | Botafogo | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -421,20 +435,6 @@
 | 12-10 01:02 | Women's College Basketball Game | Dartmouth | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-10 01:01 | Women's College Basketball Game | Northern Iowa | ✔ | 9:58 - 1st · UNI 0 - MINN 0 | — | In play | — |
 | 12-10 01:00 | eSoccer Game | RC Lens (Lotta) | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
-| 12-10 00:59 | Women's College Basketball Game | Brown | ✘ | — | — | In play | — |
-| 12-10 00:58 | Women's College Basketball Game | Eastern Michigan | ✘ | — | — | In play | — |
-| 12-10 00:58 | Men's College Basketball Game | Wofford | ✘ | — | — | In play | — |
-| 12-10 00:58 | Women's College Basketball Game | South Carolina St. | ✘ | — | — | In play | — |
-| 12-10 00:57 | eFootball Game | Dallas (Marlon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-10 00:56 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-10 00:54 | eSoccer Game | Getafe CF (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-10 00:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-10 00:50 | eSoccer Game | Estudiantes (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-10 00:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-10 00:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-10 00:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-10 00:48 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-10 00:48 | eSoccer Game | São Paulo (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
