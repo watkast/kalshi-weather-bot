@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 9, 5:24 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 9, 5:34 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 87947 | 4783 | 24 (1%) | 1.1% | -$381.45 (-53%) | Hold to the end: -$381.45 (-53%) |
+| 87954 | 4783 | 24 (1%) | 1.1% | -$381.45 (-53%) | Hold to the end: -$381.45 (-53%) |
 
-*In play right now: 40. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 37. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4783 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 83124 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 83134 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 42670 | 40 | 1% | 1% | -91% | -98% | 3 min |
+| eSoccer Game | ✘ | 42678 | 40 | 1% | 1% | -91% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4254 | 9 | 5% | 2% | -80% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -102,7 +102,7 @@
 | Men's College Basketball Game | partly | 1326 | 5 | 19% | 8% | -65% | -67% | 22 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Women's College Basketball Game | partly | 1243 | 4 | 14% | 6% | -70% | -76% | 28 min |
-| eFootball Game | ✘ | 1117 | 3 | 3% | 2% | -75% | -96% | 2 min |
+| eFootball Game | ✘ | 1118 | 3 | 3% | 2% | -75% | -96% | 2 min |
 | College Football Game | partly | 791 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 531 | 2 | 6% | 3% | -65% | -90% | 8 min |
 | Darts Match | ✘ | 526 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -201,7 +201,7 @@
 | Korea K League Game | ✘ | 88 | 1 | 14% | 6% | +6% | -76% | 9 min |
 | Israeli Premier League Game | ✘ | 86 | 0 | 7% | 2% | -100% | -88% | 13 min |
 | Copa Del Rey Game | ✘ | 85 | 0 | 6% | 5% | -100% | -90% | 40 min |
-| ITF Men's Singles Match | ✘ | 83 | 0 | 17% | 10% | -100% | -71% | 8 min |
+| ITF Men's Singles Match | ✘ | 84 | 0 | 17% | 10% | -100% | -71% | 9 min |
 | Brazil NBB Basketball Game | ✘ | 82 | 0 | 6% | 2% | -100% | -89% | 18 min |
 | NWSL Game | ✔ | 81 | 0 | 6% | 1% | -100% | -89% | 7 min |
 | England Women's Super League Game | ✘ | 81 | 0 | 14% | 6% | -100% | -76% | 20 min |
@@ -405,19 +405,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-10 00:34 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-10 00:33 | eSoccer Game | Botafogo (Hurricane) | ✘ | — | — | In play | — |
+| 12-10 00:31 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | — | In play | — |
+| 12-10 00:30 | FIVB Women's Club World Championship Match | Osasco Volei Clube | ✘ | — | — | In play | — |
+| 12-10 00:28 | Men's College Basketball Game | Arkansas-Pine Bluff | ✘ | — | — | In play | — |
+| 12-10 00:26 | eSoccer Game | RC Celta (SilentShooter) | ✘ | — | — | In play | — |
+| 12-10 00:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-10 00:23 | International Friendly Game | Tie | ✔ | 60' · PAN 0 - PER 2 | — | In play | — |
-| 12-10 00:23 | eSoccer Game | Botafogo (Fede) | ✘ | — | — | In play | — |
-| 12-10 00:23 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-10 00:23 | eSoccer Game | Flamengo (Antonio) | ✘ | — | — | In play | — |
-| 12-10 00:23 | eSoccer Game | São Paulo (Eder) | ✘ | — | — | In play | — |
-| 12-10 00:20 | eFootball Game | Dallas (Marlon) | ✘ | — | — | In play | — |
-| 12-10 00:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-10 00:17 | eSoccer Game | Chelsea (Millie) | ✘ | — | — | In play | — |
+| 12-10 00:23 | eSoccer Game | Botafogo (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-10 00:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-10 00:23 | eSoccer Game | Flamengo (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-10 00:23 | eSoccer Game | São Paulo (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-10 00:20 | eFootball Game | Dallas (Marlon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-10 00:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-10 00:17 | eSoccer Game | Chelsea (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-10 00:16 | Men's College Basketball Game | Pittsburgh | ✔ | 17:57 - 2nd · WVU 47 - PITT 21 | — | In play | — |
 | 12-10 00:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-10 00:13 | eSoccer Game | FC Barcelona (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-10 00:12 | Men's College Basketball Game | Purdue Fort Wayne | ✘ | — | — | In play | — |
-| 12-10 00:11 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-10 00:11 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-10 00:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-10 00:09 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-10 00:09 | Women's College Basketball Game | Maine | ✘ | — | — | In play | — |
@@ -426,15 +433,8 @@
 | 12-10 00:07 | eSoccer Game | Chelsea (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-10 00:07 | eSoccer Game | Palmeiras (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-10 00:05 | eBasketball Game | Los Angeles Lakers (Tyler) | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
-| 12-10 00:05 | eSoccer Game | River Plate (Antonio) | ✘ | — | — | In play | — |
+| 12-10 00:05 | eSoccer Game | River Plate (Antonio) | ✘ | — | 10¢ | ❌ Lost | -$0.15 |
 | 12-10 00:03 | Women's College Basketball Game | SIU Edwardsville | ✔ | 9:55 - 1st · SIUE 0 - OU 2 | — | In play | — |
-| 12-10 00:02 | eFootball Game | Seattle (Marlon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 23:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 23:59 | eSoccer Game | Girona (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 23:59 | ITF Men's Singles Match | Reece Falck | ✘ | — | — | In play | — |
-| 12-09 23:58 | ITF Men's Singles Match | Haruto Ishikawa | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-09 23:58 | Men's College Basketball Game | New Hampshire | ✘ | — | — | In play | — |
-| 12-09 23:55 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
