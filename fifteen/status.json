@@ -1,9 +1,9 @@
 {
- "saved_at": "2026-12-11T05:21:24+00:00",
+ "saved_at": "2026-12-11T05:31:44+00:00",
  "series": 51,
  "markets_watched": 23,
  "batch_lookup": true,
- "bets": 78058,
+ "bets": 78079,
  "open": 0,
  "coinbase_spot": {
   "ETH": true,
