@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Thu Dec 10, 7:46 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Thu Dec 10, 7:56 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 77991 | 77921 | 283 (0%) | 1.07% | -$5,452.45 (-58%) | Hold to the close: -$5,452.45 (-58%) |
+| 77994 | 77921 | 283 (0%) | 1.07% | -$5,452.45 (-58%) | Hold to the close: -$5,452.45 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/10 7:56:20 PM | HYPE | UP | 3.7 min | -0.330% | — | In play | — |
+| 12/10 7:56:01 PM | BRENT | UP | 4.0 min | — | — | In play | — |
+| 12/10 7:55:13 PM | WTI | UP | 4.8 min | — | — | In play | — |
 | 12/10 7:44:45 PM | USDCAD | UP | 14 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/10 7:44:45 PM | NATGAS | DOWN | 14 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/10 7:44:45 PM | AUDUSD | UP | 14 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 12/10 7:28:37 PM | USDCAD | DOWN | 82 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/10 7:28:18 PM | HYPE | DOWN | 1.7 min | +0.278% | 1¢ | ❌ Lost | -$0.15 |
 | 12/10 7:28:18 PM | COPPER | DOWN | 1.7 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/10 7:28:18 PM | SILVER | DOWN | 1.7 min | — | 2¢ | ❌ Lost | -$0.15 |
-| 12/10 7:27:46 PM | PALLADIUM | DOWN | 2.2 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/10 7:27:46 PM | XRP | DOWN | 2.2 min | +0.231% | 1¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
