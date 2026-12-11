@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Thu Dec 10, 11:02 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Thu Dec 10, 11:13 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 78228 | 78158 | 283 (0%) | 1.07% | -$5,481.10 (-58%) | Hold to the close: -$5,481.10 (-58%) |
+| 78231 | 78158 | 283 (0%) | 1.07% | -$5,481.10 (-58%) | Hold to the close: -$5,481.10 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/10 11:13:16 PM | GBPUSD | UP | 1.7 min | — | — | In play | — |
+| 12/10 11:12:44 PM | USDJPY | UP | 2.3 min | — | — | In play | — |
+| 12/10 11:11:25 PM | BNB | UP | 3.6 min | -0.416% | — | In play | — |
 | 12/10 10:59:57 PM | SOL | UP | 2 sec | -0.073% | 0¢ | ❌ Lost | $0.00 |
 | 12/10 10:59:57 PM | ETH | UP | 2 sec | -0.030% | 0¢ | ❌ Lost | $0.00 |
 | 12/10 10:59:57 PM | NATGAS | UP | 2 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 12/10 10:44:16 PM | COPPER | UP | 44 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/10 10:43:45 PM | NATGAS | UP | 74 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/10 10:43:45 PM | NEAR | UP | 74 sec | -0.305% | 0¢ | ❌ Lost | $0.00 |
-| 12/10 10:43:45 PM | DOGE | UP | 74 sec | -0.125% | 1¢ | ❌ Lost | -$0.15 |
-| 12/10 10:43:26 PM | GOLD | UP | 1.6 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/10 10:43:10 PM | HYPE | UP | 1.8 min | -0.193% | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
