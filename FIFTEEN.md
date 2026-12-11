@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Fri Dec 11, 12:31 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Fri Dec 11, 12:42 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 78433 | 78363 | 283 (0%) | 1.07% | -$5,506.90 (-58%) | Hold to the close: -$5,506.90 (-58%) |
+| 78437 | 78363 | 283 (0%) | 1.07% | -$5,506.90 (-58%) | Hold to the close: -$5,506.90 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 10. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,10 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/11 12:41:27 PM | HYPE | DOWN | 3.5 min | +0.390% | — | In play | — |
+| 12/11 12:41:27 PM | USDCAD | UP | 3.5 min | — | — | In play | — |
+| 12/11 12:41:27 PM | XRP | DOWN | 3.5 min | +0.287% | — | In play | — |
+| 12/11 12:40:19 PM | ZEC | DOWN | 4.7 min | +0.660% | — | In play | — |
 | 12/11 12:29:57 PM | WTI | UP | 2 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/11 12:29:57 PM | INX | UP | 2 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/11 12:29:41 PM | EURUSD | DOWN | 18 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -216,10 +220,6 @@
 | 12/11 12:23:38 PM | HYPE | UP | 6.3 min | -0.782% | 1¢ | ❌ Lost | -$0.15 |
 | 12/11 12:23:38 PM | NEAR | UP | 6.3 min | -1.105% | 1¢ | ❌ Lost | -$0.15 |
 | 12/11 12:23:38 PM | ETH | UP | 6.3 min | -0.438% | 1¢ | ❌ Lost | -$0.15 |
-| 12/11 12:14:31 PM | AUDUSD | UP | 28 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/11 12:14:31 PM | SOL | UP | 28 sec | -0.038% | 0¢ | ❌ Lost | -$0.15 |
-| 12/11 12:14:31 PM | NEAR | DOWN | 28 sec | -0.043% | 0¢ | ❌ Lost | -$0.15 |
-| 12/11 12:14:31 PM | NATGAS | UP | 28 sec | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
