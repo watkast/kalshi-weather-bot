@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Thu Dec 10, 10:31 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Thu Dec 10, 10:42 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 78187 | 78117 | 283 (0%) | 1.07% | -$5,476.45 (-58%) | Hold to the close: -$5,476.45 (-58%) |
+| 78191 | 78117 | 283 (0%) | 1.07% | -$5,476.45 (-58%) | Hold to the close: -$5,476.45 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 10. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,10 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/10 10:41:52 PM | EURUSD | UP | 3.1 min | — | — | In play | — |
+| 12/10 10:41:36 PM | PLATINUM | UP | 3.4 min | — | — | In play | — |
+| 12/10 10:41:36 PM | ETH | UP | 3.4 min | -0.353% | — | In play | — |
+| 12/10 10:41:36 PM | BNB | UP | 3.4 min | -0.512% | — | In play | — |
 | 12/10 10:29:56 PM | BRENT | UP | 3 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/10 10:29:56 PM | GBPUSD | DOWN | 3 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/10 10:29:39 PM | USDJPY | UP | 20 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -216,10 +220,6 @@
 | 12/10 10:14:49 PM | SOL | DOWN | 10 sec | +0.050% | 0¢ | ❌ Lost | $0.00 |
 | 12/10 10:14:31 PM | USDJPY | UP | 29 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/10 10:14:31 PM | XRP | UP | 29 sec | -0.038% | 0¢ | ❌ Lost | $0.00 |
-| 12/10 10:14:15 PM | AUDUSD | UP | 45 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/10 10:14:15 PM | ETH | UP | 45 sec | -0.160% | 0¢ | ❌ Lost | $0.00 |
-| 12/10 10:13:59 PM | BNB | UP | 61 sec | -0.118% | 1¢ | ❌ Lost | -$0.15 |
-| 12/10 10:13:59 PM | DOGE | UP | 61 sec | -0.114% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
