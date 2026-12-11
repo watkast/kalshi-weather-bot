@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 11, 1:20 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 11, 1:31 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 88617 | 4793 | 24 (1%) | 1.1% | -$382.95 (-53%) | Hold to the end: -$382.95 (-53%) |
+| 88626 | 4793 | 24 (1%) | 1.1% | -$382.95 (-53%) | Hold to the end: -$382.95 (-53%) |
 
-*In play right now: 18. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 17. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4793 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 83806 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 83816 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 43096 | 40 | 1% | 1% | -91% | -98% | 3 min |
+| eSoccer Game | ✘ | 43105 | 40 | 1% | 1% | -91% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4299 | 9 | 5% | 2% | -80% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -229,7 +229,7 @@
 | Slovenian Prva Liga Game | ✘ | 67 | 0 | 9% | 1% | -100% | -84% | 12 min |
 | EFL League Two Game | ✔ | 67 | 0 | 7% | 3% | -100% | -87% | 5 min |
 | Italy Serie A Game | ✘ | 66 | 0 | 3% | 2% | -100% | -95% | 8 min |
-| Australia NBL Game | ✘ | 64 | 0 | 6% | 5% | -100% | -89% | 10 min |
+| Australia NBL Game | ✘ | 65 | 0 | 6% | 5% | -100% | -89% | 10 min |
 | Venezuela Liga FUTVE game | ✘ | 64 | 0 | 19% | 11% | -100% | -68% | 8 min |
 | Indian Super League Game | ✘ | 64 | 0 | 14% | 6% | -100% | -76% | 12 min |
 | Austrian Bundesliga Game | ✘ | 64 | 0 | 11% | 5% | -100% | -81% | 12 min |
@@ -406,9 +406,18 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-11 08:19 | eSoccer Game | Juventus (Ricardo) | ✘ | — | — | In play | — |
+| 12-11 08:27 | eSoccer Game | OGC Nice (Nyvex) | ✘ | — | — | In play | — |
+| 12-11 08:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-11 08:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 08:23 | eSoccer Game | Nantes (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 08:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 08:22 | eSoccer Game | Paris Saint-Germain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 08:22 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 08:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 08:21 | eSoccer Game | Arsenal (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 08:19 | eSoccer Game | Juventus (Ricardo) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-11 08:16 | eFootball Game | Detroit (Joshua) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 08:13 | eSoccer Game | Stade Brestois 29 (Skillz) | ✘ | — | — | In play | — |
+| 12-11 08:13 | eSoccer Game | Stade Brestois 29 (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-11 08:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-11 08:11 | eBasketball Game | Golden State Warriors (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-11 08:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -427,15 +436,6 @@
 | 12-11 07:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-11 07:53 | eSoccer Game | Sevilla FC (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-11 07:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 07:52 | Australia NBL Game | New Zealand Breakers | ✘ | — | — | In play | — |
-| 12-11 07:51 | eFootball Game | Seattle (Sheerpy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 07:51 | eSoccer Game | RCD Mallorca (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 07:49 | NBL Australia (W) Game | Adelaide Lightning | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 07:49 | Australia A League Women Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 07:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 07:44 | eSoccer Game | Nantes (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 07:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 07:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
