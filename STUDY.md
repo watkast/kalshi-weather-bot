@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 11, 1:42 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 11, 1:52 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 88639 | 4793 | 24 (1%) | 1.1% | -$382.95 (-53%) | Hold to the end: -$382.95 (-53%) |
+| 88647 | 4793 | 24 (1%) | 1.1% | -$382.95 (-53%) | Hold to the end: -$382.95 (-53%) |
 
-*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4793 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 83820 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 83831 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 43107 | 40 | 1% | 1% | -91% | -98% | 3 min |
+| eSoccer Game | ✘ | 43117 | 40 | 1% | 1% | -91% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4300 | 9 | 5% | 2% | -80% | -89% | 3 min |
+| eBasketball Game | ✘ | 4301 | 9 | 5% | 2% | -80% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2158 | 4 | 6% | 3% | -83% | -90% | 12 min |
@@ -406,18 +406,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-11 08:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-11 08:51 | eSoccer Game | Olympique de Marseille (Rachel) | ✘ | — | — | In play | — |
+| 12-11 08:51 | eBasketball Game | Brooklyn Nets (Barry) | ✘ | — | — | In play | — |
+| 12-11 08:51 | eSoccer Game | Arsenal (Thomas) | ✘ | — | — | In play | — |
+| 12-11 08:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-11 08:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-11 08:51 | eSoccer Game | Slavia Praha (Nazario) | ✘ | — | — | In play | — |
+| 12-11 08:50 | eSoccer Game | Paris Saint-Germain (Adri) | ✘ | — | — | In play | — |
+| 12-11 08:50 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | — | In play | — |
+| 12-11 08:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-11 08:40 | eFootball Game | Denver (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 08:39 | eSoccer Game | Olympique Lyon (Nyvex) | ✘ | — | — | In play | — |
-| 12-11 08:38 | eSoccer Game | Olympique de Marseille (Rachel) | ✘ | — | — | In play | — |
-| 12-11 08:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-11 08:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-11 08:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-11 08:36 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-11 08:36 | eSoccer Game | Juventus (Leo) | ✘ | — | — | In play | — |
-| 12-11 08:36 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | — | In play | — |
-| 12-11 08:35 | eSoccer Game | Real Madrid (Nazario) | ✘ | — | — | In play | — |
-| 12-11 08:34 | eBasketball Game | Golden State Warriors (Steph) | ✘ | — | — | In play | — |
+| 12-11 08:39 | eSoccer Game | Olympique Lyon (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 08:38 | eSoccer Game | Olympique de Marseille (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 08:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 08:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 08:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 08:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 08:36 | eSoccer Game | Juventus (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 08:36 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 08:35 | eSoccer Game | Real Madrid (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 08:34 | eBasketball Game | Golden State Warriors (Steph) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-11 08:33 | eBasketball Game | Los Angeles Lakers (Clyde) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-11 08:27 | eSoccer Game | OGC Nice (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-11 08:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -428,14 +436,6 @@
 | 12-11 08:22 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-11 08:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-11 08:21 | eSoccer Game | Arsenal (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 08:19 | eSoccer Game | Juventus (Ricardo) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-11 08:16 | eFootball Game | Detroit (Joshua) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 08:13 | eSoccer Game | Stade Brestois 29 (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 08:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 08:11 | eBasketball Game | Golden State Warriors (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 08:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 08:09 | eSoccer Game | Real Sociedad (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 08:09 | eSoccer Game | Olympique de Marseille (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
