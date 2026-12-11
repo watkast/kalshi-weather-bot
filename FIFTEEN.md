@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Fri Dec 11, 4:02 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Fri Dec 11, 4:13 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 78662 | 78592 | 284 (0%) | 1.07% | -$5,519.45 (-58%) | Hold to the close: -$5,519.45 (-58%) |
+| 78664 | 78592 | 284 (0%) | 1.07% | -$5,519.45 (-58%) | Hold to the close: -$5,519.45 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 8. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,8 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/11 4:12:49 PM | DOGE | DOWN | 2.2 min | +0.246% | — | In play | — |
+| 12/11 4:10:55 PM | HYPE | DOWN | 4.1 min | +0.460% | — | In play | — |
 | 12/11 3:59:57 PM | BTC | UP | 3 sec | -0.056% | 0¢ | ❌ Lost | $0.00 |
 | 12/11 3:59:41 PM | ZEC | DOWN | 19 sec | +0.053% | 0¢ | ❌ Lost | $0.00 |
 | 12/11 3:59:26 PM | NEAR | UP | 33 sec | -0.148% | 0¢ | ❌ Lost | $0.00 |
@@ -218,8 +220,6 @@
 | 12/11 3:14:54 PM | SOL | DOWN | 5 sec | +0.029% | 0¢ | ❌ Lost | $0.00 |
 | 12/11 3:14:19 PM | NEAR | DOWN | 41 sec | -0.024% | 1¢ | ❌ Lost | $0.00 |
 | 12/11 3:13:15 PM | XRP | UP | 1.8 min | -0.117% | 2¢ | ❌ Lost | -$0.15 |
-| 12/11 3:12:42 PM | ZEC | UP | 2.3 min | -0.537% | 0¢ | ❌ Lost | $0.00 |
-| 12/11 3:11:37 PM | HYPE | DOWN | 3.4 min | +0.406% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
