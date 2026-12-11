@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 11, 3:27 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 11, 3:37 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 88724 | 4793 | 24 (1%) | 1.1% | -$382.95 (-53%) | Hold to the end: -$382.95 (-53%) |
+| 88736 | 4793 | 24 (1%) | 1.1% | -$382.95 (-53%) | Hold to the end: -$382.95 (-53%) |
 
-*In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4793 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 83911 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 83918 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 43177 | 40 | 1% | 1% | -91% | -98% | 3 min |
+| eSoccer Game | ✘ | 43181 | 40 | 1% | 1% | -91% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4307 | 9 | 5% | 2% | -80% | -89% | 3 min |
+| eBasketball Game | ✘ | 4308 | 9 | 5% | 2% | -81% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2158 | 4 | 6% | 3% | -83% | -90% | 12 min |
@@ -173,11 +173,11 @@
 | Ligue 2 Game | ✘ | 112 | 0 | 8% | 4% | -100% | -86% | 11 min |
 | Chile Liga de Primera Game | ✘ | 111 | 0 | 15% | 5% | -100% | -73% | 13 min |
 | Eredivisie Game | ✔ | 111 | 1 | 11% | 7% | -16% | -81% | 5 min |
+| ITF Men's Singles Match | ✘ | 110 | 0 | 14% | 8% | -100% | -76% | 7 min |
 | AFCON Game Winner | ✘ | 109 | 1 | 17% | 6% | -14% | -71% | 20 min |
 | Allsvenskan Game | ✘ | 109 | 1 | 12% | 6% | -14% | -79% | 12 min |
 | International Friendly Game | partly | 108 | 1 | 16% | 5% | -14% | -73% | 17 min |
 | UEFA Conference League Game | partly | 108 | 0 | 13% | 8% | -100% | -78% | 13 min |
-| ITF Men's Singles Match | ✘ | 108 | 0 | 14% | 8% | -100% | -76% | 7 min |
 | SHL Game | ✘ | 107 | 0 | 3% | 2% | -100% | -95% | 6 min |
 | Euroleague Game | ✘ | 106 | 0 | 20% | 6% | -100% | -66% | 13 min |
 | Ecuador Liga Pro Game | ✘ | 105 | 0 | 10% | 3% | -100% | -83% | 11 min |
@@ -406,9 +406,21 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-11 10:32 | Men's T20 Cricket Match | Nakatunya Men | ✘ | — | — | In play | — |
+| 12-11 10:31 | Men's T20 Cricket Match | Thailand | ✘ | — | — | In play | — |
+| 12-11 10:31 | Malaysia Super League Game | Sabah | ✘ | — | — | In play | — |
+| 12-11 10:31 | Australian A League Game | Tie | ✘ | — | — | In play | — |
+| 12-11 10:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-11 10:29 | ITF Men's Singles Match | Remy Dugardin | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 10:29 | eSoccer Game | Everton (Krocs) | ✘ | — | — | In play | — |
+| 12-11 10:29 | eSoccer Game | Paris Saint-Germain (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 10:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 10:28 | eSoccer Game | FC Bayern (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 10:28 | eBasketball Game | Indiana Pacers (Steph) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-11 10:28 | eSoccer Game | Leverkusen (Thomas) | ✘ | — | 11¢ | ❌ Lost | -$0.15 |
 | 12-11 10:24 | Australian A League Game | Adelaide | ✘ | — | — | In play | — |
 | 12-11 10:24 | eFootball Game | Chicago (Sheerpy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 10:23 | ITF Men's Singles Match | Nazim Makhlouf | ✘ | — | — | In play | — |
+| 12-11 10:23 | ITF Men's Singles Match | Nazim Makhlouf | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-11 10:23 | ITF Women's Singles Match | Laima Vladson | ✘ | — | — | In play | — |
 | 12-11 10:23 | eBasketball Game | Denver Nuggets (Mick) | ✘ | — | — | In play | — |
 | 12-11 10:18 | Valorant game winner | Fancy United | ✘ | — | — | In play | — |
@@ -424,18 +436,6 @@
 | 12-11 10:03 | eSoccer Game | Olympique de Marseille (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-11 10:02 | eSoccer Game | Nantes (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-11 10:02 | eSoccer Game | Chelsea (Skillz) | ✘ | — | 9¢ | ❌ Lost | -$0.15 |
-| 12-11 10:02 | eBasketball Game | Dallas Mavericks (Clyde) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 10:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 10:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 10:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 10:00 | eSoccer Game | Manchester City (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 10:00 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 09:58 | eSoccer Game | Paris Saint-Germain (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 09:57 | eBasketball Game | Indiana Pacers (Steph) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 09:52 | eFootball Game | Cincinnati (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 09:50 | Australia A League Women Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 09:49 | eSoccer Game | Nantes (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-11 09:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
