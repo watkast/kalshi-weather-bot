@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Thu Dec 10, 9:19 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Thu Dec 10, 9:29 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 78095 | 78025 | 283 (0%) | 1.07% | -$5,465.80 (-58%) | Hold to the close: -$5,465.80 (-58%) |
+| 78111 | 78025 | 283 (0%) | 1.07% | -$5,465.80 (-58%) | Hold to the close: -$5,465.80 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 22. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,22 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/10 9:29:32 PM | BTC | UP | 28 sec | -0.005% | — | In play | — |
+| 12/10 9:29:32 PM | EURUSD | DOWN | 28 sec | — | — | In play | — |
+| 12/10 9:29:32 PM | SILVER | DOWN | 28 sec | — | — | In play | — |
+| 12/10 9:29:32 PM | USDCAD | UP | 28 sec | — | — | In play | — |
+| 12/10 9:29:32 PM | USDJPY | DOWN | 28 sec | — | — | In play | — |
+| 12/10 9:29:32 PM | GOLD | DOWN | 28 sec | — | — | In play | — |
+| 12/10 9:29:16 PM | AUDUSD | DOWN | 44 sec | — | — | In play | — |
+| 12/10 9:29:16 PM | SOL | UP | 44 sec | -0.115% | — | In play | — |
+| 12/10 9:29:16 PM | ETH | UP | 44 sec | -0.082% | — | In play | — |
+| 12/10 9:29:16 PM | GBPUSD | DOWN | 44 sec | — | — | In play | — |
+| 12/10 9:29:16 PM | COPPER | DOWN | 44 sec | — | — | In play | — |
+| 12/10 9:29:00 PM | BNB | DOWN | 60 sec | +0.054% | — | In play | — |
+| 12/10 9:28:43 PM | ZEC | UP | 76 sec | -0.212% | — | In play | — |
+| 12/10 9:27:53 PM | BRENT | UP | 2.1 min | — | — | In play | — |
+| 12/10 9:27:37 PM | NEAR | UP | 2.4 min | -0.546% | — | In play | — |
+| 12/10 9:27:02 PM | WTI | UP | 3.0 min | — | — | In play | — |
 | 12/10 9:13:30 PM | USDCAD | DOWN | 89 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/10 9:13:30 PM | USDJPY | DOWN | 89 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/10 9:13:11 PM | EURUSD | UP | 1.8 min | — | 0¢ | ❌ Lost | -$0.15 |
@@ -204,22 +220,6 @@
 | 12/10 9:10:42 PM | DOGE | DOWN | 4.3 min | +0.356% | 1¢ | ❌ Lost | -$0.15 |
 | 12/10 9:10:26 PM | BTC | DOWN | 4.5 min | +0.482% | 1¢ | ❌ Lost | -$0.15 |
 | 12/10 9:10:26 PM | BNB | DOWN | 4.5 min | +0.311% | 1¢ | ❌ Lost | -$0.15 |
-| 12/10 8:59:55 PM | BTC | UP | 4 sec | -0.011% | 0¢ | ❌ Lost | $0.00 |
-| 12/10 8:59:55 PM | WTI | UP | 4 sec | — | 0¢ | ❌ Lost | $0.00 |
-| 12/10 8:59:39 PM | HYPE | UP | 20 sec | -0.049% | 0¢ | ❌ Lost | $0.00 |
-| 12/10 8:59:39 PM | USDJPY | DOWN | 20 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/10 8:59:07 PM | AUDUSD | DOWN | 53 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/10 8:58:17 PM | BNB | UP | 1.7 min | -0.267% | 1¢ | ❌ Lost | -$0.15 |
-| 12/10 8:58:01 PM | SOL | DOWN | 2.0 min | +0.257% | 1¢ | ❌ Lost | -$0.15 |
-| 12/10 8:57:45 PM | XRP | DOWN | 2.2 min | +0.231% | 1¢ | ❌ Lost | -$0.15 |
-| 12/10 8:57:24 PM | NEAR | DOWN | 2.6 min | +0.334% | 0¢ | ❌ Lost | $0.00 |
-| 12/10 8:57:24 PM | DOGE | DOWN | 2.6 min | +0.263% | 1¢ | ❌ Lost | -$0.15 |
-| 12/10 8:57:24 PM | NATGAS | DOWN | 2.6 min | — | 11¢ | ❌ Lost | -$0.15 |
-| 12/10 8:57:08 PM | ZEC | DOWN | 2.9 min | +0.463% | 1¢ | ❌ Lost | -$0.15 |
-| 12/10 8:44:59 PM | EURUSD | UP | 1 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/10 8:44:59 PM | BNB | DOWN | 1 sec | -0.068% | 0¢ | ❌ Lost | $0.00 |
-| 12/10 8:44:44 PM | SILVER | UP | 15 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/10 8:44:44 PM | GOLD | UP | 15 sec | — | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
