@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 12, 1:14 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 12, 1:24 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 89854 | 4892 | 24 (0%) | 1.1% | -$397.80 (-54%) | Hold to the end: -$397.80 (-54%) |
+| 89874 | 4892 | 24 (0%) | 1.1% | -$397.80 (-54%) | Hold to the end: -$397.80 (-54%) |
 
-*In play right now: 55. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 57. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4892 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 84907 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 84925 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,16 +92,16 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 43705 | 42 | 1% | 1% | -91% | -97% | 3 min |
+| eSoccer Game | ✘ | 43715 | 42 | 1% | 1% | -91% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4359 | 11 | 5% | 3% | -76% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 2163 | 4 | 6% | 3% | -83% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2164 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
-| Men's College Basketball Game | partly | 1378 | 5 | 19% | 8% | -66% | -67% | 22 min |
+| Men's College Basketball Game | partly | 1383 | 5 | 19% | 8% | -66% | -67% | 22 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| Women's College Basketball Game | partly | 1286 | 4 | 14% | 6% | -71% | -75% | 28 min |
+| Women's College Basketball Game | partly | 1287 | 4 | 14% | 6% | -71% | -75% | 28 min |
 | eFootball Game | ✘ | 1174 | 3 | 3% | 2% | -76% | -96% | 2 min |
 | College Football Game | partly | 792 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 555 | 2 | 5% | 3% | -66% | -91% | 8 min |
@@ -285,8 +285,8 @@
 | Men's Iceland Basketball Premier League Game | ✘ | 30 | 1 | 17% | 10% | +211% | -71% | 8 min |
 | Bulgaria First League Game | ✘ | 28 | 0 | 14% | 11% | -100% | -75% | 10 min |
 | Ukrainian Premier League Game | ✘ | 28 | 0 | 4% | 0% | -100% | -94% | 14 min |
+| Israel Super League Game | ✘ | 27 | 0 | 11% | 11% | -100% | -81% | 9 min |
 | Dominican Winter League (LIDOM) | ✘ | 27 | 0 | 0% | 0% | -100% | -100% | 50 min |
-| Israel Super League Game | ✘ | 26 | 0 | 8% | 8% | -100% | -87% | 7 min |
 | EuroLeague (W) Game | ✘ | 26 | 0 | 8% | 0% | -100% | -87% | 17 min |
 | GBL Basketball Game | ✘ | 25 | 0 | 4% | 0% | -100% | -93% | 13 min |
 | Turkey TBL Game | ✘ | 24 | 0 | 12% | 8% | -100% | -78% | 15 min |
@@ -407,36 +407,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-12 20:24 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-12 20:23 | Men's College Basketball Game | Central Michigan | ✘ | — | — | In play | — |
+| 12-12 20:23 | eSoccer Game | FC Bayern (Mantis) | ✘ | — | — | In play | — |
+| 12-12 20:22 | eFootball Game | Los Angeles (Speed) | ✘ | — | — | In play | — |
+| 12-12 20:21 | French Women's Première Ligue Game | Nantes | ✘ | — | — | In play | — |
+| 12-12 20:20 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-12 20:20 | eBasketball Game | Brooklyn Nets (Mick) | ✘ | — | — | In play | — |
+| 12-12 20:20 | eSoccer Game | Manchester City (Elastico) | ✘ | — | — | In play | — |
+| 12-12 20:20 | eBasketball Game | New York Knicks (Barry) | ✘ | — | — | In play | — |
+| 12-12 20:19 | eSoccer Game | Everton (Nate) | ✘ | — | — | In play | — |
+| 12-12 20:19 | eSoccer Game | Chelsea (Ousmane) | ✘ | — | — | In play | — |
+| 12-12 20:18 | eSoccer Game | Portugal (Adri) | ✘ | — | — | In play | — |
+| 12-12 20:18 | eSoccer Game | Spain (Rose) | ✘ | — | — | In play | — |
+| 12-12 20:18 | eSoccer Game | England (Moana) | ✘ | — | — | In play | — |
+| 12-12 20:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-12 20:18 | Women's College Basketball Game | Georgia Southern | ✘ | — | — | In play | — |
+| 12-12 20:16 | Men's College Basketball Game | Texas A&M-Corpus Christi | ✘ | — | — | In play | — |
+| 12-12 20:16 | Bolivia Premier Division Game | GV Club Deportivo San Jose de Oruro | ✘ | — | — | In play | — |
+| 12-12 20:15 | Women's College Basketball Game | Oral Roberts | ✘ | — | — | In play | — |
+| 12-12 20:14 | Men's College Basketball Game | Gardner-Webb | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 20:12 | Men's College Basketball Game | Purdue Fort Wayne | ✘ | — | — | In play | — |
-| 12-12 20:11 | eSoccer Game | Arsenal (Vandar) | ✘ | — | — | In play | — |
+| 12-12 20:11 | eSoccer Game | Arsenal (Vandar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 20:11 | College Football Game | Youngstown St. | ✘ | — | — | In play | — |
-| 12-12 20:11 | eSoccer Game | Fulham (Raze) | ✘ | — | — | In play | — |
+| 12-12 20:11 | eSoccer Game | Fulham (Raze) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 20:10 | NHL Game | Columbus | ✔ | 9:57 - 3rd · MTL 4 - CBJ 1 | — | In play | — |
-| 12-12 20:09 | eSoccer Game | Liverpool (Elmatador) | ✘ | — | — | In play | — |
-| 12-12 20:09 | eSoccer Game | Real Madrid (Mantis) | ✘ | — | — | In play | — |
-| 12-12 20:07 | Men's College Basketball Game | Princeton | ✘ | — | — | In play | — |
-| 12-12 20:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-12 20:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-12 20:05 | eSoccer Game | England (Moana) | ✘ | — | — | In play | — |
-| 12-12 20:05 | College Football Game | South Carolina St. | ✘ | — | — | In play | — |
-| 12-12 20:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-12 20:05 | eSoccer Game | Nottingham Forest (Rendeto) | ✘ | — | — | In play | — |
-| 12-12 20:04 | eSoccer Game | Arsenal (Frost) | ✘ | — | — | In play | — |
-| 12-12 20:04 | eSoccer Game | Portugal (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 20:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 20:02 | Hungarian NB I Game | Vasas | ✘ | — | — | In play | — |
-| 12-12 20:02 | Call of Duty Games | Los Angeles Thieves | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 20:01 | Women's College Basketball Game | Kansas City | ✔ | 9:46 - 1st · KC 0 - MINN 2 | — | In play | — |
-| 12-12 20:01 | eFootball Game | Pittsburgh (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 20:01 | Counter-Strike 2 Game | Entropy | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 19:59 | Women's College Basketball Game | UMass Lowell | ✘ | — | — | In play | — |
-| 12-12 19:59 | Israel Super League Game | Bnei Herzliya Basket | ✘ | — | — | In play | — |
-| 12-12 19:56 | Rocket League Game | Ninjas in Pyjamas | ✘ | — | — | In play | — |
-| 12-12 19:56 | Slovakia SBL Game | BK Levicki Patrioti | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 19:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 19:54 | Men's College Basketball Game | Old Dominion | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 19:54 | eSoccer Game | Juventus (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 19:53 | Men's College Basketball Game | Missouri St. | ✘ | — | — | In play | — |
+| 12-12 20:09 | eSoccer Game | Liverpool (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 20:09 | eSoccer Game | Real Madrid (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 20:07 | Men's College Basketball Game | Princeton | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 20:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 20:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
