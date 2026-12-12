@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 11, 10:31 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 11, 10:41 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 89207 | 4800 | 24 (0%) | 1.1% | -$384.00 (-53%) | Hold to the end: -$384.00 (-53%) |
+| 89216 | 4800 | 24 (0%) | 1.1% | -$384.00 (-53%) | Hold to the end: -$384.00 (-53%) |
 
-*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 22. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4800 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 84381 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 84394 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 43493 | 42 | 1% | 1% | -91% | -97% | 3 min |
+| eSoccer Game | ✘ | 43505 | 42 | 1% | 1% | -91% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4337 | 11 | 5% | 3% | -76% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -102,7 +102,7 @@
 | Men's College Basketball Game | partly | 1370 | 5 | 19% | 8% | -66% | -67% | 23 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | Women's College Basketball Game | partly | 1279 | 4 | 14% | 6% | -71% | -75% | 28 min |
-| eFootball Game | ✘ | 1160 | 3 | 3% | 2% | -76% | -96% | 2 min |
+| eFootball Game | ✘ | 1161 | 3 | 3% | 2% | -76% | -96% | 2 min |
 | College Football Game | partly | 792 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 531 | 2 | 6% | 3% | -65% | -90% | 8 min |
 | Darts Match | ✘ | 526 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -406,14 +406,23 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-12 05:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-12 05:28 | eSoccer Game | Sevilla FC (Rooney) | ✘ | — | — | In play | — |
-| 12-12 05:28 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-12 05:28 | eSoccer Game | Argentina (July) | ✘ | — | — | In play | — |
-| 12-12 05:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-12 05:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-12 05:25 | eSoccer Game | Valencia CF (Declan) | ✘ | — | — | In play | — |
-| 12-12 05:25 | eSoccer Game | Portugal (Lexi) | ✘ | — | — | In play | — |
+| 12-12 05:41 | eSoccer Game | Sevilla FC (Frenkie) | ✘ | — | — | In play | — |
+| 12-12 05:40 | Mexican Pacific League | Venados de Mazatlan | ✘ | — | — | In play | — |
+| 12-12 05:39 | Mexican Pacific League | Caneros de los Mochis | ✘ | — | — | In play | — |
+| 12-12 05:35 | eSoccer Game | Nottingham Forest (Bruk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:35 | Japan B.League One Game | Yamagata Wyverns | ✘ | — | — | In play | — |
+| 12-12 05:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:33 | eSoccer Game | Newcastle Utd (Doran) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:33 | eSoccer Game | Newcastle Utd (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:32 | eFootball Game | Dallas (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:28 | eSoccer Game | Sevilla FC (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:28 | eSoccer Game | Argentina (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:25 | eSoccer Game | Valencia CF (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:25 | eSoccer Game | Portugal (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 05:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 05:20 | eSoccer Game | Chelsea (Draco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 05:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -427,15 +436,6 @@
 | 12-12 05:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 05:13 | eSoccer Game | Freiburg (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 05:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 05:12 | eSoccer Game | RB Leipzig (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 05:11 | eSoccer Game | Spain (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 05:08 | eSoccer Game | Manchester Utd (Doran) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 05:08 | eSoccer Game | Nottingham Forest (Draco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 05:05 | eSoccer Game | Nottingham Forest (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 05:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 05:01 | eSoccer Game | Argentina (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 05:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 05:00 | ITF Women's Singles Match | Thasaporn Naklo | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
