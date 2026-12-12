@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 11, 10:20 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 11, 10:31 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 89198 | 4800 | 24 (0%) | 1.1% | -$384.00 (-53%) | Hold to the end: -$384.00 (-53%) |
+| 89207 | 4800 | 24 (0%) | 1.1% | -$384.00 (-53%) | Hold to the end: -$384.00 (-53%) |
 
-*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4800 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 84366 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 84381 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 43483 | 42 | 1% | 1% | -91% | -97% | 3 min |
+| eSoccer Game | ✘ | 43493 | 42 | 1% | 1% | -91% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4335 | 11 | 5% | 3% | -76% | -89% | 3 min |
+| eBasketball Game | ✘ | 4337 | 11 | 5% | 3% | -76% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2160 | 4 | 6% | 3% | -83% | -90% | 12 min |
@@ -211,9 +211,9 @@
 | Spanish Liga F Game | ✘ | 80 | 0 | 10% | 6% | -100% | -83% | 15 min |
 | Vietnam V-League 1 Game | ✘ | 78 | 1 | 4% | 3% | +20% | -93% | 11 min |
 | Coupe de France Game | ✘ | 78 | 0 | 3% | 3% | -100% | -96% | 105 min |
+| ATP Challenger Singles Match  | ✘ | 78 | 0 | 9% | 3% | -100% | -84% | 7 min |
 | Serie A Femminile Game | ✘ | 77 | 1 | 8% | 4% | +21% | -86% | 15 min |
 | Danish Superliga Game | ✘ | 77 | 0 | 8% | 5% | -100% | -86% | 13 min |
-| ATP Challenger Singles Match  | ✘ | 77 | 0 | 8% | 3% | -100% | -86% | 7 min |
 | Finland Korisliiga Game | ✘ | 73 | 1 | 5% | 3% | +28% | -91% | 9 min |
 | Taca de Portugal Game | ✘ | 73 | 0 | 16% | 5% | -100% | -72% | 14 min |
 | Adriatic ABA Game | ✘ | 72 | 1 | 7% | 4% | +30% | -88% | 9 min |
@@ -258,9 +258,9 @@
 | Lithuania NKL Game | ✘ | 46 | 0 | 4% | 2% | -100% | -92% | 70 min |
 | England Super League Basketball Game | ✘ | 45 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | Latvian Virsliga Game | ✘ | 45 | 0 | 16% | 7% | -100% | -73% | 22 min |
+| Mexican Pacific League | ✘ | 44 | 0 | 0% | 0% | -100% | -100% | 3 min |
 | Slovakia SBL Game | ✘ | 43 | 0 | 2% | 0% | -100% | -96% | 15 min |
 | UAE Pro League | ✘ | 43 | 0 | 5% | 5% | -100% | -92% | 15 min |
-| Mexican Pacific League | ✘ | 43 | 0 | 0% | 0% | -100% | -100% | 3 min |
 | Slovakia Niké liga Game | ✘ | 43 | 0 | 7% | 2% | -100% | -88% | 16 min |
 | Japan B.League One Game | ✘ | 43 | 0 | 7% | 5% | -100% | -88% | 367 min |
 | FIBA Champions League Game | ✘ | 42 | 0 | 2% | 2% | -100% | -96% | 10 min |
@@ -275,8 +275,8 @@
 | Japan NPB Game | ✘ | 36 | 0 | 0% | 0% | -100% | -100% | 2 min |
 | Malaysia Super League Game | ✘ | 36 | 0 | 6% | 0% | -100% | -90% | 9 min |
 | Liga Portugal 2 Game | ✘ | 36 | 0 | 8% | 6% | -100% | -86% | 11 min |
+| Women's ODI Cricket Match | ✘ | 35 | 0 | 14% | 6% | -100% | -75% | 40 min |
 | Slovenia 1. SKL Game | ✘ | 35 | 0 | 3% | 3% | -100% | -95% | 15 min |
-| Women's ODI Cricket Match | ✘ | 34 | 0 | 15% | 6% | -100% | -75% | 37 min |
 | DFB Pokal Game | ✘ | 32 | 0 | 16% | 6% | -100% | -73% | 18 min |
 | Belgium Challenger Pro League Game | ✘ | 32 | 2 | 16% | 9% | +483% | -73% | 7 min |
 | EuroBasket (W) Game | ✘ | 31 | 0 | 10% | 0% | -100% | -83% | 11 min |
@@ -406,19 +406,28 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-12 05:20 | eSoccer Game | Chelsea (Draco) | ✘ | — | — | In play | — |
-| 12-12 05:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-12 05:19 | eSoccer Game | Spurs (Ryft) | ✘ | — | — | In play | — |
-| 12-12 05:17 | Mexican Pacific League | Algodoneros de Guasave | ✘ | — | — | In play | — |
-| 12-12 05:17 | eBasketball Game | New Orleans Pelicans (Donovan) | ✘ | — | — | In play | — |
-| 12-12 05:17 | eBasketball Game | Dallas Mavericks (Kyle) | ✘ | — | — | In play | — |
-| 12-12 05:16 | eSoccer Game | France (Quinnie) | ✘ | — | — | In play | — |
-| 12-12 05:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-12 05:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-12 05:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-12 05:13 | eSoccer Game | Freiburg (Kylian) | ✘ | — | — | In play | — |
+| 12-12 05:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-12 05:28 | eSoccer Game | Sevilla FC (Rooney) | ✘ | — | — | In play | — |
+| 12-12 05:28 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-12 05:28 | eSoccer Game | Argentina (July) | ✘ | — | — | In play | — |
+| 12-12 05:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-12 05:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-12 05:25 | eSoccer Game | Valencia CF (Declan) | ✘ | — | — | In play | — |
+| 12-12 05:25 | eSoccer Game | Portugal (Lexi) | ✘ | — | — | In play | — |
+| 12-12 05:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:20 | eSoccer Game | Chelsea (Draco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:19 | eSoccer Game | Spurs (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:17 | Mexican Pacific League | Algodoneros de Guasave | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:17 | eBasketball Game | New Orleans Pelicans (Donovan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:17 | eBasketball Game | Dallas Mavericks (Kyle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:16 | eSoccer Game | France (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 05:13 | eSoccer Game | Freiburg (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 05:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 05:12 | eSoccer Game | RB Leipzig (Danny) | ✘ | — | — | In play | — |
+| 12-12 05:12 | eSoccer Game | RB Leipzig (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 05:11 | eSoccer Game | Spain (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 05:08 | eSoccer Game | Manchester Utd (Doran) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 05:08 | eSoccer Game | Nottingham Forest (Draco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -427,15 +436,6 @@
 | 12-12 05:01 | eSoccer Game | Argentina (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 05:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 05:00 | ITF Women's Singles Match | Thasaporn Naklo | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 05:00 | eSoccer Game | Spain (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 05:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 05:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 04:59 | eSoccer Game | Portugal (Lexi) | ✘ | — | 99¢ | ✅ Won | $13.85 |
-| 12-12 04:59 | eSoccer Game | Frankfurt (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 04:59 | Women's ODI Cricket Match | Wellington Blaze | ✘ | — | — | In play | — |
-| 12-12 04:58 | eSoccer Game | Freiburg (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 04:58 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 04:57 | ATP Challenger Singles Match  | Maximus Jones | ✘ | — | — | In play | — |
 
 ## Raw data
 
