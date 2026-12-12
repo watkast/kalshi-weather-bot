@@ -1,9 +1,9 @@
 {
- "saved_at": "2026-12-12T18:18:23+00:00",
+ "saved_at": "2026-12-12T18:28:59+00:00",
  "series_watched": 437,
  "markets_in_or_near_play": 446,
  "batch_lookup": true,
- "espn_games_linked": 51,
+ "espn_games_linked": 53,
  "espn_check": {
   "at": "2026-12-12T18:14:06+00:00",
   "started_games": 33,
@@ -21,7 +21,7 @@
    "KXNCAAMBGAME-26DEC12CAMPWEBB"
   ]
  },
- "bets": 89652,
- "open": 57,
+ "bets": 89664,
+ "open": 48,
  "errors": []
 }
