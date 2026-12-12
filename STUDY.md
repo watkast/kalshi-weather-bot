@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 12, 9:43 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 12, 9:53 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 89448 | 4810 | 24 (0%) | 1.1% | -$385.50 (-53%) | Hold to the end: -$385.50 (-53%) |
+| 89490 | 4810 | 24 (0%) | 1.1% | -$385.50 (-53%) | Hold to the end: -$385.50 (-53%) |
 
-*In play right now: 70. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 105. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4810 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 84568 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 84575 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,12 +92,12 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 43581 | 42 | 1% | 1% | -91% | -97% | 3 min |
+| eSoccer Game | ✘ | 43583 | 42 | 1% | 1% | -91% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4345 | 11 | 5% | 3% | -76% | -89% | 3 min |
+| eBasketball Game | ✘ | 4347 | 11 | 5% | 3% | -76% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 2161 | 4 | 6% | 3% | -83% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2162 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1370 | 5 | 19% | 8% | -66% | -67% | 23 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
@@ -139,8 +139,8 @@
 | Eerste Divisie Game | ✘ | 162 | 0 | 10% | 5% | -100% | -83% | 12 min |
 | Serie A Game | ✔ | 157 | 0 | 11% | 6% | -100% | -81% | 12 min |
 | CONCACAF Nations League Game | partly | 156 | 2 | 20% | 8% | +20% | -66% | 20 min |
+| ITF Women's Singles Match | ✘ | 156 | 1 | 15% | 8% | -40% | -73% | 9 min |
 | ATP Tennis Match | ✘ | 155 | 0 | 15% | 6% | -100% | -73% | 4 min |
-| ITF Women's Singles Match | ✘ | 155 | 1 | 15% | 8% | -40% | -73% | 9 min |
 | Liiga Game | ✘ | 149 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Tweede Divisie Game | ✘ | 148 | 0 | 1% | 1% | -100% | -98% | 8 min |
 | UEFA Champions League Game | partly | 147 | 2 | 13% | 5% | +27% | -78% | 8 min |
@@ -166,9 +166,9 @@
 | Ligue 1 Game | ✔ | 117 | 1 | 15% | 8% | -20% | -73% | 8 min |
 | Italy Serie A2 Game | ✘ | 116 | 1 | 2% | 1% | -20% | -97% | 6 min |
 | Turkish Super Lig Game | ✘ | 116 | 0 | 20% | 6% | -100% | -66% | 14 min |
+| ITF Men's Singles Match | ✘ | 115 | 0 | 14% | 8% | -100% | -76% | 7 min |
 | Liga Leumit Game | ✘ | 114 | 0 | 4% | 3% | -100% | -92% | 17 min |
 | Men's ODI Cricket Match | ✘ | 114 | 3 | 20% | 8% | +146% | -65% | 53 min |
-| ITF Men's Singles Match | ✘ | 114 | 0 | 14% | 8% | -100% | -76% | 7 min |
 | EuroCup Basketball Game | ✘ | 113 | 0 | 5% | 4% | -100% | -91% | 11 min |
 | AFC Champions League Game | ✘ | 113 | 1 | 12% | 5% | -17% | -79% | 14 min |
 | Ligue 2 Game | ✘ | 112 | 0 | 8% | 4% | -100% | -86% | 11 min |
@@ -406,36 +406,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-12 16:42 | EFL League Two Game | Colchester | ✔ | 83' · COL 0 - SAL 1 | — | In play | — |
-| 12-12 16:42 | ITF Women's Singles Match | Allegra Korpanec Davies | ✘ | — | — | In play | — |
-| 12-12 16:42 | EFL League Two Game | Tie | ✔ | 84' · SWI 0 - FLE 2 | — | In play | — |
-| 12-12 16:41 | EFL League One Game | Tie | ✔ | 83' · BLP 1 - OXF 3 | — | In play | — |
-| 12-12 16:41 | EFL League One Game | Luton | ✔ | 80' · WGA 3 - LTN 1 | — | In play | — |
-| 12-12 16:41 | EFL League Two Game | Rotherham | ✔ | 85' · WAL 1 - ROT 0 | — | In play | — |
-| 12-12 16:41 | eSoccer Game | Freiburg (NINJA) | ✘ | — | — | In play | — |
-| 12-12 16:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-12 16:40 | Scottish Championship Game | Tie | ✘ | — | — | In play | — |
-| 12-12 16:40 | Romanian Liga I Game | Botosani | ✘ | — | — | In play | — |
-| 12-12 16:40 | Scottish Premiership Game | Dundee FC | ✘ | — | — | In play | — |
-| 12-12 16:39 | EFL League Two Game | Tie | ✔ | 82' · PTV 2 - SHR 0 | — | In play | — |
-| 12-12 16:39 | eBasketball Game | Golden State Warriors (Steph) | ✘ | — | — | In play | — |
-| 12-12 16:39 | eSoccer Game | Montpellier (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 16:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 16:38 | EFL League Two Game | Swindon | ✔ | 81' · SWI 0 - FLE 1 | — | In play | — |
-| 12-12 16:38 | eBasketball Game | Los Angeles Lakers (Clyde) | ✘ | — | — | In play | — |
-| 12-12 16:38 | EFL League Two Game | Northampton | ✔ | 81' · NHT 0 - BAR 0 | — | In play | — |
-| 12-12 16:37 | EFL League One Game | Leyton Orient | ✔ | 81' · LEY 0 - HUD 1 | — | In play | — |
-| 12-12 16:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 16:37 | eSoccer Game | Manchester City (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 16:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 16:36 | eSoccer Game | Everton (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 16:36 | Counter-Strike 2 Game | Apogee Esports | ✘ | — | — | In play | — |
-| 12-12 16:36 | Scottish Championship Game | Tie | ✘ | — | — | In play | — |
-| 12-12 16:36 | EFL Championship Game | Tie | ✔ | 77' · BRC 0 - WHU 1 | — | In play | — |
-| 12-12 16:36 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 16:36 | eSoccer Game | Paris Saint-Germain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 16:35 | EFL League Two Game | Shrewsbury | ✔ | 77' · PTV 2 - SHR 0 | — | In play | — |
-| 12-12 16:35 | eFootball Game | San Francisco (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 16:53 | Belgian Pro League Game | Lommel | ✘ | — | — | In play | — |
+| 12-12 16:53 | EFL League One Game | Tie | ✔ | 90'+1' · WGA 3 - LTN 1 | — | In play | — |
+| 12-12 16:53 | Rocket League Game | Team Falcons | ✘ | — | — | In play | — |
+| 12-12 16:53 | EFL Championship Game | Tie | ✔ | 90'+5' · DER 1 - BLK 0 | — | In play | — |
+| 12-12 16:53 | La Liga Game | Vallecano | ✔ | 81' · RAY 0 - VIL 1 | — | In play | — |
+| 12-12 16:53 | Scottish Premiership Game | Tie | ✘ | — | — | In play | — |
+| 12-12 16:53 | EFL League One Game | Tie | ✔ | 90'+6' · WYC 1 - MNF 0 | — | In play | — |
+| 12-12 16:53 | EFL Championship Game | Wolverhampton | ✔ | 90'+5' · MIL 1 - WOL 1 | — | In play | — |
+| 12-12 16:52 | EFL League One Game | Tie | ✔ | 90'+5' · LEY 0 - HUD 1 | — | In play | — |
+| 12-12 16:52 | EFL Championship Game | Millwall | ✔ | 90'+5' · MIL 1 - WOL 1 | — | In play | — |
+| 12-12 16:52 | Turkey BSL Game | Karsiyaka Basket | ✘ | — | — | In play | — |
+| 12-12 16:52 | English Premier League Game | Leeds United | ✔ | 90'+3' · LEE 0 - LIV 0 | — | In play | — |
+| 12-12 16:52 | English Premier League Game | Liverpool | ✔ | 90'+3' · LEE 0 - LIV 0 | — | In play | — |
+| 12-12 16:52 | EFL Championship Game | Swansea | ✔ | 90'+5' · SWA 1 - CHA 1 | — | In play | — |
+| 12-12 16:52 | eSoccer Game | Olympique de Marseille (Rachel) | ✘ | — | — | In play | — |
+| 12-12 16:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-12 16:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-12 16:51 | EFL League Two Game | Tie | ✔ | 90'+5' · WAL 1 - ROT 0 | — | In play | — |
+| 12-12 16:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-12 16:51 | EFL Championship Game | Charlton | ✔ | 90'+4' · SWA 1 - CHA 1 | — | In play | — |
+| 12-12 16:51 | eSoccer Game | Crystal Palace (Ousmane) | ✘ | — | — | In play | — |
+| 12-12 16:50 | Scottish Championship Game | Tie | ✘ | — | — | In play | — |
+| 12-12 16:50 | eSoccer Game | Paris Saint-Germain (Adri) | ✘ | — | — | In play | — |
+| 12-12 16:50 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | — | In play | — |
+| 12-12 16:50 | Scottish Championship Game | Raith Rovers | ✘ | — | — | In play | — |
+| 12-12 16:50 | EFL League Two Game | Tie | ✔ | 90'+3' · NHT 0 - BAR 1 | — | In play | — |
+| 12-12 16:50 | eSoccer Game | Everton (Elastico) | ✘ | — | — | In play | — |
+| 12-12 16:49 | EFL League One Game | Plymouth | ✔ | 90'+3' · PLY 0 - NCO 0 | — | In play | — |
+| 12-12 16:49 | LKL Lithuania Game | BC Neptunas Klaipeda | ✘ | — | — | In play | — |
+| 12-12 16:46 | Turkey TBL Game | Buyukcekmece Basketbol | ✘ | — | — | In play | — |
 
 ## Raw data
 
