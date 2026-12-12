@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 11, 7:14 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 11, 7:24 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 88969 | 4794 | 24 (1%) | 1.1% | -$383.10 (-53%) | Hold to the end: -$383.10 (-53%) |
+| 88980 | 4794 | 24 (1%) | 1.1% | -$383.10 (-53%) | Hold to the end: -$383.10 (-53%) |
 
 *In play right now: 38. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4794 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 84137 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 84148 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 43334 | 41 | 1% | 1% | -91% | -98% | 3 min |
+| eSoccer Game | ✘ | 43344 | 41 | 1% | 1% | -91% | -98% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4323 | 10 | 5% | 2% | -78% | -89% | 3 min |
+| eBasketball Game | ✘ | 4324 | 10 | 5% | 2% | -78% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2160 | 4 | 6% | 3% | -83% | -90% | 12 min |
@@ -406,36 +406,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-12 02:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-12 02:13 | eSoccer Game | Flamengo (Pedri) | ✘ | — | — | In play | — |
-| 12-12 02:13 | eSoccer Game | Montpellier (July) | ✘ | — | — | In play | — |
-| 12-12 02:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-12 02:12 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-12 02:24 | eSoccer Game | OL Lyonnes (Alicia) | ✘ | — | — | In play | — |
+| 12-12 02:24 | College Hockey Game | Lake Superior State | ✘ | — | — | In play | — |
+| 12-12 02:23 | AHL Game | Syracuse Crunch | ✘ | — | — | In play | — |
+| 12-12 02:23 | College Hockey Game | Boston University | ✘ | — | — | In play | — |
+| 12-12 02:21 | College Hockey Game | Minnesota | ✘ | — | — | In play | — |
+| 12-12 02:20 | College Hockey Game | Massachusetts | ✘ | — | — | In play | — |
+| 12-12 02:16 | eSoccer Game | Manchester City (Dzen) | ✘ | — | — | In play | — |
+| 12-12 02:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-12 02:16 | eSoccer Game | Chelsea (Doran) | ✘ | — | — | In play | — |
+| 12-12 02:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-12 02:14 | Men's College Basketball Game | South Carolina St. | ✘ | — | — | In play | — |
+| 12-12 02:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 02:13 | eSoccer Game | Flamengo (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 02:13 | eSoccer Game | Montpellier (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 02:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 02:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 02:12 | Venezuelan Winter League (LVBP) | Tigres de Aragua | ✘ | — | — | In play | — |
-| 12-12 02:12 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-12 02:12 | eSoccer Game | Botafogo (Frenkie) | ✘ | — | — | In play | — |
+| 12-12 02:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 02:12 | eSoccer Game | Botafogo (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 02:12 | Uruguay LUB Basketball Game | Club Union Atletica | ✘ | — | — | In play | — |
 | 12-12 02:12 | College Hockey Game | Augustana | ✘ | — | — | In play | — |
-| 12-12 02:11 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | — | In play | — |
+| 12-12 02:11 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 02:10 | NHL Game | Calgary | ✔ | 13:51 - 3rd · CGY 0 - PHI 3 | — | In play | — |
-| 12-12 02:06 | eSoccer Game | Everton (Ryft) | ✘ | — | — | In play | — |
-| 12-12 02:06 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-12 02:06 | eSoccer Game | Everton (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-12 02:06 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 02:06 | College Hockey Game | Connecticut | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 02:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 02:03 | eSoccer Game | Manchester Utd (Draco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 02:02 | eBasketball Game | Denver Nuggets (Davis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-12 02:01 | Bolivia Premier Division Game | Tie | ✘ | — | — | In play | — |
-| 12-12 01:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 01:59 | eSoccer Game | Estudiantes (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 01:59 | eSoccer Game | Flamengo (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 01:59 | eSoccer Game | São Paulo (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 01:58 | eBasketball Game | Indiana Pacers (Rodzilla) | ✘ | — | — | In play | — |
-| 12-12 01:58 | AHL Game | Hartford Wolf Pack | ✘ | — | — | In play | — |
-| 12-12 01:57 | College Hockey Game | Ferris State | ✘ | — | — | In play | — |
-| 12-12 01:56 | Bolivia Premier Division Game | Cdt Real Oruro | ✘ | — | — | In play | — |
-| 12-12 01:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 01:51 | eSoccer Game | Sevilla FC (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-12 01:49 | eFootball Game | Chicago (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
