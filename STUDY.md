@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 13, 2:06 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 13, 2:17 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 90126 | 4901 | 24 (0%) | 1.1% | -$399.15 (-54%) | Hold to the end: -$399.15 (-54%) |
+| 90133 | 4901 | 24 (0%) | 1.1% | -$399.15 (-54%) | Hold to the end: -$399.15 (-54%) |
 
-*In play right now: 33. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4901 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 85192 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 85205 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 43855 | 42 | 1% | 1% | -91% | -97% | 3 min |
+| eSoccer Game | ✘ | 43865 | 42 | 1% | 1% | -91% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4372 | 11 | 5% | 3% | -77% | -89% | 3 min |
+| eBasketball Game | ✘ | 4374 | 11 | 5% | 3% | -77% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Counter-Strike 2 Game | ✘ | 2164 | 4 | 6% | 3% | -83% | -90% | 12 min |
@@ -156,8 +156,8 @@
 | Indonesia Super League Game | ✘ | 129 | 0 | 13% | 8% | -100% | -77% | 12 min |
 | Polish Ekstraklasa Game | ✘ | 129 | 0 | 12% | 5% | -100% | -80% | 12 min |
 | NFL Game | ✔ | 126 | 2 | 17% | 7% | +48% | -70% | 9 min |
+| ITF Men's Singles Match | ✘ | 124 | 0 | 14% | 7% | -100% | -76% | 7 min |
 | DEL Game | ✘ | 123 | 0 | 0% | 0% | -100% | -100% | 5 min |
-| ITF Men's Singles Match | ✘ | 123 | 0 | 14% | 7% | -100% | -76% | 7 min |
 | Peru Liga 1 Game | ✘ | 122 | 0 | 15% | 7% | -100% | -74% | 14 min |
 | R6 Game | ✘ | 121 | 1 | 10% | 4% | -23% | -83% | 8 min |
 | USL Championship Game | partly | 120 | 0 | 11% | 4% | -100% | -81% | 5 min |
@@ -408,16 +408,23 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-13 09:06 | ITF Men's Singles Match | Abraham Asaba | ✘ | — | — | In play | — |
-| 12-13 09:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-13 09:05 | eSoccer Game | Slavia Praha (Bradley) | ✘ | — | — | In play | — |
-| 12-13 09:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-13 09:04 | eSoccer Game | Real Madrid (Endrick) | ✘ | — | — | In play | — |
-| 12-13 09:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-13 09:03 | eBasketball Game | Brooklyn Nets (Bryce) | ✘ | — | — | In play | — |
-| 12-13 09:03 | eBasketball Game | New York Knicks (Tatum) | ✘ | — | — | In play | — |
+| 12-13 09:16 | eSoccer Game | Liverpool (Hector) | ✘ | — | — | In play | — |
+| 12-13 09:14 | Australian A League Game | Western Sydney Wanderers | ✘ | — | — | In play | — |
+| 12-13 09:10 | eSoccer Game | Strasbourg (Dravos) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 09:09 | eSoccer Game | Paris Saint-Germain (Porto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 09:08 | eSoccer Game | Paris Saint-Germain (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 09:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 09:07 | Korea KBL Game | KCC Egis | ✘ | — | — | In play | — |
+| 12-13 09:06 | ITF Men's Singles Match | Abraham Asaba | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 09:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 09:05 | eSoccer Game | Slavia Praha (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 09:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 09:04 | eSoccer Game | Real Madrid (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 09:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 09:03 | eBasketball Game | Brooklyn Nets (Bryce) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 09:03 | eBasketball Game | New York Knicks (Tatum) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-13 09:02 | eFootball Game | San Francisco (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 09:02 | eSoccer Game | Paris Saint-Germain (Millie) | ✘ | — | — | In play | — |
+| 12-13 09:02 | eSoccer Game | Paris Saint-Germain (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-13 08:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-13 08:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-13 08:54 | eSoccer Game | OGC Nice (Skor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -431,13 +438,6 @@
 | 12-13 08:49 | Women's T20 Match | Warriors Women (SA) | ✘ | — | — | In play | — |
 | 12-13 08:48 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-13 08:45 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | 18¢ | ❌ Lost | -$0.15 |
-| 12-13 08:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 08:41 | eSoccer Game | Paris Saint-Germain (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 08:41 | eSoccer Game | Paris Saint-Germain (Soloth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 08:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 08:41 | Korea KBL (W) Game | KB Stars | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 08:41 | eFootball Game | Denver (Sheerpy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 08:38 | eBasketball Game | Golden State Warriors (Dirk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
