@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Sun Dec 13 03:03 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Sun Dec 13 03:13 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **20¢+ jump, sell +5¢** | 59063 | 51338 | 7725 (247) | 1 | $-981.84 | -0.3% |
-| **20¢+ jump, ride past +5¢** | 35828 | 19591 | 16237 (7255) | 1 | $-11771.15 | -5.2% |
+| **20¢+ jump, sell +5¢** | 59065 | 51339 | 7726 (248) | 0 | $-980.11 | -0.3% |
+| **20¢+ jump, ride past +5¢** | 35829 | 19591 | 16238 (7256) | 1 | $-11769.74 | -5.2% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -18,8 +18,10 @@
 
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
-| 12-13 02:57 | J20R | BTC | UP | 29¢ | 0.85 | open |  |
-| 12-13 02:57 | J20 | BTC | UP | 29¢ | 0.85 | open |  |
+| 12-13 03:07 | J20R | HYPE | UP | 20¢ | 0.83 | open |  |
+| 12-13 03:07 | J20 | HYPE | UP | 20¢ | 0.83 | 0.88 | 0.32 |
+| 12-13 02:57 | J20R | BTC | UP | 29¢ | 0.85 | yes | 1.41 |
+| 12-13 02:57 | J20 | BTC | UP | 29¢ | 0.85 | yes | 1.41 |
 | 12-13 02:57 | J20R | HYPE | UP | 30¢ | 0.53 | no | -5.48 |
 | 12-13 02:57 | J20 | HYPE | UP | 30¢ | 0.54 | no | -5.62 |
 | 12-13 02:56 | J20 | ZEC | UP | 22¢ | 0.57 | 0.70 | 0.97 |
@@ -56,5 +58,3 @@
 | 12-13 02:40 | J20 | ETH | UP | 24¢ | 0.58 | 0.63 | 0.15 |
 | 12-13 02:36 | J20R | ZEC | DOWN | 20¢ | 0.79 | yes | -8.02 |
 | 12-13 02:36 | J20 | ZEC | DOWN | 20¢ | 0.78 | 0.85 | 0.45 |
-| 12-13 02:34 | J20R | BNB | DOWN | 21¢ | 0.58 | 0.68 | 0.71 |
-| 12-13 02:34 | J20 | BNB | DOWN | 21¢ | 0.58 | 0.63 | 0.20 |
