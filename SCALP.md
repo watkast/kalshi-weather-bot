@@ -1,6 +1,6 @@
 # Range-Scalp Bot
 
-*Updated Sun Dec 13 22:33 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
+*Updated Sun Dec 13 22:43 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
@@ -12,8 +12,8 @@
 |---|---|---|---|---|---|---|
 | **+5¢** | 85787 | 74806 | 10981 (215) | 0 | $-23294.78 | -4.3% |
 | **+10¢** | 63704 | 50857 | 12847 (268) | 0 | $-21997.27 | -5.5% |
-| **+15¢** | 53315 | 39481 | 13834 (338) | 2 | $-19930.88 | -6.0% |
-| **+20¢** | 47444 | 32891 | 14553 (414) | 2 | $-18069.16 | -6.1% |
+| **+15¢** | 53317 | 39483 | 13834 (338) | 0 | $-19927.89 | -6.0% |
+| **+20¢** | 47446 | 32893 | 14553 (414) | 0 | $-18064.50 | -6.1% |
 | **+10¢ (15¢ stop)** | 104085 | 103798 | 287 (174) | 0 | $-38272.24 | -5.9% |
 
 ## Latest trades
@@ -31,13 +31,13 @@
 | 12-13 22:31 | +10 | NEAR | UP | 0.62 | 0.73 | 0.79 |
 | 12-13 22:31 | +5 | NEAR | UP | 0.62 | 0.73 | 0.79 |
 | 12-13 22:31 | +10 stop | DOGE | UP | 0.69 | 0.81 | 0.94 |
-| 12-13 22:31 | +20 | DOGE | UP | 0.69 | open |  |
-| 12-13 22:31 | +15 | DOGE | UP | 0.69 | open |  |
+| 12-13 22:31 | +20 | DOGE | UP | 0.69 | 0.95 | 2.44 |
+| 12-13 22:31 | +15 | DOGE | UP | 0.69 | 0.86 | 1.46 |
 | 12-13 22:31 | +10 | DOGE | UP | 0.69 | 0.81 | 0.94 |
 | 12-13 22:31 | +5 | DOGE | UP | 0.70 | 0.77 | 0.42 |
 | 12-13 22:31 | +10 stop | ETH | UP | 0.71 | 0.81 | 0.75 |
-| 12-13 22:31 | +20 | ETH | UP | 0.70 | open |  |
-| 12-13 22:31 | +15 | ETH | UP | 0.70 | open |  |
+| 12-13 22:31 | +20 | ETH | UP | 0.70 | 0.94 | 2.22 |
+| 12-13 22:31 | +15 | ETH | UP | 0.70 | 0.88 | 1.53 |
 | 12-13 22:31 | +10 | ETH | UP | 0.70 | 0.81 | 0.80 |
 | 12-13 22:31 | +5 | ETH | UP | 0.70 | 0.78 | 0.48 |
 | 12-13 22:30 | +10 stop | XRP | UP | 0.70 | 0.84 | 1.18 |
