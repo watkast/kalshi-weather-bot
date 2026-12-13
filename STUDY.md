@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 13, 12:33 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 13, 12:43 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 90017 | 4901 | 24 (0%) | 1.1% | -$399.15 (-54%) | Hold to the end: -$399.15 (-54%) |
+| 90030 | 4901 | 24 (0%) | 1.1% | -$399.15 (-54%) | Hold to the end: -$399.15 (-54%) |
 
 *In play right now: 38. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4901 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 85078 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 85091 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 43775 | 42 | 1% | 1% | -91% | -97% | 3 min |
+| eSoccer Game | ✘ | 43787 | 42 | 1% | 1% | -91% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4366 | 11 | 5% | 3% | -76% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -137,7 +137,7 @@
 | German 3. Liga Game | ✘ | 169 | 0 | 10% | 5% | -100% | -83% | 11 min |
 | Brasileiro Serie A Game | partly | 168 | 1 | 12% | 6% | -44% | -79% | 9 min |
 | Eerste Divisie Game | ✘ | 162 | 0 | 10% | 5% | -100% | -83% | 12 min |
-| ITF Women's Singles Match | ✘ | 161 | 1 | 15% | 8% | -42% | -74% | 9 min |
+| ITF Women's Singles Match | ✘ | 162 | 1 | 15% | 8% | -42% | -74% | 9 min |
 | Serie A Game | ✔ | 159 | 0 | 11% | 6% | -100% | -81% | 12 min |
 | CONCACAF Nations League Game | partly | 156 | 2 | 20% | 8% | +20% | -66% | 20 min |
 | ATP Tennis Match | ✘ | 155 | 0 | 15% | 6% | -100% | -73% | 4 min |
@@ -408,36 +408,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-13 07:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-13 07:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-13 07:30 | eSoccer Game | Toulouse FC (Soloth) | ✘ | — | — | In play | — |
-| 12-13 07:29 | eSoccer Game | Stade Brestois 29 (Krocs) | ✘ | — | — | In play | — |
-| 12-13 07:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-13 07:27 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
-| 12-13 07:27 | eSoccer Game | Real Betis (Endrick) | ✘ | — | — | In play | — |
+| 12-13 07:43 | eFootball Game | Seattle (Joshua) | ✘ | — | — | In play | — |
+| 12-13 07:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-13 07:42 | eBasketball Game | Denver Nuggets (Bryce) | ✘ | — | — | In play | — |
+| 12-13 07:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-13 07:41 | eSoccer Game | Sevilla FC (Hector) | ✘ | — | — | In play | — |
+| 12-13 07:41 | eSoccer Game | Real Madrid (Endrick) | ✘ | — | — | In play | — |
+| 12-13 07:41 | eSoccer Game | Real Sociedad (Vini) | ✘ | — | — | In play | — |
+| 12-13 07:41 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
+| 12-13 07:40 | eBasketball Game | Indiana Pacers (Tim) | ✘ | — | — | In play | — |
+| 12-13 07:40 | Japan J League Game | Urawa | ✘ | — | — | In play | — |
+| 12-13 07:39 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-13 07:39 | Japan J League Game | Avispa | ✘ | — | — | In play | — |
+| 12-13 07:39 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | — | In play | — |
+| 12-13 07:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 07:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 07:30 | eSoccer Game | Toulouse FC (Soloth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 07:29 | eSoccer Game | Stade Brestois 29 (Krocs) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
+| 12-13 07:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 07:27 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 07:27 | eSoccer Game | Real Betis (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-13 07:27 | Japan B.League One Game | Earthfriends Tokyo Z | ✘ | — | — | In play | — |
-| 12-13 07:26 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
-| 12-13 07:26 | eSoccer Game | Chelsea (Millie) | ✘ | — | — | In play | — |
-| 12-13 07:26 | eSoccer Game | RCD Mallorca (Bradley) | ✘ | — | — | In play | — |
-| 12-13 07:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-13 07:25 | eSoccer Game | Real Sociedad (Vini) | ✘ | — | — | In play | — |
+| 12-13 07:26 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 07:26 | eSoccer Game | Chelsea (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 07:26 | eSoccer Game | RCD Mallorca (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 07:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 07:25 | eSoccer Game | Real Sociedad (Vini) | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
 | 12-13 07:25 | Japan B League Game | Shinshu Brave Warriors | ✘ | — | — | In play | — |
 | 12-13 07:21 | ITF Women's Singles Match | Liliya Piskun | ✘ | — | — | In play | — |
-| 12-13 07:21 | ITF Women's Singles Match | Yana Kim | ✘ | — | — | In play | — |
+| 12-13 07:21 | ITF Women's Singles Match | Yana Kim | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-13 07:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 07:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 07:16 | eSoccer Game | Rennes (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 07:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 07:15 | eSoccer Game | Nantes (Dravos) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 07:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 07:14 | eSoccer Game | RCD Mallorca (Endrick) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-13 07:14 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 07:13 | eBasketball Game | Denver Nuggets (Jalen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 07:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 07:13 | Japan B.League One Game | Gifu Swoops | ✘ | — | — | In play | — |
-| 12-13 07:13 | ITF Men's Singles Match | Ethan David Zapp | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-13 07:13 | eFootball Game | Buffalo (Sheerpy) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-13 07:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
