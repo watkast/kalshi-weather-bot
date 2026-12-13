@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Dec 13, 12:16 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Dec 13, 12:27 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 79181 | 79111 | 284 (0%) | 1.07% | -$5,572.25 (-58%) | Hold to the close: -$5,572.25 (-58%) |
+| 79183 | 79111 | 284 (0%) | 1.07% | -$5,572.25 (-58%) | Hold to the close: -$5,572.25 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 8. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,8 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/13 12:27:04 PM | NEAR | DOWN | 2.9 min | +0.311% | — | In play | — |
+| 12/13 12:26:32 PM | SOL | UP | 3.5 min | -0.204% | — | In play | — |
 | 12/13 12:14:58 PM | DOGE | DOWN | 1 sec | +0.052% | 0¢ | ❌ Lost | $0.00 |
 | 12/13 12:14:26 PM | BTC | UP | 34 sec | -0.081% | 0¢ | ❌ Lost | $0.00 |
 | 12/13 12:14:10 PM | BNB | UP | 50 sec | -0.064% | 0¢ | ❌ Lost | $0.00 |
@@ -218,8 +220,6 @@
 | 12/13 11:40:13 AM | XRP | DOWN | 4.8 min | +0.228% | 1¢ | ❌ Lost | -$0.15 |
 | 12/13 11:40:13 AM | DOGE | DOWN | 4.8 min | +0.302% | 1¢ | ❌ Lost | -$0.15 |
 | 12/13 11:29:52 AM | DOGE | UP | 8 sec | +0.000% | 0¢ | ❌ Lost | $0.00 |
-| 12/13 11:29:36 AM | BNB | UP | 24 sec | -0.044% | 1¢ | ❌ Lost | -$0.15 |
-| 12/13 11:29:36 AM | ETH | UP | 24 sec | -0.023% | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
