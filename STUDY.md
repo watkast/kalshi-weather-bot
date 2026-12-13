@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 13, 5:14 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 13, 5:24 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 90321 | 4901 | 24 (0%) | 1.1% | -$399.15 (-54%) | Hold to the end: -$399.15 (-54%) |
+| 90333 | 4901 | 24 (0%) | 1.1% | -$399.15 (-54%) | Hold to the end: -$399.15 (-54%) |
 
-*In play right now: 42. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 44. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4901 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 85378 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 85388 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,12 +92,12 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 43987 | 44 | 1% | 1% | -91% | -97% | 3 min |
+| eSoccer Game | ✘ | 43996 | 45 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4384 | 11 | 5% | 3% | -77% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| Counter-Strike 2 Game | ✘ | 2165 | 4 | 6% | 3% | -83% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2166 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1397 | 5 | 19% | 8% | -67% | -67% | 23 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
@@ -408,36 +408,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-13 12:23 | eSoccer Game | Newcastle Utd (Arkon) | ✘ | — | — | In play | — |
+| 12-13 12:23 | eSoccer Game | Manchester Utd (Krocs) | ✘ | — | — | In play | — |
+| 12-13 12:23 | eFootball Game | Green Bay (Knox) | ✘ | — | — | In play | — |
+| 12-13 12:19 | eSoccer Game | FC Bayern (Hector) | ✘ | — | — | In play | — |
+| 12-13 12:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-13 12:18 | eBasketball Game | New York Knicks (Bryce) | ✘ | — | — | In play | — |
+| 12-13 12:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-13 12:17 | eSoccer Game | England (Trinity) | ✘ | — | — | In play | — |
+| 12-13 12:16 | Counter-Strike 2 Game | WIMOK | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 12:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-13 12:16 | TFF 1. Lig Game | Tie | ✘ | — | — | In play | — |
+| 12-13 12:14 | Scottish Women Premier League Game | Tie | ✘ | — | — | In play | — |
 | 12-13 12:13 | eSoccer Game | Spain (Lotta) | ✘ | — | — | In play | — |
 | 12-13 12:13 | England Women's Super League Game | Crystal Palace | ✘ | — | — | In play | — |
-| 12-13 12:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-13 12:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-13 12:12 | eBasketball Game | Brooklyn Nets (Tatum) | ✘ | — | — | In play | — |
-| 12-13 12:12 | eSoccer Game | Chelsea (Skor) | ✘ | — | — | In play | — |
+| 12-13 12:12 | eSoccer Game | Chelsea (Skor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-13 12:12 | TFF 1. Lig Game | Bandirma | ✘ | — | — | In play | — |
 | 12-13 12:09 | Turkish Super Lig Game | Genclerbirligi | ✘ | — | — | In play | — |
-| 12-13 12:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-13 12:09 | eSoccer Game | Chelsea (Krocs) | ✘ | — | — | In play | — |
+| 12-13 12:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 12:09 | eSoccer Game | Chelsea (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-13 12:09 | TFF 1. Lig Game | Bolu | ✘ | — | — | In play | — |
-| 12-13 12:07 | eSoccer Game | Arsenal (Zaroth) | ✘ | — | — | In play | — |
-| 12-13 12:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-13 12:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-13 12:04 | eSoccer Game | Frankfurt (Bradley) | ✘ | — | — | In play | — |
+| 12-13 12:07 | eSoccer Game | Arsenal (Zaroth) | ✘ | — | 99¢ | ✅ Won | $13.85 |
+| 12-13 12:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 12:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-13 12:04 | eSoccer Game | Frankfurt (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-13 12:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 12:03 | eSoccer Game | Mönchengladbach (Endrick) | ✘ | — | — | In play | — |
+| 12-13 12:03 | eSoccer Game | Mönchengladbach (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-13 12:03 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-13 12:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 12:01 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 11:59 | eSoccer Game | Crystal Palace (Dravos) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 11:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 11:54 | eFootball Game | Atlanta (Joshua) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 11:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 11:52 | eSoccer Game | Crystal Palace (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 11:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 11:51 | eSoccer Game | Freiburg (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 11:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 11:51 | eSoccer Game | RB Leipzig (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 11:49 | Turkey BSL Game | Trabzonspor Basketbol | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-13 11:49 | eSoccer Game | Stuttgart (Castle) | ✘ | — | 99¢ | ✅ Won | $13.85 |
 
 ## Raw data
 
