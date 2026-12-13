@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-12T20:50:32+00:00",
+ "saved_at": "2026-12-13T06:44:40+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -27,12 +27,7 @@
  "account_equity": 389.72,
  "account_halted": true,
  "extra_exchanges": {
-  "XRP": [
-   "bitstamp",
-   "gemini",
-   "kraken"
-  ],
-  "SOL": [
+  "ETH": [
    "bitstamp",
    "gemini",
    "kraken"
@@ -47,16 +42,17 @@
    "gemini",
    "kraken"
   ],
-  "ETH": [
+  "XRP": [
    "bitstamp",
    "gemini",
    "kraken"
   ],
-  "BCH": [
+  "SOL": [
    "bitstamp",
-   "gemini"
+   "gemini",
+   "kraken"
   ],
-  "HYPE": [
+  "BNB": [
    "bitstamp",
    "gemini"
   ],
@@ -64,7 +60,10 @@
    "bitstamp",
    "gemini"
   ],
-  "BNB": [
+  "ADA": [
+   "bitstamp"
+  ],
+  "HYPE": [
    "bitstamp",
    "gemini"
   ],
@@ -72,26 +71,23 @@
    "bitstamp",
    "gemini"
   ],
-  "ADA": [
-   "bitstamp"
+  "BCH": [
+   "bitstamp",
+   "gemini"
   ]
  },
  "open": 0,
- "results_known": 50405,
+ "results_known": 50406,
  "sigma_pct": {
-  "DOGE": 0.0559,
-  "XRP": 0.0302,
-  "HYPE": 0.0468,
-  "BTC": 0.0324,
-  "ETH": 0.0297,
-  "SOL": 0.0421,
-  "BNB": 0.0317,
-  "ZEC": 0.0634,
-  "NEAR": 0.0956
+  "XRP": 0.0449,
+  "BNB": 0.0483,
+  "HYPE": 0.0963,
+  "BTC": 0.056,
+  "ETH": 0.055,
+  "NEAR": 0.1053,
+  "DOGE": 0.0799,
+  "SOL": 0.0596,
+  "ZEC": 0.0761
  },
- "errors": [
-  "hourly KXBNBD: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXBNBD&status=open&limit=1000",
-  "2026-12-12T19:46:17+00:00 refresh KXADA15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXADA15M&status=open&limit=1000",
-  "2026-12-12T19:46:32+00:00 refresh KXHYPE15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXHYPE15M&status=open&limit=1000"
- ]
+ "errors": []
 }
