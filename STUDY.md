@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 13, 8:54 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 13, 9:04 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 90726 | 4919 | 24 (0%) | 1.1% | -$401.85 (-54%) | Hold to the end: -$401.85 (-54%) |
+| 90741 | 4919 | 24 (0%) | 1.1% | -$401.85 (-54%) | Hold to the end: -$401.85 (-54%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4919 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 85786 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 85792 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 44232 | 45 | 1% | 1% | -91% | -97% | 3 min |
+| eSoccer Game | ✘ | 44238 | 45 | 1% | 1% | -91% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4408 | 11 | 5% | 3% | -77% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -408,12 +408,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-14 03:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-14 03:50 | eSoccer Game | Leverkusen (Frost) | ✘ | — | — | In play | — |
-| 12-14 03:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-14 03:49 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
-| 12-14 03:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-14 03:47 | eSoccer Game | United States (Mia) | ✘ | — | — | In play | — |
+| 12-14 04:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 04:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 04:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 04:03 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
+| 12-14 04:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 04:03 | eSoccer Game | FC Augsburg (Rendeto) | ✘ | — | — | In play | — |
+| 12-14 04:03 | eSoccer Game | 1. FC Köln (Ousmane) | ✘ | — | — | In play | — |
+| 12-14 04:01 | Liga MX Game | Reg Time: Cruz Azul | ✔ | 86' · CAZ 0 - GDL 1 | — | In play | — |
+| 12-14 04:01 | NBA Game | Sacramento | ✔ | 8:01 - 4th · NO 101 - SAC 82 | — | In play | — |
+| 12-14 04:00 | eSoccer Game | United States (Mia) | ✘ | — | — | In play | — |
+| 12-14 03:59 | Valorant game winner | G2 Esports | ✘ | — | — | In play | — |
+| 12-14 03:56 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 03:55 | eSoccer Game | Everton (Silex) | ✘ | — | — | In play | — |
+| 12-14 03:55 | eSoccer Game | Everton (Echo) | ✘ | — | — | In play | — |
+| 12-14 03:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 03:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 03:50 | eSoccer Game | Leverkusen (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 03:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 03:49 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 03:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 03:47 | eSoccer Game | United States (Mia) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-14 03:47 | eFootball Game | Atlanta (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 03:44 | eSoccer Game | Manchester Utd (Blue) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 03:44 | eSoccer Game | Manchester City (Kaiser) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -423,21 +438,6 @@
 | 12-14 03:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 03:37 | ITF Men's Singles Match | Sai Karteek Reddy Ganta | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
 | 12-14 03:36 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 03:36 | eSoccer Game | FC Augsburg (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 03:36 | eSoccer Game | Dortmund (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 03:36 | eSoccer Game | 1. FC Köln (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 03:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 03:35 | eSoccer Game | Portugal (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 03:29 | eSoccer Game | Crystal Palace (Silex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 03:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 03:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 03:27 | eSoccer Game | Crystal Palace (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 03:25 | eBasketball Game | Los Angeles Lakers (Ray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 03:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 03:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 03:21 | eSoccer Game | 1. FC Köln (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 03:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 03:21 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
