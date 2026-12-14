@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-14T05:49:32+00:00",
+ "saved_at": "2026-12-14T14:49:20+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -27,7 +27,7 @@
  "account_equity": 389.72,
  "account_halted": true,
  "extra_exchanges": {
-  "XRP": [
+  "BTC": [
    "bitstamp",
    "gemini",
    "kraken"
@@ -37,12 +37,12 @@
    "gemini",
    "kraken"
   ],
-  "BTC": [
+  "SOL": [
    "bitstamp",
    "gemini",
    "kraken"
   ],
-  "SOL": [
+  "XRP": [
    "bitstamp",
    "gemini",
    "kraken"
@@ -52,14 +52,6 @@
    "gemini",
    "kraken"
   ],
-  "NEAR": [
-   "bitstamp",
-   "gemini"
-  ],
-  "HYPE": [
-   "bitstamp",
-   "gemini"
-  ],
   "ADA": [
    "bitstamp"
   ],
@@ -67,34 +59,35 @@
    "bitstamp",
    "gemini"
   ],
+  "ZEC": [
+   "bitstamp",
+   "gemini"
+  ],
   "BCH": [
    "bitstamp",
    "gemini"
   ],
-  "ZEC": [
+  "HYPE": [
+   "bitstamp",
+   "gemini"
+  ],
+  "NEAR": [
    "bitstamp",
    "gemini"
   ]
  },
  "open": 0,
- "results_known": 50823,
+ "results_known": 50833,
  "sigma_pct": {
-  "HYPE": 0.0764,
-  "XRP": 0.0475,
-  "NEAR": 0.1152,
-  "BNB": 0.0614,
-  "ETH": 0.0546,
-  "SOL": 0.0619,
-  "DOGE": 0.0695,
-  "ZEC": 0.1162,
-  "BTC": 0.0508
+  "NEAR": 0.1504,
+  "BNB": 0.0939,
+  "XRP": 0.0767,
+  "ZEC": 0.1938,
+  "BTC": 0.1079,
+  "HYPE": 0.1777,
+  "ETH": 0.1075,
+  "SOL": 0.1413,
+  "DOGE": 0.1034
  },
- "errors": [
-  "2026-12-14T00:03:39+00:00 hourly: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?tickers=KXHYPED-26DEC1320-T61.7499%2CKXHYPED-26DEC1320-T60.9999%2CKXHYPED-26DEC1320-T61.9999%2CKXHYPED-26DEC1320-T60.7499%2CKXHYPED-26DEC1320-T62.2499%2CKXHYPED-26DEC1320-T60.4999&limit=1000",
-  "2026-12-14T00:06:57+00:00 loop: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?tickers=KXHYPE15M-26DEC131915-15%2CKXXRP15M-26DEC131915-15%2CKXNEAR15M-26DEC131915-15%2CKXBNB15M-26DEC131915-15%2CKXETH15M-26DEC131915-15%2CKXSOL15M-26DEC131915-15%2CKXDOGE15M-26DEC131915-15%2CKXZEC15M-26DEC131915-15%2CKXBTC15M-26DEC131915-15&limit=1000",
-  "2026-12-14T00:15:17+00:00 hourly: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?tickers=KXHYPED-26DEC1320-T61.7499%2CKXHYPED-26DEC1320-T60.9999%2CKXHYPED-26DEC1320-T61.9999%2CKXHYPED-26DEC1320-T60.7499%2CKXHYPED-26DEC1320-T62.2499%2CKXHYPED-26DEC1320-T60.4999&limit=1000",
-  "2026-12-14T00:40:55+00:00 hourly: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?tickers=KXHYPED-26DEC1320-T60.9999%2CKXHYPED-26DEC1320-T61.7499%2CKXHYPED-26DEC1320-T60.7499%2CKXHYPED-26DEC1320-T61.9999%2CKXHYPED-26DEC1320-T60.4999%2CKXHYPED-26DEC1320-T62.2499&limit=1000",
-  "2026-12-14T00:44:47+00:00 hourly: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?tickers=KXHYPED-26DEC1320-T61.7499%2CKXHYPED-26DEC1320-T60.9999%2CKXHYPED-26DEC1320-T61.9999%2CKXHYPED-26DEC1320-T60.7499%2CKXHYPED-26DEC1320-T62.2499%2CKXHYPED-26DEC1320-T60.4999&limit=1000",
-  "2026-12-14T01:02:21+00:00 loop: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?tickers=KXETH15M-26DEC132015-15%2CKXNEAR15M-26DEC132015-15%2CKXBNB15M-26DEC132015-15%2CKXSOL15M-26DEC132015-15%2CKXDOGE15M-26DEC132015-15%2CKXHYPE15M-26DEC132015-15%2CKXBTC15M-26DEC132015-15%2CKXZEC15M-26DEC132015-15%2CKXXRP15M-26DEC132015-15&limit=1000"
- ]
+ "errors": []
 }
