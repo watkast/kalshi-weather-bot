@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 13, 5:56 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 13, 6:06 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 90561 | 4913 | 24 (0%) | 1.1% | -$400.95 (-54%) | Hold to the end: -$400.95 (-54%) |
+| 90575 | 4913 | 24 (0%) | 1.1% | -$400.95 (-54%) | Hold to the end: -$400.95 (-54%) |
 
-*In play right now: 37. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 36. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4913 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 85611 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 85626 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,17 +92,17 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 44113 | 45 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 44123 | 45 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4396 | 11 | 5% | 3% | -77% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2171 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
-| Men's College Basketball Game | partly | 1411 | 6 | 19% | 8% | -60% | -67% | 23 min |
-| Women's College Basketball Game | partly | 1318 | 4 | 14% | 6% | -72% | -76% | 28 min |
+| Men's College Basketball Game | partly | 1412 | 6 | 19% | 8% | -60% | -67% | 23 min |
+| Women's College Basketball Game | partly | 1320 | 4 | 14% | 6% | -72% | -76% | 28 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| eFootball Game | ✘ | 1195 | 3 | 3% | 2% | -77% | -95% | 2 min |
+| eFootball Game | ✘ | 1196 | 3 | 3% | 2% | -77% | -95% | 2 min |
 | College Football Game | partly | 794 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 555 | 2 | 5% | 3% | -66% | -91% | 8 min |
 | Darts Match | ✘ | 530 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -324,10 +324,10 @@
 | Australian Baseball League (ABL) | ✘ | 13 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | United Rugby Championship Match | ✘ | 12 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Champions League Hockey | ✘ | 12 | 0 | 0% | 0% | -100% | -100% | 6 min |
+| Colombian Winter League (LPB) | ✘ | 12 | 0 | 0% | 0% | -100% | -100% | 22 min |
 | FIDE World Chess Championship Match | ✘ | 12 | 0 | 8% | 0% | -100% | -86% | 100 min |
 | Serbia KLS Game | ✘ | 11 | 0 | 9% | 9% | -100% | -84% | 6 min |
 | Israel National League Game | ✘ | 11 | 1 | 18% | 9% | +748% | -68% | 14 min |
-| Colombian Winter League (LPB) | ✘ | 11 | 0 | 0% | 0% | -100% | -100% | 21 min |
 | CONMEBOL Sudamericana Game | ✘ | 10 | 0 | 0% | 0% | -100% | -100% | 10 min |
 | SAFF Championship Game | ✘ | 10 | 0 | 30% | 10% | -100% | -48% | 31 min |
 | Slovenian Cup Game | ✘ | 10 | 0 | 10% | 10% | -100% | -83% | 20 min |
@@ -408,36 +408,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-14 00:54 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-14 00:53 | eFootball Game | Dallas (Lamar) | ✘ | — | — | In play | — |
+| 12-14 01:05 | eSoccer Game | Botafogo (Ousmane) | ✘ | — | — | In play | — |
+| 12-14 01:04 | eBasketball Game | New York Knicks (Zach) | ✘ | — | — | In play | — |
+| 12-14 01:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 01:04 | eSoccer Game | São Paulo (Nate) | ✘ | — | — | In play | — |
+| 12-14 01:04 | eSoccer Game | Montpellier (Mei) | ✘ | — | — | In play | — |
+| 12-14 01:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 01:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 01:03 | Argentine Nacional B Game | Madryn | ✘ | — | — | In play | — |
+| 12-14 01:03 | Argentine Nacional B Game | Santa Fe | ✘ | — | — | In play | — |
+| 12-14 01:02 | eSoccer Game | Flamengo (Elastico) | ✘ | — | — | In play | — |
+| 12-14 01:01 | eSoccer Game | RC Lens (Florie) | ✘ | — | — | In play | — |
+| 12-14 01:01 | Liga Nacional de Basquetbol Game | Argentino Junin | ✘ | — | — | In play | — |
+| 12-14 01:01 | eBasketball Game | Golden State Warriors (Ray) | ✘ | — | — | In play | — |
+| 12-14 01:00 | ITF Women's Singles Match | Caitlin Baker | ✘ | — | — | In play | — |
+| 12-14 00:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 00:53 | eFootball Game | Dallas (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 00:52 | Venezuelan Winter League (LVBP) | Tigres de Aragua | ✘ | — | — | In play | — |
-| 12-14 00:51 | eSoccer Game | Getafe CF (Echo) | ✘ | — | — | In play | — |
-| 12-14 00:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-14 00:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-14 00:51 | eSoccer Game | Montpellier (Mei) | ✘ | — | — | In play | — |
-| 12-14 00:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-14 00:49 | eSoccer Game | Flamengo (Rendeto) | ✘ | — | — | In play | — |
-| 12-14 00:49 | eSoccer Game | São Paulo (Ousmane) | ✘ | — | — | In play | — |
-| 12-14 00:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-14 00:46 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | — | In play | — |
+| 12-14 00:51 | eSoccer Game | Getafe CF (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 00:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 00:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 00:51 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 00:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 00:49 | eSoccer Game | Flamengo (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 00:49 | eSoccer Game | São Paulo (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 00:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 00:46 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 00:42 | Dominican Winter League (LIDOM) | Gigantes del Cibao | ✘ | — | — | In play | — |
 | 12-14 00:42 | eSoccer Game | Girona (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 00:41 | eSoccer Game | FC Barcelona (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 00:39 | eBasketball Game | Los Angeles Lakers (IceKimi) | ✘ | — | 20¢ | ❌ Lost | -$0.15 |
-| 12-14 00:38 | eBasketball Game | Golden State Warriors (Ray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 00:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 00:36 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 00:35 | eSoccer Game | Botafogo (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 00:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 00:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 00:34 | eSoccer Game | Estudiantes (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 00:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 00:33 | eSoccer Game | RC Lens (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 00:32 | eFootball Game | Seattle (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 00:30 | Dominican Winter League (LIDOM) | Tigres del Licey | ✘ | — | — | In play | — |
-| 12-14 00:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 00:27 | eSoccer Game | RC Celta (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 00:26 | Colombian Winter League (LPB) | Leones de Barranquilla | ✘ | — | — | In play | — |
 
 ## Raw data
 
