@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 14, 5:12 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 14, 5:22 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 90880 | 4921 | 24 (0%) | 1.1% | -$402.15 (-54%) | Hold to the end: -$402.15 (-54%) |
+| 90891 | 4921 | 24 (0%) | 1.1% | -$402.15 (-54%) | Hold to the end: -$402.15 (-54%) |
 
-*In play right now: 38. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 39. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4921 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 85921 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 85931 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 44330 | 45 | 1% | 1% | -91% | -97% | 3 min |
+| eSoccer Game | ✘ | 44339 | 46 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4414 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -197,7 +197,7 @@
 | Scottish Premiership Game | ✘ | 97 | 0 | 8% | 1% | -100% | -86% | 13 min |
 | Serbian SuperLiga Game | ✘ | 97 | 0 | 7% | 2% | -100% | -87% | 16 min |
 | LNB Elite 2 Game | ✘ | 94 | 0 | 2% | 1% | -100% | -96% | 7 min |
-| ATP Challenger Singles Match  | ✘ | 93 | 0 | 10% | 3% | -100% | -83% | 7 min |
+| ATP Challenger Singles Match  | ✘ | 94 | 0 | 10% | 3% | -100% | -83% | 7 min |
 | Thai League 1 Game | ✘ | 92 | 0 | 12% | 5% | -100% | -79% | 15 min |
 | Israeli Premier League Game | ✘ | 92 | 0 | 7% | 2% | -100% | -89% | 13 min |
 | China League 1 Game | ✘ | 89 | 0 | 9% | 4% | -100% | -84% | 12 min |
@@ -408,16 +408,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-14 12:09 | ATP Challenger Singles Match  | Martin Borisiouk | ✘ | — | — | In play | — |
-| 12-14 12:09 | eSoccer Game | Chelsea (Arkon) | ✘ | — | — | In play | — |
-| 12-14 12:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 12:22 | eSoccer Game | Manchester Utd (Arkon) | ✘ | — | — | In play | — |
+| 12-14 12:21 | ITF Men's Singles Match | Aristotelis Bezianis | ✘ | — | — | In play | — |
+| 12-14 12:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 12:18 | eSoccer Game | 1. FC Köln (Bradley) | ✘ | — | — | In play | — |
+| 12-14 12:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 12:17 | eSoccer Game | Spain (Nicol) | ✘ | — | — | In play | — |
+| 12-14 12:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 12:16 | ATP Challenger Singles Match  | Theo Papamalamis | ✘ | — | — | In play | — |
+| 12-14 12:16 | eSoccer Game | Argentina (July) | ✘ | — | — | In play | — |
+| 12-14 12:12 | eSoccer Game | Arsenal (Obelisk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 12:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 12:09 | ATP Challenger Singles Match  | Martin Borisiouk | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 12:09 | eSoccer Game | Chelsea (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 12:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 12:07 | Chinese Basketball Association Game  | Sichuan Blue Whales | ✘ | — | — | In play | — |
-| 12-14 12:06 | eSoccer Game | Arsenal (Skillz) | ✘ | — | — | In play | — |
+| 12-14 12:06 | eSoccer Game | Arsenal (Skillz) | ✘ | — | 99¢ | ✅ Won | $13.85 |
 | 12-14 12:05 | Japan B.League One Game | Fukui Blowinds | ✘ | — | — | In play | — |
-| 12-14 12:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-14 12:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-14 12:04 | eSoccer Game | Frankfurt (Bradley) | ✘ | — | — | In play | — |
-| 12-14 12:04 | eSoccer Game | RB Leipzig (Vini) | ✘ | — | — | In play | — |
+| 12-14 12:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 12:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 12:04 | eSoccer Game | Frankfurt (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 12:04 | eSoccer Game | RB Leipzig (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 12:03 | eSoccer Game | France (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 12:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 12:03 | Dota 2 Game | Red John | ✘ | — | — | In play | — |
@@ -427,17 +438,6 @@
 | 12-14 11:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 11:58 | eSoccer Game | Everton (Obelisk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 11:58 | Darts Match | Kirsi Viinikainen | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 11:58 | Korea KBL (W) Game | Samsung Life Blueminx | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 11:58 | eFootball Game | Green Bay (Joshua) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 11:55 | eSoccer Game | Everton (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 11:55 | eSoccer Game | Crystal Palace (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 11:55 | Korea KBL Game | Samsung Thunders | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 11:53 | WTA Challenger Singles Match | Emma Lene | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-14 11:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 11:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 11:50 | eSoccer Game | RB Leipzig (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 11:50 | Japan B.League One Game | Kumamoto Volters | ✘ | — | — | In play | — |
-| 12-14 11:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
