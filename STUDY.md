@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 13, 6:27 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 13, 6:38 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 90591 | 4914 | 24 (0%) | 1.1% | -$401.10 (-54%) | Hold to the end: -$401.10 (-54%) |
+| 90602 | 4914 | 24 (0%) | 1.1% | -$401.10 (-54%) | Hold to the end: -$401.10 (-54%) |
 
-*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4914 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 85654 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 85657 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -122,7 +122,7 @@
 | English National League Game | ✘ | 224 | 1 | 8% | 5% | -58% | -87% | 10 min |
 | UEFA Nations League Game | ✔ | 215 | 0 | 13% | 7% | -100% | -78% | 10 min |
 | KHL Game | ✘ | 207 | 0 | 3% | 1% | -100% | -95% | 6 min |
-| Liga DIMAYOR Game | ✘ | 203 | 1 | 10% | 3% | -54% | -83% | 8 min |
+| Liga DIMAYOR Game | ✘ | 205 | 1 | 10% | 3% | -54% | -83% | 8 min |
 | WTA Tennis Match | ✘ | 203 | 0 | 13% | 3% | -100% | -77% | 5 min |
 | Women's T20 Match | ✘ | 199 | 0 | 16% | 7% | -100% | -73% | 28 min |
 | Argentina Primera Division Game | ✘ | 197 | 2 | 16% | 8% | -5% | -73% | 9 min |
@@ -237,7 +237,7 @@
 | Korea KBL Game | ✘ | 65 | 0 | 2% | 2% | -100% | -97% | 5 min |
 | French Women's Première Ligue Game | ✘ | 65 | 0 | 11% | 8% | -100% | -81% | 14 min |
 | Venezuela Liga FUTVE game | ✘ | 64 | 0 | 19% | 11% | -100% | -68% | 8 min |
-| Liga Nacional de Basquetbol Game | ✘ | 63 | 0 | 2% | 0% | -100% | -97% | 8 min |
+| Liga Nacional de Basquetbol Game | ✘ | 64 | 0 | 2% | 0% | -100% | -97% | 8 min |
 | Sweden SBL Game | ✘ | 62 | 0 | 5% | 5% | -100% | -92% | 14 min |
 | Chinese Super League Game | ✘ | 62 | 1 | 11% | 6% | +51% | -80% | 19 min |
 | Australian A League Game | ✘ | 59 | 1 | 14% | 7% | +58% | -76% | 10 min |
@@ -408,10 +408,21 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-14 01:34 | eBasketball Game | New Orleans Pelicans (Miles) | ✘ | — | — | In play | — |
+| 12-14 01:34 | eBasketball Game | Dallas Mavericks (Zach) | ✘ | — | — | In play | — |
+| 12-14 01:33 | eSoccer Game | Montpellier (Mei) | ✘ | — | — | In play | — |
+| 12-14 01:33 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | — | In play | — |
+| 12-14 01:33 | eSoccer Game | Estudiantes (Frost) | ✘ | — | — | In play | — |
+| 12-14 01:33 | eSoccer Game | Botafogo (Ousmane) | ✘ | — | — | In play | — |
+| 12-14 01:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 01:32 | eSoccer Game | São Paulo (Rendeto) | ✘ | — | — | In play | — |
+| 12-14 01:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 01:31 | ITF Men's Singles Match | Zachary Sands | ✘ | — | — | In play | — |
+| 12-14 01:31 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | — | In play | — |
 | 12-14 01:26 | Mexican Pacific League | Aguilas de Mexicali | ✘ | — | — | In play | — |
 | 12-14 01:25 | Women's College Basketball Game | Colorado St. | ✘ | — | — | In play | — |
 | 12-14 01:22 | eFootball Game | San Francisco (Joey) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 01:19 | Liga DIMAYOR Game | Tie | ✘ | — | — | In play | — |
+| 12-14 01:19 | Liga DIMAYOR Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 01:18 | eSoccer Game | Estudiantes (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 01:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 01:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -423,21 +434,10 @@
 | 12-14 01:13 | ITF Men's Singles Match | Adrian Correa | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 01:12 | ITF Men's Singles Match | Ryuichiro Nakano | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-14 01:09 | ITF Men's Singles Match | Matthew Browning | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 01:09 | Liga DIMAYOR Game | Independ. Santa Fe | ✘ | — | — | In play | — |
+| 12-14 01:09 | Liga DIMAYOR Game | Independ. Santa Fe | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 01:05 | eSoccer Game | Botafogo (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 01:04 | eBasketball Game | New York Knicks (Zach) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-14 01:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 01:04 | eSoccer Game | São Paulo (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 01:04 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 01:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 01:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 01:03 | Argentine Nacional B Game | Madryn | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 01:03 | Argentine Nacional B Game | Santa Fe | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 01:02 | eSoccer Game | Flamengo (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 01:01 | eSoccer Game | RC Lens (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 01:01 | Liga Nacional de Basquetbol Game | Argentino Junin | ✘ | — | — | In play | — |
-| 12-14 01:01 | eBasketball Game | Golden State Warriors (Ray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 01:00 | ITF Women's Singles Match | Caitlin Baker | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
