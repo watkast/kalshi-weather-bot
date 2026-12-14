@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-14T02:04:02+00:00",
+ "saved_at": "2026-12-14T02:14:24+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -79,15 +79,15 @@
  "open": 0,
  "results_known": 50693,
  "sigma_pct": {
-  "HYPE": 0.0966,
-  "XRP": 0.088,
-  "NEAR": 0.1628,
-  "BNB": 0.0903,
-  "ETH": 0.0949,
-  "SOL": 0.1004,
-  "DOGE": 0.0885,
-  "ZEC": 0.1307,
-  "BTC": 0.1091
+  "HYPE": 0.1084,
+  "XRP": 0.0782,
+  "NEAR": 0.1706,
+  "BNB": 0.085,
+  "ETH": 0.0927,
+  "SOL": 0.0807,
+  "DOGE": 0.0693,
+  "ZEC": 0.1798,
+  "BTC": 0.0881
  },
  "errors": [
   "2026-12-14T00:03:39+00:00 hourly: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?tickers=KXHYPED-26DEC1320-T61.7499%2CKXHYPED-26DEC1320-T60.9999%2CKXHYPED-26DEC1320-T61.9999%2CKXHYPED-26DEC1320-T60.7499%2CKXHYPED-26DEC1320-T62.2499%2CKXHYPED-26DEC1320-T60.4999&limit=1000",
