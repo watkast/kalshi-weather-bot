@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 14, 3:27 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 14, 3:37 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 90761 | 4921 | 24 (0%) | 1.1% | -$402.15 (-54%) | Hold to the end: -$402.15 (-54%) |
+| 90772 | 4921 | 24 (0%) | 1.1% | -$402.15 (-54%) | Hold to the end: -$402.15 (-54%) |
 
-*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4921 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 85816 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 85826 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 44258 | 45 | 1% | 1% | -91% | -97% | 3 min |
+| eSoccer Game | ✘ | 44262 | 45 | 1% | 1% | -91% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4408 | 11 | 5% | 3% | -77% | -89% | 3 min |
+| eBasketball Game | ✘ | 4409 | 11 | 5% | 3% | -77% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2172 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
@@ -105,7 +105,7 @@
 | eFootball Game | ✘ | 1203 | 3 | 3% | 2% | -77% | -95% | 2 min |
 | College Football Game | partly | 794 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Serie C Game | ✘ | 555 | 2 | 5% | 3% | -66% | -91% | 8 min |
-| Darts Match | ✘ | 530 | 0 | 0% | 0% | -100% | -100% | 7 min |
+| Darts Match | ✘ | 531 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Dota 2 Game | ✘ | 526 | 1 | 1% | 1% | -82% | -98% | 31 min |
 | Men's T20 Cricket Match | ✘ | 500 | 2 | 15% | 6% | -63% | -75% | 27 min |
 | Women's College Volleyball Match | ✘ | 495 | 2 | 3% | 2% | -62% | -94% | 63 min |
@@ -151,10 +151,10 @@
 | La Liga Game | ✔ | 141 | 0 | 16% | 9% | -100% | -72% | 8 min |
 | TFF 1. Lig Game | ✘ | 137 | 0 | 10% | 5% | -100% | -82% | 12 min |
 | ITF Men's Singles Match | ✘ | 137 | 0 | 16% | 7% | -100% | -72% | 6 min |
+| Indonesia Super League Game | ✘ | 136 | 0 | 12% | 7% | -100% | -78% | 12 min |
 | Bundesliga Game | ✔ | 134 | 1 | 15% | 7% | -30% | -74% | 9 min |
 | National League Game | ✘ | 133 | 1 | 1% | 1% | -30% | -99% | 6 min |
 | ELH Game | ✘ | 132 | 0 | 1% | 1% | -100% | -99% | 5 min |
-| Indonesia Super League Game | ✘ | 132 | 0 | 13% | 8% | -100% | -78% | 12 min |
 | NFL Game | ✔ | 129 | 2 | 18% | 7% | +45% | -69% | 9 min |
 | Polish Ekstraklasa Game | ✘ | 129 | 0 | 12% | 5% | -100% | -80% | 12 min |
 | Peru Liga 1 Game | ✘ | 124 | 0 | 15% | 6% | -100% | -75% | 14 min |
@@ -408,36 +408,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-14 10:37 | Darts Match | Tracy Feiertag | ✘ | — | — | In play | — |
+| 12-14 10:34 | Counter-Strike 2 Game | Lunacy Team | ✘ | — | — | In play | — |
+| 12-14 10:33 | eSoccer Game | Arsenal (Dravos) | ✘ | — | — | In play | — |
+| 12-14 10:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 10:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-14 10:31 | eSoccer Game | Everton (Skillz) | ✘ | — | — | In play | — |
+| 12-14 10:29 | Men's ODI Cricket Match | Odisha | ✘ | — | — | In play | — |
+| 12-14 10:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 10:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 10:28 | eSoccer Game | FC Bayern (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 10:28 | eSoccer Game | Paris Saint-Germain (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 10:26 | Men's ODI Cricket Match | Baroda | ✘ | — | — | In play | — |
-| 12-14 10:24 | eBasketball Game | Denver Nuggets (Tyler) | ✘ | — | — | In play | — |
+| 12-14 10:24 | eBasketball Game | Denver Nuggets (Tyler) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 10:24 | ATP Challenger Singles Match  | Robin Catry | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 10:24 | eFootball Game | Kansas City (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 10:23 | Indonesia Super League Game | Persita | ✘ | — | — | In play | — |
-| 12-14 10:22 | Indonesia Super League Game | Bhayangkara Presisi Indonesia | ✘ | — | — | In play | — |
-| 12-14 10:21 | Darts Match | Lorraine Hyde | ✘ | — | — | In play | — |
+| 12-14 10:23 | Indonesia Super League Game | Persita | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 10:22 | Indonesia Super League Game | Bhayangkara Presisi Indonesia | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 10:21 | Darts Match | Lorraine Hyde | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 10:19 | eSoccer Game | Chelsea (Porto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 10:19 | eSoccer Game | Manchester City (Obelisk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 10:19 | ITF Men's Singles Match | Ari Lewis-Kelly | ✘ | — | — | In play | — |
 | 12-14 10:18 | Men's T20 Cricket Match | Karur District | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 10:18 | Indonesia Super League Game | Arema FC | ✘ | — | — | In play | — |
-| 12-14 10:18 | Indonesia Super League Game | Tie | ✘ | — | — | In play | — |
+| 12-14 10:18 | Indonesia Super League Game | Arema FC | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-14 10:18 | Indonesia Super League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 10:18 | eSoccer Game | Manchester City (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 10:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 10:18 | eSoccer Game | Manchester City (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 10:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 10:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-14 10:18 | eSoccer Game | Paris Saint-Germain (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 10:18 | Women's T20 Match | Bagmati Province Women | ✘ | — | — | In play | — |
-| 12-14 04:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 04:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 04:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 04:03 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 04:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 04:03 | eSoccer Game | FC Augsburg (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 04:03 | eSoccer Game | 1. FC Köln (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 04:01 | Liga MX Game | Reg Time: Cruz Azul | ✔ | 86' · CAZ 0 - GDL 1 | 0¢ | ❌ Lost | -$0.15 |
-| 12-14 04:01 | NBA Game | Sacramento | ✔ | 8:01 - 4th · NO 101 - SAC 82 | 3¢ | ❌ Lost | -$0.15 |
-| 12-14 04:00 | eSoccer Game | United States (Mia) | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
