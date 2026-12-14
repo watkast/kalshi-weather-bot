@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-14T00:09:31+00:00",
+ "saved_at": "2026-12-14T00:19:56+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -22,7 +22,7 @@
  "trades_v5": 286,
  "trades_v6": 431,
  "trades_v7": 90,
- "trades_v8": 1922,
+ "trades_v8": 1923,
  "trades_v9": 375,
  "account_equity": 389.72,
  "account_halted": true,
@@ -77,20 +77,21 @@
   ]
  },
  "open": 0,
- "results_known": 50619,
+ "results_known": 50628,
  "sigma_pct": {
-  "HYPE": 0.0576,
-  "XRP": 0.0466,
-  "NEAR": 0.0744,
-  "BNB": 0.0663,
-  "ETH": 0.0527,
-  "SOL": 0.0495,
-  "DOGE": 0.0604,
-  "ZEC": 0.0821,
-  "BTC": 0.0542
+  "HYPE": 0.0557,
+  "XRP": 0.0432,
+  "NEAR": 0.0843,
+  "BNB": 0.0644,
+  "ETH": 0.0506,
+  "SOL": 0.0631,
+  "DOGE": 0.0502,
+  "ZEC": 0.0872,
+  "BTC": 0.0537
  },
  "errors": [
   "2026-12-14T00:03:39+00:00 hourly: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?tickers=KXHYPED-26DEC1320-T61.7499%2CKXHYPED-26DEC1320-T60.9999%2CKXHYPED-26DEC1320-T61.9999%2CKXHYPED-26DEC1320-T60.7499%2CKXHYPED-26DEC1320-T62.2499%2CKXHYPED-26DEC1320-T60.4999&limit=1000",
-  "2026-12-14T00:06:57+00:00 loop: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?tickers=KXHYPE15M-26DEC131915-15%2CKXXRP15M-26DEC131915-15%2CKXNEAR15M-26DEC131915-15%2CKXBNB15M-26DEC131915-15%2CKXETH15M-26DEC131915-15%2CKXSOL15M-26DEC131915-15%2CKXDOGE15M-26DEC131915-15%2CKXZEC15M-26DEC131915-15%2CKXBTC15M-26DEC131915-15&limit=1000"
+  "2026-12-14T00:06:57+00:00 loop: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?tickers=KXHYPE15M-26DEC131915-15%2CKXXRP15M-26DEC131915-15%2CKXNEAR15M-26DEC131915-15%2CKXBNB15M-26DEC131915-15%2CKXETH15M-26DEC131915-15%2CKXSOL15M-26DEC131915-15%2CKXDOGE15M-26DEC131915-15%2CKXZEC15M-26DEC131915-15%2CKXBTC15M-26DEC131915-15&limit=1000",
+  "2026-12-14T00:15:17+00:00 hourly: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?tickers=KXHYPED-26DEC1320-T61.7499%2CKXHYPED-26DEC1320-T60.9999%2CKXHYPED-26DEC1320-T61.9999%2CKXHYPED-26DEC1320-T60.7499%2CKXHYPED-26DEC1320-T62.2499%2CKXHYPED-26DEC1320-T60.4999&limit=1000"
  ]
 }
