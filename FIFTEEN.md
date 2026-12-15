@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Tue Dec 15, 1:32 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Tue Dec 15, 1:42 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 79950 | 79880 | 286 (0%) | 1.07% | -$5,638.60 (-58%) | Hold to the close: -$5,638.60 (-58%) |
+| 79953 | 79880 | 286 (0%) | 1.07% | -$5,638.60 (-58%) | Hold to the close: -$5,638.60 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/15 1:39:16 AM | BNB | DOWN | 5.7 min | +0.456% | — | In play | — |
+| 12/15 1:36:27 AM | BTC | DOWN | 8.6 min | +0.936% | — | In play | — |
+| 12/15 1:35:22 AM | ETH | DOWN | 9.6 min | +0.833% | — | In play | — |
 | 12/15 1:29:53 AM | 30YRRATE | UP | 7 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/15 1:29:53 AM | HYPE | UP | 7 sec | -0.040% | 0¢ | ❌ Lost | $0.00 |
 | 12/15 1:29:34 AM | NEAR | DOWN | 26 sec | +0.181% | 0¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 12/15 1:14:26 AM | NATGAS | UP | 34 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/15 1:14:11 AM | 30YRRATE | UP | 48 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/15 1:14:11 AM | 2YRRATE | UP | 48 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/15 1:14:11 AM | WTI | UP | 48 sec | — | 0¢ | ❌ Lost | $0.00 |
-| 12/15 1:14:11 AM | HYPE | UP | 48 sec | -0.204% | 0¢ | ❌ Lost | $0.00 |
-| 12/15 1:14:11 AM | BRENT | UP | 48 sec | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
