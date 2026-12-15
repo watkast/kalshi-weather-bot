@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 15, 4:42 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 15, 4:52 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 91342 | 4922 | 24 (0%) | 1.1% | -$402.30 (-54%) | Hold to the end: -$402.30 (-54%) |
+| 91355 | 4922 | 24 (0%) | 1.1% | -$402.30 (-54%) | Hold to the end: -$402.30 (-54%) |
 
-*In play right now: 34. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4922 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 86386 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 86401 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 44653 | 47 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 44663 | 47 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4443 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -107,7 +107,7 @@
 | Serie C Game | ✘ | 555 | 2 | 5% | 3% | -66% | -91% | 8 min |
 | Darts Match | ✘ | 545 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Dota 2 Game | ✘ | 530 | 1 | 1% | 1% | -82% | -98% | 31 min |
-| Men's T20 Cricket Match | ✘ | 503 | 2 | 15% | 6% | -63% | -75% | 27 min |
+| Men's T20 Cricket Match | ✘ | 504 | 2 | 14% | 6% | -63% | -75% | 27 min |
 | Women's College Volleyball Match | ✘ | 495 | 2 | 3% | 2% | -62% | -94% | 63 min |
 | NHL Game | ✔ | 445 | 4 | 14% | 8% | -16% | -75% | 5 min |
 | AHL Game | ✘ | 379 | 0 | 4% | 2% | -100% | -93% | 6 min |
@@ -126,8 +126,8 @@
 | WTA Tennis Match | ✘ | 203 | 0 | 13% | 3% | -100% | -77% | 5 min |
 | Women's T20 Match | ✘ | 201 | 0 | 15% | 7% | -100% | -73% | 28 min |
 | Argentina Primera Division Game | ✘ | 197 | 2 | 16% | 8% | -5% | -73% | 9 min |
+| ITF Women's Singles Match | ✘ | 190 | 1 | 14% | 8% | -51% | -75% | 9 min |
 | LaLiga 2 Game | partly | 189 | 1 | 18% | 8% | -51% | -69% | 9 min |
-| ITF Women's Singles Match | ✘ | 189 | 1 | 14% | 8% | -51% | -75% | 9 min |
 | Japan J League Game | ✘ | 186 | 2 | 16% | 6% | +0% | -73% | 10 min |
 | EFL League One Game | ✔ | 185 | 1 | 9% | 2% | -50% | -84% | 9 min |
 | Serie B Game | ✘ | 184 | 0 | 11% | 5% | -100% | -80% | 10 min |
@@ -138,8 +138,8 @@
 | German 3. Liga Game | ✘ | 169 | 0 | 10% | 5% | -100% | -83% | 11 min |
 | Brasileiro Serie A Game | partly | 168 | 1 | 12% | 6% | -44% | -79% | 9 min |
 | Eerste Divisie Game | ✘ | 162 | 0 | 10% | 5% | -100% | -83% | 12 min |
+| ITF Men's Singles Match | ✘ | 161 | 0 | 17% | 7% | -100% | -70% | 7 min |
 | Serie A Game | ✔ | 159 | 0 | 11% | 6% | -100% | -81% | 12 min |
-| ITF Men's Singles Match | ✘ | 159 | 0 | 18% | 8% | -100% | -69% | 7 min |
 | CONCACAF Nations League Game | partly | 156 | 2 | 20% | 8% | +20% | -66% | 20 min |
 | ATP Tennis Match | ✘ | 155 | 0 | 15% | 6% | -100% | -73% | 4 min |
 | Liiga Game | ✘ | 155 | 0 | 0% | 0% | -100% | -100% | 6 min |
@@ -232,9 +232,9 @@
 | Bundesliga Basketball Game | ✘ | 67 | 0 | 6% | 3% | -100% | -90% | 13 min |
 | Italy Serie A Game | ✘ | 67 | 0 | 3% | 1% | -100% | -95% | 8 min |
 | Slovenian Prva Liga Game | ✘ | 67 | 0 | 9% | 1% | -100% | -84% | 12 min |
+| Korea KBL Game | ✘ | 67 | 0 | 1% | 1% | -100% | -97% | 6 min |
 | Australia NBL Game | ✘ | 66 | 0 | 6% | 5% | -100% | -89% | 11 min |
 | Czech NBL Game | ✘ | 66 | 0 | 3% | 2% | -100% | -95% | 16 min |
-| Korea KBL Game | ✘ | 66 | 0 | 2% | 2% | -100% | -97% | 5 min |
 | Liga Nacional de Basquetbol Game | ✘ | 65 | 0 | 2% | 0% | -100% | -97% | 8 min |
 | French Women's Première Ligue Game | ✘ | 65 | 0 | 11% | 8% | -100% | -81% | 14 min |
 | Venezuela Liga FUTVE game | ✘ | 64 | 0 | 19% | 11% | -100% | -68% | 8 min |
@@ -408,36 +408,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-15 11:42 | ITF Men's Singles Match | Sidane Pontjodikromo | ✘ | — | — | In play | — |
-| 12-15 11:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-15 11:40 | eSoccer Game | Manchester Utd (Skillz) | ✘ | — | — | In play | — |
-| 12-15 11:39 | Korea KBL Game | Seoul SK Knights | ✘ | — | — | In play | — |
-| 12-15 11:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-15 11:38 | eSoccer Game | Mönchengladbach (Antonio) | ✘ | — | — | In play | — |
-| 12-15 11:38 | eSoccer Game | Stuttgart (Eder) | ✘ | — | — | In play | — |
-| 12-15 11:37 | ITF Women's Singles Match | Karyna Fiadosik | ✘ | — | — | In play | — |
-| 12-15 11:37 | eSoccer Game | England (Lucy) | ✘ | — | — | In play | — |
-| 12-15 11:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-15 11:37 | eSoccer Game | RB Leipzig (Fede) | ✘ | — | — | In play | — |
+| 12-15 11:51 | ITF Women's Singles Match | Nahjime Dho | ✘ | — | — | In play | — |
+| 12-15 11:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-15 11:51 | ITF Men's Singles Match | Mohamed Ali Abibsi | ✘ | — | — | In play | — |
+| 12-15 11:50 | eSoccer Game | France (Quinnie) | ✘ | — | — | In play | — |
+| 12-15 11:50 | eSoccer Game | England (Lucy) | ✘ | — | — | In play | — |
+| 12-15 11:50 | eSoccer Game | RB Leipzig (Bony) | ✘ | — | — | In play | — |
+| 12-15 11:50 | eSoccer Game | Stuttgart (Hurricane) | ✘ | — | — | In play | — |
+| 12-15 11:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-15 11:48 | ITF Men's Singles Match | Martin Riu | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-15 11:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-15 11:46 | eSoccer Game | Spain (Nicol) | ✘ | — | — | In play | — |
+| 12-15 11:46 | East Asia Super League Game | TSG GhostHawks | ✘ | — | — | In play | — |
+| 12-15 11:44 | Japan B.League One Game | Kagoshima Rebnise | ✘ | — | — | In play | — |
+| 12-15 11:42 | ITF Men's Singles Match | Sidane Pontjodikromo | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-15 11:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-15 11:40 | eSoccer Game | Manchester Utd (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-15 11:39 | Korea KBL Game | Seoul SK Knights | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-15 11:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-15 11:38 | eSoccer Game | Mönchengladbach (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-15 11:38 | eSoccer Game | Stuttgart (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-15 11:37 | ITF Women's Singles Match | Karyna Fiadosik | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-15 11:37 | eSoccer Game | England (Lucy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-15 11:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-15 11:37 | eSoccer Game | RB Leipzig (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-15 11:35 | ITF Women's Singles Match | Polina Skopintseva | ✘ | — | — | In play | — |
 | 12-15 11:35 | Darts Match | Trina Gulliver | ✘ | — | — | In play | — |
-| 12-15 11:34 | eSoccer Game | Portugal (Lexi) | ✘ | — | — | In play | — |
-| 12-15 11:34 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-15 11:34 | eSoccer Game | Portugal (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-15 11:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-15 11:33 | eBasketball Game | Golden State Warriors (Larry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-15 11:31 | Dota 2 Game | 7Hope eSports | ✘ | — | — | In play | — |
-| 12-15 11:30 | KHL Game | Admiral Vladivostok | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-15 11:29 | ITF Men's Singles Match | Aleksander Konstantin | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-15 11:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-15 11:27 | eSoccer Game | Chelsea (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-15 11:26 | ITF Men's Singles Match | Loan Lestir | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-15 11:25 | eSoccer Game | Frankfurt (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-15 11:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-15 11:25 | eSoccer Game | Freiburg (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-15 11:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-15 11:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-15 11:23 | eSoccer Game | France (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-15 11:22 | eBasketball Game | Los Angeles Lakers (Jimmy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-15 11:21 | eSoccer Game | Portugal (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
