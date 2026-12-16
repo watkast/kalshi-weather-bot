@@ -1,6 +1,6 @@
 # Range-Scalp Bot
 
-*Updated Wed Dec 16 21:12 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
+*Updated Wed Dec 16 21:13 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
@@ -11,20 +11,20 @@
 | Sell at | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
 | **+5¢** | 87726 | 76492 | 11234 (224) | 2 | $-23795.57 | -4.3% |
-| **+10¢** | 65111 | 51982 | 13129 (279) | 3 | $-22366.77 | -5.5% |
-| **+15¢** | 54500 | 40367 | 14133 (353) | 3 | $-20185.52 | -5.9% |
+| **+10¢** | 65112 | 51983 | 13129 (279) | 2 | $-22365.91 | -5.5% |
+| **+15¢** | 54501 | 40368 | 14133 (353) | 2 | $-20181.31 | -5.9% |
 | **+20¢** | 48507 | 33640 | 14867 (433) | 3 | $-18228.04 | -6.0% |
-| **+10¢ (15¢ stop)** | 106242 | 105942 | 300 (182) | 1 | $-38795.64 | -5.8% |
+| **+10¢ (15¢ stop)** | 106243 | 105943 | 300 (182) | 0 | $-38794.58 | -5.8% |
 
 ## Latest trades
 
 | Time (UTC) | Version | Coin | Side | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|
-| 12-16 21:11 | +10 stop | BTC | UP | 0.51 | open |  |
-| 12-16 21:11 | +10 | BTC | UP | 0.53 | open |  |
+| 12-16 21:11 | +10 stop | BTC | UP | 0.51 | 0.65 | 1.06 |
+| 12-16 21:11 | +10 | BTC | UP | 0.53 | 0.65 | 0.86 |
 | 12-16 21:11 | +5 | BTC | UP | 0.46 | 0.57 | 0.74 |
 | 12-16 21:10 | +10 stop | BTC | UP | 0.52 | 0.66 | 1.06 |
-| 12-16 21:10 | +15 | BTC | UP | 0.52 | open |  |
+| 12-16 21:10 | +15 | BTC | UP | 0.52 | 0.96 | 4.21 |
 | 12-16 21:10 | +10 | BTC | UP | 0.52 | 0.66 | 1.06 |
 | 12-16 21:10 | +5 | BTC | UP | 0.52 | 0.57 | 0.14 |
 | 12-16 21:09 | +10 stop | SOL | DOWN | 0.65 | 0.79 | 1.12 |
