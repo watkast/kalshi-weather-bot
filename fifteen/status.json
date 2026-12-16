@@ -1,9 +1,9 @@
 {
- "saved_at": "2026-12-16T18:21:41+00:00",
+ "saved_at": "2026-12-16T18:32:08+00:00",
  "series": 51,
  "markets_watched": 28,
  "batch_lookup": true,
- "bets": 80691,
+ "bets": 80711,
  "open": 0,
  "coinbase_spot": {
   "ETH": true,
@@ -16,5 +16,7 @@
   "NEAR": true,
   "XRP": true
  },
- "errors": []
+ "errors": [
+  "2026-12-16T18:26:28+00:00 refresh KXPLATINUM15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXPLATINUM15M&status=open&limit=1000"
+ ]
 }
