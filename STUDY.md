@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 15, 11:36 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 15, 11:47 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 91646 | 4925 | 24 (0%) | 1.1% | -$402.75 (-55%) | Hold to the end: -$402.75 (-55%) |
+| 91663 | 4925 | 24 (0%) | 1.1% | -$402.75 (-55%) | Hold to the end: -$402.75 (-55%) |
 
-*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 34. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4925 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 86696 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 86704 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 44849 | 47 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 44857 | 47 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4460 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -409,36 +409,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-16 06:35 | eSoccer Game | Rennes (Krocs) | ✘ | — | — | In play | — |
-| 12-16 06:35 | eSoccer Game | AS Monaco (Nyvex) | ✘ | — | — | In play | — |
+| 12-16 06:46 | Men's T20 Cricket Match | Thirupattur District | ✘ | — | — | In play | — |
+| 12-16 06:45 | eSoccer Game | Stade Brestois 29 (Skillz) | ✘ | — | — | In play | — |
+| 12-16 06:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 06:45 | eSoccer Game | FC Barcelona (Holis) | ✘ | — | — | In play | — |
+| 12-16 06:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 06:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 06:45 | eFootball Game | Buffalo (Mace) | ✘ | — | — | In play | — |
+| 12-16 06:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 06:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 06:43 | eSoccer Game | Arsenal (Alicia) | ✘ | — | — | In play | — |
+| 12-16 06:43 | eSoccer Game | RC Celta (Antonio) | ✘ | — | — | In play | — |
+| 12-16 06:43 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | — | In play | — |
+| 12-16 06:43 | ITF Men's Singles Match | Denis Vishenchuk Vishenko | ✘ | — | — | In play | — |
+| 12-16 06:43 | ITF Women's Singles Match | Tiana Tian Deng | ✘ | — | — | In play | — |
+| 12-16 06:41 | eBasketball Game | Indiana Pacers (Donovan) | ✘ | — | — | In play | — |
+| 12-16 06:41 | Women's ODI Cricket Match | Western Australia Women | ✘ | — | — | In play | — |
+| 12-16 06:40 | ATP Challenger Singles Match  | Thijs Boogaard | ✘ | — | — | In play | — |
+| 12-16 06:35 | eSoccer Game | Rennes (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 06:35 | eSoccer Game | AS Monaco (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 06:34 | Dota 2 Game | Egypt | ✘ | — | — | In play | — |
-| 12-16 06:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-16 06:31 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | — | In play | — |
-| 12-16 06:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-16 06:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-16 06:31 | eSoccer Game | RC Celta (Eder) | ✘ | — | — | In play | — |
-| 12-16 06:30 | eSoccer Game | FC Barcelona (Holis) | ✘ | — | — | In play | — |
+| 12-16 06:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 06:31 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 06:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 06:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 06:31 | eSoccer Game | RC Celta (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 06:30 | eSoccer Game | FC Barcelona (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 06:28 | eSoccer Game | Arsenal (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 06:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 06:23 | eFootball Game | Philadelphia (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 06:21 | eSoccer Game | Nantes (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 06:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 06:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 06:18 | eSoccer Game | Spurs (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 06:17 | eSoccer Game | Girona (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 06:17 | Dota 2 Game | North Macedonia | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 06:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 06:16 | eSoccer Game | Getafe CF (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 06:14 | eSoccer Game | Chelsea (Lexi) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-16 06:14 | NBA Game | Portland | ✔ | 10:57 - 4th · DEN 96 - POR 73 | — | In play | — |
-| 12-16 06:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 06:14 | eSoccer Game | CA Osasuna (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 06:13 | eBasketball Game | New Orleans Pelicans (Mick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 06:12 | ITF Men's Singles Match | Chan-Yeong Oh | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-16 06:10 | ATP Challenger Singles Match  | M Rifqi Fitriadi | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 06:09 | eBasketball Game | Denver Nuggets (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 06:09 | eSoccer Game | Rennes (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 06:09 | eSoccer Game | Stade Brestois 29 (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
