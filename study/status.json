@@ -1,11 +1,11 @@
 {
- "saved_at": "2026-12-16T16:13:57+00:00",
+ "saved_at": "2026-12-16T16:24:44+00:00",
  "series_watched": 439,
- "markets_in_or_near_play": 284,
+ "markets_in_or_near_play": 300,
  "batch_lookup": true,
  "espn_games_linked": 0,
  "espn_check": {
-  "at": "2026-12-16T15:42:44+00:00",
+  "at": "2026-12-16T16:14:43+00:00",
   "started_games": 4,
   "matched": 0,
   "unmatched_sample": [
@@ -15,7 +15,7 @@
    "KXNCAAWBGAME-26DEC16WINCHAR"
   ]
  },
- "bets": 91876,
- "open": 36,
+ "bets": 91889,
+ "open": 33,
  "errors": []
 }
