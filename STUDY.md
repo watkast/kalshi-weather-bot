@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 15, 10:23 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 15, 10:34 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 91579 | 4923 | 24 (0%) | 1.1% | -$402.45 (-54%) | Hold to the end: -$402.45 (-54%) |
+| 91591 | 4924 | 24 (0%) | 1.1% | -$402.60 (-55%) | Hold to the end: -$402.60 (-55%) |
 
-*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 4923 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 86630 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 4924 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 86638 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 24 | 0% | -$402.45 | -54% |
-| Sell at 2¢ | 699 | 14% | -$556.71 | -75% |
-| Sell at 3¢ | 495 | 10% | -$545.40 | -74% |
-| Sell at 5¢ | 326 | 7% | -$526.55 | -71% |
-| Sell at 10¢ | 146 | 3% | -$547.19 | -74% |
-| Sell at 25¢ | 57 | 1% | -$549.78 | -74% |
-| Sell at 50¢ | 41 | 1% | -$461.70 | -63% |
+| Hold to the end | 24 | 0% | -$402.60 | -55% |
+| Sell at 2¢ | 699 | 14% | -$556.86 | -75% |
+| Sell at 3¢ | 495 | 10% | -$545.55 | -74% |
+| Sell at 5¢ | 326 | 7% | -$526.70 | -71% |
+| Sell at 10¢ | 146 | 3% | -$547.34 | -74% |
+| Sell at 25¢ | 57 | 1% | -$549.93 | -74% |
+| Sell at 50¢ | 41 | 1% | -$461.85 | -63% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 44803 | 47 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 44807 | 47 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4454 | 12 | 5% | 3% | -75% | -89% | 3 min |
+| eBasketball Game | ✘ | 4456 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2191 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
@@ -107,9 +107,9 @@
 | Darts Match | ✘ | 555 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 555 | 2 | 5% | 3% | -66% | -91% | 8 min |
 | Dota 2 Game | ✘ | 536 | 1 | 1% | 1% | -83% | -98% | 31 min |
-| Men's T20 Cricket Match | ✘ | 504 | 2 | 14% | 6% | -63% | -75% | 27 min |
+| Men's T20 Cricket Match | ✘ | 505 | 2 | 15% | 7% | -63% | -75% | 27 min |
 | Women's College Volleyball Match | ✘ | 495 | 2 | 3% | 2% | -62% | -94% | 63 min |
-| NHL Game | ✔ | 446 | 4 | 14% | 8% | -16% | -75% | 5 min |
+| NHL Game | ✔ | 447 | 4 | 14% | 8% | -16% | -75% | 5 min |
 | AHL Game | ✘ | 381 | 0 | 4% | 2% | -100% | -93% | 6 min |
 | College Hockey Game | ✘ | 365 | 0 | 1% | 0% | -100% | -99% | 18 min |
 | NBA Game | partly | 352 | 0 | 20% | 7% | -100% | -66% | 10 min |
@@ -134,7 +134,7 @@
 | Ettan Game | ✘ | 177 | 0 | 5% | 1% | -100% | -92% | 10 min |
 | Argentine Nacional B Game | ✘ | 173 | 0 | 9% | 5% | -100% | -85% | 8 min |
 | League of Legends Game | ✘ | 172 | 0 | 7% | 2% | -100% | -88% | 12 min |
-| ITF Men's Singles Match | ✘ | 171 | 0 | 18% | 7% | -100% | -70% | 7 min |
+| ITF Men's Singles Match | ✘ | 172 | 0 | 17% | 7% | -100% | -70% | 7 min |
 | Brasileiro Serie B Game | ✘ | 170 | 1 | 8% | 3% | -45% | -87% | 10 min |
 | German 3. Liga Game | ✘ | 169 | 0 | 10% | 5% | -100% | -83% | 11 min |
 | Brasileiro Serie A Game | partly | 168 | 1 | 12% | 6% | -44% | -79% | 9 min |
@@ -388,7 +388,7 @@
 | Time left in game | Bets | ≥2¢ | ≥5¢ | Won | Sell@2¢ return |
 |---|---|---|---|---|---|
 | Under 5 min | 1762 | 4% | 1% | 0% | -93% |
-| 5–15 min | 1104 | 16% | 8% | 1% | -72% |
+| 5–15 min | 1105 | 16% | 8% | 1% | -72% |
 | 15–30 min | 785 | 24% | 11% | 1% | -58% |
 | 30–60 min | 613 | 20% | 12% | 1% | -65% |
 | Over 60 min | 627 | 22% | 10% | 0% | -62% |
@@ -409,36 +409,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-16 05:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 05:33 | eSoccer Game | Nottingham Forest (Nyvex) | ✘ | — | — | In play | — |
+| 12-16 05:28 | eSoccer Game | Real Sociedad (Thomas) | ✘ | — | — | In play | — |
+| 12-16 05:28 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 05:28 | eSoccer Game | Sevilla FC (Leo) | ✘ | — | — | In play | — |
+| 12-16 05:28 | eSoccer Game | Valencia CF (Nazario) | ✘ | — | — | In play | — |
+| 12-16 05:27 | eSoccer Game | Argentina (Kitana) | ✘ | — | — | In play | — |
+| 12-16 05:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 05:27 | eBasketball Game | Dallas Mavericks (Barry) | ✘ | — | — | In play | — |
+| 12-16 05:26 | ITF Men's Singles Match | Maximus Zavier Wong | ✘ | — | — | In play | — |
+| 12-16 05:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 05:24 | College Football Game | Buffalo | ✔ | 3:14 - 4th · BUFF 29 - UNT 37 | — | In play | — |
 | 12-16 05:22 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
 | 12-16 05:18 | Mexican Pacific League | Jaguares de Nayarit | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 05:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-16 05:17 | eBasketball Game | Dallas Mavericks (Melo) | ✘ | — | — | In play | — |
-| 12-16 05:17 | eBasketball Game | Indiana Pacers (Shaq) | ✘ | — | — | In play | — |
+| 12-16 05:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 05:17 | eBasketball Game | Dallas Mavericks (Melo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 05:17 | eBasketball Game | Indiana Pacers (Shaq) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 05:16 | ITF Women's Singles Match | Ashmitha Easwaramurthi | ✘ | — | — | In play | — |
-| 12-16 05:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-16 05:15 | eSoccer Game | Spurs (Nyvex) | ✘ | — | — | In play | — |
-| 12-16 05:15 | NHL Game | Dallas | ✔ | 2:45 - 3rd · WSH 3 - DAL 1 | — | In play | — |
-| 12-16 05:14 | eSoccer Game | England (Moana) | ✘ | — | — | In play | — |
+| 12-16 05:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 05:15 | eSoccer Game | Spurs (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 05:15 | NHL Game | Dallas | ✔ | 2:45 - 3rd · WSH 3 - DAL 1 | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 05:14 | eSoccer Game | England (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 05:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 05:13 | eSoccer Game | Spain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 05:13 | eSoccer Game | Mönchengladbach (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 05:13 | eSoccer Game | Frankfurt (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 05:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 05:12 | eSoccer Game | United States (Rose) | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
-| 12-16 05:11 | ITF Men's Singles Match | Noritaka Koizumi | ✘ | — | — | In play | — |
+| 12-16 05:11 | ITF Men's Singles Match | Noritaka Koizumi | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 05:09 | eFootball Game | Pittsburgh (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 05:05 | Mexican Pacific League | Aguilas de Mexicali | ✘ | — | — | In play | — |
-| 12-16 05:05 | eSoccer Game | Nottingham Forest (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 05:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 05:02 | ITF Women's Singles Match | Arina Varaksina | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 05:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 05:00 | eSoccer Game | RB Leipzig (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 05:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 05:00 | Men's T20 Cricket Match | Melbourne Tuskers | ✘ | — | — | In play | — |
-| 12-16 05:00 | eSoccer Game | Stuttgart (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:58 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:56 | eSoccer Game | Spain (Adri) | ✘ | — | 7¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
