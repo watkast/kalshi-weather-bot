@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 16, 10:38 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 16, 10:49 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 91977 | 4926 | 24 (0%) | 1.1% | -$402.90 (-55%) | Hold to the end: -$402.90 (-55%) |
+| 91991 | 4926 | 24 (0%) | 1.1% | -$402.90 (-55%) | Hold to the end: -$402.90 (-55%) |
 
-*In play right now: 42. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 39. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4926 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 87009 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 87026 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,21 +92,21 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 45064 | 48 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 45074 | 48 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4480 | 12 | 5% | 3% | -75% | -89% | 3 min |
+| eBasketball Game | ✘ | 4482 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
-| Counter-Strike 2 Game | ✘ | 2201 | 4 | 6% | 3% | -83% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2202 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1419 | 6 | 19% | 8% | -61% | -67% | 23 min |
-| Women's College Basketball Game | partly | 1323 | 4 | 14% | 6% | -72% | -76% | 28 min |
+| Women's College Basketball Game | partly | 1324 | 4 | 14% | 6% | -72% | -76% | 28 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | eFootball Game | ✘ | 1248 | 3 | 3% | 2% | -78% | -95% | 2 min |
 | College Football Game | partly | 795 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Darts Match | ✘ | 556 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 555 | 2 | 5% | 3% | -66% | -91% | 8 min |
-| Dota 2 Game | ✘ | 542 | 1 | 1% | 1% | -83% | -98% | 31 min |
+| Dota 2 Game | ✘ | 543 | 1 | 1% | 1% | -83% | -98% | 31 min |
 | Men's T20 Cricket Match | ✘ | 510 | 2 | 15% | 6% | -63% | -75% | 27 min |
 | Women's College Volleyball Match | ✘ | 495 | 2 | 3% | 2% | -62% | -94% | 63 min |
 | NHL Game | ✔ | 447 | 4 | 14% | 8% | -16% | -75% | 5 min |
@@ -129,8 +129,8 @@
 | Argentina Primera Division Game | ✘ | 197 | 2 | 16% | 8% | -5% | -73% | 9 min |
 | LaLiga 2 Game | partly | 189 | 1 | 18% | 8% | -51% | -69% | 9 min |
 | Japan J League Game | ✘ | 186 | 2 | 16% | 6% | +0% | -73% | 10 min |
+| ITF Men's Singles Match | ✘ | 186 | 0 | 17% | 6% | -100% | -71% | 7 min |
 | EFL League One Game | ✔ | 185 | 1 | 9% | 2% | -50% | -84% | 9 min |
-| ITF Men's Singles Match | ✘ | 185 | 0 | 17% | 6% | -100% | -71% | 7 min |
 | Serie B Game | ✘ | 184 | 0 | 11% | 5% | -100% | -80% | 10 min |
 | Ettan Game | ✘ | 177 | 0 | 5% | 1% | -100% | -92% | 10 min |
 | Argentine Nacional B Game | ✘ | 173 | 0 | 9% | 5% | -100% | -85% | 8 min |
@@ -184,7 +184,7 @@
 | SHL Game | ✘ | 107 | 0 | 3% | 2% | -100% | -95% | 6 min |
 | Euroleague Game | ✘ | 106 | 0 | 20% | 6% | -100% | -66% | 13 min |
 | Saudi Pro League Game | ✘ | 106 | 3 | 17% | 11% | +164% | -71% | 13 min |
-| ATP Challenger Singles Match  | ✘ | 105 | 0 | 9% | 3% | -100% | -85% | 7 min |
+| ATP Challenger Singles Match  | ✘ | 106 | 0 | 8% | 3% | -100% | -85% | 7 min |
 | Korea K-League 2 Game | ✘ | 104 | 0 | 10% | 5% | -100% | -83% | 9 min |
 | UEFA Europa League Game | partly | 104 | 1 | 15% | 8% | -10% | -73% | 12 min |
 | APF Division de Honor Game | ✘ | 103 | 0 | 17% | 5% | -100% | -70% | 12 min |
@@ -409,36 +409,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-16 17:37 | eBasketball Game | Dallas Mavericks (Tyler) | ✘ | — | — | In play | — |
+| 12-16 17:47 | eSoccer Game | Manchester Utd (Bradley) | ✘ | — | — | In play | — |
+| 12-16 17:47 | eSoccer Game | Nottingham Forest (Hector) | ✘ | — | — | In play | — |
+| 12-16 17:47 | eFootball Game | New England (Charlie) | ✘ | — | — | In play | — |
+| 12-16 17:47 | FIFA Intercontinental Cup Game | Reg Time: Tie | ✘ | — | — | In play | — |
+| 12-16 17:47 | AHL Game | Manitoba Moose | ✘ | — | — | In play | — |
+| 12-16 17:46 | Men's T20 Cricket Match | Gulf Giants | ✘ | — | — | In play | — |
+| 12-16 17:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 17:45 | eSoccer Game | Manchester City (Luis) | ✘ | — | — | In play | — |
+| 12-16 17:43 | ITF Women's Singles Match | Onalee Wagner | ✘ | — | — | In play | — |
+| 12-16 17:43 | Saudi Pro League Game | Tie | ✘ | — | — | In play | — |
+| 12-16 17:39 | ATP Challenger Singles Match  | Andrey Chepelev | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 17:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 17:39 | Women's College Basketball Game | North Florida | ✘ | — | — | In play | — |
+| 12-16 17:39 | eSoccer Game | Freiburg (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 17:37 | eBasketball Game | Dallas Mavericks (Tyler) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 17:36 | Finland Korisliiga Game | Bisons Loimaa | ✘ | — | — | In play | — |
-| 12-16 17:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-16 17:34 | eSoccer Game | Montpellier (Trinity) | ✘ | — | — | In play | — |
-| 12-16 17:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-16 17:32 | eBasketball Game | Indiana Pacers (Jimmy) | ✘ | — | — | In play | — |
-| 12-16 17:32 | eSoccer Game | Manchester Utd (Luis) | ✘ | — | — | In play | — |
-| 12-16 17:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-16 17:31 | eSoccer Game | Nottingham Forest (Bradley) | ✘ | — | — | In play | — |
-| 12-16 17:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 17:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 17:34 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 17:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 17:32 | eBasketball Game | Indiana Pacers (Jimmy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 17:32 | eSoccer Game | Manchester Utd (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 17:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 17:31 | eSoccer Game | Nottingham Forest (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 17:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 17:29 | eFootball Game | New England (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 17:29 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | — | In play | — |
+| 12-16 17:29 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 17:28 | ATP Challenger Singles Match  | Lorenzo Claverie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 17:26 | Saudi Pro League Game | Al-Fayha | ✘ | — | — | In play | — |
 | 12-16 17:25 | EuroLeague (W) Game | Tango Bourges Basket | ✘ | — | — | In play | — |
 | 12-16 17:25 | Men's T20 Cricket Match | Muscat Thunderers | ✘ | — | — | In play | — |
-| 12-16 17:24 | FIBA Europe Cup Game | Neftchi IK | ✘ | — | — | In play | — |
-| 12-16 17:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 17:20 | FIBA Europe Cup Game | BC Kolossos Rhodes | ✘ | — | — | In play | — |
-| 12-16 17:19 | ITF Men's Singles Match | Alessandro Rubini Garcia Belaunde | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 17:19 | eSoccer Game | RC Lens (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 17:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 17:19 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 17:19 | eSoccer Game | Everton (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 17:19 | eSoccer Game | Crystal Palace (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 17:19 | eSoccer Game | Chelsea (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 17:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 17:15 | Counter-Strike 2 Game | Team Nemesis | ✘ | — | — | In play | — |
-| 12-16 17:12 | Dota 2 Game | Team Synapse | ✘ | — | — | In play | — |
-| 12-16 17:11 | Counter-Strike 2 Game | Balkan Outlaws | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
