@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Wed Dec 16, 12:31 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Wed Dec 16, 12:42 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 80504 | 80424 | 288 (0%) | 1.07% | -$5,676.30 (-58%) | Hold to the close: -$5,676.30 (-58%) |
+| 80507 | 80424 | 288 (0%) | 1.07% | -$5,676.30 (-58%) | Hold to the close: -$5,676.30 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/16 12:42:16 AM | GOLD | UP | 2.7 min | — | — | In play | — |
+| 12/16 12:42:00 AM | XRP | DOWN | 3.0 min | +0.216% | — | In play | — |
+| 12/16 12:42:00 AM | DOGE | DOWN | 3.0 min | +0.319% | — | In play | — |
 | 12/16 12:29:51 AM | USDCAD | DOWN | 9 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/16 12:29:51 AM | NEAR | DOWN | 9 sec | +0.123% | 0¢ | ❌ Lost | $0.00 |
 | 12/16 12:29:32 AM | ZEC | UP | 27 sec | -0.262% | 0¢ | ❌ Lost | $0.00 |
@@ -217,9 +220,6 @@
 | 12/16 12:13:26 AM | EURUSD | DOWN | 1.6 min | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/16 12:13:26 AM | NEAR | UP | 1.6 min | -0.367% | 0¢ | ❌ Lost | $0.00 |
 | 12/16 12:13:26 AM | COPPER | UP | 1.6 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/16 12:13:10 AM | BRENT | DOWN | 1.8 min | — | 1¢ | ❌ Lost | -$0.15 |
-| 12/16 12:12:54 AM | USDJPY | DOWN | 2.1 min | — | 4¢ | ❌ Lost | -$0.15 |
-| 12/16 12:12:19 AM | SILVER | UP | 2.7 min | — | 3¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
