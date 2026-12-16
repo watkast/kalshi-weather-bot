@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 15, 10:34 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 15, 10:44 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 91591 | 4924 | 24 (0%) | 1.1% | -$402.60 (-55%) | Hold to the end: -$402.60 (-55%) |
+| 91598 | 4924 | 24 (0%) | 1.1% | -$402.60 (-55%) | Hold to the end: -$402.60 (-55%) |
 
-*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4924 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 86638 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 86649 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 44807 | 47 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 44817 | 47 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4456 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -247,8 +247,8 @@
 | Austria BSL Game | ✘ | 55 | 0 | 5% | 4% | -100% | -91% | 10 min |
 | Polish Hockey Game | ✘ | 55 | 0 | 4% | 2% | -100% | -94% | 8 min |
 | Champions League Women's Game | partly | 54 | 1 | 20% | 9% | +73% | -65% | 26 min |
+| Mexican Pacific League | ✘ | 53 | 0 | 0% | 0% | -100% | -100% | 3 min |
 | Ligue Magnus Game | ✘ | 53 | 0 | 0% | 0% | -100% | -100% | 7 min |
-| Mexican Pacific League | ✘ | 52 | 0 | 0% | 0% | -100% | -100% | 3 min |
 | EFL Trophy Game | ✘ | 51 | 0 | 10% | 4% | -100% | -83% | 43 min |
 | BNXT League Game | ✘ | 51 | 0 | 6% | 2% | -100% | -90% | 10 min |
 | Slovakia Niké liga Game | ✘ | 51 | 0 | 8% | 4% | -100% | -86% | 15 min |
@@ -409,19 +409,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-16 05:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-16 05:33 | eSoccer Game | Nottingham Forest (Nyvex) | ✘ | — | — | In play | — |
-| 12-16 05:28 | eSoccer Game | Real Sociedad (Thomas) | ✘ | — | — | In play | — |
-| 12-16 05:28 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-16 05:28 | eSoccer Game | Sevilla FC (Leo) | ✘ | — | — | In play | — |
-| 12-16 05:28 | eSoccer Game | Valencia CF (Nazario) | ✘ | — | — | In play | — |
-| 12-16 05:27 | eSoccer Game | Argentina (Kitana) | ✘ | — | — | In play | — |
-| 12-16 05:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 05:44 | eFootball Game | Tampa Bay (Joey) | ✘ | — | — | In play | — |
+| 12-16 05:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 05:42 | eSoccer Game | Villarreal CF (Ricardo) | ✘ | — | — | In play | — |
+| 12-16 05:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 05:42 | eSoccer Game | Athletic Club (Andres) | ✘ | — | — | In play | — |
+| 12-16 05:41 | eBasketball Game | Indiana Pacers (Mick) | ✘ | — | — | In play | — |
+| 12-16 05:38 | Mexican Pacific League | Mayos de Navojoa | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 05:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 05:33 | eSoccer Game | Nottingham Forest (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 05:28 | eSoccer Game | Real Sociedad (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 05:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 05:28 | eSoccer Game | Sevilla FC (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 05:28 | eSoccer Game | Valencia CF (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 05:27 | eSoccer Game | Argentina (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 05:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 05:27 | eBasketball Game | Dallas Mavericks (Barry) | ✘ | — | — | In play | — |
 | 12-16 05:26 | ITF Men's Singles Match | Maximus Zavier Wong | ✘ | — | — | In play | — |
-| 12-16 05:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 05:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 05:24 | College Football Game | Buffalo | ✔ | 3:14 - 4th · BUFF 29 - UNT 37 | — | In play | — |
-| 12-16 05:22 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
+| 12-16 05:22 | eSoccer Game | United States (Rose) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-16 05:18 | Mexican Pacific League | Jaguares de Nayarit | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 05:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 05:17 | eBasketball Game | Dallas Mavericks (Melo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -432,13 +439,6 @@
 | 12-16 05:15 | NHL Game | Dallas | ✔ | 2:45 - 3rd · WSH 3 - DAL 1 | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 05:14 | eSoccer Game | England (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 05:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 05:13 | eSoccer Game | Spain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 05:13 | eSoccer Game | Mönchengladbach (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 05:13 | eSoccer Game | Frankfurt (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 05:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 05:12 | eSoccer Game | United States (Rose) | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
-| 12-16 05:11 | ITF Men's Singles Match | Noritaka Koizumi | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 05:09 | eFootball Game | Pittsburgh (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
