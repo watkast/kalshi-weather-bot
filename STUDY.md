@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 15, 9:42 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 15, 9:52 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 91528 | 4922 | 24 (0%) | 1.1% | -$402.30 (-54%) | Hold to the end: -$402.30 (-54%) |
+| 91545 | 4923 | 24 (0%) | 1.1% | -$402.45 (-54%) | Hold to the end: -$402.45 (-54%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 33. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 4922 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 86585 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 4923 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 86589 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 24 | 0% | -$402.30 | -54% |
-| Sell at 2¢ | 699 | 14% | -$556.56 | -75% |
-| Sell at 3¢ | 495 | 10% | -$545.25 | -74% |
-| Sell at 5¢ | 326 | 7% | -$526.40 | -71% |
-| Sell at 10¢ | 146 | 3% | -$547.04 | -74% |
-| Sell at 25¢ | 57 | 1% | -$549.63 | -74% |
-| Sell at 50¢ | 41 | 1% | -$461.55 | -63% |
+| Hold to the end | 24 | 0% | -$402.45 | -54% |
+| Sell at 2¢ | 699 | 14% | -$556.71 | -75% |
+| Sell at 3¢ | 495 | 10% | -$545.40 | -74% |
+| Sell at 5¢ | 326 | 7% | -$526.55 | -71% |
+| Sell at 10¢ | 146 | 3% | -$547.19 | -74% |
+| Sell at 25¢ | 57 | 1% | -$549.78 | -74% |
+| Sell at 50¢ | 41 | 1% | -$461.70 | -63% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 44775 | 47 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 44777 | 47 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4452 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -109,7 +109,7 @@
 | Dota 2 Game | ✘ | 534 | 1 | 1% | 1% | -83% | -98% | 31 min |
 | Men's T20 Cricket Match | ✘ | 504 | 2 | 14% | 6% | -63% | -75% | 27 min |
 | Women's College Volleyball Match | ✘ | 495 | 2 | 3% | 2% | -62% | -94% | 63 min |
-| NHL Game | ✔ | 445 | 4 | 14% | 8% | -16% | -75% | 5 min |
+| NHL Game | ✔ | 446 | 4 | 14% | 8% | -16% | -75% | 5 min |
 | AHL Game | ✘ | 381 | 0 | 4% | 2% | -100% | -93% | 6 min |
 | College Hockey Game | ✘ | 365 | 0 | 1% | 0% | -100% | -99% | 18 min |
 | NBA Game | partly | 352 | 0 | 20% | 7% | -100% | -66% | 10 min |
@@ -125,7 +125,7 @@
 | Liga DIMAYOR Game | ✘ | 205 | 1 | 10% | 3% | -54% | -83% | 8 min |
 | WTA Tennis Match | ✘ | 203 | 0 | 13% | 3% | -100% | -77% | 5 min |
 | Women's T20 Match | ✘ | 201 | 0 | 15% | 7% | -100% | -73% | 28 min |
-| ITF Women's Singles Match | ✘ | 200 | 1 | 14% | 8% | -53% | -76% | 10 min |
+| ITF Women's Singles Match | ✘ | 201 | 1 | 14% | 7% | -54% | -76% | 10 min |
 | Argentina Primera Division Game | ✘ | 197 | 2 | 16% | 8% | -5% | -73% | 9 min |
 | LaLiga 2 Game | partly | 189 | 1 | 18% | 8% | -51% | -69% | 9 min |
 | Japan J League Game | ✘ | 186 | 2 | 16% | 6% | +0% | -73% | 10 min |
@@ -342,8 +342,8 @@
 | Padel Match | ✘ | 8 | 0 | 0% | 0% | -100% | -100% | 2 min |
 | Morocco Botola Pro Game | ✘ | 8 | 0 | 12% | 0% | -100% | -78% | 139 min |
 | WTA Challenger Singles Match | ✘ | 8 | 0 | 12% | 12% | -100% | -78% | 12 min |
+| Womens TGL Match | ✘ | 7 | 0 | 0% | 0% | -100% | -100% | 51 min |
 | Professional Football Game | ✔ | 6 | 0 | 17% | 0% | -100% | -71% | 6 min |
-| Womens TGL Match | ✘ | 6 | 0 | 0% | 0% | -100% | -100% | 71 min |
 | Bosnia Division I Game | ✘ | 6 | 0 | 0% | 0% | -100% | -100% | 166 min |
 | Japan J League Cup Game | ✘ | 6 | 0 | 0% | 0% | -100% | -100% | 4 min |
 | Davis Cup Match | ✘ | 6 | 0 | 33% | 0% | -100% | -42% | 11 min |
@@ -387,7 +387,7 @@
 
 | Time left in game | Bets | ≥2¢ | ≥5¢ | Won | Sell@2¢ return |
 |---|---|---|---|---|---|
-| Under 5 min | 1761 | 4% | 1% | 0% | -93% |
+| Under 5 min | 1762 | 4% | 1% | 0% | -93% |
 | 5–15 min | 1104 | 16% | 8% | 1% | -72% |
 | 15–30 min | 785 | 24% | 11% | 1% | -58% |
 | 30–60 min | 613 | 20% | 12% | 1% | -65% |
@@ -409,8 +409,25 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-16 04:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-16 04:36 | eSoccer Game | Spurs (Dzen) | ✘ | — | — | In play | — |
+| 12-16 04:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 04:52 | eFootball Game | Green Bay (Walter) | ✘ | — | — | In play | — |
+| 12-16 04:50 | eBasketball Game | Dallas Mavericks (Melo) | ✘ | — | — | In play | — |
+| 12-16 04:50 | eSoccer Game | Newcastle Utd (Echo) | ✘ | — | — | In play | — |
+| 12-16 04:49 | eBasketball Game | New Orleans Pelicans (Mick) | ✘ | — | — | In play | — |
+| 12-16 04:49 | ITF Women's Singles Match | Vidhi Jani | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 04:48 | ITF Men's Singles Match | Mikal Statham | ✘ | — | — | In play | — |
+| 12-16 04:47 | Dota 2 Game | Venezuela | ✘ | — | — | In play | — |
+| 12-16 04:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 04:46 | eSoccer Game | Argentina (Kitana) | ✘ | — | — | In play | — |
+| 12-16 04:46 | NHL Game | Utah | ✔ | 2:24 - OT · NYI 2 - UTA 2 | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 04:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 04:45 | eSoccer Game | Portugal (Kate) | ✘ | — | — | In play | — |
+| 12-16 04:45 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
+| 12-16 04:45 | eSoccer Game | RB Leipzig (Thomas) | ✘ | — | — | In play | — |
+| 12-16 04:45 | eSoccer Game | Stuttgart (Nazario) | ✘ | — | — | In play | — |
+| 12-16 04:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 04:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 04:36 | eSoccer Game | Spurs (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 04:34 | Dota 2 Game | Kazakhstan | ✘ | — | — | In play | — |
 | 12-16 04:33 | AHL Game | San Diego Gulls | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 04:33 | eSoccer Game | England (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -422,23 +439,6 @@
 | 12-16 04:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 04:30 | ITF Women's Singles Match | Sorvisa Kulphisanrat | ✘ | — | — | In play | — |
 | 12-16 04:29 | eSoccer Game | Spain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:26 | eFootball Game | Green Bay (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:26 | ITF Men's Singles Match | Nathan Anthony Barki | ✘ | — | — | In play | — |
-| 12-16 04:24 | ITF Women's Singles Match | Ha Yoon Son | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:24 | Dota 2 Game | Mongolia | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:23 | eSoccer Game | Manchester Utd (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:19 | ITF Women's Singles Match | Sun Min Ha | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:18 | eBasketball Game | New York Knicks (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:18 | eSoccer Game | RB Leipzig (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:18 | eSoccer Game | Stuttgart (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:18 | eBasketball Game | Brooklyn Nets (Mick) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-16 04:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:17 | eSoccer Game | Frankfurt (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:17 | AHL Game | Abbotsford Canucks | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 04:15 | eSoccer Game | Argentina (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
