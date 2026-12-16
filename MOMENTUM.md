@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Wed Dec 16 07:13 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Wed Dec 16 07:23 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **20¢+ jump, sell +5¢** | 60241 | 52380 | 7861 (251) | 0 | $-841.36 | -0.2% |
-| **20¢+ jump, ride past +5¢** | 36512 | 19947 | 16565 (7419) | 1 | $-11887.27 | -5.1% |
+| **20¢+ jump, sell +5¢** | 60241 | 52380 | 7861 (251) | 1 | $-841.36 | -0.2% |
+| **20¢+ jump, ride past +5¢** | 36513 | 19947 | 16566 (7420) | 1 | $-11886.15 | -5.1% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -18,7 +18,9 @@
 
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
-| 12-16 07:03 | J20R | SOL | DOWN | 20¢ | 0.88 | open |  |
+| 12-16 07:22 | J20R | NEAR | UP | 21¢ | 0.83 | open |  |
+| 12-16 07:22 | J20 | NEAR | UP | 21¢ | 0.83 | open |  |
+| 12-16 07:03 | J20R | SOL | DOWN | 20¢ | 0.88 | no | 1.12 |
 | 12-16 07:03 | J20 | SOL | DOWN | 20¢ | 0.88 | 0.94 | 0.46 |
 | 12-16 07:01 | J20R | NEAR | DOWN | 21¢ | 0.58 | 0.77 | 1.59 |
 | 12-16 07:01 | J20 | NEAR | DOWN | 21¢ | 0.58 | 0.73 | 1.18 |
@@ -56,5 +58,3 @@
 | 12-16 06:31 | J20 | SOL | DOWN | 20¢ | 0.67 | 0.79 | 0.92 |
 | 12-16 06:31 | J20R | XRP | DOWN | 20¢ | 0.70 | 0.76 | 0.32 |
 | 12-16 06:31 | J20 | XRP | DOWN | 20¢ | 0.70 | 0.77 | 0.42 |
-| 12-16 06:31 | J20R | DOGE | DOWN | 22¢ | 0.79 | 0.89 | 0.81 |
-| 12-16 06:31 | J20 | DOGE | DOWN | 22¢ | 0.79 | 0.84 | 0.28 |
