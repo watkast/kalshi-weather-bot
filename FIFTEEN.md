@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Tue Dec 15, 9:02 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Tue Dec 15, 9:12 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 80243 | 80163 | 288 (0%) | 1.07% | -$5,646.00 (-58%) | Hold to the close: -$5,646.00 (-58%) |
+| 80247 | 80163 | 288 (0%) | 1.07% | -$5,646.00 (-58%) | Hold to the close: -$5,646.00 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 10. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,10 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/15 9:12:40 PM | ETH | DOWN | 2.3 min | +0.189% | — | In play | — |
+| 12/15 9:11:49 PM | BTC | DOWN | 3.2 min | +0.343% | — | In play | — |
+| 12/15 9:11:33 PM | NEAR | UP | 3.4 min | -0.676% | — | In play | — |
+| 12/15 9:11:17 PM | AUDUSD | DOWN | 3.7 min | — | — | In play | — |
 | 12/15 8:59:55 PM | BRENT | DOWN | 5 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/15 8:59:55 PM | SOL | UP | 5 sec | -0.055% | 0¢ | ❌ Lost | $0.00 |
 | 12/15 8:59:38 PM | HYPE | DOWN | 21 sec | +0.020% | 0¢ | ❌ Lost | $0.00 |
@@ -216,10 +220,6 @@
 | 12/15 8:44:20 PM | DOGE | DOWN | 40 sec | +0.085% | 1¢ | ❌ Lost | -$0.15 |
 | 12/15 8:44:20 PM | SILVER | DOWN | 40 sec | — | 1¢ | ❌ Lost | -$0.15 |
 | 12/15 8:44:20 PM | GOLD | DOWN | 40 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/15 8:44:04 PM | XRP | UP | 56 sec | -0.161% | 0¢ | ❌ Lost | $0.00 |
-| 12/15 8:44:04 PM | NEAR | UP | 56 sec | -0.284% | 0¢ | ❌ Lost | $0.00 |
-| 12/15 8:44:04 PM | GBPUSD | UP | 56 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/15 8:43:48 PM | EURUSD | UP | 72 sec | — | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
