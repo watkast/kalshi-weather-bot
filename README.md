@@ -1,6 +1,6 @@
 # Kalshi Paper Bots — Results
 
-*Updated Wed Dec 16, 5:22 AM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
+*Updated Wed Dec 16, 10:26 AM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
 
 ### → [1¢ Study dashboard](STUDY.md) — every 1¢ moment across all sports, tracked to the final whistle
 
@@ -20,7 +20,7 @@
 
 | Bot | Bets | Settled | Win rate | Paper P&L | Return | Open | Verdict |
 |---|---|---|---|---|---|---|---|
-| **Temperature** | 1323 | 1317 | 36% | -$551.23 | -10.5% | 6 | Losing |
+| **Temperature** | 1335 | 1318 | 36% | -$555.71 | -10.6% | 17 | Losing |
 | **Rain** | 382 | 380 | 30% | -$145.00 | -11.4% | 2 | Losing |
 | **Longshot fade** | 953 | 951 | 93% | -$167.12 | -1.9% | 2 | Break-even |
 
@@ -44,16 +44,16 @@
 
 | Day | Market | Bet | Paid | Bot's odds | Outcome | P&L |
 |---|---|---|---|---|---|---|
-| 2026-12-16 | LAX 73-74 | YES | 9¢ | 23% | Open | — |
-| 2026-12-16 | LAX 75-76 | NO | 45¢ | 74% | Open | — |
-| 2026-12-16 | LAX 77-78 | NO | 70¢ | 81% | Open | — |
-| 2026-12-16 | DEN 39-40 | NO | 30¢ | 74% | Open | — |
-| 2026-12-16 | DEN <39 | YES | 19¢ | 43% | Open | — |
-| 2026-12-14 | PHIL 64-65 | NO | 43¢ | 74% | Open | — |
-| 2026-12-14 | LAX 72-73 | NO | 38¢ | 74% | YES | -$3.97 |
-| 2026-12-14 | DEN 36-37 | NO | 37¢ | 77% | NO | $6.13 |
-| 2026-12-14 | AUS 54-55 | NO | 60¢ | 74% | YES | -$6.17 |
-| 2026-12-14 | AUS 56-57 | NO | 47¢ | 81% | NO | $5.12 |
+| 2026-12-17 | PHIL 43-44 | NO | 63¢ | 74% | Open | — |
+| 2026-12-17 | PHIL 45-46 | NO | 43¢ | 77% | Open | — |
+| 2026-12-17 | LAX 74-75 | NO | 40¢ | 74% | Open | — |
+| 2026-12-17 | DEN 47-48 | YES | 5¢ | 19% | Open | — |
+| 2026-12-17 | AUS 59-60 | YES | 6¢ | 19% | Open | — |
+| 2026-12-17 | AUS 61-62 | NO | 27¢ | 74% | Open | — |
+| 2026-12-17 | MIA 74-75 | NO | 61¢ | 74% | Open | — |
+| 2026-12-17 | CHI 34-35 | NO | 55¢ | 81% | Open | — |
+| 2026-12-17 | CHI 36-37 | NO | 56¢ | 74% | Open | — |
+| 2026-12-17 | CHI 38-39 | YES | 5¢ | 23% | Open | — |
 
 ## Latest rain bets
 
