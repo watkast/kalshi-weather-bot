@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 16, 1:39 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 16, 1:50 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 92227 | 4927 | 24 (0%) | 1.1% | -$403.05 (-55%) | Hold to the end: -$403.05 (-55%) |
+| 92252 | 4927 | 24 (0%) | 1.1% | -$403.05 (-55%) | Hold to the end: -$403.05 (-55%) |
 
-*In play right now: 51. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 65. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4927 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 87249 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 87260 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 45176 | 48 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 45184 | 48 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4492 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -127,7 +127,7 @@
 | WTA Tennis Match | ✘ | 203 | 0 | 13% | 3% | -100% | -77% | 5 min |
 | Women's T20 Match | ✘ | 201 | 0 | 15% | 7% | -100% | -73% | 28 min |
 | Argentina Primera Division Game | ✘ | 197 | 2 | 16% | 8% | -5% | -73% | 9 min |
-| ITF Men's Singles Match | ✘ | 190 | 0 | 17% | 6% | -100% | -71% | 7 min |
+| ITF Men's Singles Match | ✘ | 191 | 0 | 17% | 6% | -100% | -71% | 8 min |
 | LaLiga 2 Game | partly | 189 | 1 | 18% | 8% | -51% | -69% | 9 min |
 | Japan J League Game | ✘ | 186 | 2 | 16% | 6% | +0% | -73% | 10 min |
 | EFL League One Game | ✔ | 185 | 1 | 9% | 2% | -50% | -84% | 9 min |
@@ -161,10 +161,10 @@
 | Peru Liga 1 Game | ✘ | 124 | 0 | 15% | 6% | -100% | -75% | 14 min |
 | DEL Game | ✘ | 123 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | R6 Game | ✘ | 121 | 1 | 10% | 4% | -23% | -83% | 8 min |
+| EuroCup Basketball Game | ✘ | 120 | 0 | 7% | 5% | -100% | -88% | 11 min |
 | USL Championship Game | partly | 120 | 0 | 11% | 4% | -100% | -81% | 5 min |
 | Czech First League Game | ✘ | 120 | 0 | 10% | 2% | -100% | -83% | 12 min |
 | Turkish Super Lig Game | ✘ | 120 | 0 | 19% | 6% | -100% | -67% | 15 min |
-| EuroCup Basketball Game | ✘ | 119 | 0 | 7% | 5% | -100% | -88% | 11 min |
 | Ligue 1 Game | ✔ | 119 | 1 | 16% | 8% | -22% | -72% | 8 min |
 | Bundesliga 2 Game | ✔ | 118 | 1 | 14% | 8% | -21% | -75% | 9 min |
 | Italy Serie A2 Game | ✘ | 117 | 1 | 2% | 1% | -20% | -97% | 6 min |
@@ -278,9 +278,9 @@
 | Singapore Premier League Game | ✘ | 37 | 0 | 11% | 3% | -100% | -81% | 20 min |
 | Japan NPB Game | ✘ | 36 | 0 | 0% | 0% | -100% | -100% | 2 min |
 | Malaysia Super League Game | ✘ | 36 | 0 | 6% | 0% | -100% | -90% | 9 min |
+| EuroLeague (W) Game | ✘ | 32 | 0 | 6% | 0% | -100% | -89% | 24 min |
 | DFB Pokal Game | ✘ | 32 | 0 | 16% | 6% | -100% | -73% | 18 min |
 | Scottish Championship Game | ✘ | 32 | 0 | 9% | 6% | -100% | -84% | 23 min |
-| EuroLeague (W) Game | ✘ | 31 | 0 | 6% | 0% | -100% | -89% | 24 min |
 | Ukrainian Premier League Game | ✘ | 31 | 0 | 3% | 0% | -100% | -94% | 14 min |
 | EuroBasket (W) Game | ✘ | 31 | 0 | 10% | 0% | -100% | -83% | 11 min |
 | Slovakian Cup Game | ✘ | 30 | 0 | 7% | 3% | -100% | -88% | 16 min |
@@ -410,36 +410,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-16 20:49 | England Women League Cup Game | Tie | ✘ | — | — | In play | — |
+| 12-16 20:49 | ITF Men's Singles Match | Kabeer Kapasi | ✘ | — | — | In play | — |
+| 12-16 20:48 | eFootball Game | Philadelphia (Fred) | ✘ | — | — | In play | — |
+| 12-16 20:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 20:48 | Counter-Strike 2 Game | ex-NoScope eSports | ✘ | — | — | In play | — |
+| 12-16 20:48 | Counter-Strike 2 Game | HOTU | ✘ | — | — | In play | — |
+| 12-16 20:48 | European North Basketball League Game | HKK Zrinjski 1992 Mostar | ✘ | — | — | In play | — |
+| 12-16 20:47 | Champions League Women's Game | Roma | ✔ | 45'+2' · RMA 2 - ROMA 0 | — | In play | — |
+| 12-16 20:47 | England Women League Cup Game | Everton | ✘ | — | — | In play | — |
+| 12-16 20:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 20:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 20:46 | eSoccer Game | Sunderland (Endrick) | ✘ | — | — | In play | — |
+| 12-16 20:46 | eSoccer Game | Everton (Bradley) | ✘ | — | — | In play | — |
+| 12-16 20:45 | Denmark Basketligaen Game | BMS Herlev Wolfpack | ✘ | — | — | In play | — |
+| 12-16 20:45 | eSoccer Game | United States (Demi) | ✘ | — | — | In play | — |
+| 12-16 20:45 | eBasketball Game | New Orleans Pelicans (Tyler) | ✘ | — | — | In play | — |
+| 12-16 20:45 | Italy Serie A2 Game | US Victoria Libertas | ✘ | — | — | In play | — |
+| 12-16 20:45 | eBasketball Game | Dallas Mavericks (Devin) | ✘ | — | — | In play | — |
+| 12-16 20:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-16 20:44 | eSoccer Game | England (Trinity) | ✘ | — | — | In play | — |
+| 12-16 20:42 | National League Game | EHC Biel | ✘ | — | — | In play | — |
+| 12-16 20:42 | Polish Ekstraklasa Game | Pogon Szczecin | ✘ | — | — | In play | — |
+| 12-16 20:42 | Counter-Strike 2 Game | ILLYRIANS | ✘ | — | — | In play | — |
+| 12-16 20:41 | Counter-Strike 2 Game | SemperFi Esports | ✘ | — | — | In play | — |
+| 12-16 20:40 | Counter-Strike 2 Game | DUSTY | ✘ | — | — | In play | — |
 | 12-16 20:39 | Spanish Liga F Game | Alavés | ✘ | — | — | In play | — |
 | 12-16 20:39 | Champions League Women's Game | Tie | ✔ | 38' · ARS 3 - INT 0 | — | In play | — |
-| 12-16 20:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-16 20:37 | eSoccer Game | Manchester City (NINJA) | ✘ | — | — | In play | — |
+| 12-16 20:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-16 20:37 | eSoccer Game | Manchester City (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-16 20:35 | National League Game | HC Davos | ✘ | — | — | In play | — |
-| 12-16 20:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-16 20:33 | EuroCup Basketball Game | KK Bosna Royal Sarajevo | ✘ | — | — | In play | — |
-| 12-16 20:33 | eSoccer Game | Manchester City (Hector) | ✘ | — | — | In play | — |
-| 12-16 20:32 | FIBA Champions League Game | Baskets Bonn | ✘ | — | — | In play | — |
-| 12-16 20:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-16 20:31 | eSoccer Game | Sunderland (Vini) | ✘ | — | — | In play | — |
-| 12-16 20:31 | ITF Men's Singles Match | Jaden Weekes | ✘ | — | — | In play | — |
-| 12-16 20:30 | eSoccer Game | United States (Demi) | ✘ | — | — | In play | — |
-| 12-16 20:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-16 20:30 | England Women League Cup Game | Tie | ✘ | — | — | In play | — |
-| 12-16 20:27 | eFootball Game | Houston (Marlon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 20:25 | Switzerland SBL Game | Starwings Basket | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 20:24 | Champions League Women's Game | Tie | ✔ | 23' · CHE 1 - OHL 0 | — | In play | — |
-| 12-16 20:24 | Belgium Challenger Pro League Game | Tie | ✘ | — | — | In play | — |
-| 12-16 20:23 | eSoccer Game | Leverkusen (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 20:23 | eSoccer Game | FC Bayern (Strudl) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 20:23 | KNVB Cup Game | Reg Time: Hoek | ✘ | — | — | In play | — |
-| 12-16 20:21 | EuroCup Basketball Game | CB San Pablo Burgos | ✘ | — | — | In play | — |
-| 12-16 20:21 | eSoccer Game | England (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 20:21 | Champions League Women's Game | Inter Milano | ✔ | 20' · ARS 2 - INT 0 | — | In play | — |
-| 12-16 20:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 20:20 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 20:20 | eBasketball Game | Los Angeles Lakers (Josh) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 20:20 | FIBA Europe Cup Game | Szolnoki Olaj Kk | ✘ | — | — | In play | — |
-| 12-16 20:19 | eSoccer Game | Manchester City (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
