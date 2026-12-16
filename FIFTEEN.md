@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Wed Dec 16, 1:16 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Wed Dec 16, 1:26 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 80982 | 80902 | 289 (0%) | 1.07% | -$5,721.55 (-59%) | Hold to the close: -$5,721.55 (-59%) |
+| 80986 | 80902 | 289 (0%) | 1.07% | -$5,721.55 (-59%) | Hold to the close: -$5,721.55 (-59%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 10. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,10 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/16 1:25:44 PM | GBPUSD | DOWN | 4.2 min | — | — | In play | — |
+| 12/16 1:25:44 PM | GOLD | DOWN | 4.2 min | — | — | In play | — |
+| 12/16 1:25:12 PM | PLATINUM | DOWN | 4.8 min | — | — | In play | — |
+| 12/16 1:25:12 PM | SILVER | DOWN | 4.8 min | — | — | In play | — |
 | 12/16 1:14:39 PM | 5YRRATE | DOWN | 20 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/16 1:14:39 PM | NATGAS | DOWN | 20 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/16 1:14:39 PM | 30YRRATE | DOWN | 20 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -216,10 +220,6 @@
 | 12/16 12:59:06 PM | USDMXN | UP | 54 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/16 12:58:33 PM | 2YRRATE | DOWN | 86 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/16 12:58:33 PM | PLATINUM | DOWN | 86 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/16 12:58:33 PM | ZEC | DOWN | 86 sec | +0.399% | 1¢ | ❌ Lost | -$0.15 |
-| 12/16 12:58:33 PM | SOL | DOWN | 86 sec | +0.239% | 1¢ | ❌ Lost | -$0.15 |
-| 12/16 12:58:13 PM | 5YRRATE | DOWN | 1.8 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/16 12:58:13 PM | INX | DOWN | 1.8 min | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
