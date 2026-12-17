@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 16, 6:47 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 16, 6:58 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 92514 | 4937 | 24 (0%) | 1.1% | -$404.55 (-55%) | Hold to the end: -$404.55 (-55%) |
+| 92524 | 4937 | 24 (0%) | 1.1% | -$404.55 (-55%) | Hold to the end: -$404.55 (-55%) |
 
-*In play right now: 54. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 56. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4937 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 87523 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 87531 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,14 +92,14 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 45316 | 50 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 45322 | 50 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4508 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2224 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
-| Men's College Basketball Game | partly | 1430 | 6 | 19% | 8% | -61% | -67% | 23 min |
+| Men's College Basketball Game | partly | 1431 | 6 | 19% | 8% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1345 | 5 | 14% | 6% | -65% | -75% | 29 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | eFootball Game | ✘ | 1264 | 3 | 3% | 2% | -78% | -95% | 2 min |
@@ -127,7 +127,7 @@
 | WTA Tennis Match | ✘ | 203 | 0 | 13% | 3% | -100% | -77% | 5 min |
 | Women's T20 Match | ✘ | 201 | 0 | 15% | 7% | -100% | -73% | 28 min |
 | Argentina Primera Division Game | ✘ | 197 | 2 | 16% | 8% | -5% | -73% | 9 min |
-| ITF Men's Singles Match | ✘ | 195 | 0 | 17% | 6% | -100% | -71% | 8 min |
+| ITF Men's Singles Match | ✘ | 196 | 0 | 17% | 6% | -100% | -71% | 8 min |
 | LaLiga 2 Game | partly | 189 | 1 | 18% | 8% | -51% | -69% | 9 min |
 | Japan J League Game | ✘ | 186 | 2 | 16% | 6% | +0% | -73% | 10 min |
 | EFL League One Game | ✔ | 185 | 1 | 9% | 2% | -50% | -84% | 9 min |
@@ -410,19 +410,29 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-17 01:56 | NBA Game | Orlando | ✔ | 57.8 - 3rd · CLE 95 - ORL 71 | — | In play | — |
+| 12-17 01:54 | Men's College Basketball Game | Charleston Southern | ✘ | — | — | In play | — |
+| 12-17 01:53 | Liga Nacional de Basquetbol Game | Argentino Junin | ✘ | — | — | In play | — |
+| 12-17 01:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 01:52 | Women's College Basketball Game | UCLA | ✔ | 4:33 - 4th · DUKE 58 - UCLA 43 | — | In play | — |
+| 12-17 01:52 | NBA Game | Los Angeles C | ✔ | 9:39 - 4th · LAC 64 - CHA 88 | — | In play | — |
+| 12-17 01:52 | eSoccer Game | Real Madrid (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 01:49 | Uruguay LUB Basketball Game | Aguada | ✘ | — | — | In play | — |
+| 12-17 01:48 | eFootball Game | Cincinnati (Walter) | ✘ | — | — | In play | — |
+| 12-17 01:48 | Men's T20 Cricket Match | Melbourne Wolves | ✘ | — | — | In play | — |
 | 12-17 01:46 | Men's College Basketball Game | Old Dominion | ✘ | — | — | In play | — |
-| 12-17 01:45 | Men's College Basketball Game | Georgia St. | ✘ | — | — | In play | — |
+| 12-17 01:45 | Men's College Basketball Game | Georgia St. | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 01:44 | NBA Game | Golden State | ✔ | 2:52 - 3rd · GS 67 - IND 92 | — | In play | — |
-| 12-17 01:43 | eSoccer Game | Universitario (Ricardo) | ✘ | — | — | In play | — |
-| 12-17 01:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 01:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 01:43 | ITF Men's Singles Match | Sam Wensley | ✘ | — | — | In play | — |
+| 12-17 01:43 | eSoccer Game | Universitario (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 01:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 01:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 01:43 | ITF Men's Singles Match | Sam Wensley | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 01:43 | Women's College Basketball Game | Florida Gulf Coast | ✘ | — | — | In play | — |
 | 12-17 01:43 | Women's College Basketball Game | UT Arlington | ✘ | — | — | In play | — |
 | 12-17 01:43 | Dominican Winter League (LIDOM) | Leones del Escogido | ✘ | — | — | In play | — |
 | 12-17 01:42 | Men's College Basketball Game | Longwood | ✘ | — | — | In play | — |
 | 12-17 01:42 | Women's College Basketball Game | Louisiana | ✘ | — | — | In play | — |
-| 12-17 01:42 | eSoccer Game | Flamengo (Andres) | ✘ | — | — | In play | — |
+| 12-17 01:42 | eSoccer Game | Flamengo (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 01:42 | Men's College Basketball Game | UNC Asheville | ✘ | — | — | In play | — |
 | 12-17 01:40 | Men's College Basketball Game | Ball St. | ✘ | — | — | In play | — |
 | 12-17 01:39 | eSoccer Game | RCD Mallorca (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -430,16 +440,6 @@
 | 12-17 01:36 | Men's College Basketball Game | Oakland | ✘ | — | — | In play | — |
 | 12-17 01:36 | Men's College Basketball Game | Georgia Southern | ✘ | — | — | In play | — |
 | 12-17 01:35 | Men's College Basketball Game | South Florida | ✘ | — | — | In play | — |
-| 12-17 01:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:33 | ITF Women's Singles Match | Rira Kosaka | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:33 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:32 | eSoccer Game | Flamengo (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:32 | eSoccer Game | Estudiantes (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:32 | eSoccer Game | Botafogo (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:31 | eSoccer Game | São Paulo (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:31 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:29 | eBasketball Game | Indiana Pacers (Bryce) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
