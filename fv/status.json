@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-17T00:54:37+00:00",
+ "saved_at": "2026-12-17T01:43:13+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -22,17 +22,22 @@
  "trades_v5": 286,
  "trades_v6": 440,
  "trades_v7": 90,
- "trades_v8": 1967,
+ "trades_v8": 1968,
  "trades_v9": 375,
  "account_equity": 389.72,
  "account_halted": true,
  "extra_exchanges": {
-  "DOGE": [
+  "BTC": [
    "bitstamp",
    "gemini",
    "kraken"
   ],
   "ETH": [
+   "bitstamp",
+   "gemini",
+   "kraken"
+  ],
+  "DOGE": [
    "bitstamp",
    "gemini",
    "kraken"
@@ -47,23 +52,7 @@
    "gemini",
    "kraken"
   ],
-  "BTC": [
-   "bitstamp",
-   "gemini",
-   "kraken"
-  ],
-  "BNB": [
-   "bitstamp",
-   "gemini"
-  ],
-  "ADA": [
-   "bitstamp"
-  ],
   "HYPE": [
-   "bitstamp",
-   "gemini"
-  ],
-  "NEAR": [
    "bitstamp",
    "gemini"
   ],
@@ -71,25 +60,34 @@
    "bitstamp",
    "gemini"
   ],
+  "NEAR": [
+   "bitstamp",
+   "gemini"
+  ],
+  "ADA": [
+   "bitstamp"
+  ],
   "ZEC": [
+   "bitstamp",
+   "gemini"
+  ],
+  "BNB": [
    "bitstamp",
    "gemini"
   ]
  },
  "open": 0,
- "results_known": 51679,
+ "results_known": 51681,
  "sigma_pct": {
-  "DOGE": 0.136,
-  "SOL": 0.1348,
-  "HYPE": 0.1426,
-  "XRP": 0.112,
-  "ZEC": 0.186,
-  "BNB": 0.1209,
-  "ETH": 0.1811,
-  "BTC": 0.1819,
-  "NEAR": 0.1365
+  "DOGE": 0.1209,
+  "ZEC": 0.1332,
+  "XRP": 0.0991,
+  "SOL": 0.1169,
+  "BTC": 0.1494,
+  "ETH": 0.13,
+  "NEAR": 0.1217,
+  "BNB": 0.1169,
+  "HYPE": 0.121
  },
- "errors": [
-  "2026-12-16T20:06:26+00:00 loop: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
- ]
+ "errors": []
 }
