@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 17, 7:52 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 17, 8:02 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 93164 | 4959 | 24 (0%) | 1.1% | -$407.85 (-55%) | Hold to the end: -$407.85 (-55%) |
+| 93172 | 4959 | 24 (0%) | 1.1% | -$407.85 (-55%) | Hold to the end: -$407.85 (-55%) |
 
-*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4959 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 88170 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 88183 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,11 +92,11 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 45714 | 50 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 45723 | 50 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4544 | 12 | 5% | 3% | -75% | -89% | 3 min |
+| eBasketball Game | ✘ | 4546 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
-| Counter-Strike 2 Game | ✘ | 2246 | 4 | 6% | 3% | -83% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2247 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1467 | 6 | 20% | 9% | -62% | -66% | 24 min |
@@ -105,7 +105,7 @@
 | eFootball Game | ✘ | 1284 | 3 | 3% | 2% | -78% | -95% | 2 min |
 | College Football Game | partly | 796 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Darts Match | ✘ | 562 | 0 | 0% | 0% | -100% | -100% | 7 min |
-| Dota 2 Game | ✘ | 555 | 1 | 1% | 1% | -83% | -98% | 31 min |
+| Dota 2 Game | ✘ | 556 | 1 | 1% | 1% | -83% | -98% | 31 min |
 | Serie C Game | ✘ | 555 | 2 | 5% | 3% | -66% | -91% | 8 min |
 | Men's T20 Cricket Match | ✘ | 518 | 2 | 14% | 6% | -64% | -75% | 27 min |
 | Women's College Volleyball Match | ✘ | 495 | 2 | 3% | 2% | -62% | -94% | 63 min |
@@ -410,36 +410,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-17 14:51 | eBasketball Game | Indiana Pacers (Davis) | ✘ | — | — | In play | — |
+| 12-17 15:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 15:02 | Saudi Pro League Game | Al-Riyadh | ✘ | — | — | In play | — |
+| 12-17 15:01 | eSoccer Game | Hoffenheim (Mantis) | ✘ | — | — | In play | — |
+| 12-17 15:00 | ITF Men's Singles Match | Rodrigo Varillas | ✘ | — | — | In play | — |
+| 12-17 14:59 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 14:58 | eSoccer Game | Toulouse FC (Danny) | ✘ | — | — | In play | — |
+| 12-17 14:55 | eSoccer Game | AS Monaco (Kylian) | ✘ | — | — | In play | — |
+| 12-17 14:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 14:51 | eBasketball Game | Indiana Pacers (Davis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 14:51 | ITF Women's Singles Match | Ksenia Efremova | ✘ | — | — | In play | — |
 | 12-17 14:50 | Darts Match | Steph Clarke | ✘ | — | — | In play | — |
 | 12-17 14:50 | ITF Men's Singles Match | Joaquin Bianchi | ✘ | — | — | In play | — |
-| 12-17 14:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 14:50 | eSoccer Game | Spurs (Moana) | ✘ | — | — | In play | — |
-| 12-17 14:49 | eSoccer Game | FC Bayern (Mantis) | ✘ | — | — | In play | — |
+| 12-17 14:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 14:50 | eSoccer Game | Spurs (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 14:49 | eSoccer Game | FC Bayern (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 14:49 | KHL Game | Sibir Novosibirsk | ✘ | — | — | In play | — |
-| 12-17 14:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 14:47 | eSoccer Game | Arsenal (Mia) | ✘ | — | — | In play | — |
-| 12-17 14:45 | eBasketball Game | Denver Nuggets (Rodzilla) | ✘ | — | — | In play | — |
-| 12-17 14:42 | eSoccer Game | Toulouse FC (Rooney) | ✘ | — | — | In play | — |
-| 12-17 14:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 14:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 14:47 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 14:45 | eBasketball Game | Denver Nuggets (Rodzilla) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 14:42 | eSoccer Game | Toulouse FC (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 14:42 | eSoccer Game | Tie | ✘ | — | 16¢ | ❌ Lost | -$0.15 |
 | 12-17 14:40 | eSoccer Game | Nantes (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 14:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 14:38 | eSoccer Game | Everton (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 14:38 | eSoccer Game | Manchester City (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 14:36 | Counter-Strike 2 Game | BRB SHOOTERS | ✘ | — | — | In play | — |
 | 12-17 14:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 14:36 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 14:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 14:35 | Darts Match | Trina Gulliver | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 14:35 | eSoccer Game | Arsenal (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 14:35 | ITF Women's Singles Match | Anna Kartseva | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 14:34 | eSoccer Game | Werder Bremen (Elmatador) | ✘ | — | — | In play | — |
-| 12-17 14:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 14:30 | ITF Men's Singles Match | Maximilian Figl | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 14:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 14:30 | eSoccer Game | Nantes (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 14:29 | Darts Match | Darius Labanauskas | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 14:29 | eSoccer Game | AS Monaco (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
