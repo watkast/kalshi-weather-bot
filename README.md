@@ -1,6 +1,6 @@
 # Kalshi Paper Bots — Results
 
-*Updated Thu Dec 17, 2:42 AM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
+*Updated Thu Dec 17, 6:23 AM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
 
 ### → [1¢ Study dashboard](STUDY.md) — every 1¢ moment across all sports, tracked to the final whistle
 
@@ -21,7 +21,7 @@
 | Bot | Bets | Settled | Win rate | Paper P&L | Return | Open | Verdict |
 |---|---|---|---|---|---|---|---|
 | **Temperature** | 1339 | 1318 | 36% | -$555.71 | -10.6% | 21 | Losing |
-| **Rain** | 383 | 380 | 30% | -$145.00 | -11.4% | 3 | Losing |
+| **Rain** | 383 | 382 | 30% | -$142.53 | -11.1% | 1 | Losing |
 | **Longshot fade** | 953 | 951 | 93% | -$167.12 | -1.9% | 2 | Break-even |
 
 *Return = profit ÷ money risked on settled bets. Verdicts need at least 20 settled bets.*
@@ -60,8 +60,8 @@
 | Day | Market | Bet | Paid | Bot's odds | Outcome | P&L |
 |---|---|---|---|---|---|---|
 | 2026-12-17 | PIT | YES | 32¢ | 55% | Open | — |
-| 2026-12-16 | PHIL | NO | 28¢ | 50% | Open | — |
-| 2026-12-16 | LEX | YES | 44¢ | 63% | Open | — |
+| 2026-12-16 | PHIL | NO | 28¢ | 50% | YES | -$2.95 |
+| 2026-12-16 | LEX | YES | 44¢ | 63% | YES | $5.42 |
 | 2026-12-14 | NOLA | YES | 62¢ | 78% | YES | $3.63 |
 | 2026-12-14 | DAL | NO | 39¢ | 74% | YES | -$4.07 |
 | 2026-12-14 | CHI | NO | 46¢ | 60% | YES | -$4.78 |
