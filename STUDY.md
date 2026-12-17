@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 16, 5:13 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 16, 5:23 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 92407 | 4935 | 24 (0%) | 1.1% | -$404.25 (-55%) | Hold to the end: -$404.25 (-55%) |
+| 92416 | 4935 | 24 (0%) | 1.1% | -$404.25 (-55%) | Hold to the end: -$404.25 (-55%) |
 
-*In play right now: 51. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 47. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4935 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 87421 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 87434 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 45252 | 50 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 45262 | 50 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4500 | 12 | 5% | 3% | -75% | -89% | 3 min |
+| eBasketball Game | ✘ | 4502 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2224 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
@@ -102,7 +102,7 @@
 | Men's College Basketball Game | partly | 1422 | 6 | 19% | 8% | -61% | -67% | 23 min |
 | Women's College Basketball Game | partly | 1331 | 4 | 14% | 6% | -72% | -76% | 28 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| eFootball Game | ✘ | 1260 | 3 | 3% | 2% | -78% | -95% | 2 min |
+| eFootball Game | ✘ | 1261 | 3 | 3% | 2% | -78% | -95% | 2 min |
 | College Football Game | partly | 795 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Darts Match | ✘ | 558 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 555 | 2 | 5% | 3% | -66% | -91% | 8 min |
@@ -410,36 +410,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-17 00:12 | eFootball Game | Denver (Walter) | ✘ | — | — | In play | — |
+| 12-17 00:22 | eSoccer Game | Estudiantes (Ricardo) | ✘ | — | — | In play | — |
+| 12-17 00:22 | eSoccer Game | Botafogo (Thomas) | ✘ | — | — | In play | — |
+| 12-17 00:20 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 00:20 | eSoccer Game | Manchester Utd (Adri) | ✘ | — | — | In play | — |
+| 12-17 00:20 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 00:20 | eSoccer Game | São Paulo (Andres) | ✘ | — | — | In play | — |
+| 12-17 00:16 | Brazil NBB Basketball Game | Bauru Basket SP | ✘ | — | — | In play | — |
+| 12-17 00:15 | Men's College Basketball Game | Saint Peter's | ✘ | — | — | In play | — |
+| 12-17 00:15 | Men's College Basketball Game | Jacksonville | ✘ | — | — | In play | — |
+| 12-17 00:12 | eFootball Game | Denver (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 00:10 | Women's College Basketball Game | North Carolina Central | ✘ | — | — | In play | — |
-| 12-17 00:10 | eSoccer Game | CA Osasuna (Dzen) | ✘ | — | — | In play | — |
-| 12-17 00:10 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 00:10 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 00:10 | eSoccer Game | CA Osasuna (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 00:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 00:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 00:09 | Women's College Basketball Game | Dartmouth | ✘ | — | — | In play | — |
-| 12-17 00:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 00:08 | eSoccer Game | Palmeiras (Leo) | ✘ | — | — | In play | — |
-| 12-17 00:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 00:08 | eSoccer Game | Universitario (Nazario) | ✘ | — | — | In play | — |
-| 12-17 00:08 | eBasketball Game | Golden State Warriors (Bryce) | ✘ | — | — | In play | — |
-| 12-17 00:07 | eSoccer Game | Chelsea (Kate) | ✘ | — | — | In play | — |
+| 12-17 00:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 00:08 | eSoccer Game | Palmeiras (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 00:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 00:08 | eSoccer Game | Universitario (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 00:08 | eBasketball Game | Golden State Warriors (Bryce) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 00:07 | eSoccer Game | Chelsea (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 00:06 | Men's College Basketball Game | Maryland-Eastern Shore | ✘ | — | — | In play | — |
-| 12-17 00:06 | eSoccer Game | Manchester City (Annie) | ✘ | — | — | In play | — |
+| 12-17 00:06 | eSoccer Game | Manchester City (Annie) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-17 00:06 | Men's College Basketball Game | USC Upstate | ✘ | — | — | In play | — |
 | 12-17 00:06 | Women's College Basketball Game | Georgia St. | ✘ | — | — | In play | — |
-| 12-17 00:05 | eSoccer Game | Arsenal (Rose) | ✘ | — | — | In play | — |
-| 12-17 00:05 | eBasketball Game | Los Angeles Lakers (Tatum) | ✘ | — | — | In play | — |
+| 12-17 00:05 | eSoccer Game | Arsenal (Rose) | ✘ | — | 10¢ | ❌ Lost | -$0.15 |
+| 12-17 00:05 | eBasketball Game | Los Angeles Lakers (Tatum) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 00:03 | Women's College Basketball Game | Radford | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 00:03 | Men's College Basketball Game | Alcorn St. | ✔ | 19:37 - 1st · ALCN 0 - MIA 2 | — | In play | — |
 | 12-17 00:03 | Women's College Basketball Game | Creighton | ✔ | 9:58 - 1st · CREI 0 - CONN 0 | — | In play | — |
-| 12-17 00:02 | Counter-Strike 2 Game | SemperFi Esports | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 00:01 | Men's College Basketball Game | Northern Arizona | ✔ | 19:57 - 1st · NAU 0 - WVU 0 | — | In play | — |
-| 12-17 00:01 | Women's College Basketball Game | Miami (OH) | ✔ | 6:12 - 2nd · M-OH 18 - OSU 34 | — | In play | — |
-| 12-16 23:59 | eSoccer Game | Girona (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 23:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 23:58 | Women's College Basketball Game | Lindenwood | ✘ | — | — | In play | — |
-| 12-16 23:58 | Women's College Basketball Game | Samford | ✘ | — | — | In play | — |
-| 12-16 23:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-16 23:54 | eSoccer Game | Spurs (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
