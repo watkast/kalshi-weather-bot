@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 17, 3:00 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 17, 3:11 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 93673 | 4972 | 24 (0%) | 1.1% | -$409.80 (-55%) | Hold to the end: -$409.80 (-55%) |
+| 93686 | 4987 | 24 (0%) | 1.1% | -$412.05 (-55%) | Hold to the end: -$412.05 (-55%) |
 
-*In play right now: 45. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 33. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 4972 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 88656 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 4987 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 88666 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 24 | 0% | -$409.80 | -55% |
-| Sell at 2¢ | 705 | 14% | -$562.50 | -75% |
-| Sell at 3¢ | 500 | 10% | -$550.80 | -74% |
-| Sell at 5¢ | 330 | 7% | -$531.30 | -71% |
-| Sell at 10¢ | 149 | 3% | -$550.61 | -74% |
-| Sell at 25¢ | 57 | 1% | -$557.13 | -75% |
-| Sell at 50¢ | 41 | 1% | -$469.05 | -63% |
+| Hold to the end | 24 | 0% | -$412.05 | -55% |
+| Sell at 2¢ | 708 | 14% | -$563.97 | -75% |
+| Sell at 3¢ | 501 | 10% | -$552.66 | -74% |
+| Sell at 5¢ | 331 | 7% | -$532.90 | -71% |
+| Sell at 10¢ | 150 | 3% | -$551.55 | -74% |
+| Sell at 25¢ | 58 | 1% | -$556.07 | -74% |
+| Sell at 50¢ | 41 | 1% | -$471.30 | -63% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 46004 | 51 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 46010 | 51 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4570 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -150,6 +150,7 @@
 | Overwatch Game | ✘ | 146 | 0 | 2% | 1% | -100% | -96% | 6 min |
 | Japan B League Game | ✘ | 146 | 1 | 8% | 2% | -36% | -86% | 13 min |
 | Indonesia Super League Game | ✘ | 145 | 1 | 13% | 8% | -36% | -77% | 12 min |
+| UEFA Conference League Game | partly | 144 | 0 | 12% | 7% | -100% | -78% | 13 min |
 | La Liga Game | ✔ | 141 | 0 | 16% | 9% | -100% | -72% | 8 min |
 | National League Game | ✘ | 139 | 1 | 1% | 1% | -33% | -99% | 6 min |
 | TFF 1. Lig Game | ✘ | 137 | 0 | 10% | 5% | -100% | -82% | 12 min |
@@ -158,7 +159,6 @@
 | Bundesliga Game | ✔ | 134 | 1 | 15% | 7% | -30% | -74% | 9 min |
 | Polish Ekstraklasa Game | ✘ | 133 | 0 | 12% | 5% | -100% | -79% | 12 min |
 | NFL Game | ✔ | 129 | 2 | 18% | 7% | +45% | -69% | 9 min |
-| UEFA Conference League Game | partly | 127 | 0 | 13% | 8% | -100% | -78% | 14 min |
 | Peru Liga 1 Game | ✘ | 124 | 0 | 15% | 6% | -100% | -75% | 14 min |
 | DEL Game | ✘ | 124 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Italy Serie A2 Game | ✘ | 124 | 1 | 2% | 1% | -25% | -97% | 6 min |
@@ -204,9 +204,9 @@
 | Israeli Premier League Game | ✘ | 92 | 0 | 7% | 2% | -100% | -89% | 13 min |
 | China League 1 Game | ✘ | 89 | 0 | 9% | 4% | -100% | -84% | 12 min |
 | Mobile Legends Bang Bang Game | ✘ | 89 | 0 | 0% | 0% | -100% | -100% | 4 min |
+| EFL League Two Game | ✔ | 89 | 0 | 10% | 6% | -100% | -82% | 7 min |
 | Korea K League Game | ✘ | 88 | 1 | 14% | 6% | +6% | -76% | 9 min |
 | Brazil NBB Basketball Game | ✘ | 88 | 0 | 7% | 3% | -100% | -88% | 18 min |
-| EFL League Two Game | ✔ | 87 | 0 | 9% | 5% | -100% | -84% | 7 min |
 | Spanish Liga F Game | ✘ | 86 | 0 | 13% | 7% | -100% | -78% | 14 min |
 | Vietnam V-League 1 Game | ✘ | 85 | 1 | 5% | 2% | +10% | -92% | 11 min |
 | England Women's Super League Game | ✘ | 82 | 0 | 15% | 7% | -100% | -75% | 21 min |
@@ -389,11 +389,11 @@
 
 | Time left in game | Bets | ≥2¢ | ≥5¢ | Won | Sell@2¢ return |
 |---|---|---|---|---|---|
-| Under 5 min | 1767 | 4% | 1% | 0% | -93% |
-| 5–15 min | 1112 | 16% | 8% | 1% | -72% |
+| Under 5 min | 1774 | 4% | 1% | 0% | -93% |
+| 5–15 min | 1115 | 16% | 8% | 1% | -72% |
 | 15–30 min | 793 | 24% | 11% | 1% | -59% |
-| 30–60 min | 624 | 20% | 12% | 1% | -65% |
-| Over 60 min | 644 | 22% | 10% | 0% | -62% |
+| 30–60 min | 628 | 20% | 12% | 1% | -65% |
+| Over 60 min | 645 | 22% | 10% | 0% | -62% |
 
 ## Speed & liquidity
 
@@ -411,36 +411,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-17 22:10 | eBasketball Game | New Orleans Pelicans (Jalen) | ✘ | — | — | In play | — |
+| 12-17 22:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 22:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 22:08 | eSoccer Game | Estudiantes (Bradley) | ✘ | — | — | In play | — |
+| 12-17 22:08 | eFootball Game | Chicago (Walter) | ✘ | — | — | In play | — |
+| 12-17 22:07 | eSoccer Game | Universitario (Endrick) | ✘ | — | — | In play | — |
+| 12-17 22:05 | eSoccer Game | RCD Mallorca (Kovboj) | ✘ | — | — | In play | — |
+| 12-17 22:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 22:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 22:02 | Counter-Strike 2 Game | Envy | ✘ | — | — | In play | — |
+| 12-17 22:02 | eSoccer Game | Paris Saint-Germain (Millie) | ✘ | — | — | In play | — |
+| 12-17 22:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 22:01 | eSoccer Game | Montpellier (Mei) | ✘ | — | — | In play | — |
 | 12-17 21:58 | Euroleague Game | Valencia Basket | ✘ | — | — | In play | — |
 | 12-17 21:58 | Women's College Basketball Game | Texas A&M | ✘ | — | — | In play | — |
 | 12-17 21:58 | Counter-Strike 2 Game | jouluposti2005 | ✘ | — | — | In play | — |
-| 12-17 21:57 | EFL League Two Game | Salford | ✔ | 90'+7' · SAL 1 - CAX 1 | — | In play | — |
-| 12-17 21:55 | UEFA Conference League Game | Tie | ✔ | 90'+4' · IBE 0 - JABL 1 | — | In play | — |
-| 12-17 21:55 | eSoccer Game | Estudiantes (Endrick) | ✘ | — | — | In play | — |
-| 12-17 21:55 | eSoccer Game | Universitario (Vini) | ✘ | — | — | In play | — |
-| 12-17 21:55 | UEFA Conference League Game | Tie | ✔ | 90'+3' · GET 2 - AJA 1 | — | In play | — |
-| 12-17 21:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 21:55 | UEFA Conference League Game | Brighton | ✔ | 90'+5' · BHA 1 - PAO 1 | — | In play | — |
-| 12-17 21:55 | UEFA Conference League Game | Panathinaikos | ✔ | 90'+5' · BHA 1 - PAO 1 | — | In play | — |
-| 12-17 21:54 | eSoccer Game | Flamengo (Hector) | ✘ | — | — | In play | — |
-| 12-17 21:54 | UEFA Conference League Game | Midtjylland | ✔ | 90'+3' · HAJ 0 - MID 0 | — | In play | — |
-| 12-17 21:53 | UEFA Conference League Game | Aarhus | ✘ | — | — | In play | — |
-| 12-17 21:53 | UEFA Conference League Game | IC Escaldes | ✘ | — | — | In play | — |
-| 12-17 21:53 | UEFA Conference League Game | Hajduk | ✔ | 90'+3' · HAJ 0 - MID 0 | — | In play | — |
-| 12-17 21:53 | UEFA Conference League Game | Tie | ✘ | — | — | In play | — |
-| 12-17 21:52 | UEFA Conference League Game | Tie | ✔ | 90'+3' · KAI 0 - TWE 1 | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 21:52 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | — | In play | — |
-| 12-17 21:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 21:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 21:49 | eSoccer Game | Paris Saint-Germain (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 21:49 | UEFA Conference League Game | Ajax | ✔ | 87' · GET 1 - AJA 1 | — | In play | — |
-| 12-17 21:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 21:46 | UEFA Conference League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 21:46 | UEFA Conference League Game | Tie | ✔ | 86' · HOM 1 - PAF 0 | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 21:45 | UEFA Conference League Game | Tie | ✔ | 82' · SKBR 0 - GENT 2 | 1¢ | ❌ Lost | -$0.15 |
-| 12-17 21:45 | EFL League Two Game | Crewe | ✔ | 85' · SAL 1 - CAX 0 | — | In play | — |
-| 12-17 21:45 | UEFA Conference League Game | Pafos | ✔ | 86' · HOM 1 - PAF 0 | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 21:44 | UEFA Conference League Game | Trabzonspor | ✘ | — | — | In play | — |
+| 12-17 21:57 | EFL League Two Game | Salford | ✔ | 90'+7' · SAL 1 - CAX 1 | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 21:55 | UEFA Conference League Game | Tie | ✔ | 90'+4' · IBE 0 - JABL 1 | 1¢ | ❌ Lost | -$0.15 |
+| 12-17 21:55 | eSoccer Game | Estudiantes (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 21:55 | eSoccer Game | Universitario (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 21:55 | UEFA Conference League Game | Tie | ✔ | 90'+3' · GET 2 - AJA 1 | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 21:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 21:55 | UEFA Conference League Game | Brighton | ✔ | 90'+5' · BHA 1 - PAO 1 | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 21:55 | UEFA Conference League Game | Panathinaikos | ✔ | 90'+5' · BHA 1 - PAO 1 | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 21:54 | eSoccer Game | Flamengo (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 21:54 | UEFA Conference League Game | Midtjylland | ✔ | 90'+3' · HAJ 0 - MID 0 | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 21:53 | UEFA Conference League Game | Aarhus | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 21:53 | UEFA Conference League Game | IC Escaldes | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 21:53 | UEFA Conference League Game | Hajduk | ✔ | 90'+3' · HAJ 0 - MID 0 | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 21:53 | UEFA Conference League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
