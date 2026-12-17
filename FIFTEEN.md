@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Wed Dec 16, 9:01 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Wed Dec 16, 9:12 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 81393 | 81313 | 294 (0%) | 1.07% | -$5,702.85 (-58%) | Hold to the close: -$5,702.85 (-58%) |
+| 81395 | 81313 | 294 (0%) | 1.07% | -$5,702.85 (-58%) | Hold to the close: -$5,702.85 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 8. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,8 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/16 9:12:08 PM | NATGAS | UP | 2.9 min | — | — | In play | — |
+| 12/16 9:11:51 PM | GOLD | DOWN | 3.1 min | — | — | In play | — |
 | 12/16 8:59:59 PM | WTI | UP | 1 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/16 8:59:43 PM | HYPE | DOWN | 17 sec | +0.078% | 0¢ | ❌ Lost | $0.00 |
 | 12/16 8:59:27 PM | USDCAD | UP | 33 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -218,8 +220,6 @@
 | 12/16 8:44:17 PM | WTI | DOWN | 43 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/16 8:44:17 PM | BNB | DOWN | 43 sec | -0.018% | 1¢ | ❌ Lost | -$0.15 |
 | 12/16 8:42:53 PM | SILVER | UP | 2.1 min | — | 1¢ | ❌ Lost | -$0.15 |
-| 12/16 8:42:37 PM | PLATINUM | UP | 2.4 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/16 8:42:06 PM | PALLADIUM | UP | 2.9 min | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
