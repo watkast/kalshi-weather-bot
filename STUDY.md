@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 16, 6:26 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 16, 6:37 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 92481 | 4936 | 24 (0%) | 1.1% | -$404.40 (-55%) | Hold to the end: -$404.40 (-55%) |
+| 92497 | 4936 | 24 (0%) | 1.1% | -$404.40 (-55%) | Hold to the end: -$404.40 (-55%) |
 
-*In play right now: 43. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 53. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4936 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 87502 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 87508 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -94,15 +94,15 @@
 |---|---|---|---|---|---|---|---|---|
 | eSoccer Game | ✘ | 45306 | 50 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4506 | 12 | 5% | 3% | -75% | -89% | 3 min |
+| eBasketball Game | ✘ | 4508 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2224 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
-| Men's College Basketball Game | partly | 1425 | 6 | 19% | 8% | -61% | -67% | 23 min |
-| Women's College Basketball Game | partly | 1343 | 5 | 14% | 6% | -65% | -75% | 29 min |
+| Men's College Basketball Game | partly | 1426 | 6 | 19% | 8% | -61% | -67% | 23 min |
+| Women's College Basketball Game | partly | 1344 | 5 | 14% | 6% | -65% | -75% | 29 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| eFootball Game | ✘ | 1263 | 3 | 3% | 2% | -78% | -95% | 2 min |
+| eFootball Game | ✘ | 1264 | 3 | 3% | 2% | -78% | -95% | 2 min |
 | College Football Game | partly | 795 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Darts Match | ✘ | 558 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 555 | 2 | 5% | 3% | -66% | -91% | 8 min |
@@ -119,7 +119,7 @@
 | Major League Soccer Game | partly | 254 | 1 | 10% | 5% | -63% | -82% | 8 min |
 | EFL Championship Game | ✔ | 248 | 1 | 10% | 6% | -62% | -83% | 8 min |
 | Japan J2 League Game | ✘ | 234 | 1 | 12% | 5% | -60% | -79% | 8 min |
-| ITF Women's Singles Match | ✘ | 225 | 1 | 16% | 8% | -59% | -72% | 9 min |
+| ITF Women's Singles Match | ✘ | 226 | 1 | 16% | 8% | -59% | -72% | 9 min |
 | English National League Game | ✘ | 224 | 1 | 8% | 5% | -58% | -87% | 10 min |
 | UEFA Nations League Game | ✔ | 215 | 0 | 13% | 7% | -100% | -78% | 10 min |
 | KHL Game | ✘ | 211 | 0 | 3% | 1% | -100% | -94% | 6 min |
@@ -410,9 +410,25 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-17 01:21 | ITF Women's Singles Match | Aishi Das | ✘ | — | — | In play | — |
-| 12-17 01:20 | Women's College Basketball Game | Troy | ✘ | — | — | In play | — |
-| 12-17 01:19 | eFootball Game | Cincinnati (Walter) | ✘ | — | — | In play | — |
+| 12-17 01:36 | Men's College Basketball Game | Oakland | ✘ | — | — | In play | — |
+| 12-17 01:36 | Men's College Basketball Game | Georgia Southern | ✘ | — | — | In play | — |
+| 12-17 01:35 | Men's College Basketball Game | South Florida | ✘ | — | — | In play | — |
+| 12-17 01:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 01:33 | ITF Women's Singles Match | Rira Kosaka | ✘ | — | — | In play | — |
+| 12-17 01:33 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | — | In play | — |
+| 12-17 01:32 | eSoccer Game | Flamengo (Francesco) | ✘ | — | — | In play | — |
+| 12-17 01:32 | eSoccer Game | Estudiantes (Leo) | ✘ | — | — | In play | — |
+| 12-17 01:32 | eSoccer Game | Botafogo (Thomas) | ✘ | — | — | In play | — |
+| 12-17 01:31 | eSoccer Game | São Paulo (Nazario) | ✘ | — | — | In play | — |
+| 12-17 01:31 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | — | In play | — |
+| 12-17 01:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 01:29 | eBasketball Game | Indiana Pacers (Bryce) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 01:28 | eBasketball Game | Denver Nuggets (Conor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 01:28 | Men's College Basketball Game | LIU | ✘ | — | — | In play | — |
+| 12-17 01:27 | Men's College Basketball Game | Stetson | ✘ | — | — | In play | — |
+| 12-17 01:21 | ITF Women's Singles Match | Aishi Das | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 01:20 | Women's College Basketball Game | Troy | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 01:19 | eFootball Game | Cincinnati (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 01:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 01:19 | Men's College Basketball Game | Buffalo | ✘ | — | — | In play | — |
 | 12-17 01:18 | ITF Men's Singles Match | Corban Crowther | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -424,22 +440,6 @@
 | 12-17 01:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 01:17 | Women's College Basketball Game | Oakland | ✘ | — | — | In play | — |
 | 12-17 01:17 | eSoccer Game | Estudiantes (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:14 | Men's College Basketball Game | Lipscomb | ✘ | — | — | In play | — |
-| 12-17 01:13 | Women's College Basketball Game | Mercer | ✘ | — | — | In play | — |
-| 12-17 01:06 | eBasketball Game | New York Knicks (Tatum) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:06 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:06 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:06 | Men's College Basketball Game | Morehead St. | ✔ | 19:29 - 1st · MORE 0 - TENN 3 | — | In play | — |
-| 12-17 01:03 | eSoccer Game | São Paulo (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:02 | eBasketball Game | Brooklyn Nets (Bryce) | ✘ | — | 9¢ | ❌ Lost | -$0.15 |
-| 12-17 01:02 | eSoccer Game | Universitario (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 01:01 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-17 01:01 | Men's College Basketball Game | Tennessee-Martin | ✘ | — | — | In play | — |
-| 12-17 01:01 | Women's College Basketball Game | Coastal Carolina | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 00:58 | Men's College Basketball Game | Texas Southern | ✘ | — | — | In play | — |
 
 ## Raw data
 
