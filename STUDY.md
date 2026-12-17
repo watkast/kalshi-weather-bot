@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 17, 10:41 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 17, 10:51 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 93351 | 4959 | 24 (0%) | 1.1% | -$407.85 (-55%) | Hold to the end: -$407.85 (-55%) |
+| 93362 | 4959 | 24 (0%) | 1.1% | -$407.85 (-55%) | Hold to the end: -$407.85 (-55%) |
 
 *In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4959 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 88362 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 88373 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 45835 | 50 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 45843 | 50 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4556 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -102,9 +102,9 @@
 | Men's College Basketball Game | partly | 1467 | 6 | 20% | 9% | -62% | -66% | 24 min |
 | Women's College Basketball Game | partly | 1364 | 5 | 14% | 6% | -66% | -76% | 29 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| eFootball Game | ✘ | 1287 | 3 | 3% | 2% | -78% | -95% | 2 min |
+| eFootball Game | ✘ | 1288 | 3 | 3% | 2% | -78% | -95% | 2 min |
 | College Football Game | partly | 796 | 5 | 11% | 5% | -41% | -81% | 23 min |
-| Darts Match | ✘ | 573 | 0 | 0% | 0% | -100% | -100% | 7 min |
+| Darts Match | ✘ | 574 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Dota 2 Game | ✘ | 558 | 1 | 1% | 1% | -83% | -98% | 31 min |
 | Serie C Game | ✘ | 555 | 2 | 5% | 3% | -66% | -91% | 8 min |
 | Men's T20 Cricket Match | ✘ | 519 | 2 | 14% | 6% | -64% | -75% | 27 min |
@@ -170,7 +170,7 @@
 | Bundesliga 2 Game | ✔ | 118 | 1 | 14% | 8% | -21% | -75% | 9 min |
 | Eliteserien Game | ✘ | 117 | 0 | 15% | 4% | -100% | -73% | 16 min |
 | Eredivisie Game | ✔ | 116 | 1 | 11% | 7% | -20% | -81% | 5 min |
-| ATP Challenger Singles Match  | ✘ | 115 | 0 | 9% | 3% | -100% | -85% | 7 min |
+| ATP Challenger Singles Match  | ✘ | 116 | 0 | 9% | 3% | -100% | -85% | 7 min |
 | Liga Leumit Game | ✘ | 114 | 0 | 4% | 3% | -100% | -92% | 17 min |
 | Ligue 2 Game | ✘ | 114 | 0 | 8% | 4% | -100% | -86% | 11 min |
 | Bolivia Premier Division Game | ✘ | 114 | 0 | 7% | 2% | -100% | -88% | 11 min |
@@ -410,18 +410,29 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-17 17:40 | eFootball Game | Denver (Cooper) | ✘ | — | — | In play | — |
-| 12-17 17:40 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 17:39 | eSoccer Game | Frankfurt (Mantis) | ✘ | — | — | In play | — |
-| 12-17 17:38 | ATP Challenger Singles Match  | Brandon Perez | ✘ | — | — | In play | — |
+| 12-17 17:50 | eSoccer Game | Nantes (Maddy) | ✘ | — | — | In play | — |
+| 12-17 17:50 | eSoccer Game | Montpellier (Rachel) | ✘ | — | — | In play | — |
+| 12-17 17:50 | Saudi Pro League Game | Abha | ✘ | — | — | In play | — |
+| 12-17 17:49 | KNVB Cup Game | Reg Time: Excelsior | ✘ | — | — | In play | — |
+| 12-17 17:49 | eSoccer Game | RC Lens (Mia) | ✘ | — | — | In play | — |
+| 12-17 17:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 17:45 | ELH Game | HC Rytiri Kladno | ✘ | — | — | In play | — |
+| 12-17 17:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:43 | eSoccer Game | Everton (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:43 | eSoccer Game | Sunderland (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:40 | eFootball Game | Denver (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:39 | eSoccer Game | Frankfurt (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:38 | ATP Challenger Singles Match  | Brandon Perez | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 17:37 | eBasketball Game | New York Knicks (Davis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:36 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 17:35 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | — | In play | — |
+| 12-17 17:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:35 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 17:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 17:33 | Russia VTB United Game | Zenit Saint Petersburg | ✘ | — | — | In play | — |
 | 12-17 17:33 | Lithuania NKL Game | KK Silutes Silute-PDS.lt | ✘ | — | — | In play | — |
 | 12-17 17:32 | eSoccer Game | Paris Saint-Germain (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:32 | Darts Match | Tracy Feiertag | ✘ | — | — | In play | — |
+| 12-17 17:32 | Darts Match | Tracy Feiertag | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 17:30 | Valorant game winner | Eternal Fire | ✘ | — | — | In play | — |
 | 12-17 17:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 17:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -429,17 +440,6 @@
 | 12-17 17:29 | eSoccer Game | Crystal Palace (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 17:29 | eSoccer Game | Sunderland (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 17:22 | eFootball Game | Seattle (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:21 | eSoccer Game | Nantes (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:20 | eSoccer Game | RC Lens (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:17 | Women's College Basketball Game | Campbell | ✘ | — | — | In play | — |
-| 12-17 17:15 | eSoccer Game | Sunderland (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:15 | eSoccer Game | Crystal Palace (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:14 | eSoccer Game | Manchester City (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:10 | eBasketball Game | Brooklyn Nets (Kyle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:07 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
