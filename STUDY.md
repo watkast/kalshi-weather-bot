@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 17, 1:35 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 17, 1:46 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 93553 | 4959 | 24 (0%) | 1.1% | -$407.85 (-55%) | Hold to the end: -$407.85 (-55%) |
+| 93568 | 4959 | 24 (0%) | 1.1% | -$407.85 (-55%) | Hold to the end: -$407.85 (-55%) |
 
-*In play right now: 39. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 41. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4959 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 88555 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 88568 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,11 +92,11 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 45946 | 51 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 45958 | 51 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4565 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
-| Counter-Strike 2 Game | ✘ | 2266 | 4 | 6% | 3% | -84% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2267 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1467 | 6 | 20% | 9% | -62% | -66% | 24 min |
@@ -411,36 +411,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-17 20:46 | eSoccer Game | Flamengo (Castle) | ✘ | — | — | In play | — |
+| 12-17 20:44 | UEFA Conference League Game | Kuopion Palloseura | ✘ | — | — | In play | — |
+| 12-17 20:43 | UEFA Conference League Game | Kauno | ✔ | 42' · SCF 0 - ZAL 0 | — | In play | — |
+| 12-17 20:43 | Men's Iceland Basketball Premier League Game | Stjarnan | ✘ | — | — | In play | — |
+| 12-17 20:43 | ITF Men's Singles Match | Salvador Price | ✘ | — | — | In play | — |
+| 12-17 20:42 | UEFA Conference League Game | Tie | ✔ | 40' · MJA 0 - ATA 2 | — | In play | — |
+| 12-17 20:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 20:41 | eSoccer Game | Spurs (Mei) | ✘ | — | — | In play | — |
+| 12-17 20:40 | eBasketball Game | Brooklyn Nets (Jalen) | ✘ | — | — | In play | — |
+| 12-17 20:40 | Copa Del Rey Game | Reg Time: Tie | ✘ | — | — | In play | — |
+| 12-17 20:40 | Counter-Strike 2 Game | Galaxy Gaming | ✘ | — | — | In play | — |
+| 12-17 20:39 | Taca de Portugal Game | Reg Time: Tie | ✘ | — | — | In play | — |
+| 12-17 20:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 20:39 | eSoccer Game | Chelsea (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 20:36 | Counter-Strike 2 Game | Lilmix | ✘ | — | — | In play | — |
 | 12-17 20:35 | eBasketball Game | New York Knicks (Tatum) | ✘ | — | — | In play | — |
-| 12-17 20:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 20:34 | eSoccer Game | Manchester City (Elmatador) | ✘ | — | — | In play | — |
+| 12-17 20:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 20:34 | eSoccer Game | Manchester City (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 20:34 | Copa Del Rey Game | Reg Time: Granada | ✘ | — | — | In play | — |
 | 12-17 20:34 | Euroleague Game | ASVEL Lyon-Villeurbanne | ✘ | — | — | In play | — |
 | 12-17 20:33 | Dota 2 Game | Monaspa | ✘ | — | — | In play | — |
 | 12-17 20:33 | UEFA Conference League Game | Egnatia Rrogozhine | ✔ | 33' · EGN 0 - SCB 1 | — | In play | — |
-| 12-17 20:33 | eSoccer Game | Palmeiras (Hector) | ✘ | — | — | In play | — |
-| 12-17 20:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 20:30 | Counter-Strike 2 Game | KUUSAMO.gg | ✘ | — | — | In play | — |
+| 12-17 20:33 | eSoccer Game | Palmeiras (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 20:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 20:30 | Counter-Strike 2 Game | KUUSAMO.gg | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 20:29 | Taca de Portugal Game | Reg Time: Leiria | ✘ | — | — | In play | — |
-| 12-17 20:29 | eSoccer Game | River Plate (Endrick) | ✘ | — | — | In play | — |
-| 12-17 20:28 | eSoccer Game | Flamengo (Castle) | ✘ | — | — | In play | — |
+| 12-17 20:29 | eSoccer Game | River Plate (Endrick) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
+| 12-17 20:28 | eSoccer Game | Flamengo (Castle) | ✘ | — | 25¢ | ❌ Lost | -$0.15 |
 | 12-17 20:28 | eFootball Game | Denver (Joey) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 20:27 | SHL Game | Frolunda HC | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 20:25 | UEFA Conference League Game | Mjallby | ✔ | 23' · MJA 0 - ATA 1 | — | In play | — |
-| 12-17 20:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 20:24 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
-| 12-17 20:24 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 20:24 | Counter-Strike 2 Game | WBT | ✘ | — | — | In play | — |
-| 12-17 20:24 | eSoccer Game | Spurs (Mei) | ✘ | — | — | In play | — |
-| 12-17 20:24 | SHL Game | Rogle BK | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 20:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 20:23 | eSoccer Game | FC Bayern (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 20:20 | ATP Challenger Singles Match  | Juan Sebastian Osorio | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
-| 12-17 20:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 20:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 20:18 | eSoccer Game | River Plate (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 20:18 | eBasketball Game | Dallas Mavericks (Dirk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 20:18 | eSoccer Game | Palmeiras (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
