@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 17, 10:20 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 17, 10:30 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 93328 | 4959 | 24 (0%) | 1.1% | -$407.85 (-55%) | Hold to the end: -$407.85 (-55%) |
+| 93339 | 4959 | 24 (0%) | 1.1% | -$407.85 (-55%) | Hold to the end: -$407.85 (-55%) |
 
-*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4959 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 88342 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 88349 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 45821 | 50 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 45825 | 50 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4553 | 12 | 5% | 3% | -75% | -89% | 3 min |
+| eBasketball Game | ✘ | 4554 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2257 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
@@ -102,9 +102,9 @@
 | Men's College Basketball Game | partly | 1467 | 6 | 20% | 9% | -62% | -66% | 24 min |
 | Women's College Basketball Game | partly | 1364 | 5 | 14% | 6% | -66% | -76% | 29 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| eFootball Game | ✘ | 1286 | 3 | 3% | 2% | -78% | -95% | 2 min |
+| eFootball Game | ✘ | 1287 | 3 | 3% | 2% | -78% | -95% | 2 min |
 | College Football Game | partly | 796 | 5 | 11% | 5% | -41% | -81% | 23 min |
-| Darts Match | ✘ | 572 | 0 | 0% | 0% | -100% | -100% | 7 min |
+| Darts Match | ✘ | 573 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Dota 2 Game | ✘ | 558 | 1 | 1% | 1% | -83% | -98% | 31 min |
 | Serie C Game | ✘ | 555 | 2 | 5% | 3% | -66% | -91% | 8 min |
 | Men's T20 Cricket Match | ✘ | 519 | 2 | 14% | 6% | -64% | -75% | 27 min |
@@ -410,12 +410,23 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-17 17:30 | Valorant game winner | Eternal Fire | ✘ | — | — | In play | — |
+| 12-17 17:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 17:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 17:29 | eBasketball Game | Golden State Warriors (Rodzilla) | ✘ | — | — | In play | — |
+| 12-17 17:29 | eSoccer Game | Crystal Palace (Rooney) | ✘ | — | — | In play | — |
+| 12-17 17:29 | eSoccer Game | Sunderland (Declan) | ✘ | — | — | In play | — |
+| 12-17 17:22 | eFootball Game | Seattle (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:21 | eSoccer Game | Nantes (Rachel) | ✘ | — | — | In play | — |
+| 12-17 17:21 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 17:20 | eSoccer Game | RC Lens (Olive) | ✘ | — | — | In play | — |
+| 12-17 17:20 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-17 17:17 | Women's College Basketball Game | Campbell | ✘ | — | — | In play | — |
-| 12-17 17:15 | eSoccer Game | Sunderland (Danny) | ✘ | — | — | In play | — |
-| 12-17 17:15 | eSoccer Game | Crystal Palace (Rooney) | ✘ | — | — | In play | — |
-| 12-17 17:14 | eSoccer Game | Manchester City (Kylian) | ✘ | — | — | In play | — |
-| 12-17 17:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 17:10 | eBasketball Game | Brooklyn Nets (Kyle) | ✘ | — | — | In play | — |
+| 12-17 17:15 | eSoccer Game | Sunderland (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:15 | eSoccer Game | Crystal Palace (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:14 | eSoccer Game | Manchester City (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:10 | eBasketball Game | Brooklyn Nets (Kyle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 17:07 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 17:06 | Counter-Strike 2 Game | Inner Circle Academy | ✘ | — | — | In play | — |
 | 12-17 17:06 | eSoccer Game | Manchester Utd (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -429,17 +440,6 @@
 | 12-17 17:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 17:01 | ATP Challenger Singles Match  | Thiago Cigarran | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 17:01 | eSoccer Game | Manchester City (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:01 | Darts Match | Eve Watson | ✘ | — | — | In play | — |
-| 12-17 17:01 | eSoccer Game | Sunderland (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 16:56 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 16:56 | eSoccer Game | Mönchengladbach (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 16:55 | Counter-Strike 2 Game | BIG Academy | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 16:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 16:54 | Counter-Strike 2 Game | fnatic | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 16:54 | eSoccer Game | Manchester City (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 16:53 | eSoccer Game | Chelsea (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 16:53 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
