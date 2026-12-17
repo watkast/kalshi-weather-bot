@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 17, 12:53 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 17, 1:04 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 93488 | 4959 | 24 (0%) | 1.1% | -$407.85 (-55%) | Hold to the end: -$407.85 (-55%) |
+| 93503 | 4959 | 24 (0%) | 1.1% | -$407.85 (-55%) | Hold to the end: -$407.85 (-55%) |
 
-*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 38. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4959 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 88498 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 88506 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,11 +92,11 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 45919 | 50 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 45923 | 50 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4562 | 12 | 5% | 3% | -75% | -89% | 3 min |
+| eBasketball Game | ✘ | 4564 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
-| Counter-Strike 2 Game | ✘ | 2262 | 4 | 6% | 3% | -83% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2263 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1467 | 6 | 20% | 9% | -62% | -66% | 24 min |
@@ -199,7 +199,7 @@
 | Serbian SuperLiga Game | ✘ | 97 | 0 | 7% | 2% | -100% | -87% | 16 min |
 | FIBA Europe Cup Game | ✘ | 95 | 0 | 6% | 3% | -100% | -89% | 11 min |
 | LNB Elite 2 Game | ✘ | 94 | 0 | 2% | 1% | -100% | -96% | 7 min |
-| Copa Del Rey Game | ✘ | 93 | 0 | 5% | 4% | -100% | -91% | 39 min |
+| Copa Del Rey Game | ✘ | 94 | 0 | 5% | 4% | -100% | -91% | 39 min |
 | Thai League 1 Game | ✘ | 92 | 0 | 12% | 5% | -100% | -79% | 15 min |
 | Israeli Premier League Game | ✘ | 92 | 0 | 7% | 2% | -100% | -89% | 13 min |
 | China League 1 Game | ✘ | 89 | 0 | 9% | 4% | -100% | -84% | 12 min |
@@ -411,36 +411,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-17 20:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 20:03 | eSoccer Game | Flamengo (Bradley) | ✘ | — | — | In play | — |
+| 12-17 20:02 | eSoccer Game | River Plate (Luis) | ✘ | — | — | In play | — |
+| 12-17 20:00 | eFootball Game | Detroit (Lamar) | ✘ | — | — | In play | — |
+| 12-17 19:59 | DEL Game | Kolner Haie | ✘ | — | — | In play | — |
+| 12-17 19:58 | SHL Game | HC Orebro | ✘ | — | — | In play | — |
+| 12-17 19:58 | Copa Del Rey Game | Reg Time: Andorra | ✘ | — | — | In play | — |
+| 12-17 19:58 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 19:57 | Copa Del Rey Game | Reg Time: Tenerife | ✘ | — | — | In play | — |
+| 12-17 19:57 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 19:57 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | — | In play | — |
+| 12-17 19:57 | Counter-Strike 2 Game | Sokerorg | ✘ | — | — | In play | — |
+| 12-17 19:56 | eSoccer Game | Spurs (Mei) | ✘ | — | — | In play | — |
+| 12-17 19:56 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 19:55 | eSoccer Game | Juventus (Elmatador) | ✘ | — | — | In play | — |
 | 12-17 19:53 | Copa Del Rey Game | Reg Time: Gijon | ✘ | — | — | In play | — |
-| 12-17 19:52 | Copa Del Rey Game | Reg Time: Cadiz | ✘ | — | — | In play | — |
-| 12-17 19:51 | eSoccer Game | Universitario (Vini) | ✘ | — | — | In play | — |
-| 12-17 19:50 | eSoccer Game | Palmeiras (Endrick) | ✘ | — | — | In play | — |
-| 12-17 19:50 | Counter-Strike 2 Game | ryba67 | ✘ | — | — | In play | — |
-| 12-17 19:49 | eBasketball Game | Indiana Pacers (Tim) | ✘ | — | — | In play | — |
-| 12-17 19:49 | eSoccer Game | Flamengo (Hector) | ✘ | — | — | In play | — |
-| 12-17 19:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 19:49 | eBasketball Game | Denver Nuggets (Jalen) | ✘ | — | — | In play | — |
+| 12-17 19:52 | Copa Del Rey Game | Reg Time: Cadiz | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 19:51 | eSoccer Game | Universitario (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 19:50 | eSoccer Game | Palmeiras (Endrick) | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
+| 12-17 19:50 | Counter-Strike 2 Game | ryba67 | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 19:49 | eBasketball Game | Indiana Pacers (Tim) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 19:49 | eSoccer Game | Flamengo (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 19:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 19:49 | eBasketball Game | Denver Nuggets (Jalen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 19:48 | Euroleague Game | Hapoel Tel-Aviv | ✘ | — | — | In play | — |
 | 12-17 19:45 | eFootball Game | Detroit (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 19:45 | Slovakia SBL Game | BC Slovan Bratislava | ✘ | — | — | In play | — |
 | 12-17 19:45 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 19:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 19:45 | eSoccer Game | Slavia Praha (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 19:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 19:45 | Counter-Strike 2 Game | ZOTIX | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 19:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 19:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 19:35 | eSoccer Game | Universitario (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 19:35 | eSoccer Game | Flamengo (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 19:33 | KNVB Cup Game | Reg Time: Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 19:31 | eSoccer Game | Manchester City (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 19:31 | eSoccer Game | Spurs (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 19:28 | eSoccer Game | Real Madrid (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 19:27 | eSoccer Game | Arsenal (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 19:27 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 19:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 19:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 19:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
