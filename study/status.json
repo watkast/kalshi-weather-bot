@@ -1,19 +1,21 @@
 {
- "saved_at": "2026-12-17T16:58:53+00:00",
+ "saved_at": "2026-12-17T17:09:29+00:00",
  "series_watched": 441,
- "markets_in_or_near_play": 249,
+ "markets_in_or_near_play": 245,
  "batch_lookup": true,
  "espn_games_linked": 0,
  "espn_check": {
-  "at": "2026-12-17T16:27:57+00:00",
-  "started_games": 2,
+  "at": "2026-12-17T16:59:30+00:00",
+  "started_games": 4,
   "matched": 0,
   "unmatched_sample": [
+   "KXNCAAWBGAME-26DEC17DSUWIS",
+   "KXNCAAWBGAME-26DEC17EIUDEP",
    "KXNCAAWBGAME-26DEC17DELSTON",
    "KXNCAAWBGAME-26DEC17CAMPECU"
   ]
  },
- "bets": 93306,
- "open": 31,
+ "bets": 93322,
+ "open": 37,
  "errors": []
 }
