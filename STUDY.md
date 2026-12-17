@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 16, 11:59 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 17, 12:09 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 92778 | 4959 | 24 (0%) | 1.1% | -$407.85 (-55%) | Hold to the end: -$407.85 (-55%) |
+| 92784 | 4959 | 24 (0%) | 1.1% | -$407.85 (-55%) | Hold to the end: -$407.85 (-55%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 22. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4959 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 87798 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 87803 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,11 +92,11 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 45458 | 50 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 45462 | 50 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4522 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
-| Counter-Strike 2 Game | ✘ | 2235 | 4 | 6% | 3% | -83% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2236 | 4 | 6% | 3% | -83% | -90% | 12 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1467 | 6 | 20% | 9% | -62% | -66% | 24 min |
@@ -410,13 +410,19 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-17 07:04 | Dota 2 Game | New Zealand | ✘ | — | — | In play | — |
+| 12-17 07:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 07:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 07:03 | eSoccer Game | Spurs (Rachel) | ✘ | — | — | In play | — |
+| 12-17 07:02 | eSoccer Game | Toulouse FC (Nyvex) | ✘ | — | — | In play | — |
+| 12-17 07:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-17 06:57 | eSoccer Game | Arsenal (Mia) | ✘ | — | — | In play | — |
 | 12-17 06:53 | eFootball Game | Baltimore (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 06:51 | Counter-Strike 2 Game | Lithuania | ✘ | — | — | In play | — |
-| 12-17 06:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 06:51 | eSoccer Game | Girona (Thomas) | ✘ | — | — | In play | — |
-| 12-17 06:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 06:50 | eSoccer Game | Getafe CF (Nazario) | ✘ | — | — | In play | — |
+| 12-17 06:51 | Counter-Strike 2 Game | Lithuania | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 06:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 06:51 | eSoccer Game | Girona (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 06:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 06:50 | eSoccer Game | Getafe CF (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 06:49 | eSoccer Game | Stade Brestois 29 (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 06:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 06:47 | eSoccer Game | Manchester City (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -434,12 +440,6 @@
 | 12-17 06:39 | eSoccer Game | AS Monaco (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 06:39 | eSoccer Game | FC Barcelona (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 06:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 06:39 | eSoccer Game | RC Celta (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 06:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 06:39 | Counter-Strike 2 Game | United States | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 06:39 | Counter-Strike 2 Game | Nora Gaming | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 06:39 | eBasketball Game | Indiana Pacers (Tim) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 05:05 | ITF Women's Singles Match | Yingqun Sun | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
