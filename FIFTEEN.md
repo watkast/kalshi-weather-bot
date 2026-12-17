@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Thu Dec 17, 1:16 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Thu Dec 17, 1:27 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 82292 | 82212 | 298 (0%) | 1.07% | -$5,758.30 (-58%) | Hold to the close: -$5,758.30 (-58%) |
+| 82296 | 82212 | 298 (0%) | 1.07% | -$5,758.30 (-58%) | Hold to the close: -$5,758.30 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 10. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,10 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/17 1:25:16 PM | SOL | DOWN | 4.7 min | +0.362% | — | In play | — |
+| 12/17 1:24:24 PM | BTC | DOWN | 5.6 min | +0.565% | — | In play | — |
+| 12/17 1:24:09 PM | BNB | DOWN | 5.8 min | +0.290% | — | In play | — |
+| 12/17 1:23:50 PM | XRP | DOWN | 6.2 min | +0.678% | — | In play | — |
 | 12/17 1:14:59 PM | AUDUSD | UP | 1 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/17 1:14:42 PM | INX | DOWN | 17 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/17 1:14:42 PM | SILVER | UP | 17 sec | — | 0¢ | ❌ Lost | $0.00 |
@@ -216,10 +220,6 @@
 | 12/17 12:59:57 PM | PALLADIUM | DOWN | 3 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/17 12:59:57 PM | COPPER | DOWN | 3 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/17 12:59:57 PM | DOGE | UP | 3 sec | -0.034% | 0¢ | ❌ Lost | $0.00 |
-| 12/17 12:59:42 PM | XRP | UP | 17 sec | -0.038% | 1¢ | ❌ Lost | -$0.15 |
-| 12/17 12:59:42 PM | GOLD | DOWN | 17 sec | — | 0¢ | ❌ Lost | $0.00 |
-| 12/17 12:59:42 PM | BRENT | DOWN | 17 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/17 12:59:42 PM | ZEC | DOWN | 17 sec | +0.102% | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
