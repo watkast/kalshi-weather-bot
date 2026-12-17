@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Thu Dec 17, 8:46 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Thu Dec 17, 8:56 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 81957 | 81877 | 296 (0%) | 1.07% | -$5,744.75 (-58%) | Hold to the close: -$5,744.75 (-58%) |
+| 81960 | 81877 | 296 (0%) | 1.07% | -$5,744.75 (-58%) | Hold to the close: -$5,744.75 (-58%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/17 8:56:19 AM | XRP | UP | 3.7 min | -0.441% | — | In play | — |
+| 12/17 8:55:12 AM | ZEC | UP | 4.8 min | -1.077% | — | In play | — |
+| 12/17 8:52:59 AM | GBPUSD | DOWN | 7.0 min | — | — | In play | — |
 | 12/17 8:44:47 AM | SOL | DOWN | 13 sec | +0.126% | 0¢ | ❌ Lost | $0.00 |
 | 12/17 8:44:47 AM | NEAR | DOWN | 13 sec | +0.160% | 0¢ | ❌ Lost | $0.00 |
 | 12/17 8:44:47 AM | NATGAS | UP | 13 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 12/17 8:29:00 AM | BRENT | UP | 59 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/17 8:28:12 AM | NATGAS | DOWN | 1.8 min | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/17 8:28:12 AM | INX | UP | 1.8 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/17 8:26:12 AM | 2YRRATE | UP | 3.8 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/17 8:25:56 AM | 30YRRATE | UP | 4.1 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/17 8:25:56 AM | 5YRRATE | UP | 4.1 min | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
