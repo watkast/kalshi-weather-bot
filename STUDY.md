@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 16, 5:23 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 16, 5:34 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 92416 | 4935 | 24 (0%) | 1.1% | -$404.25 (-55%) | Hold to the end: -$404.25 (-55%) |
+| 92421 | 4935 | 24 (0%) | 1.1% | -$404.25 (-55%) | Hold to the end: -$404.25 (-55%) |
 
-*In play right now: 47. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 45. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4935 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 87434 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 87441 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 45262 | 50 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 45268 | 50 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4502 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -206,7 +206,7 @@
 | Korea K League Game | ✘ | 88 | 1 | 14% | 6% | +6% | -76% | 9 min |
 | EFL League Two Game | ✔ | 87 | 0 | 9% | 5% | -100% | -84% | 7 min |
 | Spanish Liga F Game | ✘ | 86 | 0 | 13% | 7% | -100% | -78% | 14 min |
-| Brazil NBB Basketball Game | ✘ | 85 | 0 | 6% | 2% | -100% | -90% | 18 min |
+| Brazil NBB Basketball Game | ✘ | 86 | 0 | 6% | 2% | -100% | -90% | 18 min |
 | England Women's Super League Game | ✘ | 82 | 0 | 15% | 7% | -100% | -75% | 21 min |
 | NWSL Game | ✔ | 81 | 0 | 6% | 1% | -100% | -89% | 7 min |
 | Serie A Femminile Game | ✘ | 81 | 1 | 7% | 4% | +15% | -87% | 15 min |
@@ -410,12 +410,17 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-17 00:22 | eSoccer Game | Estudiantes (Ricardo) | ✘ | — | — | In play | — |
-| 12-17 00:22 | eSoccer Game | Botafogo (Thomas) | ✘ | — | — | In play | — |
-| 12-17 00:20 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 00:20 | eSoccer Game | Manchester Utd (Adri) | ✘ | — | — | In play | — |
-| 12-17 00:20 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-17 00:20 | eSoccer Game | São Paulo (Andres) | ✘ | — | — | In play | — |
+| 12-17 00:30 | Women's College Basketball Game | Portland | ✘ | — | — | In play | — |
+| 12-17 00:28 | Men's College Basketball Game | Norfolk St. | ✘ | — | — | In play | — |
+| 12-17 00:28 | Puerto Rican Winter League (LBPRC) | Cangrejeros de Santurce | ✘ | — | — | In play | — |
+| 12-17 00:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 00:25 | eSoccer Game | Getafe CF (Kovboj) | ✘ | — | — | In play | — |
+| 12-17 00:22 | eSoccer Game | Estudiantes (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 00:22 | eSoccer Game | Botafogo (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 00:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 00:20 | eSoccer Game | Manchester Utd (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 00:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 00:20 | eSoccer Game | São Paulo (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 00:16 | Brazil NBB Basketball Game | Bauru Basket SP | ✘ | — | — | In play | — |
 | 12-17 00:15 | Men's College Basketball Game | Saint Peter's | ✘ | — | — | In play | — |
 | 12-17 00:15 | Men's College Basketball Game | Jacksonville | ✘ | — | — | In play | — |
@@ -435,11 +440,6 @@
 | 12-17 00:06 | eSoccer Game | Manchester City (Annie) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-17 00:06 | Men's College Basketball Game | USC Upstate | ✘ | — | — | In play | — |
 | 12-17 00:06 | Women's College Basketball Game | Georgia St. | ✘ | — | — | In play | — |
-| 12-17 00:05 | eSoccer Game | Arsenal (Rose) | ✘ | — | 10¢ | ❌ Lost | -$0.15 |
-| 12-17 00:05 | eBasketball Game | Los Angeles Lakers (Tatum) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 00:03 | Women's College Basketball Game | Radford | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 00:03 | Men's College Basketball Game | Alcorn St. | ✔ | 19:37 - 1st · ALCN 0 - MIA 2 | — | In play | — |
-| 12-17 00:03 | Women's College Basketball Game | Creighton | ✔ | 9:58 - 1st · CREI 0 - CONN 0 | — | In play | — |
 
 ## Raw data
 
