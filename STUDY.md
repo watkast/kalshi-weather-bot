@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 17, 10:51 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 17, 11:02 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 93362 | 4959 | 24 (0%) | 1.1% | -$407.85 (-55%) | Hold to the end: -$407.85 (-55%) |
+| 93374 | 4959 | 24 (0%) | 1.1% | -$407.85 (-55%) | Hold to the end: -$407.85 (-55%) |
 
-*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 33. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 4959 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 88373 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 88382 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 45843 | 50 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 45849 | 50 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4556 | 12 | 5% | 3% | -75% | -89% | 3 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -115,10 +115,10 @@
 | NBA Game | partly | 365 | 0 | 19% | 7% | -100% | -67% | 11 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
-| Valorant game winner | ✘ | 307 | 0 | 4% | 3% | -100% | -93% | 23 min |
+| Valorant game winner | ✘ | 308 | 0 | 4% | 3% | -100% | -93% | 24 min |
 | Major League Soccer Game | partly | 254 | 1 | 10% | 5% | -63% | -82% | 8 min |
+| ITF Women's Singles Match | ✘ | 249 | 1 | 16% | 8% | -63% | -72% | 9 min |
 | EFL Championship Game | ✔ | 248 | 1 | 10% | 6% | -62% | -83% | 8 min |
-| ITF Women's Singles Match | ✘ | 248 | 1 | 16% | 8% | -62% | -72% | 9 min |
 | Japan J2 League Game | ✘ | 234 | 1 | 12% | 5% | -60% | -79% | 8 min |
 | ITF Men's Singles Match | ✘ | 230 | 0 | 17% | 6% | -100% | -71% | 8 min |
 | English National League Game | ✘ | 224 | 1 | 8% | 5% | -58% | -87% | 10 min |
@@ -250,7 +250,7 @@
 | Austria BSL Game | ✘ | 55 | 0 | 5% | 4% | -100% | -91% | 10 min |
 | Ligue Magnus Game | ✘ | 53 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | KNVB Cup Game | ✘ | 53 | 0 | 17% | 11% | -100% | -71% | 15 min |
-| Russia VTB United Game | ✘ | 51 | 0 | 6% | 2% | -100% | -90% | 16 min |
+| Russia VTB United Game | ✘ | 52 | 0 | 6% | 2% | -100% | -90% | 16 min |
 | EFL Trophy Game | ✘ | 51 | 0 | 10% | 4% | -100% | -83% | 43 min |
 | BNXT League Game | ✘ | 51 | 0 | 6% | 2% | -100% | -90% | 10 min |
 | Slovakia Niké liga Game | ✘ | 51 | 0 | 8% | 4% | -100% | -86% | 15 min |
@@ -410,12 +410,24 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-17 17:50 | eSoccer Game | Nantes (Maddy) | ✘ | — | — | In play | — |
-| 12-17 17:50 | eSoccer Game | Montpellier (Rachel) | ✘ | — | — | In play | — |
+| 12-17 18:01 | eSoccer Game | RC Lens (Olive) | ✘ | — | — | In play | — |
+| 12-17 18:01 | eBasketball Game | New York Knicks (Davis) | ✘ | — | — | In play | — |
+| 12-17 17:56 | Lithuania NKL Game | BC Sakiu Vytis-VDU | ✘ | — | — | In play | — |
+| 12-17 17:56 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 17:56 | Saudi Pro League Game | Tie | ✘ | — | — | In play | — |
+| 12-17 17:55 | ITF Women's Singles Match | Silvana Fajardo | ✘ | — | — | In play | — |
+| 12-17 17:55 | eSoccer Game | Newcastle Utd (Danny) | ✘ | — | — | In play | — |
+| 12-17 17:55 | eSoccer Game | Spurs (Kylian) | ✘ | — | — | In play | — |
+| 12-17 17:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 17:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:52 | eSoccer Game | Hoffenheim (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:52 | eBasketball Game | New Orleans Pelicans (Kyle) | ✘ | — | — | In play | — |
+| 12-17 17:50 | eSoccer Game | Nantes (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:50 | eSoccer Game | Montpellier (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 17:50 | Saudi Pro League Game | Abha | ✘ | — | — | In play | — |
 | 12-17 17:49 | KNVB Cup Game | Reg Time: Excelsior | ✘ | — | — | In play | — |
-| 12-17 17:49 | eSoccer Game | RC Lens (Mia) | ✘ | — | — | In play | — |
-| 12-17 17:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-17 17:49 | eSoccer Game | RC Lens (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-17 17:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 17:45 | ELH Game | HC Rytiri Kladno | ✘ | — | — | In play | — |
 | 12-17 17:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 17:43 | eSoccer Game | Everton (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -428,18 +440,6 @@
 | 12-17 17:37 | eBasketball Game | New York Knicks (Davis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 17:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-17 17:35 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:33 | Russia VTB United Game | Zenit Saint Petersburg | ✘ | — | — | In play | — |
-| 12-17 17:33 | Lithuania NKL Game | KK Silutes Silute-PDS.lt | ✘ | — | — | In play | — |
-| 12-17 17:32 | eSoccer Game | Paris Saint-Germain (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:32 | Darts Match | Tracy Feiertag | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:30 | Valorant game winner | Eternal Fire | ✘ | — | — | In play | — |
-| 12-17 17:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:29 | eBasketball Game | Golden State Warriors (Rodzilla) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:29 | eSoccer Game | Crystal Palace (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:29 | eSoccer Game | Sunderland (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-17 17:22 | eFootball Game | Seattle (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
