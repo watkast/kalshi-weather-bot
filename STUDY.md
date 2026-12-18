@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 18, 6:04 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 18, 6:15 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 94572 | 5006 | 24 (0%) | 1.1% | -$414.90 (-55%) | Hold to the end: -$414.90 (-55%) |
+| 94581 | 5006 | 24 (0%) | 1.1% | -$414.90 (-55%) | Hold to the end: -$414.90 (-55%) |
 
-*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5006 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 89536 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 89540 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 46604 | 51 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 46608 | 51 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4626 | 12 | 5% | 3% | -76% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2300 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -411,13 +411,22 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-18 13:14 | Indonesia Super League Game | Tie | ✘ | — | — | In play | — |
+| 12-18 13:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 13:12 | Indonesia Super League Game | Yogyakarta | ✘ | — | — | In play | — |
+| 12-18 13:12 | eSoccer Game | Portugal (Olive) | ✘ | — | — | In play | — |
+| 12-18 13:07 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 13:07 | eSoccer Game | FC Bayern (Kylian) | ✘ | — | — | In play | — |
+| 12-18 13:06 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 13:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 13:05 | eSoccer Game | Werder Bremen (Frenkie) | ✘ | — | — | In play | — |
 | 12-18 13:04 | Chinese Basketball Association Game  | Shenzhen Leopards | ✘ | — | — | In play | — |
 | 12-18 13:03 | eSoccer Game | Manchester Utd (Krocs) | ✘ | — | — | In play | — |
-| 12-18 13:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 13:01 | eSoccer Game | Argentina (Kitana) | ✘ | — | — | In play | — |
-| 12-18 12:58 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 13:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 13:01 | eSoccer Game | Argentina (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 12:58 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 12:58 | Valorant game winner | Revenant XSpark | ✘ | — | — | In play | — |
-| 12-18 12:56 | eSoccer Game | Portugal (Olive) | ✘ | — | — | In play | — |
+| 12-18 12:56 | eSoccer Game | Portugal (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 12:53 | Dota 2 Game | 7Hope eSports | ✘ | — | — | In play | — |
 | 12-18 12:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 12:52 | eSoccer Game | Hoffenheim (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -432,15 +441,6 @@
 | 12-18 12:46 | Mobile Legends Bang Bang Game | DianFengYaoGuai | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 12:46 | eSoccer Game | United States (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 12:46 | Israel National League Game | Otef Darom BC | ✘ | — | — | In play | — |
-| 12-18 12:46 | Vietnam V-League 1 Game | Gia Lai | ✘ | — | — | In play | — |
-| 12-18 12:45 | eSoccer Game | Spain (Florie) | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
-| 12-18 12:45 | China CBA (W) Game | Wuhan Shengfan Huanghe | ✘ | — | — | In play | — |
-| 12-18 12:43 | ITF Men's Singles Match | Antonio Marigliano | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 12:43 | Israel Super League Game | Hapoel Holon BC | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 12:41 | Japan B League Game | Shimane Susanoo Magic | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-18 12:41 | eSoccer Game | Leverkusen (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 12:41 | eSoccer Game | Hoffenheim (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 12:41 | eSoccer Game | 1. FC Köln (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
