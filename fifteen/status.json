@@ -1,26 +1,20 @@
 {
- "saved_at": "2026-12-18T18:08:21+00:00",
+ "saved_at": "2026-12-18T19:05:34+00:00",
  "series": 51,
  "markets_watched": 28,
- "batch_lookup": false,
- "bets": 83733,
+ "batch_lookup": true,
+ "bets": 83754,
  "open": 0,
  "coinbase_spot": {
-  "XRP": true,
-  "BTC": true,
   "BNB": true,
-  "ZEC": true,
   "ETH": true,
+  "ZEC": true,
+  "BTC": true,
+  "XRP": true,
   "DOGE": true,
-  "SOL": true,
   "NEAR": true,
-  "HYPE": true
+  "HYPE": true,
+  "SOL": true
  },
- "errors": [
-  "2026-12-18T12:41:31+00:00 batch off: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "2026-12-18T12:41:31+00:00 quotes KX5YRRATE15M: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "2026-12-18T13:29:51+00:00 quotes KXETH15M: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "2026-12-18T14:47:15+00:00 refresh KX2YRRATE15M: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "2026-12-18T17:39:29+00:00 quotes KXBRENT15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXBRENT15M&status=open&limit=1000"
- ]
+ "errors": []
 }
