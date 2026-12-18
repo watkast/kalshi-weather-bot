@@ -1,22 +1,21 @@
 {
- "saved_at": "2026-12-18T11:45:10+00:00",
+ "saved_at": "2026-12-18T12:48:22+00:00",
  "series": 51,
  "markets_watched": 27,
- "batch_lookup": true,
- "bets": 83307,
- "open": 7,
+ "batch_lookup": false,
+ "bets": 83327,
+ "open": 0,
  "coinbase_spot": {
-  "ZEC": true,
-  "BTC": true,
-  "HYPE": true,
-  "NEAR": true,
   "XRP": true,
-  "DOGE": true,
-  "ETH": true,
+  "BTC": true,
   "BNB": true,
+  "ZEC": true,
+  "ETH": true,
+  "DOGE": true,
   "SOL": true
  },
  "errors": [
-  "2026-12-18T08:45:05+00:00 settle KXBNB15M-26DEC180345-45: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "2026-12-18T12:41:31+00:00 batch off: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+  "2026-12-18T12:41:31+00:00 quotes KX5YRRATE15M: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
  ]
 }
