@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 18, 1:45 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 18, 1:55 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 95129 | 5014 | 24 (0%) | 1.1% | -$416.10 (-55%) | Hold to the end: -$416.10 (-55%) |
+| 95166 | 5014 | 24 (0%) | 1.1% | -$416.10 (-55%) | Hold to the end: -$416.10 (-55%) |
 
-*In play right now: 58. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 76. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5014 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 90057 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 90076 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,15 +92,15 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 46905 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 46911 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4656 | 13 | 5% | 3% | -74% | -89% | 3 min |
+| eBasketball Game | ✘ | 4657 | 13 | 5% | 3% | -74% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2313 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1485 | 6 | 19% | 9% | -62% | -66% | 24 min |
-| Women's College Basketball Game | partly | 1399 | 5 | 14% | 6% | -67% | -75% | 29 min |
+| Women's College Basketball Game | partly | 1400 | 5 | 14% | 6% | -67% | -75% | 29 min |
 | eFootball Game | ✘ | 1343 | 3 | 3% | 2% | -79% | -95% | 2 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 797 | 5 | 11% | 5% | -41% | -81% | 23 min |
@@ -139,7 +139,7 @@
 | Brasileiro Serie B Game | ✘ | 170 | 1 | 8% | 3% | -45% | -87% | 10 min |
 | Brasileiro Serie A Game | partly | 168 | 1 | 12% | 6% | -44% | -79% | 9 min |
 | Liiga Game | ✘ | 166 | 0 | 0% | 0% | -100% | -100% | 6 min |
-| Eerste Divisie Game | ✘ | 162 | 0 | 10% | 5% | -100% | -83% | 12 min |
+| Eerste Divisie Game | ✘ | 165 | 0 | 10% | 5% | -100% | -82% | 12 min |
 | Serie A Game | ✔ | 161 | 0 | 11% | 6% | -100% | -82% | 12 min |
 | CONCACAF Nations League Game | partly | 156 | 2 | 20% | 8% | +20% | -66% | 20 min |
 | ATP Tennis Match | ✘ | 155 | 0 | 15% | 6% | -100% | -73% | 4 min |
@@ -159,10 +159,10 @@
 | Bundesliga Game | ✔ | 134 | 1 | 15% | 7% | -30% | -74% | 9 min |
 | Polish Ekstraklasa Game | ✘ | 133 | 0 | 12% | 5% | -100% | -79% | 12 min |
 | ATP Challenger Singles Match  | ✘ | 131 | 0 | 11% | 5% | -100% | -80% | 6 min |
+| DEL Game | ✘ | 130 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | NFL Game | ✔ | 130 | 2 | 18% | 7% | +44% | -69% | 10 min |
 | Liga Leumit Game | ✘ | 124 | 0 | 4% | 2% | -100% | -93% | 16 min |
 | Peru Liga 1 Game | ✘ | 124 | 0 | 15% | 6% | -100% | -75% | 14 min |
-| DEL Game | ✘ | 124 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Italy Serie A2 Game | ✘ | 124 | 1 | 2% | 1% | -25% | -97% | 6 min |
 | Turkish Super Lig Game | ✘ | 124 | 0 | 19% | 6% | -100% | -68% | 15 min |
 | EuroCup Basketball Game | ✘ | 123 | 0 | 7% | 5% | -100% | -89% | 11 min |
@@ -199,8 +199,8 @@
 | Belgian Pro League Game | ✘ | 97 | 0 | 13% | 4% | -100% | -77% | 17 min |
 | Scottish Premiership Game | ✘ | 97 | 0 | 8% | 1% | -100% | -86% | 13 min |
 | Serbian SuperLiga Game | ✘ | 97 | 0 | 7% | 2% | -100% | -87% | 16 min |
+| LNB Elite 2 Game | ✘ | 95 | 0 | 2% | 1% | -100% | -96% | 7 min |
 | FIBA Europe Cup Game | ✘ | 95 | 0 | 6% | 3% | -100% | -89% | 11 min |
-| LNB Elite 2 Game | ✘ | 94 | 0 | 2% | 1% | -100% | -96% | 7 min |
 | Israeli Premier League Game | ✘ | 94 | 0 | 6% | 2% | -100% | -89% | 12 min |
 | Thai League 1 Game | ✘ | 92 | 0 | 12% | 5% | -100% | -79% | 15 min |
 | Brazil NBB Basketball Game | ✘ | 91 | 0 | 7% | 3% | -100% | -89% | 18 min |
@@ -278,7 +278,7 @@
 | Slovenia 1. SKL Game | ✘ | 37 | 0 | 3% | 3% | -100% | -95% | 15 min |
 | Singapore Premier League Game | ✘ | 37 | 0 | 11% | 3% | -100% | -81% | 20 min |
 | Japan NPB Game | ✘ | 36 | 0 | 0% | 0% | -100% | -100% | 2 min |
-| Men's Iceland Basketball Premier League Game | ✘ | 34 | 1 | 15% | 9% | +175% | -75% | 9 min |
+| Men's Iceland Basketball Premier League Game | ✘ | 35 | 1 | 14% | 9% | +167% | -75% | 9 min |
 | Dominican Winter League (LIDOM) | ✘ | 33 | 0 | 0% | 0% | -100% | -100% | 51 min |
 | EuroLeague (W) Game | ✘ | 32 | 0 | 6% | 0% | -100% | -89% | 24 min |
 | DFB Pokal Game | ✘ | 32 | 0 | 16% | 6% | -100% | -73% | 18 min |
@@ -411,36 +411,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-18 20:44 | Adriatic ABA Game | KK Bosna Royal Sarajevo | ✘ | — | — | In play | — |
-| 12-18 20:44 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
-| 12-18 20:43 | DEL Game | Krefeld Pinguine | ✘ | — | — | In play | — |
-| 12-18 20:43 | LNB Elite 2 Game | JA Vichy-Clermont | ✘ | — | — | In play | — |
-| 12-18 20:42 | Men's Iceland Basketball Premier League Game | UMF Tindastoll | ✘ | — | — | In play | — |
-| 12-18 20:41 | DEL Game | Nuremberg Ice Tigers | ✘ | — | — | In play | — |
-| 12-18 20:41 | Counter-Strike 2 Game | OLDBOYS- | ✘ | — | — | In play | — |
-| 12-18 20:41 | Counter-Strike 2 Game | BANGARANGA | ✘ | — | — | In play | — |
-| 12-18 20:41 | Eredivisie Game | Tie | ✔ | 84' · WIL 0 - TEL 2 | — | In play | — |
-| 12-18 20:41 | DEL Game | Fischtown Pinguins | ✘ | — | — | In play | — |
-| 12-18 20:41 | Euroleague Game | Bayern Munich | ✘ | — | — | In play | — |
-| 12-18 20:40 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
-| 12-18 20:40 | eFootball Game | Denver (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:39 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 20:39 | Eerste Divisie Game | Emmen | ✘ | — | — | In play | — |
-| 12-18 20:39 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
-| 12-18 20:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 20:37 | Women's College Basketball Game | Hampton | ✘ | — | — | In play | — |
-| 12-18 20:37 | eSoccer Game | Manchester City (Mordor) | ✘ | — | — | In play | — |
-| 12-18 20:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 20:37 | BNXT League Game | Union Mons-Hainaut | ✘ | — | — | In play | — |
-| 12-18 20:37 | France National Division 1 Game | BC Orchies | ✘ | — | — | In play | — |
-| 12-18 20:37 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | — | In play | — |
-| 12-18 20:35 | Euroleague Game | Besiktas JK | ✘ | — | — | In play | — |
-| 12-18 20:35 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
-| 12-18 20:34 | DEL Game | Schwenninger Wild Wings | ✘ | — | — | In play | — |
-| 12-18 20:33 | France National Division 1 Game | Val de Seine Basket | ✘ | — | — | In play | — |
-| 12-18 20:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:32 | eSoccer Game | Flamengo (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:31 | Counter-Strike 2 Game | fish123 | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 20:55 | National League Game | Genève Servette | ✘ | — | — | In play | — |
+| 12-18 20:54 | France National Division 1 Game | Besançon Avenir Comtois | ✘ | — | — | In play | — |
+| 12-18 20:54 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
+| 12-18 20:54 | National League Game | EHC Kloten | ✘ | — | — | In play | — |
+| 12-18 20:53 | ITF Women's Singles Match | Luisa Hrda | ✘ | — | — | In play | — |
+| 12-18 20:53 | Coupe de France Game | Red Star | ✘ | — | — | In play | — |
+| 12-18 20:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 20:53 | Counter-Strike 2 Game | Envy | ✘ | — | — | In play | — |
+| 12-18 20:52 | National League Game | HC Lausanne | ✘ | — | — | In play | — |
+| 12-18 20:52 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
+| 12-18 20:52 | Belgium Challenger Pro League Game | Maasmechelen | ✘ | — | — | In play | — |
+| 12-18 20:51 | Belgium Challenger Pro League Game | Virton | ✘ | — | — | In play | — |
+| 12-18 20:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 20:51 | Counter-Strike 2 Game | FC Famalicao Esports | ✘ | — | — | In play | — |
+| 12-18 20:51 | Bundesliga Basketball Game | Hamburg Towers | ✘ | — | — | In play | — |
+| 12-18 20:51 | eBasketball Game | New York Knicks (Tyler) | ✘ | — | — | In play | — |
+| 12-18 20:50 | LNB Elite 2 Game | Ada Blois Basket 41 | ✘ | — | — | In play | — |
+| 12-18 20:50 | LNB Elite 2 Game | Champagne Basketball | ✘ | — | — | In play | — |
+| 12-18 20:50 | Serie C Game | Altamura | ✘ | — | — | In play | — |
+| 12-18 20:50 | NHL Game | Ottawa | ✔ | 2:55 - 3rd · CHI 3 - OTT 1 | — | In play | — |
+| 12-18 20:50 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
+| 12-18 20:50 | Eerste Divisie Game | Dordrecht | ✘ | — | — | In play | — |
+| 12-18 20:50 | eSoccer Game | Benfica (Mordor) | ✘ | — | — | In play | — |
+| 12-18 20:50 | Eerste Divisie Game | Den Bosch | ✘ | — | — | In play | — |
+| 12-18 20:49 | Eerste Divisie Game | Volendam | ✘ | — | — | In play | — |
+| 12-18 20:49 | France National Division 1 Game | Etoile Angers Basket | ✘ | — | — | In play | — |
+| 12-18 20:49 | DEL Game | Lowen Frankfurt | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 20:48 | Belgium Challenger Pro League Game | Tie | ✘ | — | — | In play | — |
+| 12-18 20:47 | Eerste Divisie Game | Jong Eindhoven | ✘ | — | — | In play | — |
+| 12-18 20:47 | Eerste Divisie Game | Jong AZ Alkmaar | ✘ | — | — | In play | — |
 
 ## Raw data
 
