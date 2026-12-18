@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 18, 1:34 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 18, 1:45 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 95104 | 5014 | 24 (0%) | 1.1% | -$416.10 (-55%) | Hold to the end: -$416.10 (-55%) |
+| 95129 | 5014 | 24 (0%) | 1.1% | -$416.10 (-55%) | Hold to the end: -$416.10 (-55%) |
 
-*In play right now: 44. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 58. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5014 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 90046 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 90057 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,16 +92,16 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 46897 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 46905 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4656 | 13 | 5% | 3% | -74% | -89% | 3 min |
-| Counter-Strike 2 Game | ✘ | 2312 | 4 | 6% | 3% | -84% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2313 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1485 | 6 | 19% | 9% | -62% | -66% | 24 min |
 | Women's College Basketball Game | partly | 1399 | 5 | 14% | 6% | -67% | -75% | 29 min |
-| eFootball Game | ✘ | 1342 | 3 | 3% | 2% | -79% | -95% | 2 min |
+| eFootball Game | ✘ | 1343 | 3 | 3% | 2% | -79% | -95% | 2 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 797 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Darts Match | ✘ | 601 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -174,7 +174,7 @@
 | Eliteserien Game | ✘ | 117 | 0 | 15% | 4% | -100% | -73% | 16 min |
 | Chinese Basketball Association Game  | ✘ | 116 | 0 | 9% | 3% | -100% | -85% | 10 min |
 | Eredivisie Game | ✔ | 116 | 1 | 11% | 7% | -20% | -81% | 5 min |
-| Euroleague Game | ✘ | 114 | 0 | 20% | 6% | -100% | -65% | 12 min |
+| Euroleague Game | ✘ | 115 | 0 | 20% | 6% | -100% | -65% | 12 min |
 | SHL Game | ✘ | 114 | 0 | 3% | 2% | -100% | -95% | 6 min |
 | Saudi Pro League Game | ✘ | 114 | 3 | 17% | 11% | +146% | -71% | 13 min |
 | Ligue 2 Game | ✘ | 114 | 0 | 8% | 4% | -100% | -86% | 11 min |
@@ -411,36 +411,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-18 20:44 | Adriatic ABA Game | KK Bosna Royal Sarajevo | ✘ | — | — | In play | — |
+| 12-18 20:44 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
+| 12-18 20:43 | DEL Game | Krefeld Pinguine | ✘ | — | — | In play | — |
+| 12-18 20:43 | LNB Elite 2 Game | JA Vichy-Clermont | ✘ | — | — | In play | — |
+| 12-18 20:42 | Men's Iceland Basketball Premier League Game | UMF Tindastoll | ✘ | — | — | In play | — |
+| 12-18 20:41 | DEL Game | Nuremberg Ice Tigers | ✘ | — | — | In play | — |
+| 12-18 20:41 | Counter-Strike 2 Game | OLDBOYS- | ✘ | — | — | In play | — |
+| 12-18 20:41 | Counter-Strike 2 Game | BANGARANGA | ✘ | — | — | In play | — |
+| 12-18 20:41 | Eredivisie Game | Tie | ✔ | 84' · WIL 0 - TEL 2 | — | In play | — |
+| 12-18 20:41 | DEL Game | Fischtown Pinguins | ✘ | — | — | In play | — |
+| 12-18 20:41 | Euroleague Game | Bayern Munich | ✘ | — | — | In play | — |
+| 12-18 20:40 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
+| 12-18 20:40 | eFootball Game | Denver (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 20:39 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 20:39 | Eerste Divisie Game | Emmen | ✘ | — | — | In play | — |
+| 12-18 20:39 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
+| 12-18 20:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 20:37 | Women's College Basketball Game | Hampton | ✘ | — | — | In play | — |
+| 12-18 20:37 | eSoccer Game | Manchester City (Mordor) | ✘ | — | — | In play | — |
+| 12-18 20:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 20:37 | BNXT League Game | Union Mons-Hainaut | ✘ | — | — | In play | — |
+| 12-18 20:37 | France National Division 1 Game | BC Orchies | ✘ | — | — | In play | — |
+| 12-18 20:37 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | — | In play | — |
+| 12-18 20:35 | Euroleague Game | Besiktas JK | ✘ | — | — | In play | — |
+| 12-18 20:35 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
 | 12-18 20:34 | DEL Game | Schwenninger Wild Wings | ✘ | — | — | In play | — |
 | 12-18 20:33 | France National Division 1 Game | Val de Seine Basket | ✘ | — | — | In play | — |
-| 12-18 20:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 20:32 | eSoccer Game | Flamengo (Bradley) | ✘ | — | — | In play | — |
-| 12-18 20:31 | Counter-Strike 2 Game | fish123 | ✘ | — | — | In play | — |
-| 12-18 20:29 | Serie A Game | Tie | ✔ | 42' · INT 2 - LEC 0 | — | In play | — |
-| 12-18 20:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 20:29 | eSoccer Game | Boca Juniors (Vini) | ✘ | — | — | In play | — |
-| 12-18 20:29 | Euroleague Game | KK Partizan Belgrade | ✘ | — | — | In play | — |
-| 12-18 20:28 | Eerste Divisie Game | De Graafschap | ✘ | — | — | In play | — |
-| 12-18 20:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 20:27 | Coupe de France Game | Tie | ✘ | — | — | In play | — |
-| 12-18 20:26 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
-| 12-18 20:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 20:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:22 | eSoccer Game | FC Bayern (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:22 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
-| 12-18 20:19 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
-| 12-18 20:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:19 | eSoccer Game | Boca Juniors (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:19 | Serie C Game | Grosseto | ✘ | — | — | In play | — |
-| 12-18 20:19 | Eerste Divisie Game | Maastricht | ✘ | — | — | In play | — |
-| 12-18 20:18 | LNB Elite 2 Game | Basket Le Havre | ✘ | — | — | In play | — |
-| 12-18 20:17 | eBasketball Game | Brooklyn Nets (Devin) | ✘ | — | 10¢ | ❌ Lost | -$0.15 |
-| 12-18 20:13 | Counter-Strike 2 Game | Borealis | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:13 | eFootball Game | Detroit (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:11 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:11 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:10 | eSoccer Game | Real Madrid (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:10 | eSoccer Game | Liverpool (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 20:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 20:32 | eSoccer Game | Flamengo (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 20:31 | Counter-Strike 2 Game | fish123 | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
