@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 18, 2:36 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 18, 2:46 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 94342 | 5006 | 24 (0%) | 1.1% | -$414.90 (-55%) | Hold to the end: -$414.90 (-55%) |
+| 94354 | 5006 | 24 (0%) | 1.1% | -$414.90 (-55%) | Hold to the end: -$414.90 (-55%) |
 
-*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5006 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 89313 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 89319 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 46466 | 51 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 46470 | 51 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4612 | 12 | 5% | 3% | -76% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2293 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -105,7 +105,7 @@
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 796 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Darts Match | ✘ | 581 | 0 | 0% | 0% | -100% | -100% | 7 min |
-| Dota 2 Game | ✘ | 567 | 1 | 1% | 1% | -84% | -98% | 31 min |
+| Dota 2 Game | ✘ | 569 | 1 | 1% | 1% | -84% | -98% | 31 min |
 | Serie C Game | ✘ | 555 | 2 | 5% | 3% | -66% | -91% | 8 min |
 | Men's T20 Cricket Match | ✘ | 526 | 2 | 15% | 7% | -65% | -75% | 27 min |
 | Women's College Volleyball Match | ✘ | 497 | 2 | 3% | 2% | -62% | -94% | 56 min |
@@ -411,15 +411,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-18 09:35 | eSoccer Game | Nantes (Moana) | ✘ | — | — | In play | — |
-| 12-18 09:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 09:33 | eSoccer Game | RC Lens (Florie) | ✘ | — | — | In play | — |
-| 12-18 09:33 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | — | In play | — |
+| 12-18 09:46 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | — | In play | — |
+| 12-18 09:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 09:43 | Counter-Strike 2 Game | Argentina | ✘ | — | — | In play | — |
+| 12-18 09:43 | Counter-Strike 2 Game | Stallions | ✘ | — | — | In play | — |
+| 12-18 09:42 | Mobile Legends Bang Bang Game | Leon Esports TH | ✘ | — | — | In play | — |
+| 12-18 09:41 | eSoccer Game | Arsenal (Kylian) | ✘ | — | — | In play | — |
+| 12-18 09:41 | eSoccer Game | Slavia Praha (Pedri) | ✘ | — | — | In play | — |
+| 12-18 09:41 | eSoccer Game | Juventus (Danny) | ✘ | — | — | In play | — |
+| 12-18 09:41 | eSoccer Game | Real Madrid (Frenkie) | ✘ | — | — | In play | — |
+| 12-18 09:40 | eBasketball Game | Los Angeles Lakers (IceKimi) | ✘ | — | — | In play | — |
+| 12-18 09:40 | Men's T20 Cricket Match | Maldives | ✘ | — | — | In play | — |
+| 12-18 09:37 | eBasketball Game | Brooklyn Nets (Gavi) | ✘ | — | — | In play | — |
+| 12-18 09:35 | eSoccer Game | Nantes (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 09:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 09:33 | eSoccer Game | RC Lens (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 09:33 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 09:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 09:27 | eSoccer Game | Real Madrid (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 09:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 09:26 | eSoccer Game | RCD Mallorca (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 09:25 | Dota 2 Game | Argentina | ✘ | — | — | In play | — |
+| 12-18 09:25 | Dota 2 Game | Argentina | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 09:25 | eFootball Game | San Francisco (Shade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 09:22 | Men's T20 Cricket Match | Azad Jammu & Kashmir Jaguars | ✘ | — | — | In play | — |
 | 12-18 09:22 | eSoccer Game | Olympique de Marseille (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -429,18 +441,6 @@
 | 12-18 09:19 | eSoccer Game | RC Lens (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 09:19 | eSoccer Game | Paris Saint-Germain (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 09:16 | Counter-Strike 2 Game | Iraq | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 09:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 09:13 | eSoccer Game | Real Madrid (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 09:13 | eBasketball Game | Brooklyn Nets (Miles) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 09:11 | eBasketball Game | New York Knicks (Jason) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 09:11 | eSoccer Game | Real Sociedad (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 09:11 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 09:09 | eSoccer Game | Paris Saint-Germain (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 09:09 | eSoccer Game | Strasbourg (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 09:07 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 09:06 | eSoccer Game | Montpellier (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 09:05 | Dota 2 Game | Iran | ✘ | — | — | In play | — |
-| 12-18 09:05 | eSoccer Game | Paris Saint-Germain (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
