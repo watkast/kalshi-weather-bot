@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 17, 8:54 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 17, 9:05 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 94030 | 5001 | 24 (0%) | 1.1% | -$414.15 (-55%) | Hold to the end: -$414.15 (-55%) |
+| 94039 | 5001 | 24 (0%) | 1.1% | -$414.15 (-55%) | Hold to the end: -$414.15 (-55%) |
 
-*In play right now: 33. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5001 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 88996 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 89006 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,16 +92,16 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 46232 | 51 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 46240 | 51 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4591 | 12 | 5% | 3% | -76% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2283 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
-| Men's College Basketball Game | partly | 1478 | 6 | 19% | 9% | -62% | -66% | 24 min |
+| Men's College Basketball Game | partly | 1479 | 6 | 19% | 9% | -62% | -66% | 24 min |
 | Women's College Basketball Game | partly | 1391 | 5 | 14% | 6% | -66% | -75% | 29 min |
-| eFootball Game | ✘ | 1309 | 3 | 3% | 2% | -79% | -95% | 2 min |
+| eFootball Game | ✘ | 1310 | 3 | 3% | 2% | -79% | -95% | 2 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 796 | 5 | 11% | 5% | -41% | -81% | 23 min |
 | Darts Match | ✘ | 581 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -411,17 +411,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-18 04:04 | eSoccer Game | Dortmund (Luis) | ✘ | — | — | In play | — |
+| 12-18 04:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 04:01 | eSoccer Game | England (Mei) | ✘ | — | — | In play | — |
+| 12-18 04:01 | Women's College Volleyball Match | Wisconsin | ✘ | — | — | In play | — |
+| 12-18 04:00 | eSoccer Game | United States (Lotta) | ✘ | — | — | In play | — |
+| 12-18 04:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 03:56 | eSoccer Game | Crystal Palace (Ryft) | ✘ | — | — | In play | — |
+| 12-18 03:56 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 03:55 | eFootball Game | Seattle (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 03:53 | Counter-Strike 2 Game | FLOW STATE | ✘ | — | — | In play | — |
-| 12-18 03:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 03:53 | eSoccer Game | FSV Mainz 05 (Hector) | ✘ | — | — | In play | — |
-| 12-18 03:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 03:51 | eSoccer Game | 1. FC Köln (Endrick) | ✘ | — | — | In play | — |
-| 12-18 03:49 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
-| 12-18 03:49 | eSoccer Game | England (Mei) | ✘ | — | — | In play | — |
+| 12-18 03:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 03:53 | eSoccer Game | FSV Mainz 05 (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 03:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 03:51 | eSoccer Game | 1. FC Köln (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 03:49 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 03:49 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 03:46 | Dota 2 Game | Egypt | ✘ | — | — | In play | — |
-| 12-18 03:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 03:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 03:46 | eBasketball Game | Denver Nuggets (Bryce) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 03:45 | eSoccer Game | United States (Demi) | ✘ | — | — | In play | — |
+| 12-18 03:45 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 03:45 | Women's ODI Cricket Match | Bangladesh | ✘ | — | — | In play | — |
 | 12-18 03:42 | eSoccer Game | Manchester Utd (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 03:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -432,15 +441,6 @@
 | 12-18 03:38 | eSoccer Game | FSV Mainz 05 (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 03:37 | eSoccer Game | Leverkusen (Luis) | ✘ | — | 13¢ | ❌ Lost | -$0.15 |
 | 12-18 03:35 | Counter-Strike 2 Game | Egypt | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 03:35 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 03:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 03:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 03:33 | Counter-Strike 2 Game | Iraq | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 03:33 | eSoccer Game | Spain (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 03:31 | Counter-Strike 2 Game | The Milkmen | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 03:26 | ITF Women's Singles Match | Gyeong Seo Lee | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 03:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 03:26 | eSoccer Game | Crystal Palace (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
