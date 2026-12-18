@@ -1,10 +1,10 @@
 {
- "saved_at": "2026-12-18T13:19:40+00:00",
+ "saved_at": "2026-12-18T13:30:12+00:00",
  "series": 51,
- "markets_watched": 27,
+ "markets_watched": 24,
  "batch_lookup": false,
- "bets": 83366,
- "open": 0,
+ "bets": 83385,
+ "open": 18,
  "coinbase_spot": {
   "XRP": true,
   "BTC": true,
@@ -18,6 +18,7 @@
  },
  "errors": [
   "2026-12-18T12:41:31+00:00 batch off: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "2026-12-18T12:41:31+00:00 quotes KX5YRRATE15M: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  "2026-12-18T12:41:31+00:00 quotes KX5YRRATE15M: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+  "2026-12-18T13:29:51+00:00 quotes KXETH15M: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
  ]
 }
