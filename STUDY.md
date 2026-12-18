@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 18, 1:24 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 18, 1:34 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 95090 | 5014 | 24 (0%) | 1.1% | -$416.10 (-55%) | Hold to the end: -$416.10 (-55%) |
+| 95104 | 5014 | 24 (0%) | 1.1% | -$416.10 (-55%) | Hold to the end: -$416.10 (-55%) |
 
-*In play right now: 37. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 44. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5014 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 90039 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 90046 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,10 +92,10 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 46893 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 46897 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4655 | 13 | 5% | 3% | -74% | -89% | 3 min |
-| Counter-Strike 2 Game | ✘ | 2311 | 4 | 6% | 3% | -84% | -90% | 12 min |
+| eBasketball Game | ✘ | 4656 | 13 | 5% | 3% | -74% | -89% | 3 min |
+| Counter-Strike 2 Game | ✘ | 2312 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
@@ -158,8 +158,8 @@
 | Men's ODI Cricket Match | ✘ | 138 | 3 | 19% | 8% | +103% | -67% | 57 min |
 | Bundesliga Game | ✔ | 134 | 1 | 15% | 7% | -30% | -74% | 9 min |
 | Polish Ekstraklasa Game | ✘ | 133 | 0 | 12% | 5% | -100% | -79% | 12 min |
+| ATP Challenger Singles Match  | ✘ | 131 | 0 | 11% | 5% | -100% | -80% | 6 min |
 | NFL Game | ✔ | 130 | 2 | 18% | 7% | +44% | -69% | 10 min |
-| ATP Challenger Singles Match  | ✘ | 130 | 0 | 11% | 4% | -100% | -81% | 6 min |
 | Liga Leumit Game | ✘ | 124 | 0 | 4% | 2% | -100% | -93% | 16 min |
 | Peru Liga 1 Game | ✘ | 124 | 0 | 15% | 6% | -100% | -75% | 14 min |
 | DEL Game | ✘ | 124 | 0 | 0% | 0% | -100% | -100% | 5 min |
@@ -411,36 +411,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-18 20:23 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 20:22 | eSoccer Game | FC Bayern (Mantis) | ✘ | — | — | In play | — |
+| 12-18 20:34 | DEL Game | Schwenninger Wild Wings | ✘ | — | — | In play | — |
+| 12-18 20:33 | France National Division 1 Game | Val de Seine Basket | ✘ | — | — | In play | — |
+| 12-18 20:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 20:32 | eSoccer Game | Flamengo (Bradley) | ✘ | — | — | In play | — |
+| 12-18 20:31 | Counter-Strike 2 Game | fish123 | ✘ | — | — | In play | — |
+| 12-18 20:29 | Serie A Game | Tie | ✔ | 42' · INT 2 - LEC 0 | — | In play | — |
+| 12-18 20:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 20:29 | eSoccer Game | Boca Juniors (Vini) | ✘ | — | — | In play | — |
+| 12-18 20:29 | Euroleague Game | KK Partizan Belgrade | ✘ | — | — | In play | — |
+| 12-18 20:28 | Eerste Divisie Game | De Graafschap | ✘ | — | — | In play | — |
+| 12-18 20:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 20:27 | Coupe de France Game | Tie | ✘ | — | — | In play | — |
+| 12-18 20:26 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
+| 12-18 20:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 20:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 20:22 | eSoccer Game | FC Bayern (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 20:22 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
 | 12-18 20:19 | Eerste Divisie Game | Tie | ✘ | — | — | In play | — |
-| 12-18 20:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 20:19 | eSoccer Game | Boca Juniors (Luis) | ✘ | — | — | In play | — |
+| 12-18 20:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 20:19 | eSoccer Game | Boca Juniors (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 20:19 | Serie C Game | Grosseto | ✘ | — | — | In play | — |
 | 12-18 20:19 | Eerste Divisie Game | Maastricht | ✘ | — | — | In play | — |
 | 12-18 20:18 | LNB Elite 2 Game | Basket Le Havre | ✘ | — | — | In play | — |
-| 12-18 20:17 | eBasketball Game | Brooklyn Nets (Devin) | ✘ | — | — | In play | — |
-| 12-18 20:13 | Counter-Strike 2 Game | Borealis | ✘ | — | — | In play | — |
+| 12-18 20:17 | eBasketball Game | Brooklyn Nets (Devin) | ✘ | — | 10¢ | ❌ Lost | -$0.15 |
+| 12-18 20:13 | Counter-Strike 2 Game | Borealis | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 20:13 | eFootball Game | Detroit (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 20:11 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 20:11 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 20:10 | eSoccer Game | Real Madrid (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 20:10 | eSoccer Game | Liverpool (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:07 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:07 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:07 | Eredivisie Game | Willem II | ✔ | 50' · WIL 0 - TEL 2 | — | In play | — |
-| 12-18 20:07 | Coupe de France Game | Std. Bordelais | ✘ | — | — | In play | — |
-| 12-18 20:06 | Eerste Divisie Game | Roda | ✘ | — | — | In play | — |
-| 12-18 20:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:05 | eSoccer Game | Universitario (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:05 | Serie C Game | Picerno | ✘ | — | — | In play | — |
-| 12-18 20:05 | eSoccer Game | River Plate (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:04 | Darts Match | Mickey Mansell | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:04 | Serie A Game | Lecce | ✔ | 17' · INT 2 - LEC 0 | — | In play | — |
-| 12-18 20:04 | Sweden SBL Game | Jamtland Basket | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 20:03 | Coupe de France Game | Tie | ✘ | — | — | In play | — |
 
 ## Raw data
 
