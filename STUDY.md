@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 18, 3:52 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 18, 4:02 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 95327 | 5024 | 24 (0%) | 1.1% | -$417.60 (-55%) | Hold to the end: -$417.60 (-55%) |
+| 95334 | 5024 | 24 (0%) | 1.1% | -$417.60 (-55%) | Hold to the end: -$417.60 (-55%) |
 
-*In play right now: 33. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5024 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 90270 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 90282 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 46987 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 46997 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4665 | 13 | 5% | 3% | -74% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2320 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -101,10 +101,10 @@
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1487 | 6 | 19% | 9% | -62% | -66% | 24 min |
 | Women's College Basketball Game | partly | 1400 | 5 | 14% | 6% | -67% | -75% | 29 min |
-| eFootball Game | ✘ | 1347 | 3 | 3% | 2% | -79% | -95% | 2 min |
+| eFootball Game | ✘ | 1348 | 3 | 3% | 2% | -79% | -95% | 2 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 797 | 5 | 11% | 5% | -41% | -81% | 23 min |
-| Darts Match | ✘ | 605 | 0 | 0% | 0% | -100% | -100% | 7 min |
+| Darts Match | ✘ | 606 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Dota 2 Game | ✘ | 576 | 1 | 2% | 1% | -84% | -97% | 31 min |
 | Serie C Game | ✘ | 565 | 2 | 5% | 3% | -67% | -90% | 8 min |
 | Men's T20 Cricket Match | ✘ | 533 | 2 | 14% | 7% | -65% | -75% | 28 min |
@@ -411,17 +411,24 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-18 22:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 22:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 22:50 | eSoccer Game | São Paulo (Hector) | ✘ | — | — | In play | — |
-| 12-18 22:49 | Darts Match | Wen Lihao | ✘ | — | — | In play | — |
-| 12-18 22:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 22:48 | eSoccer Game | Real Sociedad (Echo) | ✘ | — | — | In play | — |
-| 12-18 22:47 | eSoccer Game | Botafogo (Luis) | ✘ | — | — | In play | — |
-| 12-18 22:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 22:46 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
-| 12-18 22:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 22:44 | eSoccer Game | Paris Saint-Germain (Millie) | ✘ | — | — | In play | — |
+| 12-18 23:01 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
+| 12-18 23:01 | Men's College Basketball Game | Missouri | ✔ | 7:52 - 1st · MIZ 10 - IU 30 | — | In play | — |
+| 12-18 23:00 | eSoccer Game | Montpellier (Trinity) | ✘ | — | — | In play | — |
+| 12-18 22:58 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 22:58 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | — | In play | — |
+| 12-18 22:54 | eFootball Game | Kansas City (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 22:54 | Darts Match | Sophie McKinlay | ✘ | — | — | In play | — |
+| 12-18 22:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 22:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 22:50 | eSoccer Game | São Paulo (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 22:49 | Darts Match | Wen Lihao | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 22:48 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 22:48 | eSoccer Game | Real Sociedad (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 22:47 | eSoccer Game | Botafogo (Luis) | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
+| 12-18 22:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 22:46 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 22:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 22:44 | eSoccer Game | Paris Saint-Germain (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 22:40 | Darts Match | Robyn Byrne | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 22:40 | Counter-Strike 2 Game | BBL | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 22:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -434,13 +441,6 @@
 | 12-18 22:32 | eSoccer Game | São Paulo (Vini) | ✘ | — | 8¢ | ❌ Lost | -$0.15 |
 | 12-18 22:32 | eBasketball Game | Indiana Pacers (Brandon) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
 | 12-18 22:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 22:31 | Women's College Basketball Game | Howard | ✘ | — | — | In play | — |
-| 12-18 22:30 | eSoccer Game | Paris Saint-Germain (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 22:28 | Dota 2 Game | Avice Team | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 22:28 | Men's College Basketball Game | Toccoa Falls | ✘ | — | — | In play | — |
-| 12-18 22:28 | eFootball Game | Chicago (Joey) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 22:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 22:23 | eSoccer Game | Universitario (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
