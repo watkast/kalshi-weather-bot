@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 18, 12:40 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 18, 12:51 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 94233 | 5006 | 24 (0%) | 1.1% | -$414.90 (-55%) | Hold to the end: -$414.90 (-55%) |
+| 94241 | 5006 | 24 (0%) | 1.1% | -$414.90 (-55%) | Hold to the end: -$414.90 (-55%) |
 
 *In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5006 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 89207 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 89215 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,10 +92,10 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 46382 | 51 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 46388 | 51 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4604 | 12 | 5% | 3% | -76% | -89% | 3 min |
-| Counter-Strike 2 Game | ✘ | 2291 | 4 | 6% | 3% | -84% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2292 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
@@ -202,8 +202,8 @@
 | LNB Elite 2 Game | ✘ | 94 | 0 | 2% | 1% | -100% | -96% | 7 min |
 | Thai League 1 Game | ✘ | 92 | 0 | 12% | 5% | -100% | -79% | 15 min |
 | Israeli Premier League Game | ✘ | 92 | 0 | 7% | 2% | -100% | -89% | 13 min |
+| Mobile Legends Bang Bang Game | ✘ | 91 | 0 | 0% | 0% | -100% | -100% | 4 min |
 | Brazil NBB Basketball Game | ✘ | 91 | 0 | 7% | 3% | -100% | -89% | 18 min |
-| Mobile Legends Bang Bang Game | ✘ | 90 | 0 | 0% | 0% | -100% | -100% | 4 min |
 | China League 1 Game | ✘ | 89 | 0 | 9% | 4% | -100% | -84% | 12 min |
 | EFL League Two Game | ✔ | 89 | 0 | 10% | 6% | -100% | -82% | 7 min |
 | Korea K League Game | ✘ | 88 | 1 | 14% | 6% | +6% | -76% | 9 min |
@@ -411,12 +411,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-18 07:38 | Mobile Legends Bang Bang Game | Leon Esports TH | ✘ | — | — | In play | — |
-| 12-18 07:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 07:37 | eSoccer Game | Getafe CF (Danny) | ✘ | — | — | In play | — |
-| 12-18 07:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 07:36 | eSoccer Game | RC Celta (Kylian) | ✘ | — | — | In play | — |
-| 12-18 07:32 | Counter-Strike 2 Game | FlyQuest | ✘ | — | — | In play | — |
+| 12-18 07:51 | eSoccer Game | RC Celta (Kylian) | ✘ | — | — | In play | — |
+| 12-18 07:49 | eBasketball Game | New Orleans Pelicans (Jason) | ✘ | — | — | In play | — |
+| 12-18 07:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 07:44 | eSoccer Game | Spurs (Kitana) | ✘ | — | — | In play | — |
+| 12-18 07:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 07:43 | eSoccer Game | AS Monaco (Arkon) | ✘ | — | — | In play | — |
+| 12-18 07:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 07:42 | eSoccer Game | Arsenal (Mia) | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
+| 12-18 07:38 | Mobile Legends Bang Bang Game | Leon Esports TH | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 07:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 07:37 | eSoccer Game | Getafe CF (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 07:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 07:36 | eSoccer Game | RC Celta (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 07:32 | Counter-Strike 2 Game | FlyQuest | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 07:31 | eFootball Game | Buffalo (Ghost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 07:31 | eSoccer Game | Stade Brestois 29 (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 07:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -433,14 +441,6 @@
 | 12-18 07:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 07:13 | eSoccer Game | Spurs (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 07:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 07:13 | eSoccer Game | Chelsea (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 07:03 | eSoccer Game | Manchester City (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 07:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 07:03 | eSoccer Game | AS Monaco (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 07:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 07:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 07:00 | eFootball Game | Baltimore (Shade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 06:59 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
