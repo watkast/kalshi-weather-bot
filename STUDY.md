@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 17, 11:53 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 18, 12:03 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 94203 | 5006 | 24 (0%) | 1.1% | -$414.90 (-55%) | Hold to the end: -$414.90 (-55%) |
+| 94210 | 5006 | 24 (0%) | 1.1% | -$414.90 (-55%) | Hold to the end: -$414.90 (-55%) |
 
-*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 22. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5006 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 89169 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 89182 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,10 +92,10 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 46352 | 51 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 46362 | 51 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4602 | 12 | 5% | 3% | -76% | -89% | 3 min |
-| Counter-Strike 2 Game | ✘ | 2289 | 4 | 6% | 3% | -84% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2291 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
@@ -107,7 +107,7 @@
 | Darts Match | ✘ | 581 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Dota 2 Game | ✘ | 567 | 1 | 1% | 1% | -84% | -98% | 31 min |
 | Serie C Game | ✘ | 555 | 2 | 5% | 3% | -66% | -91% | 8 min |
-| Men's T20 Cricket Match | ✘ | 525 | 2 | 15% | 7% | -64% | -75% | 27 min |
+| Men's T20 Cricket Match | ✘ | 526 | 2 | 15% | 7% | -65% | -75% | 27 min |
 | Women's College Volleyball Match | ✘ | 497 | 2 | 3% | 2% | -62% | -94% | 56 min |
 | NHL Game | ✔ | 458 | 4 | 15% | 8% | -18% | -75% | 5 min |
 | AHL Game | ✘ | 390 | 0 | 4% | 2% | -100% | -93% | 6 min |
@@ -411,18 +411,25 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-18 06:52 | eSoccer Game | Girona (Bradley) | ✘ | — | — | In play | — |
-| 12-18 06:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 06:52 | eSoccer Game | RC Celta (Castle) | ✘ | — | — | In play | — |
-| 12-18 06:51 | eSoccer Game | FC Barcelona (Luis) | ✘ | — | — | In play | — |
-| 12-18 06:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 06:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 06:49 | eSoccer Game | Stade Brestois 29 (Krocs) | ✘ | — | — | In play | — |
-| 12-18 06:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 06:48 | eSoccer Game | Everton (Moana) | ✘ | — | — | In play | — |
-| 12-18 06:47 | Counter-Strike 2 Game | Mongolia | ✘ | — | — | In play | — |
-| 12-18 06:46 | eSoccer Game | Arsenal (Mia) | ✘ | — | — | In play | — |
-| 12-18 06:40 | Men's T20 Cricket Match | Maldives | ✘ | — | — | In play | — |
+| 12-18 07:03 | eSoccer Game | Manchester City (Maddy) | ✘ | — | — | In play | — |
+| 12-18 07:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 07:03 | eSoccer Game | AS Monaco (Arkon) | ✘ | — | — | In play | — |
+| 12-18 07:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 07:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 07:00 | eFootball Game | Baltimore (Shade) | ✘ | — | — | In play | — |
+| 12-18 06:59 | eSoccer Game | Arsenal (Mia) | ✘ | — | — | In play | — |
+| 12-18 06:52 | eSoccer Game | Girona (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 06:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 06:52 | eSoccer Game | RC Celta (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 06:51 | eSoccer Game | FC Barcelona (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 06:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 06:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 06:49 | eSoccer Game | Stade Brestois 29 (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 06:48 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 06:48 | eSoccer Game | Everton (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 06:47 | Counter-Strike 2 Game | Mongolia | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 06:46 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 06:40 | Men's T20 Cricket Match | Maldives | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 06:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 06:37 | eSoccer Game | Getafe CF (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 06:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -434,13 +441,6 @@
 | 12-18 06:32 | eSoccer Game | Rennes (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 06:32 | Mobile Legends Bang Bang Game | Tenacity | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 06:24 | eSoccer Game | RC Celta (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 06:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 06:23 | Counter-Strike 2 Game | South Africa | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 06:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 06:23 | eSoccer Game | Girona (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 06:22 | eSoccer Game | Nantes (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 06:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 06:21 | Counter-Strike 2 Game | Australia | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
