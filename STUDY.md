@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 18, 12:14 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 18, 12:25 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 94214 | 5006 | 24 (0%) | 1.1% | -$414.90 (-55%) | Hold to the end: -$414.90 (-55%) |
+| 94222 | 5006 | 24 (0%) | 1.1% | -$414.90 (-55%) | Hold to the end: -$414.90 (-55%) |
 
-*In play right now: 19. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5006 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 89189 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 89190 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -153,8 +153,8 @@
 | UEFA Conference League Game | partly | 144 | 0 | 12% | 7% | -100% | -78% | 13 min |
 | La Liga Game | ✔ | 141 | 0 | 16% | 9% | -100% | -72% | 8 min |
 | National League Game | ✘ | 139 | 1 | 1% | 1% | -33% | -99% | 6 min |
+| Men's ODI Cricket Match | ✘ | 137 | 3 | 18% | 7% | +104% | -68% | 56 min |
 | TFF 1. Lig Game | ✘ | 137 | 0 | 10% | 5% | -100% | -82% | 12 min |
-| Men's ODI Cricket Match | ✘ | 136 | 3 | 18% | 7% | +106% | -69% | 56 min |
 | ELH Game | ✘ | 135 | 0 | 1% | 1% | -100% | -99% | 5 min |
 | Bundesliga Game | ✔ | 134 | 1 | 15% | 7% | -30% | -74% | 9 min |
 | Polish Ekstraklasa Game | ✘ | 133 | 0 | 12% | 5% | -100% | -79% | 12 min |
@@ -411,6 +411,14 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-18 07:23 | eSoccer Game | FC Barcelona (Declan) | ✘ | — | — | In play | — |
+| 12-18 07:23 | eSoccer Game | RC Celta (Pedri) | ✘ | — | — | In play | — |
+| 12-18 07:23 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 07:22 | eSoccer Game | Girona (Rooney) | ✘ | — | — | In play | — |
+| 12-18 07:20 | eBasketball Game | New Orleans Pelicans (Jason) | ✘ | — | — | In play | — |
+| 12-18 07:19 | eBasketball Game | Dallas Mavericks (Gavi) | ✘ | — | — | In play | — |
+| 12-18 07:15 | eSoccer Game | Nantes (Arkon) | ✘ | — | — | In play | — |
+| 12-18 07:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-18 07:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-18 07:13 | eSoccer Game | Spurs (Kitana) | ✘ | — | — | In play | — |
 | 12-18 07:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
@@ -433,14 +441,6 @@
 | 12-18 06:48 | eSoccer Game | Everton (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 06:47 | Counter-Strike 2 Game | Mongolia | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 06:46 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 06:40 | Men's T20 Cricket Match | Maldives | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 06:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 06:37 | eSoccer Game | Getafe CF (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 06:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 06:34 | eSoccer Game | RC Celta (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 06:34 | eFootball Game | Philadelphia (Dexy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 06:34 | eBasketball Game | Dallas Mavericks (Tim) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 06:33 | eBasketball Game | New Orleans Pelicans (Bryce) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
