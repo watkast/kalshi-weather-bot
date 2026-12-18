@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 18, 11:45 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 18, 11:56 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 94971 | 5007 | 24 (0%) | 1.1% | -$415.05 (-55%) | Hold to the end: -$415.05 (-55%) |
+| 94986 | 5007 | 24 (0%) | 1.1% | -$415.05 (-55%) | Hold to the end: -$415.05 (-55%) |
 
-*In play right now: 46. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 42. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5007 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 89918 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 89937 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,15 +92,15 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 46831 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 46841 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4649 | 12 | 5% | 3% | -76% | -89% | 3 min |
-| Counter-Strike 2 Game | ✘ | 2310 | 4 | 6% | 3% | -84% | -90% | 12 min |
+| eBasketball Game | ✘ | 4651 | 13 | 5% | 3% | -74% | -89% | 3 min |
+| Counter-Strike 2 Game | ✘ | 2311 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1483 | 6 | 19% | 9% | -62% | -66% | 24 min |
-| Women's College Basketball Game | partly | 1398 | 5 | 14% | 6% | -67% | -75% | 29 min |
+| Women's College Basketball Game | partly | 1399 | 5 | 14% | 6% | -67% | -75% | 29 min |
 | eFootball Game | ✘ | 1338 | 3 | 3% | 2% | -79% | -95% | 2 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 796 | 5 | 11% | 5% | -41% | -81% | 23 min |
@@ -138,8 +138,8 @@
 | Brasileiro Serie B Game | ✘ | 170 | 1 | 8% | 3% | -45% | -87% | 10 min |
 | German 3. Liga Game | ✘ | 169 | 0 | 10% | 5% | -100% | -83% | 11 min |
 | Brasileiro Serie A Game | partly | 168 | 1 | 12% | 6% | -44% | -79% | 9 min |
+| Liiga Game | ✘ | 164 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Eerste Divisie Game | ✘ | 162 | 0 | 10% | 5% | -100% | -83% | 12 min |
-| Liiga Game | ✘ | 160 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Serie A Game | ✔ | 159 | 0 | 11% | 6% | -100% | -81% | 12 min |
 | CONCACAF Nations League Game | partly | 156 | 2 | 20% | 8% | +20% | -66% | 20 min |
 | ATP Tennis Match | ✘ | 155 | 0 | 15% | 6% | -100% | -73% | 4 min |
@@ -217,8 +217,8 @@
 | Coupe de France Game | ✘ | 78 | 0 | 3% | 3% | -100% | -96% | 105 min |
 | Danish Superliga Game | ✘ | 77 | 0 | 8% | 5% | -100% | -86% | 13 min |
 | Swiss Super League Game | ✘ | 77 | 1 | 9% | 4% | +21% | -84% | 8 min |
+| Finland Korisliiga Game | ✘ | 76 | 1 | 5% | 3% | +23% | -91% | 10 min |
 | Hungarian NB I Game | ✘ | 76 | 0 | 11% | 5% | -100% | -82% | 9 min |
-| Finland Korisliiga Game | ✘ | 75 | 1 | 5% | 3% | +24% | -91% | 10 min |
 | Adriatic ABA Game | ✘ | 74 | 1 | 8% | 4% | +26% | -86% | 9 min |
 | Egyptian Premier League Game | ✘ | 73 | 0 | 15% | 8% | -100% | -74% | 9 min |
 | Spain Liga ACB Game | ✘ | 72 | 0 | 7% | 3% | -100% | -88% | 14 min |
@@ -411,36 +411,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-18 18:44 | Liiga Game | TPS Turku | ✘ | — | — | In play | — |
-| 12-18 18:44 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
+| 12-18 18:55 | eSoccer Game | Arsenal (Mantis) | ✘ | — | — | In play | — |
+| 12-18 18:55 | Adriatic ABA Game | KK Borac Cacak | ✘ | — | — | In play | — |
+| 12-18 18:53 | Turkish Super Lig Game | Fenerbahce | ✘ | — | — | In play | — |
+| 12-18 18:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 18:52 | Turkish Super Lig Game | Kasimpasa | ✘ | — | — | In play | — |
+| 12-18 18:52 | eSoccer Game | Chelsea (Frenkie) | ✘ | — | — | In play | — |
+| 12-18 18:52 | eSoccer Game | Spurs (Rooney) | ✘ | — | — | In play | — |
+| 12-18 18:51 | Poland PLK Game | Astoria Bydgoszcz | ✘ | — | — | In play | — |
+| 12-18 18:51 | eSoccer Game | Manchester Utd (Pedri) | ✘ | — | — | In play | — |
+| 12-18 18:49 | Coupe de France Game | Tie | ✘ | — | — | In play | — |
+| 12-18 18:49 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 18:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 18:48 | Liiga Game | Porin Assat | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 18:48 | Liiga Game | Lukko Rauma | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 18:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 18:44 | Liiga Game | TPS Turku | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 18:44 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 18:44 | Serie A Game | Tie | ✔ | 55' · LAZ 3 - FRO 0 | — | In play | — |
-| 12-18 18:44 | eSoccer Game | Slavia Praha (Mordor) | ✘ | — | — | In play | — |
-| 12-18 18:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 18:44 | eSoccer Game | Slavia Praha (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 18:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 18:43 | Serie A Game | Frosinone | ✔ | 54' · LAZ 3 - FRO 0 | — | In play | — |
 | 12-18 18:42 | Polish Hockey Game | Unia Oswiecim | ✘ | — | — | In play | — |
 | 12-18 18:41 | Coupe de France Game | Toulouse | ✘ | — | — | In play | — |
 | 12-18 18:41 | ELH Game | Bili Tygri Liberec | ✘ | — | — | In play | — |
-| 12-18 18:40 | Finland Korisliiga Game | Honka Espoo | ✘ | — | — | In play | — |
-| 12-18 18:40 | eBasketball Game | Denver Nuggets (Zach) | ✘ | — | — | In play | — |
+| 12-18 18:40 | Finland Korisliiga Game | Honka Espoo | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 18:40 | eBasketball Game | Denver Nuggets (Zach) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 18:40 | ATP Challenger Singles Match  | Alan Magadan | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 18:38 | eBasketball Game | Dallas Mavericks (IceKimi) | ✘ | — | — | In play | — |
-| 12-18 18:38 | eSoccer Game | Spurs (Danny) | ✘ | — | — | In play | — |
-| 12-18 18:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 18:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 18:37 | TFF 1. Lig Game | Tie | ✘ | — | — | In play | — |
-| 12-18 18:36 | Counter-Strike 2 Game | Kappa Bar | ✘ | — | — | In play | — |
-| 12-18 18:36 | Liiga Game | HPK Hameenlinna | ✘ | — | — | In play | — |
-| 12-18 18:36 | eSoccer Game | Chelsea (Declan) | ✘ | — | — | In play | — |
-| 12-18 18:33 | ITF Women's Singles Match | Valentina Mediorreal Arias | ✘ | — | — | In play | — |
-| 12-18 18:32 | ATP Challenger Singles Match  | Luciano Emanuel Ambrogi | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 18:32 | eSoccer Game | Liverpool (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 18:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 18:29 | Women's College Basketball Game | George Washington | ✘ | — | — | In play | — |
-| 12-18 18:28 | eBasketball Game | Indiana Pacers (Ray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 18:28 | KHL Game | Neftekhimik Nizhnekamsk | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 18:28 | Men's College Basketball Game | Piedmont | ✘ | — | — | In play | — |
-| 12-18 18:26 | Croatia HNL Game | Tie | ✘ | — | — | In play | — |
-| 12-18 18:26 | Counter-Strike 2 Game | B8 | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 18:38 | eBasketball Game | Dallas Mavericks (IceKimi) | ✘ | — | 99¢ | ✅ Won | $13.85 |
+| 12-18 18:38 | eSoccer Game | Spurs (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 18:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
