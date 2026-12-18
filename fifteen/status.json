@@ -1,9 +1,9 @@
 {
- "saved_at": "2026-12-18T14:22:12+00:00",
+ "saved_at": "2026-12-18T14:32:37+00:00",
  "series": 51,
  "markets_watched": 27,
  "batch_lookup": false,
- "bets": 83447,
+ "bets": 83460,
  "open": 0,
  "coinbase_spot": {
   "XRP": true,
