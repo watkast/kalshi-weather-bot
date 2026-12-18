@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 18, 1:13 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 18, 1:23 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 94265 | 5006 | 24 (0%) | 1.1% | -$414.90 (-55%) | Hold to the end: -$414.90 (-55%) |
+| 94273 | 5006 | 24 (0%) | 1.1% | -$414.90 (-55%) | Hold to the end: -$414.90 (-55%) |
 
-*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5006 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 89232 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 89244 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 46402 | 51 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 46412 | 51 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4606 | 12 | 5% | 3% | -76% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2292 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -119,7 +119,7 @@
 | ITF Women's Singles Match | ✘ | 263 | 2 | 17% | 8% | -29% | -71% | 9 min |
 | Major League Soccer Game | partly | 254 | 1 | 10% | 5% | -63% | -82% | 8 min |
 | EFL Championship Game | ✔ | 248 | 1 | 10% | 6% | -62% | -83% | 8 min |
-| ITF Men's Singles Match | ✘ | 241 | 0 | 16% | 6% | -100% | -72% | 8 min |
+| ITF Men's Singles Match | ✘ | 243 | 0 | 16% | 6% | -100% | -71% | 8 min |
 | Japan J2 League Game | ✘ | 234 | 1 | 12% | 5% | -60% | -79% | 8 min |
 | English National League Game | ✘ | 224 | 1 | 8% | 5% | -58% | -87% | 10 min |
 | KHL Game | ✘ | 218 | 0 | 3% | 1% | -100% | -94% | 6 min |
@@ -411,19 +411,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-18 08:12 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 08:12 | eSoccer Game | Manchester City (Maddy) | ✘ | — | — | In play | — |
+| 12-18 08:20 | eSoccer Game | Arsenal (Mia) | ✘ | — | — | In play | — |
+| 12-18 08:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 08:18 | eSoccer Game | Girona (Frenkie) | ✘ | — | — | In play | — |
+| 12-18 08:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 08:17 | eSoccer Game | Getafe CF (Kylian) | ✘ | — | — | In play | — |
+| 12-18 08:16 | ITF Men's Singles Match | Gregor Hausberger | ✘ | — | — | In play | — |
+| 12-18 08:14 | eBasketball Game | Dallas Mavericks (Ray) | ✘ | — | — | In play | — |
+| 12-18 08:14 | ITF Men's Singles Match | Alessandro Bellifemine | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 08:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 08:12 | eSoccer Game | Manchester City (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 08:11 | eBasketball Game | New Orleans Pelicans (Zach) | ✘ | — | — | In play | — |
-| 12-18 08:10 | eSoccer Game | Stade Brestois 29 (Krocs) | ✘ | — | — | In play | — |
-| 12-18 08:10 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 08:10 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 08:10 | eSoccer Game | Arsenal (Mia) | ✘ | — | — | In play | — |
-| 12-18 08:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-18 08:05 | eSoccer Game | CA Osasuna (Frenkie) | ✘ | — | — | In play | — |
-| 12-18 08:05 | eSoccer Game | Getafe CF (Declan) | ✘ | — | — | In play | — |
-| 12-18 08:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-18 08:10 | eSoccer Game | Stade Brestois 29 (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 08:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 08:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 08:10 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 08:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 08:05 | eSoccer Game | CA Osasuna (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 08:05 | eSoccer Game | Getafe CF (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-18 08:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 08:02 | Men's T20 Cricket Match | Victorian Royals | ✘ | — | — | In play | — |
-| 12-18 07:59 | ITF Men's Singles Match | Matthias Ujvary | ✘ | — | — | In play | — |
+| 12-18 07:59 | ITF Men's Singles Match | Matthias Ujvary | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
 | 12-18 07:57 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 07:57 | eFootball Game | Detroit (Shade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 07:56 | eSoccer Game | Spurs (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -433,14 +441,6 @@
 | 12-18 07:53 | eSoccer Game | Chelsea (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 07:51 | eSoccer Game | Getafe CF (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-18 07:51 | eSoccer Game | FC Barcelona (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 07:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 07:51 | eBasketball Game | Dallas Mavericks (Ray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 07:51 | eSoccer Game | RC Celta (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 07:49 | eBasketball Game | New Orleans Pelicans (Jason) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 07:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 07:44 | eSoccer Game | Spurs (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 07:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-18 07:43 | eSoccer Game | AS Monaco (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
