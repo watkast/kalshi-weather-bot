@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-19T16:32:21+00:00",
+ "saved_at": "2026-12-19T16:42:56+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -90,6 +90,7 @@
   "ETH": 0.0508
  },
  "errors": [
-  "2026-12-19T16:25:44+00:00 candles ZEC: could not convert string to float: 'a'"
+  "2026-12-19T16:25:44+00:00 candles ZEC: could not convert string to float: 'a'",
+  "2026-12-19T16:40:40+00:00 candles XRP: could not convert string to float: 'a'"
  ]
 }
