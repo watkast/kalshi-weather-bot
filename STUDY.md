@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 19, 6:12 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 19, 6:22 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 96190 | 5053 | 24 (0%) | 1.1% | -$421.95 (-56%) | Hold to the end: -$421.95 (-56%) |
+| 96202 | 5053 | 24 (0%) | 1.1% | -$421.95 (-56%) | Hold to the end: -$421.95 (-56%) |
 
-*In play right now: 54. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 59. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5053 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 91083 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 91090 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 47518 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 47524 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4714 | 13 | 5% | 3% | -74% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2334 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -101,7 +101,7 @@
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1518 | 6 | 20% | 9% | -63% | -66% | 24 min |
 | Women's College Basketball Game | partly | 1419 | 5 | 14% | 6% | -67% | -75% | 29 min |
-| eFootball Game | ✘ | 1373 | 3 | 3% | 2% | -80% | -95% | 2 min |
+| eFootball Game | ✘ | 1374 | 3 | 3% | 2% | -80% | -95% | 2 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 799 | 5 | 11% | 5% | -42% | -80% | 23 min |
 | Darts Match | ✘ | 607 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -412,15 +412,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-19 13:11 | eSoccer Game | United States (Mia) | ✘ | — | — | In play | — |
+| 12-19 13:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 13:19 | eSoccer Game | Chelsea (Zaroth) | ✘ | — | — | In play | — |
+| 12-19 13:19 | Bundesliga 2 Game | St. Pauli | ✔ | 60' · BSC 2 - STP 0 | — | In play | — |
+| 12-19 13:18 | Thai League 1 Game | Chiangrai | ✘ | — | — | In play | — |
+| 12-19 13:17 | China CBA (W) Game | Jiangsu Nangang | ✘ | — | — | In play | — |
+| 12-19 13:16 | eBasketball Game | Dallas Mavericks (Miles) | ✘ | — | — | In play | — |
+| 12-19 13:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 13:15 | eSoccer Game | Leverkusen (Rendeto) | ✘ | — | — | In play | — |
+| 12-19 13:15 | Turkey TBL Game | TED Ankara Kolejliler | ✘ | — | — | In play | — |
+| 12-19 13:13 | eSoccer Game | Hoffenheim (Paolo) | ✘ | — | — | In play | — |
+| 12-19 13:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 13:12 | eFootball Game | Cincinnati (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 13:11 | eSoccer Game | United States (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 13:11 | Croatia HNL Game | Rudes Zagreb | ✘ | — | — | In play | — |
-| 12-19 13:11 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 13:10 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
-| 12-19 13:10 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 13:11 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 13:10 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 13:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 13:09 | Dota 2 Game | Novus Gaming | ✘ | — | — | In play | — |
-| 12-19 13:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 13:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 13:05 | China CBA (W) Game | Shijiazhuang Yingli | ✘ | — | — | In play | — |
-| 12-19 13:04 | eSoccer Game | Nottingham Forest (Zaroth) | ✘ | — | — | In play | — |
+| 12-19 13:04 | eSoccer Game | Nottingham Forest (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 13:03 | Ukraine SuperLeague Game | BC Khmelnytskyi | ✘ | — | — | In play | — |
 | 12-19 13:03 | Chinese Basketball Association Game  | Sichuan Blue Whales | ✘ | — | — | In play | — |
 | 12-19 13:03 | eSoccer Game | FC Bayern (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -430,18 +442,6 @@
 | 12-19 13:03 | Romanian Liga I Game | AFK Csikszereda Miercurea Ciuc | ✘ | — | — | In play | — |
 | 12-19 13:03 | Romanian Liga I Game | Tie | ✘ | — | — | In play | — |
 | 12-19 13:03 | China CBA (W) Game | Dalian Wenti Lv | ✘ | — | — | In play | — |
-| 12-19 12:55 | Thai League 1 Game | Uthai Thani FC | ✘ | — | — | In play | — |
-| 12-19 12:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 12:49 | Thai League 1 Game | Bangkok Utd | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 12:49 | eSoccer Game | Liverpool (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 12:47 | eSoccer Game | Hoffenheim (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 12:47 | eSoccer Game | 1. FC Köln (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 12:47 | eSoccer Game | FC Bayern (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 12:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 12:47 | eBasketball Game | Denver Nuggets (Gavi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 12:45 | Poland PLK Game | Wilki Morskie Szczecin | ✘ | — | — | In play | — |
-| 12-19 12:43 | eBasketball Game | Indiana Pacers (Jason) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 12:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
