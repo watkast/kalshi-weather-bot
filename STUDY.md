@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 18, 9:33 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 18, 9:43 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 95674 | 5051 | 24 (0%) | 1.1% | -$421.65 (-56%) | Hold to the end: -$421.65 (-56%) |
+| 95685 | 5051 | 24 (0%) | 1.1% | -$421.65 (-56%) | Hold to the end: -$421.65 (-56%) |
 
 *In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5051 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 90599 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 90610 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,16 +92,16 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 47198 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 47206 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4684 | 13 | 5% | 3% | -74% | -89% | 3 min |
-| Counter-Strike 2 Game | ✘ | 2325 | 4 | 6% | 3% | -84% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2326 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1513 | 6 | 19% | 9% | -63% | -66% | 24 min |
 | Women's College Basketball Game | partly | 1417 | 5 | 14% | 6% | -67% | -75% | 29 min |
-| eFootball Game | ✘ | 1360 | 3 | 3% | 2% | -79% | -95% | 2 min |
+| eFootball Game | ✘ | 1361 | 3 | 3% | 2% | -79% | -95% | 2 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 799 | 5 | 11% | 5% | -42% | -80% | 23 min |
 | Darts Match | ✘ | 607 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -241,8 +241,8 @@
 | Champions League Women's Game | partly | 66 | 1 | 20% | 9% | +41% | -66% | 36 min |
 | Venezuela Liga FUTVE game | ✘ | 64 | 0 | 19% | 11% | -100% | -68% | 8 min |
 | Australian A League Game | ✘ | 63 | 1 | 13% | 6% | +48% | -78% | 10 min |
+| Mexican Pacific League | ✘ | 63 | 0 | 0% | 0% | -100% | -100% | 3 min |
 | Chinese Super League Game | ✘ | 62 | 1 | 11% | 6% | +51% | -80% | 19 min |
-| Mexican Pacific League | ✘ | 62 | 0 | 0% | 0% | -100% | -100% | 3 min |
 | Polish Hockey Game | ✘ | 60 | 0 | 3% | 2% | -100% | -94% | 7 min |
 | Turkey BSL Game | ✘ | 58 | 0 | 5% | 3% | -100% | -91% | 11 min |
 | Ligue Magnus Game | ✘ | 58 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -411,12 +411,23 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-19 04:32 | eSoccer Game | RB Leipzig (Hector) | ✘ | — | — | In play | — |
-| 12-19 04:31 | eSoccer Game | United States (Demi) | ✘ | — | — | In play | — |
-| 12-19 04:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 04:31 | Counter-Strike 2 Game | Mongolia | ✘ | — | — | In play | — |
-| 12-19 04:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 04:30 | eSoccer Game | Mönchengladbach (Endrick) | ✘ | — | — | In play | — |
+| 12-19 04:41 | eSoccer Game | United States (Lotta) | ✘ | — | — | In play | — |
+| 12-19 04:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 04:37 | eBasketball Game | New Orleans Pelicans (Larry) | ✘ | — | — | In play | — |
+| 12-19 04:36 | Valorant game winner | LOUD | ✘ | — | — | In play | — |
+| 12-19 04:35 | eSoccer Game | Spurs (SilentShooter) | ✘ | — | — | In play | — |
+| 12-19 04:34 | eFootball Game | Denver (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:34 | eBasketball Game | Dallas Mavericks (Josh) | ✘ | — | — | In play | — |
+| 12-19 04:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:34 | Mexican Pacific League | Charros de Jalisco | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:33 | eSoccer Game | England (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:33 | eSoccer Game | Stuttgart (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:32 | eSoccer Game | RB Leipzig (Hector) | ✘ | — | 8¢ | ❌ Lost | -$0.15 |
+| 12-19 04:31 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:31 | Counter-Strike 2 Game | Mongolia | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:30 | eSoccer Game | Tie | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
+| 12-19 04:30 | eSoccer Game | Mönchengladbach (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 04:23 | eSoccer Game | Manchester Utd (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 04:23 | eSoccer Game | Newcastle Utd (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 04:23 | National Lacrosse League Game | Georgia Swarm | ✘ | — | — | In play | — |
@@ -430,17 +441,6 @@
 | 12-19 04:14 | Men's College Basketball Game | Iona | ✘ | — | — | In play | — |
 | 12-19 04:14 | Counter-Strike 2 Game | ex-Overtake | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 04:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:08 | eBasketball Game | Dallas Mavericks (Devin) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:07 | eBasketball Game | New Orleans Pelicans (Larry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:07 | eSoccer Game | Arsenal (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:06 | Major League Soccer Game | New England | ✔ | 86' · NE 0 - VAN 1 | 1¢ | ❌ Lost | -$0.15 |
-| 12-19 04:06 | Liga MX Women Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:06 | ITF Women's Singles Match | Cheuk Ying Shek | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:06 | College Football Game | Indiana | ✔ | 3:29 - 4th · IU 21 - BYU 31 | 2¢ | ❌ Lost | -$0.15 |
-| 12-19 04:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:04 | eSoccer Game | England (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
