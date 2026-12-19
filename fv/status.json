@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-19T17:56:49+00:00",
+ "saved_at": "2026-12-19T18:07:21+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -20,7 +20,7 @@
  "trades_v3": 422,
  "trades_v4": 579,
  "trades_v5": 286,
- "trades_v6": 466,
+ "trades_v6": 468,
  "trades_v7": 90,
  "trades_v8": 2053,
  "trades_v9": 375,
@@ -77,7 +77,7 @@
   ]
  },
  "open": 0,
- "results_known": 53748,
+ "results_known": 53757,
  "sigma_pct": {
   "XRP": 0.0475,
   "NEAR": 0.1103,
