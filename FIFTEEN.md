@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Fri Dec 18, 9:31 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Fri Dec 18, 9:42 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 84269 | 84189 | 317 (0%) | 1.07% | -$5,729.00 (-56%) | Hold to the close: -$5,729.00 (-56%) |
+| 84271 | 84189 | 317 (0%) | 1.07% | -$5,729.00 (-56%) | Hold to the close: -$5,729.00 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 8. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,8 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/18 9:41:48 PM | XRP | DOWN | 3.2 min | +0.190% | — | In play | — |
+| 12/18 9:41:32 PM | NEAR | DOWN | 3.5 min | +0.498% | — | In play | — |
 | 12/18 9:29:54 PM | HYPE | DOWN | 5 sec | +0.046% | 1¢ | ❌ Lost | -$0.15 |
 | 12/18 9:29:54 PM | SOL | DOWN | 5 sec | +0.052% | 0¢ | ❌ Lost | $0.00 |
 | 12/18 9:29:38 PM | BNB | UP | 22 sec | -0.071% | 0¢ | ❌ Lost | $0.00 |
@@ -218,8 +220,6 @@
 | 12/18 8:57:06 PM | DOGE | DOWN | 2.9 min | +0.253% | 1¢ | ❌ Lost | -$0.15 |
 | 12/18 8:56:50 PM | BNB | DOWN | 3.1 min | +0.180% | 1¢ | ❌ Lost | -$0.15 |
 | 12/18 8:56:18 PM | XRP | DOWN | 3.7 min | +0.228% | 1¢ | ❌ Lost | -$0.15 |
-| 12/18 8:55:10 PM | SOL | DOWN | 4.8 min | +0.531% | 1¢ | ❌ Lost | -$0.15 |
-| 12/18 8:44:56 PM | BRENT | UP | 3 sec | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
