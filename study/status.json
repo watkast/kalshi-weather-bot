@@ -1,9 +1,9 @@
 {
- "saved_at": "2026-12-19T00:48:08+00:00",
+ "saved_at": "2026-12-19T00:58:42+00:00",
  "series_watched": 441,
  "markets_in_or_near_play": 248,
  "batch_lookup": true,
- "espn_games_linked": 26,
+ "espn_games_linked": 27,
  "espn_check": {
   "at": "2026-12-19T00:29:49+00:00",
   "started_games": 36,
@@ -21,7 +21,7 @@
    "KXNCAAMBGAME-26DEC18GASTPITT"
   ]
  },
- "bets": 95428,
- "open": 31,
+ "bets": 95434,
+ "open": 30,
  "errors": []
 }
