@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-19T16:53:28+00:00",
+ "saved_at": "2026-12-19T17:04:01+00:00",
  "assets": [
   "TON"
  ],
@@ -66,7 +66,7 @@
   ]
  },
  "open": 0,
- "results_known": 53747,
+ "results_known": 53748,
  "sigma_pct": {
   "XRP": 0.0475,
   "NEAR": 0.1103,
