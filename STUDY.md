@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 18, 11:38 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 18, 11:48 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 95801 | 5053 | 24 (0%) | 1.1% | -$421.95 (-56%) | Hold to the end: -$421.95 (-56%) |
+| 95810 | 5053 | 24 (0%) | 1.1% | -$421.95 (-56%) | Hold to the end: -$421.95 (-56%) |
 
-*In play right now: 34. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 33. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5053 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 90714 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 90724 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 47278 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 47286 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4691 | 13 | 5% | 3% | -74% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2329 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -107,7 +107,7 @@
 | Darts Match | ✘ | 607 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Dota 2 Game | ✘ | 578 | 1 | 2% | 1% | -84% | -97% | 31 min |
 | Serie C Game | ✘ | 565 | 2 | 5% | 3% | -67% | -90% | 8 min |
-| Men's T20 Cricket Match | ✘ | 533 | 2 | 14% | 7% | -65% | -75% | 28 min |
+| Men's T20 Cricket Match | ✘ | 534 | 2 | 14% | 7% | -65% | -75% | 28 min |
 | Women's College Volleyball Match | ✘ | 497 | 2 | 3% | 2% | -62% | -94% | 56 min |
 | NHL Game | ✔ | 466 | 4 | 15% | 8% | -20% | -75% | 5 min |
 | AHL Game | ✘ | 400 | 0 | 4% | 2% | -100% | -94% | 6 min |
@@ -227,8 +227,8 @@
 | FIFA Women's Game | ✘ | 72 | 1 | 12% | 7% | +30% | -78% | 43 min |
 | Indian Super League Game | ✘ | 72 | 0 | 14% | 6% | -100% | -76% | 11 min |
 | LNB Elite Game | ✘ | 70 | 1 | 4% | 1% | +33% | -93% | 9 min |
+| Korea KBL Game | ✘ | 70 | 0 | 3% | 1% | -100% | -95% | 6 min |
 | Bundesliga Basketball Game | ✘ | 69 | 0 | 6% | 3% | -100% | -90% | 13 min |
-| Korea KBL Game | ✘ | 69 | 0 | 3% | 1% | -100% | -95% | 6 min |
 | Qatar Stars League | ✘ | 69 | 0 | 14% | 9% | -100% | -75% | 10 min |
 | LNBP Basketball Game | ✘ | 68 | 0 | 10% | 3% | -100% | -82% | 12 min |
 | Czech NBL Game | ✘ | 68 | 0 | 4% | 3% | -100% | -92% | 16 min |
@@ -411,36 +411,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-19 06:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 06:48 | eSoccer Game | Nantes (Skillz) | ✘ | — | — | In play | — |
+| 12-19 06:45 | eSoccer Game | CA Osasuna (Ousmane) | ✘ | — | — | In play | — |
+| 12-19 06:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 06:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 06:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 06:44 | eSoccer Game | Arsenal (Mia) | ✘ | — | — | In play | — |
+| 12-19 06:43 | eSoccer Game | RC Celta (Thiago) | ✘ | — | — | In play | — |
+| 12-19 06:43 | Japan J League Game | Tokyo V | ✘ | — | — | In play | — |
 | 12-19 06:37 | Japan B League Game | Altiri Chiba | ✘ | — | — | In play | — |
 | 12-19 06:36 | eBasketball Game | New Orleans Pelicans (Jason) | ✘ | — | — | In play | — |
-| 12-19 06:34 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 06:33 | eSoccer Game | AS Monaco (Zaroth) | ✘ | — | — | In play | — |
-| 12-19 06:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 06:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 06:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 06:33 | eSoccer Game | AS Monaco (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 06:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 06:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 06:31 | Dota 2 Game | Mongolia | ✘ | — | — | In play | — |
-| 12-19 06:31 | eSoccer Game | Manchester City (Annie) | ✘ | — | — | In play | — |
-| 12-19 06:31 | Korea KBL Game | KCC Egis | ✘ | — | — | In play | — |
-| 12-19 06:30 | eSoccer Game | RC Celta (Rendeto) | ✘ | — | — | In play | — |
+| 12-19 06:31 | eSoccer Game | Manchester City (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 06:31 | Korea KBL Game | KCC Egis | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 06:30 | eSoccer Game | RC Celta (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 06:28 | ITF Men's Singles Match | Pierre Yves Bailly | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 06:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 06:28 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 06:28 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 06:28 | eSoccer Game | Getafe CF (Paolo) | ✘ | — | — | In play | — |
+| 12-19 06:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 06:28 | eSoccer Game | Getafe CF (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 06:28 | Japan B League Game | Saga Ballooners | ✘ | — | — | In play | — |
 | 12-19 06:27 | Korea KBL (W) Game | Busan BNK Sum | ✘ | — | — | In play | — |
 | 12-19 06:26 | Counter-Strike 2 Game | 6yuBoJlbl | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 06:26 | eFootball Game | Philadelphia (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 06:22 | eSoccer Game | Nantes (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 06:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 06:19 | Mexican Pacific League | Caneros de los Mochis | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 06:18 | National Lacrosse League Game | Rochester Knighthawks | ✘ | — | — | In play | — |
-| 12-19 06:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 06:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 06:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 06:16 | eSoccer Game | Getafe CF (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 06:16 | eSoccer Game | RC Celta (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 06:15 | eSoccer Game | Manchester City (Annie) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-19 06:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
