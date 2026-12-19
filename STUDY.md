@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 18, 9:54 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 18, 10:04 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 95695 | 5051 | 24 (0%) | 1.1% | -$421.65 (-56%) | Hold to the end: -$421.65 (-56%) |
+| 95708 | 5051 | 24 (0%) | 1.1% | -$421.65 (-56%) | Hold to the end: -$421.65 (-56%) |
 
-*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5051 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 90618 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 90629 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,16 +92,16 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 47210 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 47218 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4686 | 13 | 5% | 3% | -74% | -89% | 3 min |
-| Counter-Strike 2 Game | ✘ | 2326 | 4 | 6% | 3% | -84% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2327 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
-| Men's College Basketball Game | partly | 1514 | 6 | 20% | 9% | -63% | -66% | 24 min |
+| Men's College Basketball Game | partly | 1515 | 6 | 20% | 9% | -63% | -66% | 24 min |
 | Women's College Basketball Game | partly | 1417 | 5 | 14% | 6% | -67% | -75% | 29 min |
-| eFootball Game | ✘ | 1361 | 3 | 3% | 2% | -79% | -95% | 2 min |
+| eFootball Game | ✘ | 1362 | 3 | 3% | 2% | -79% | -95% | 2 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 799 | 5 | 11% | 5% | -42% | -80% | 23 min |
 | Darts Match | ✘ | 607 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -411,15 +411,28 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-19 04:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 04:50 | eSoccer Game | Liverpool (Echo) | ✘ | — | — | In play | — |
-| 12-19 04:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 04:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 04:47 | eSoccer Game | Stuttgart (Hector) | ✘ | — | — | In play | — |
-| 12-19 04:47 | eSoccer Game | RB Leipzig (Luis) | ✘ | — | — | In play | — |
-| 12-19 04:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 04:45 | Counter-Strike 2 Game | Lynn Vision | ✘ | — | — | In play | — |
-| 12-19 04:44 | eSoccer Game | France (Gigi) | ✘ | — | — | In play | — |
+| 12-19 05:01 | ITF Women's Singles Match | Jiaqi Wang | ✘ | — | — | In play | — |
+| 12-19 05:01 | eSoccer Game | France (Gigi) | ✘ | — | — | In play | — |
+| 12-19 05:01 | eSoccer Game | England (Trinity) | ✘ | — | — | In play | — |
+| 12-19 05:01 | eSoccer Game | Mönchengladbach (Bradley) | ✘ | — | — | In play | — |
+| 12-19 05:01 | eSoccer Game | Stuttgart (Hector) | ✘ | — | — | In play | — |
+| 12-19 05:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 05:00 | NHL Game | Colorado | ✔ | 0:12 - OT · CAR 3 - COL 3 | — | In play | — |
+| 12-19 04:59 | eSoccer Game | Frankfurt (Luis) | ✘ | — | — | In play | — |
+| 12-19 04:59 | eFootball Game | San Francisco (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:58 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 04:57 | eSoccer Game | Spain (Demi) | ✘ | — | — | In play | — |
+| 12-19 04:57 | Dota 2 Game | North Macedonia | ✘ | — | — | In play | — |
+| 12-19 04:54 | Counter-Strike 2 Game | LAG Gaming | ✘ | — | — | In play | — |
+| 12-19 04:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:50 | eSoccer Game | Liverpool (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:48 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:47 | eSoccer Game | Stuttgart (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:47 | eSoccer Game | RB Leipzig (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:45 | Counter-Strike 2 Game | Lynn Vision | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 04:44 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 04:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 04:41 | eSoccer Game | United States (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 04:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -428,19 +441,6 @@
 | 12-19 04:35 | eSoccer Game | Spurs (SilentShooter) | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
 | 12-19 04:34 | eFootball Game | Denver (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 04:34 | eBasketball Game | Dallas Mavericks (Josh) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:34 | Mexican Pacific League | Charros de Jalisco | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:33 | eSoccer Game | England (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:33 | eSoccer Game | Stuttgart (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:32 | eSoccer Game | RB Leipzig (Hector) | ✘ | — | 8¢ | ❌ Lost | -$0.15 |
-| 12-19 04:31 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:31 | Counter-Strike 2 Game | Mongolia | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:30 | eSoccer Game | Tie | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
-| 12-19 04:30 | eSoccer Game | Mönchengladbach (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:23 | eSoccer Game | Manchester Utd (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:23 | eSoccer Game | Newcastle Utd (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 04:23 | National Lacrosse League Game | Georgia Swarm | ✘ | — | — | In play | — |
 
 ## Raw data
 
