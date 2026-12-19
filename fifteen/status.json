@@ -1,22 +1,10 @@
 {
- "saved_at": "2026-12-19T11:36:42+00:00",
+ "saved_at": "2026-12-19T12:10:00+00:00",
  "series": 51,
  "markets_watched": 9,
- "batch_lookup": false,
+ "batch_lookup": true,
  "bets": 84397,
  "open": 0,
- "coinbase_spot": {
-  "ETH": true,
-  "ZEC": true,
-  "NEAR": true,
-  "HYPE": true,
-  "BNB": true,
-  "SOL": true,
-  "XRP": true,
-  "BTC": true,
-  "DOGE": true
- },
- "errors": [
-  "2026-12-19T10:24:41+00:00 batch off: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
- ]
+ "coinbase_spot": {},
+ "errors": []
 }
