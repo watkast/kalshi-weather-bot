@@ -1,6 +1,6 @@
 # Range-Scalp Bot
 
-*Updated Sat Dec 19 10:12 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
+*Updated Sat Dec 19 10:22 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
@@ -10,53 +10,53 @@
 
 | Sell at | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **+5¢** | 91442 | 79772 | 11670 (235) | 5 | $-24543.48 | -4.3% |
-| **+10¢** | 67795 | 54146 | 13649 (292) | 6 | $-23078.03 | -5.4% |
-| **+15¢** | 56755 | 42062 | 14693 (373) | 6 | $-20736.26 | -5.8% |
-| **+20¢** | 50496 | 35053 | 15443 (457) | 6 | $-18580.59 | -5.9% |
-| **+10¢ (15¢ stop)** | 110574 | 110264 | 310 (188) | 3 | $-40112.39 | -5.8% |
+| **+5¢** | 91460 | 79786 | 11674 (235) | 4 | $-24561.56 | -4.3% |
+| **+10¢** | 67809 | 54156 | 13653 (292) | 4 | $-23093.42 | -5.4% |
+| **+15¢** | 56765 | 42069 | 14696 (373) | 6 | $-20742.14 | -5.8% |
+| **+20¢** | 50506 | 35060 | 15446 (457) | 5 | $-18583.43 | -5.9% |
+| **+10¢ (15¢ stop)** | 110591 | 110281 | 310 (188) | 0 | $-40118.82 | -5.8% |
 
 ## Latest trades
 
 | Time (UTC) | Version | Coin | Side | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|
-| 12-19 10:12 | +10 stop | ZEC | UP | 0.71 | open |  |
-| 12-19 10:12 | +10 stop | DOGE | DOWN | 0.54 | open |  |
-| 12-19 10:12 | +20 | DOGE | DOWN | 0.54 | open |  |
-| 12-19 10:12 | +15 | DOGE | DOWN | 0.54 | open |  |
-| 12-19 10:12 | +10 | DOGE | DOWN | 0.54 | open |  |
-| 12-19 10:12 | +5 | DOGE | DOWN | 0.54 | 0.63 | 0.55 |
-| 12-19 10:12 | +10 stop | ETH | UP | 0.62 | open |  |
-| 12-19 10:12 | +10 | ETH | UP | 0.62 | open |  |
-| 12-19 10:12 | +5 | ETH | UP | 0.62 | open |  |
-| 12-19 10:07 | +10 stop | XRP | UP | 0.53 | 0.64 | 0.75 |
-| 12-19 10:06 | +10 stop | ZEC | UP | 0.65 | 0.75 | 0.70 |
-| 12-19 10:05 | +10 stop | ZEC | DOWN | 0.60 | 0.45 | -1.85 |
-| 12-19 10:05 | +10 stop | HYPE | UP | 0.69 | 0.79 | 0.76 |
-| 12-19 10:04 | +5 | ETH | DOWN | 0.65 | 0.70 | 0.19 |
-| 12-19 10:04 | +10 stop | ZEC | DOWN | 0.64 | 0.48 | -1.95 |
-| 12-19 10:04 | +10 | ZEC | DOWN | 0.64 | open |  |
-| 12-19 10:04 | +5 | ZEC | DOWN | 0.64 | open |  |
-| 12-19 10:04 | +10 stop | HYPE | DOWN | 0.54 | 0.38 | -1.95 |
-| 12-19 10:04 | +20 | HYPE | DOWN | 0.54 | open |  |
-| 12-19 10:04 | +15 | HYPE | DOWN | 0.54 | open |  |
-| 12-19 10:04 | +10 | HYPE | DOWN | 0.54 | open |  |
-| 12-19 10:04 | +5 | HYPE | DOWN | 0.54 | open |  |
-| 12-19 10:02 | +5 | XRP | DOWN | 0.66 | open |  |
-| 12-19 10:01 | +10 stop | XRP | DOWN | 0.62 | 0.40 | -2.54 |
-| 12-19 10:01 | +20 | XRP | DOWN | 0.62 | open |  |
-| 12-19 10:01 | +15 | XRP | DOWN | 0.62 | open |  |
-| 12-19 10:01 | +10 | XRP | DOWN | 0.63 | open |  |
-| 12-19 10:01 | +5 | XRP | DOWN | 0.63 | 0.68 | 0.17 |
-| 12-19 10:01 | +10 stop | NEAR | DOWN | 0.54 | 0.36 | -2.15 |
-| 12-19 10:01 | +20 | NEAR | DOWN | 0.55 | open |  |
-| 12-19 10:01 | +15 | NEAR | DOWN | 0.55 | open |  |
-| 12-19 10:01 | +10 | NEAR | DOWN | 0.55 | open |  |
-| 12-19 10:01 | +5 | NEAR | DOWN | 0.55 | open |  |
-| 12-19 10:01 | +10 stop | ZEC | DOWN | 0.67 | 0.78 | 0.81 |
-| 12-19 10:01 | +20 | ZEC | DOWN | 0.67 | open |  |
-| 12-19 10:01 | +15 | ZEC | DOWN | 0.67 | open |  |
-| 12-19 10:01 | +10 | ZEC | DOWN | 0.67 | 0.78 | 0.81 |
-| 12-19 10:01 | +5 | ZEC | DOWN | 0.67 | 0.75 | 0.50 |
-| 12-19 10:01 | +10 stop | SOL | DOWN | 0.69 | 0.82 | 1.04 |
-| 12-19 10:01 | +20 | SOL | DOWN | 0.69 | 0.89 | 1.78 |
+| 12-19 10:21 | +10 stop | BTC | DOWN | 0.71 | 0.87 | 1.37 |
+| 12-19 10:21 | +10 stop | DOGE | UP | 0.61 | 0.74 | 0.99 |
+| 12-19 10:21 | +20 | DOGE | UP | 0.61 | open |  |
+| 12-19 10:21 | +15 | DOGE | UP | 0.61 | open |  |
+| 12-19 10:21 | +10 | DOGE | UP | 0.60 | 0.70 | 0.68 |
+| 12-19 10:21 | +5 | DOGE | UP | 0.60 | 0.70 | 0.68 |
+| 12-19 10:20 | +10 stop | BNB | DOWN | 0.66 | 0.76 | 0.71 |
+| 12-19 10:19 | +10 stop | BTC | UP | 0.64 | 0.47 | -2.05 |
+| 12-19 10:19 | +20 | BTC | UP | 0.64 | open |  |
+| 12-19 10:19 | +15 | BTC | UP | 0.64 | open |  |
+| 12-19 10:19 | +10 | BTC | UP | 0.64 | open |  |
+| 12-19 10:19 | +5 | BTC | UP | 0.65 | open |  |
+| 12-19 10:19 | +5 | BNB | UP | 0.59 | open |  |
+| 12-19 10:19 | +5 | SOL | UP | 0.66 | open |  |
+| 12-19 10:19 | +5 | ETH | UP | 0.71 | open |  |
+| 12-19 10:18 | +15 | HYPE | DOWN | 0.71 | open |  |
+| 12-19 10:18 | +10 stop | HYPE | DOWN | 0.65 | 0.77 | 0.91 |
+| 12-19 10:18 | +10 | HYPE | DOWN | 0.65 | 0.77 | 0.91 |
+| 12-19 10:17 | +10 stop | BTC | UP | 0.60 | 0.71 | 0.78 |
+| 12-19 10:17 | +10 | BTC | UP | 0.60 | 0.71 | 0.78 |
+| 12-19 10:17 | +5 | HYPE | DOWN | 0.62 | 0.68 | 0.27 |
+| 12-19 10:17 | +10 stop | SOL | UP | 0.63 | 0.47 | -1.95 |
+| 12-19 10:17 | +10 | SOL | UP | 0.63 | open |  |
+| 12-19 10:17 | +5 | SOL | UP | 0.63 | 0.68 | 0.17 |
+| 12-19 10:17 | +10 stop | BNB | UP | 0.56 | 0.34 | -2.54 |
+| 12-19 10:17 | +20 | BNB | UP | 0.56 | open |  |
+| 12-19 10:17 | +15 | BNB | UP | 0.56 | open |  |
+| 12-19 10:17 | +10 | BNB | UP | 0.56 | open |  |
+| 12-19 10:17 | +5 | BNB | UP | 0.57 | 0.63 | 0.25 |
+| 12-19 10:17 | +10 stop | ETH | UP | 0.62 | 0.42 | -2.35 |
+| 12-19 10:17 | +20 | ETH | UP | 0.62 | open |  |
+| 12-19 10:17 | +15 | ETH | UP | 0.62 | open |  |
+| 12-19 10:17 | +10 | ETH | UP | 0.62 | open |  |
+| 12-19 10:17 | +5 | ETH | UP | 0.62 | 0.67 | 0.17 |
+| 12-19 10:17 | +5 | BTC | UP | 0.58 | 0.69 | 0.77 |
+| 12-19 10:16 | +10 stop | HYPE | DOWN | 0.49 | 0.60 | 0.75 |
+| 12-19 10:16 | +20 | HYPE | DOWN | 0.49 | 0.73 | 2.08 |
+| 12-19 10:16 | +15 | HYPE | DOWN | 0.49 | 0.66 | 1.36 |
+| 12-19 10:16 | +10 | HYPE | DOWN | 0.50 | 0.60 | 0.65 |
+| 12-19 10:16 | +5 | HYPE | DOWN | 0.50 | 0.56 | 0.24 |
