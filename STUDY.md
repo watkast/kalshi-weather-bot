@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 19, 7:56 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 19, 8:06 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 96371 | 5077 | 24 (0%) | 1.1% | -$425.55 (-56%) | Hold to the end: -$425.55 (-56%) |
+| 96386 | 5079 | 24 (0%) | 1.1% | -$425.85 (-56%) | Hold to the end: -$425.85 (-56%) |
 
-*In play right now: 70. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 55. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 5077 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 91224 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 5079 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 91252 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 24 | 0% | -$425.55 | -56% |
-| Sell at 2¢ | 717 | 14% | -$575.13 | -76% |
-| Sell at 3¢ | 506 | 10% | -$564.21 | -74% |
-| Sell at 5¢ | 335 | 7% | -$543.80 | -71% |
-| Sell at 10¢ | 150 | 3% | -$565.05 | -74% |
-| Sell at 25¢ | 58 | 1% | -$569.57 | -75% |
-| Sell at 50¢ | 41 | 1% | -$484.80 | -64% |
+| Hold to the end | 24 | 0% | -$425.85 | -56% |
+| Sell at 2¢ | 717 | 14% | -$575.43 | -76% |
+| Sell at 3¢ | 506 | 10% | -$564.51 | -74% |
+| Sell at 5¢ | 335 | 7% | -$544.10 | -71% |
+| Sell at 10¢ | 150 | 3% | -$565.35 | -74% |
+| Sell at 25¢ | 58 | 1% | -$569.87 | -75% |
+| Sell at 50¢ | 41 | 1% | -$485.10 | -64% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 47588 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 47596 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4721 | 13 | 5% | 3% | -74% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2341 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -132,10 +132,10 @@
 | EFL League One Game | ✔ | 190 | 1 | 9% | 3% | -51% | -84% | 8 min |
 | LaLiga 2 Game | partly | 189 | 1 | 18% | 8% | -51% | -69% | 9 min |
 | Serie B Game | ✘ | 186 | 0 | 11% | 5% | -100% | -80% | 10 min |
+| German 3. Liga Game | ✘ | 181 | 0 | 9% | 4% | -100% | -84% | 11 min |
 | Eerste Divisie Game | ✘ | 178 | 0 | 10% | 5% | -100% | -83% | 12 min |
 | Ettan Game | ✘ | 177 | 0 | 5% | 1% | -100% | -92% | 10 min |
 | Argentine Nacional B Game | ✘ | 173 | 0 | 9% | 5% | -100% | -85% | 8 min |
-| German 3. Liga Game | ✘ | 173 | 0 | 10% | 5% | -100% | -83% | 11 min |
 | League of Legends Game | ✘ | 172 | 0 | 7% | 2% | -100% | -88% | 12 min |
 | Brasileiro Serie B Game | ✘ | 170 | 1 | 8% | 3% | -45% | -87% | 10 min |
 | Brasileiro Serie A Game | partly | 168 | 1 | 12% | 6% | -44% | -79% | 9 min |
@@ -146,15 +146,15 @@
 | ATP Tennis Match | ✘ | 155 | 0 | 15% | 6% | -100% | -73% | 4 min |
 | English Premier League Game | ✔ | 155 | 2 | 13% | 8% | +20% | -78% | 9 min |
 | Indonesia Super League Game | ✘ | 153 | 1 | 14% | 8% | -39% | -75% | 12 min |
-| Tweede Divisie Game | ✘ | 148 | 0 | 1% | 1% | -100% | -98% | 8 min |
+| Tweede Divisie Game | ✘ | 150 | 0 | 1% | 1% | -100% | -98% | 8 min |
 | UEFA Champions League Game | partly | 147 | 2 | 13% | 5% | +27% | -78% | 8 min |
 | Liga MX Game | ✔ | 146 | 0 | 15% | 7% | -100% | -74% | 6 min |
 | Overwatch Game | ✘ | 146 | 0 | 2% | 1% | -100% | -96% | 6 min |
 | National League Game | ✘ | 146 | 1 | 1% | 1% | -36% | -99% | 6 min |
 | UEFA Conference League Game | partly | 144 | 0 | 12% | 7% | -100% | -78% | 13 min |
 | TFF 1. Lig Game | ✘ | 143 | 0 | 10% | 5% | -100% | -83% | 13 min |
+| La Liga Game | ✔ | 143 | 0 | 16% | 9% | -100% | -72% | 9 min |
 | Men's ODI Cricket Match | ✘ | 141 | 3 | 19% | 8% | +99% | -67% | 57 min |
-| La Liga Game | ✔ | 141 | 0 | 16% | 9% | -100% | -72% | 8 min |
 | ELH Game | ✘ | 140 | 0 | 1% | 1% | -100% | -99% | 5 min |
 | Bundesliga Game | ✔ | 136 | 1 | 15% | 7% | -31% | -75% | 9 min |
 | ATP Challenger Singles Match  | ✘ | 135 | 0 | 11% | 4% | -100% | -81% | 6 min |
@@ -162,7 +162,7 @@
 | DEL Game | ✘ | 130 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | NFL Game | ✔ | 130 | 2 | 18% | 7% | +44% | -69% | 10 min |
 | Bundesliga 2 Game | ✔ | 128 | 1 | 14% | 8% | -27% | -76% | 8 min |
-| Turkish Super Lig Game | ✘ | 126 | 0 | 18% | 6% | -100% | -68% | 15 min |
+| Turkish Super Lig Game | ✘ | 128 | 0 | 18% | 5% | -100% | -69% | 14 min |
 | Liga Leumit Game | ✘ | 124 | 0 | 4% | 2% | -100% | -93% | 16 min |
 | Peru Liga 1 Game | ✘ | 124 | 0 | 15% | 6% | -100% | -75% | 14 min |
 | Italy Serie A2 Game | ✘ | 124 | 1 | 2% | 1% | -25% | -97% | 6 min |
@@ -201,10 +201,10 @@
 | Belgian Pro League Game | ✘ | 98 | 0 | 13% | 4% | -100% | -77% | 17 min |
 | Scottish Premiership Game | ✘ | 97 | 0 | 8% | 1% | -100% | -86% | 13 min |
 | Serbian SuperLiga Game | ✘ | 97 | 0 | 7% | 2% | -100% | -87% | 16 min |
+| Israeli Premier League Game | ✘ | 96 | 0 | 6% | 2% | -100% | -89% | 12 min |
 | Coupe de France Game | ✘ | 96 | 0 | 3% | 3% | -100% | -95% | 76 min |
 | FIBA Europe Cup Game | ✘ | 95 | 0 | 6% | 3% | -100% | -89% | 11 min |
 | Brazil NBB Basketball Game | ✘ | 95 | 0 | 7% | 3% | -100% | -87% | 18 min |
-| Israeli Premier League Game | ✘ | 94 | 0 | 6% | 2% | -100% | -89% | 12 min |
 | EFL League Two Game | ✔ | 91 | 0 | 10% | 5% | -100% | -83% | 7 min |
 | China League 1 Game | ✘ | 89 | 0 | 9% | 4% | -100% | -84% | 12 min |
 | Korea K League Game | ✘ | 88 | 1 | 14% | 6% | +6% | -76% | 9 min |
@@ -249,17 +249,17 @@
 | Ligue Magnus Game | ✘ | 58 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Lithuania NKL Game | ✘ | 58 | 0 | 3% | 2% | -100% | -94% | 72 min |
 | KBO Game | ✘ | 57 | 0 | 11% | 5% | -100% | -82% | 6 min |
+| German Women's Bundesliga Game | ✘ | 56 | 0 | 7% | 2% | -100% | -88% | 24 min |
 | Austria BSL Game | ✘ | 55 | 0 | 5% | 4% | -100% | -91% | 10 min |
 | KNVB Cup Game | ✘ | 55 | 0 | 18% | 13% | -100% | -68% | 15 min |
-| German Women's Bundesliga Game | ✘ | 54 | 0 | 6% | 2% | -100% | -90% | 25 min |
 | BNXT League Game | ✘ | 53 | 0 | 6% | 2% | -100% | -90% | 11 min |
 | Russia VTB United Game | ✘ | 52 | 0 | 6% | 2% | -100% | -90% | 16 min |
 | EFL Trophy Game | ✘ | 51 | 0 | 10% | 4% | -100% | -83% | 43 min |
 | Slovakia Niké liga Game | ✘ | 51 | 0 | 8% | 4% | -100% | -86% | 15 min |
 | Rugby French 14 Match | ✘ | 50 | 0 | 0% | 0% | -100% | -100% | 8 min |
+| Eredivisie Vrouwen Game | ✘ | 50 | 0 | 6% | 4% | -100% | -90% | 9 min |
 | Slovakia SBL Game | ✘ | 48 | 0 | 2% | 0% | -100% | -96% | 14 min |
 | England Super League Basketball Game | ✘ | 48 | 0 | 0% | 0% | -100% | -100% | 7 min |
-| Eredivisie Vrouwen Game | ✘ | 48 | 0 | 4% | 4% | -100% | -93% | 8 min |
 | South African Premiership Game | ✘ | 48 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | FIBA Champions League Game | ✘ | 46 | 0 | 2% | 2% | -100% | -96% | 10 min |
 | Call of Duty Games | ✘ | 46 | 0 | 0% | 0% | -100% | -100% | 35 min |
@@ -290,7 +290,7 @@
 | Puerto Rican Winter League (LBPRC) | ✘ | 29 | 1 | 3% | 3% | +222% | -94% | 48 min |
 | Israel Super League Game | ✘ | 28 | 0 | 11% | 11% | -100% | -81% | 7 min |
 | Bulgaria First League Game | ✘ | 28 | 0 | 14% | 11% | -100% | -75% | 10 min |
-| GBL Basketball Game | ✘ | 25 | 0 | 4% | 0% | -100% | -93% | 13 min |
+| GBL Basketball Game | ✘ | 26 | 0 | 4% | 0% | -100% | -93% | 13 min |
 | NBL Australia (W) Game | ✘ | 25 | 0 | 0% | 0% | -100% | -100% | 16 min |
 | Poland PLK Game | ✘ | 25 | 0 | 4% | 0% | -100% | -93% | 17 min |
 | Australia A League Women Game | ✘ | 25 | 0 | 4% | 0% | -100% | -93% | 5 min |
@@ -338,9 +338,9 @@
 | Rocket League Game | ✘ | 10 | 0 | 10% | 0% | -100% | -83% | 39 min |
 | PREM Rugby Match | ✘ | 9 | 0 | 0% | 0% | -100% | -100% | 13 min |
 | CONMEBOL Libertadores Game | ✘ | 9 | 0 | 33% | 0% | -100% | -42% | 11 min |
+| Denmark Basketligaen Game | ✘ | 9 | 0 | 11% | 0% | -100% | -81% | 21 min |
 | Copa do Brasil Game | ✘ | 9 | 0 | 22% | 0% | -100% | -61% | 19 min |
 | National Lacrosse League Game | ✘ | 9 | 0 | 0% | 0% | -100% | -100% | 109 min |
-| Denmark Basketligaen Game | ✘ | 8 | 0 | 12% | 0% | -100% | -78% | 22 min |
 | Hungary NB I. A Game | ✘ | 8 | 0 | 0% | 0% | -100% | -100% | 10 min |
 | Puerto Rico BSN (W) Game | ✘ | 8 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Padel Match | ✘ | 8 | 0 | 0% | 0% | -100% | -100% | 2 min |
@@ -392,8 +392,8 @@
 |---|---|---|---|---|---|
 | Under 5 min | 1806 | 4% | 1% | 0% | -93% |
 | 5–15 min | 1133 | 16% | 8% | 1% | -72% |
-| 15–30 min | 803 | 24% | 11% | 0% | -59% |
-| 30–60 min | 643 | 20% | 12% | 1% | -65% |
+| 15–30 min | 804 | 24% | 11% | 0% | -59% |
+| 30–60 min | 644 | 20% | 12% | 1% | -65% |
 | Over 60 min | 660 | 22% | 10% | 0% | -62% |
 
 ## Speed & liquidity
@@ -412,36 +412,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-19 15:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 15:03 | eSoccer Game | FC Koln (Mordor) | ✘ | — | — | In play | — |
+| 12-19 15:02 | Ukraine SuperLeague Game | BC Goverla | ✘ | — | — | In play | — |
+| 12-19 15:02 | Turkey TBL Game | Final Genclik ve Spor Kulubu | ✘ | — | — | In play | — |
+| 12-19 14:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:59 | eSoccer Game | Stade Brestois 29 (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:59 | TFF 1. Lig Game | Kayserispor | ✘ | — | — | In play | — |
+| 12-19 14:58 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:58 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:58 | eSoccer Game | Rennes (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:57 | LaLiga 2 Game | Tie | ✔ | 90'+5' · LPA 1 - CDS 2 | — | In play | — |
+| 12-19 14:56 | Israeli Premier League Game | Hapoel Haifa | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:56 | Israeli Premier League Game | Hapoel Tel Aviv | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:56 | German Women's Bundesliga Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 14:56 | TFF 1. Lig Game | Bolu | ✘ | — | — | In play | — |
-| 12-19 14:55 | German 3. Liga Game | Tie | ✘ | — | — | In play | — |
+| 12-19 14:55 | German 3. Liga Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 14:55 | Dota 2 Game | 7Hope eSports | ✘ | — | — | In play | — |
-| 12-19 14:55 | German 3. Liga Game | Rostock | ✘ | — | — | In play | — |
+| 12-19 14:55 | German 3. Liga Game | Rostock | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 14:54 | Serie C Game | Tie | ✘ | — | — | In play | — |
-| 12-19 14:53 | Tweede Divisie Game | Tie | ✘ | — | — | In play | — |
-| 12-19 14:53 | German 3. Liga Game | Aachen | ✘ | — | — | In play | — |
-| 12-19 14:53 | German 3. Liga Game | Duisburg | ✘ | — | — | In play | — |
-| 12-19 14:52 | Turkish Super Lig Game | Basaksehir | ✘ | — | — | In play | — |
-| 12-19 14:52 | Turkish Super Lig Game | Erzurum | ✘ | — | — | In play | — |
-| 12-19 14:51 | Tweede Divisie Game | Kozakken Boys | ✘ | — | — | In play | — |
+| 12-19 14:53 | Tweede Divisie Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:53 | German 3. Liga Game | Aachen | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:53 | German 3. Liga Game | Duisburg | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:52 | Turkish Super Lig Game | Basaksehir | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:52 | Turkish Super Lig Game | Erzurum | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:51 | Tweede Divisie Game | Kozakken Boys | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 14:50 | Valorant game winner | FUT Esports | ✘ | — | — | In play | — |
-| 12-19 14:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 14:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 14:49 | German 3. Liga Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 14:49 | German 3. Liga Game | Wiesbaden | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 14:49 | eSoccer Game | Leverkusen (Strudl) | ✘ | — | — | In play | — |
-| 12-19 14:48 | eFootball Game | Baltimore (Fred) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 14:46 | Men's ODI Cricket Match | Sri Lanka | ✘ | — | — | In play | — |
-| 12-19 14:46 | German 3. Liga Game | Tie | ✘ | — | — | In play | — |
-| 12-19 14:46 | LaLiga 2 Game | Las Palmas | ✔ | 84' · LPA 1 - CDS 1 | — | In play | — |
-| 12-19 14:46 | eSoccer Game | Spurs (Lucy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 14:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 14:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 14:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 14:45 | eSoccer Game | AS Monaco (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 14:44 | German 3. Liga Game | Tie | ✘ | — | — | In play | — |
-| 12-19 14:44 | eSoccer Game | Arsenal (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 14:44 | eSoccer Game | Chelsea (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 14:44 | eSoccer Game | Toulouse FC (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 14:43 | eBasketball Game | Denver Nuggets (Kyle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
