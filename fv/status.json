@@ -1,20 +1,9 @@
 {
- "saved_at": "2026-12-19T16:42:56+00:00",
+ "saved_at": "2026-12-19T16:53:28+00:00",
  "assets": [
-  "ADA",
-  "BCH",
-  "BNB",
-  "BTC",
-  "DOGE",
-  "ETH",
-  "HYPE",
-  "NEAR",
-  "SOL",
-  "TON",
-  "XRP",
-  "ZEC"
+  "TON"
  ],
- "markets": 9,
+ "markets": 0,
  "trades": 2003,
  "trades_v2": 1652,
  "trades_v3": 422,
@@ -77,7 +66,7 @@
   ]
  },
  "open": 0,
- "results_known": 53746,
+ "results_known": 53747,
  "sigma_pct": {
   "XRP": 0.0475,
   "NEAR": 0.1103,
