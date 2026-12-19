@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 18, 5:37 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 18, 5:48 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 95419 | 5027 | 24 (0%) | 1.1% | -$418.05 (-55%) | Hold to the end: -$418.05 (-55%) |
+| 95428 | 5027 | 24 (0%) | 1.1% | -$418.05 (-55%) | Hold to the end: -$418.05 (-55%) |
 
-*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5027 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 90364 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 90370 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 47057 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 47061 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4672 | 13 | 5% | 3% | -74% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2322 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -101,7 +101,7 @@
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Men's College Basketball Game | partly | 1490 | 6 | 19% | 9% | -62% | -66% | 24 min |
 | Women's College Basketball Game | partly | 1401 | 5 | 14% | 6% | -67% | -75% | 29 min |
-| eFootball Game | ✘ | 1351 | 3 | 3% | 2% | -79% | -95% | 2 min |
+| eFootball Game | ✘ | 1352 | 3 | 3% | 2% | -79% | -95% | 2 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 798 | 5 | 11% | 5% | -42% | -81% | 23 min |
 | Darts Match | ✘ | 607 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -202,8 +202,8 @@
 | Serbian SuperLiga Game | ✘ | 97 | 0 | 7% | 2% | -100% | -87% | 16 min |
 | FIBA Europe Cup Game | ✘ | 95 | 0 | 6% | 3% | -100% | -89% | 11 min |
 | Israeli Premier League Game | ✘ | 94 | 0 | 6% | 2% | -100% | -89% | 12 min |
+| Brazil NBB Basketball Game | ✘ | 94 | 0 | 6% | 3% | -100% | -89% | 18 min |
 | Coupe de France Game | ✘ | 94 | 0 | 3% | 3% | -100% | -94% | 80 min |
-| Brazil NBB Basketball Game | ✘ | 93 | 0 | 6% | 3% | -100% | -89% | 18 min |
 | Thai League 1 Game | ✘ | 92 | 0 | 12% | 5% | -100% | -79% | 15 min |
 | China League 1 Game | ✘ | 89 | 0 | 9% | 4% | -100% | -84% | 12 min |
 | EFL League Two Game | ✔ | 89 | 0 | 10% | 6% | -100% | -82% | 7 min |
@@ -411,8 +411,17 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-19 00:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 00:36 | eSoccer Game | Arsenal (Lotta) | ✘ | — | — | In play | — |
+| 12-19 00:43 | eFootball Game | Pittsburgh (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 00:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 00:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 00:41 | eSoccer Game | Universitario (Vini) | ✘ | — | — | In play | — |
+| 12-19 00:41 | eSoccer Game | Flamengo (Hector) | ✘ | — | — | In play | — |
+| 12-19 00:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 00:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 00:39 | eSoccer Game | FC Barcelona (SilentShooter) | ✘ | — | — | In play | — |
+| 12-19 00:39 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 00:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 00:36 | eSoccer Game | Arsenal (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 00:35 | Men's College Basketball Game | South Carolina St. | ✘ | — | — | In play | — |
 | 12-19 00:31 | Men's College Basketball Game | Georgia St. | ✘ | — | — | In play | — |
 | 12-19 00:29 | eBasketball Game | Dallas Mavericks (Larry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -432,15 +441,6 @@
 | 12-19 00:22 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 00:17 | eFootball Game | Green Bay (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 00:14 | eSoccer Game | Universitario (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 00:13 | eSoccer Game | Flamengo (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 00:13 | eSoccer Game | FC Barcelona (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 00:13 | Puerto Rican Winter League (LBPRC) | Criollos de Caguas | ✘ | — | — | In play | — |
-| 12-19 00:12 | eSoccer Game | CA Osasuna (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 00:11 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 00:10 | eSoccer Game | Boca Juniors (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 00:10 | eSoccer Game | Tie | ✘ | — | 10¢ | ❌ Lost | -$0.15 |
-| 12-19 00:09 | eSoccer Game | Manchester Utd (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 00:09 | eSoccer Game | Chelsea (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
