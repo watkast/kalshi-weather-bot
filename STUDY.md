@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 19, 7:14 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 19, 7:25 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 96284 | 5059 | 24 (0%) | 1.1% | -$422.85 (-56%) | Hold to the end: -$422.85 (-56%) |
+| 96317 | 5059 | 24 (0%) | 1.1% | -$422.85 (-56%) | Hold to the end: -$422.85 (-56%) |
 
-*In play right now: 71. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 93. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5059 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 91154 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 91165 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,10 +92,10 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 47556 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 47560 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4717 | 13 | 5% | 3% | -74% | -89% | 3 min |
-| Counter-Strike 2 Game | ✘ | 2337 | 4 | 6% | 3% | -84% | -90% | 12 min |
+| eBasketball Game | ✘ | 4719 | 13 | 5% | 3% | -74% | -89% | 3 min |
+| Counter-Strike 2 Game | ✘ | 2340 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
@@ -268,8 +268,8 @@
 | UAE Pro League | ✘ | 45 | 0 | 4% | 4% | -100% | -92% | 15 min |
 | Women's ODI Cricket Match | ✘ | 44 | 0 | 14% | 5% | -100% | -76% | 45 min |
 | LKL Lithuania Game | ✘ | 44 | 0 | 2% | 0% | -100% | -96% | 10 min |
+| Malaysia Super League Game | ✘ | 44 | 0 | 11% | 5% | -100% | -80% | 10 min |
 | Belgium Challenger Pro League Game | ✘ | 44 | 2 | 14% | 7% | +324% | -76% | 8 min |
-| Malaysia Super League Game | ✘ | 42 | 0 | 12% | 5% | -100% | -79% | 10 min |
 | Liga Portugal 2 Game | ✘ | 42 | 0 | 7% | 5% | -100% | -88% | 10 min |
 | Croatia Premijer Liga Game | ✘ | 41 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | Canadian Premier League | ✘ | 40 | 1 | 15% | 12% | +133% | -74% | 17 min |
@@ -412,36 +412,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-19 14:14 | EFL Championship Game | Tie | ✔ | 84' · WHU 2 - BIR 0 | — | In play | — |
-| 12-19 14:14 | eSoccer Game | AS Monaco (Danny) | ✘ | — | — | In play | — |
-| 12-19 14:11 | eBasketball Game | Dallas Mavericks (Miles) | ✘ | — | — | In play | — |
-| 12-19 14:10 | Darts Match | Lisa Ashton | ✘ | — | — | In play | — |
-| 12-19 14:09 | eBasketball Game | Indiana Pacers (Jason) | ✘ | — | — | In play | — |
-| 12-19 14:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 14:09 | English National League Game | Boston | ✘ | — | — | In play | — |
-| 12-19 14:09 | EFL Championship Game | Bolton | ✔ | 81' · BOL 2 - WAT 3 | — | In play | — |
-| 12-19 14:09 | Malaysia Super League Game | Tie | ✘ | — | — | In play | — |
-| 12-19 14:08 | Eredivisie Vrouwen Game | Tie | ✘ | — | — | In play | — |
-| 12-19 14:08 | eSoccer Game | FC Bayern (Strudl) | ✘ | — | — | In play | — |
-| 12-19 14:08 | Serie C Game | Cosenza | ✘ | — | — | In play | — |
-| 12-19 14:06 | EFL Championship Game | Tie | ✔ | 79' · CAR 3 - BRC 1 | — | In play | — |
-| 12-19 14:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 14:02 | eSoccer Game | Stade Brestois 29 (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 14:02 | English National League Game | Sutton | ✘ | — | — | In play | — |
-| 12-19 14:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 14:01 | eSoccer Game | Arsenal (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 14:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 14:01 | Lithuania NKL Game | KK Telsiu Telsiai | ✘ | — | — | In play | — |
-| 12-19 14:01 | EFL League One Game | Barnsley | ✔ | 68' · HUD 3 - BAR 2 | — | In play | — |
-| 12-19 14:01 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | — | In play | — |
-| 12-19 14:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 14:01 | eSoccer Game | Nantes (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 14:01 | English National League Game | Eastleigh | ✘ | — | — | In play | — |
-| 12-19 14:00 | Malaysia Super League Game | Kuala Lumpur City | ✘ | — | — | In play | — |
-| 12-19 13:58 | EFL Championship Game | Birmingham | ✔ | 69' · WHU 2 - BIR 0 | — | In play | — |
-| 12-19 13:56 | Counter-Strike 2 Game | Kappa Bar | ✘ | — | — | In play | — |
-| 12-19 13:56 | Counter-Strike 2 Game | Lynn Vision | ✘ | — | — | In play | — |
-| 12-19 13:55 | EFL Championship Game | Bristol City | ✔ | 68' · CAR 3 - BRC 1 | — | In play | — |
+| 12-19 14:24 | EFL Championship Game | Tie | ✔ | 90'+6' · BOL 2 - WAT 3 | — | In play | — |
+| 12-19 14:23 | Dota 2 Game | Lizok_ssk Team | ✘ | — | — | In play | — |
+| 12-19 14:23 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 14:23 | English National League Game | Hornchurch | ✘ | — | — | In play | — |
+| 12-19 14:23 | English National League Game | Harrogate | ✘ | — | — | In play | — |
+| 12-19 14:23 | EFL Championship Game | Preston | ✔ | 90'+5' · PNE 1 - SWA 1 | — | In play | — |
+| 12-19 14:23 | English National League Game | Tie | ✘ | — | — | In play | — |
+| 12-19 14:23 | EFL Championship Game | Swansea | ✔ | 90'+5' · PNE 1 - SWA 1 | — | In play | — |
+| 12-19 14:23 | EFL League One Game | Luton | ✔ | 90'+2' · LTN 1 - SHW 1 | — | In play | — |
+| 12-19 14:23 | EFL League One Game | Sheffield Wednesday | ✔ | 90'+2' · LTN 1 - SHW 1 | — | In play | — |
+| 12-19 14:23 | eSoccer Game | Hoffenheim (Elmatador) | ✘ | — | — | In play | — |
+| 12-19 14:22 | EFL Championship Game | Millwall | ✔ | 90'+4' · CHA 1 - MIL 1 | — | In play | — |
+| 12-19 14:22 | EFL League Two Game | Exeter | ✔ | 90'+4' · EXE 2 - NHT 2 | — | In play | — |
+| 12-19 14:22 | EFL League Two Game | Northampton | ✔ | 90'+4' · EXE 2 - NHT 2 | — | In play | — |
+| 12-19 14:20 | EFL Championship Game | Charlton | ✔ | 90'+3' · CHA 1 - MIL 1 | — | In play | — |
+| 12-19 14:19 | Hungarian NB I Game | Nyiregyhaza | ✘ | — | — | In play | — |
+| 12-19 14:19 | Hungarian NB I Game | Tie | ✘ | — | — | In play | — |
+| 12-19 14:18 | Turkey BSL Game | Karsiyaka Basket | ✘ | — | — | In play | — |
+| 12-19 14:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 14:18 | KHL Game | Amur Khabarovsk | ✘ | — | — | In play | — |
+| 12-19 14:18 | Counter-Strike 2 Game | Passion Academy | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 14:17 | eSoccer Game | Nantes (Kylian) | ✘ | — | — | In play | — |
+| 12-19 14:17 | English National League Game | Tie | ✘ | — | — | In play | — |
+| 12-19 14:16 | eSoccer Game | Chelsea (Lexi) | ✘ | — | — | In play | — |
+| 12-19 14:16 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | — | In play | — |
+| 12-19 14:16 | eSoccer Game | Spurs (Lucy) | ✘ | — | — | In play | — |
+| 12-19 14:16 | England Women's Super League Game | Aston Villa | ✘ | — | — | In play | — |
+| 12-19 14:16 | England Women's Super League Game | Brighton and Hove | ✘ | — | — | In play | — |
+| 12-19 14:15 | Georgia Superleague Game | BC Rustavi | ✘ | — | — | In play | — |
 
 ## Raw data
 
