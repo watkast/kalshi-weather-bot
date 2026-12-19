@@ -1,8 +1,8 @@
 {
- "saved_at": "2026-12-19T16:30:11+00:00",
+ "saved_at": "2026-12-19T16:41:40+00:00",
  "series_watched": 441,
  "markets_in_or_near_play": 560,
- "batch_lookup": true,
+ "batch_lookup": false,
  "espn_games_linked": 49,
  "espn_check": {
   "at": "2026-12-19T16:11:48+00:00",
@@ -13,7 +13,7 @@
    "KXNCAAWBGAME-26DEC19SDSTIUIN"
   ]
  },
- "bets": 96551,
- "open": 69,
+ "bets": 96576,
+ "open": 59,
  "errors": []
 }
