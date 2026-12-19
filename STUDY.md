@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 19, 3:58 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 19, 4:09 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 96062 | 5053 | 24 (0%) | 1.1% | -$421.95 (-56%) | Hold to the end: -$421.95 (-56%) |
+| 96067 | 5053 | 24 (0%) | 1.1% | -$421.95 (-56%) | Hold to the end: -$421.95 (-56%) |
 
-*In play right now: 40. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 36. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5053 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 90969 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 90978 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,10 +92,10 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 47438 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 47444 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4706 | 13 | 5% | 3% | -74% | -89% | 3 min |
-| Counter-Strike 2 Game | ✘ | 2331 | 4 | 6% | 3% | -84% | -90% | 12 min |
+| eBasketball Game | ✘ | 4708 | 13 | 5% | 3% | -74% | -89% | 3 min |
+| Counter-Strike 2 Game | ✘ | 2332 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
@@ -412,18 +412,23 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-19 10:56 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 10:56 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
+| 12-19 11:08 | eSoccer Game | Spain (Florie) | ✘ | — | — | In play | — |
+| 12-19 11:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 11:01 | Counter-Strike 2 Game | 6yuBoJlbl | ✘ | — | — | In play | — |
+| 12-19 10:59 | eSoccer Game | Crystal Palace (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 10:59 | eSoccer Game | Arsenal (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 10:56 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 10:56 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 10:55 | Valorant game winner | Kryon Esports | ✘ | — | — | In play | — |
-| 12-19 10:55 | eBasketball Game | New York Knicks (Miles) | ✘ | — | — | In play | — |
-| 12-19 10:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 10:54 | eBasketball Game | Brooklyn Nets (Jason) | ✘ | — | — | In play | — |
-| 12-19 10:53 | eSoccer Game | Spain (Florie) | ✘ | — | — | In play | — |
+| 12-19 10:55 | eBasketball Game | New York Knicks (Miles) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 10:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 10:54 | eBasketball Game | Brooklyn Nets (Jason) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 10:53 | eSoccer Game | Spain (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 10:51 | Japan B.League One Game | Yokohama Excellence | ✘ | — | — | In play | — |
 | 12-19 10:50 | Men's ODI Cricket Match | Railways | ✘ | — | — | In play | — |
 | 12-19 10:48 | ITF Men's Singles Match | Luca Potenza | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 10:47 | Australia NBL Game | SE Melbourne Phoenix | ✘ | — | — | In play | — |
-| 12-19 10:47 | Counter-Strike 2 Game | TheChampionGG | ✘ | — | — | In play | — |
+| 12-19 10:47 | Counter-Strike 2 Game | TheChampionGG | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 10:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 10:45 | eSoccer Game | Manchester City (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 10:43 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -437,11 +442,6 @@
 | 12-19 10:41 | eSoccer Game | Portugal (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 10:38 | Men's ODI Cricket Match | Chandigarh | ✘ | — | — | In play | — |
 | 12-19 10:36 | Men's ODI Cricket Match | Assam | ✘ | — | — | In play | — |
-| 12-19 10:36 | Australian A League Game | Melbourne Victory | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 10:36 | Australian A League Game | Melbourne City | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 10:32 | Men's ODI Cricket Match | Jammu & Kashmir | ✘ | — | — | In play | — |
-| 12-19 10:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 10:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
