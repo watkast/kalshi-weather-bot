@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-19T21:06:50+00:00",
+ "saved_at": "2026-12-19T21:17:24+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -22,7 +22,7 @@
  "trades_v5": 286,
  "trades_v6": 469,
  "trades_v7": 90,
- "trades_v8": 2057,
+ "trades_v8": 2058,
  "trades_v9": 375,
  "account_equity": 389.72,
  "account_halted": true,
@@ -77,17 +77,17 @@
   ]
  },
  "open": 0,
- "results_known": 53869,
+ "results_known": 53878,
  "sigma_pct": {
-  "XRP": 0.0361,
-  "NEAR": 0.087,
-  "DOGE": 0.0612,
-  "BTC": 0.0329,
-  "BNB": 0.0418,
-  "HYPE": 0.0841,
-  "SOL": 0.0404,
-  "ZEC": 0.1056,
-  "ETH": 0.0383
+  "XRP": 0.077,
+  "NEAR": 0.1861,
+  "DOGE": 0.1144,
+  "BTC": 0.1017,
+  "BNB": 0.0906,
+  "HYPE": 0.0856,
+  "SOL": 0.0787,
+  "ZEC": 0.1527,
+  "ETH": 0.1036
  },
  "errors": [
   "2026-12-19T16:25:44+00:00 candles ZEC: could not convert string to float: 'a'",
