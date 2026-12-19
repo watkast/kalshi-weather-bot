@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sat Dec 19, 5:31 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sat Dec 19, 5:41 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 84523 | 84443 | 318 (0%) | 1.07% | -$5,741.85 (-56%) | Hold to the close: -$5,741.85 (-56%) |
+| 84526 | 84443 | 318 (0%) | 1.07% | -$5,741.85 (-56%) | Hold to the close: -$5,741.85 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/19 5:41:36 AM | ETH | UP | 3.4 min | -0.419% | — | In play | — |
+| 12/19 5:41:04 AM | SOL | UP | 3.9 min | -0.360% | — | In play | — |
+| 12/19 5:39:09 AM | HYPE | UP | 5.8 min | -0.817% | — | In play | — |
 | 12/19 5:29:02 AM | ETH | UP | 58 sec | -0.105% | 0¢ | ❌ Lost | -$0.15 |
 | 12/19 5:29:02 AM | BNB | UP | 58 sec | -0.152% | 0¢ | ❌ Lost | -$0.15 |
 | 12/19 5:29:02 AM | SOL | UP | 58 sec | -0.128% | 1¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 12/19 4:26:38 AM | DOGE | DOWN | 3.4 min | +0.324% | 2¢ | ❌ Lost | -$0.15 |
 | 12/19 4:25:34 AM | SOL | DOWN | 4.4 min | +0.291% | 1¢ | ❌ Lost | -$0.15 |
 | 12/19 4:14:08 AM | XRP | DOWN | 51 sec | +0.050% | 1¢ | ❌ Lost | -$0.15 |
-| 12/19 4:13:23 AM | ETH | UP | 1.6 min | -0.191% | 0¢ | ❌ Lost | -$0.15 |
-| 12/19 4:13:17 AM | SOL | UP | 1.7 min | -0.235% | 0¢ | ❌ Lost | $0.00 |
-| 12/19 4:12:04 AM | BNB | UP | 2.9 min | -0.182% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
