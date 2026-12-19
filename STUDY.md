@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 19, 2:03 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 19, 2:13 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 95952 | 5053 | 24 (0%) | 1.1% | -$421.95 (-56%) | Hold to the end: -$421.95 (-56%) |
+| 95961 | 5053 | 24 (0%) | 1.1% | -$421.95 (-56%) | Hold to the end: -$421.95 (-56%) |
 
-*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 33. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5053 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 90872 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 90875 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 47372 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 47374 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4700 | 13 | 5% | 3% | -74% | -89% | 3 min |
+| eBasketball Game | ✘ | 4701 | 13 | 5% | 3% | -74% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2331 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
@@ -412,11 +412,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-19 09:10 | Korea KBL (W) Game | Shinhan Bank S-Birds | ✘ | — | — | In play | — |
+| 12-19 09:09 | Men's T20 Cricket Match | IAS Invincibles | ✘ | — | — | In play | — |
+| 12-19 09:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 09:08 | eSoccer Game | Strasbourg (Arkon) | ✘ | — | — | In play | — |
+| 12-19 09:05 | eSoccer Game | Real Madrid (Nate) | ✘ | — | — | In play | — |
+| 12-19 09:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 09:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 09:04 | eSoccer Game | Slavia Praha (Thiago) | ✘ | — | — | In play | — |
+| 12-19 09:04 | eBasketball Game | Golden State Warriors (Ray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 09:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-19 09:00 | eSoccer Game | Paris Saint-Germain (Olive) | ✘ | — | — | In play | — |
 | 12-19 08:59 | Men's ODI Cricket Match | Pondicherry | ✘ | — | — | In play | — |
-| 12-19 08:55 | eSoccer Game | OGC Nice (Arkon) | ✘ | — | — | In play | — |
-| 12-19 08:55 | eSoccer Game | Olympique de Marseille (Skillz) | ✘ | — | — | In play | — |
+| 12-19 08:55 | eSoccer Game | OGC Nice (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 08:55 | eSoccer Game | Olympique de Marseille (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 08:54 | Japan J League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 08:51 | eSoccer Game | Juventus (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 08:51 | eSoccer Game | Liverpool (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -433,15 +442,6 @@
 | 12-19 08:41 | eSoccer Game | Paris Saint-Germain (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 08:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 08:38 | eBasketball Game | Los Angeles Lakers (Zach) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 08:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 08:37 | Japan B.League One Game | Aomori Wat's | ✘ | — | — | In play | — |
-| 12-19 08:36 | eSoccer Game | RC Lens (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 08:36 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 08:36 | eSoccer Game | Montpellier (Mei) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-19 08:36 | eSoccer Game | Slavia Praha (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 08:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 08:34 | eSoccer Game | Tie | ✘ | — | 28¢ | ❌ Lost | -$0.15 |
-| 12-19 08:33 | eSoccer Game | Liverpool (Ousmane) | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
