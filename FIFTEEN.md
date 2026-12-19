@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sat Dec 19, 1:01 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sat Dec 19, 1:11 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 84390 | 84310 | 317 (0%) | 1.07% | -$5,741.60 (-56%) | Hold to the close: -$5,741.60 (-56%) |
+| 84393 | 84310 | 317 (0%) | 1.07% | -$5,741.60 (-56%) | Hold to the close: -$5,741.60 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/19 1:11:19 AM | ETH | DOWN | 3.7 min | +0.420% | — | In play | — |
+| 12/19 1:10:26 AM | DOGE | DOWN | 4.6 min | +0.412% | — | In play | — |
+| 12/19 1:09:04 AM | HYPE | DOWN | 5.9 min | +0.437% | — | In play | — |
 | 12/19 12:59:18 AM | NEAR | UP | 42 sec | -0.102% | 1¢ | ❌ Lost | -$0.15 |
 | 12/19 12:59:02 AM | SOL | UP | 58 sec | -0.120% | 1¢ | ❌ Lost | -$0.15 |
 | 12/19 12:58:31 AM | BNB | DOWN | 88 sec | +0.020% | 1¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 12/19 12:25:12 AM | HYPE | UP | 4.8 min | -0.420% | 3¢ | ❌ Lost | -$0.15 |
 | 12/19 12:25:12 AM | XRP | UP | 4.8 min | -0.327% | 2¢ | ❌ Lost | -$0.15 |
 | 12/19 12:14:43 AM | DOGE | DOWN | 16 sec | +0.116% | 0¢ | ❌ Lost | $0.00 |
-| 12/19 12:13:52 AM | ETH | DOWN | 67 sec | +0.101% | 0¢ | ❌ Lost | -$0.15 |
-| 12/19 12:13:36 AM | XRP | DOWN | 84 sec | +0.139% | 0¢ | ❌ Lost | $0.00 |
-| 12/19 12:13:36 AM | BTC | DOWN | 84 sec | +0.098% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
