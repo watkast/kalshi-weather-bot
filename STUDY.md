@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 19, 4:30 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 19, 4:41 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 96093 | 5053 | 24 (0%) | 1.1% | -$421.95 (-56%) | Hold to the end: -$421.95 (-56%) |
+| 96107 | 5053 | 24 (0%) | 1.1% | -$421.95 (-56%) | Hold to the end: -$421.95 (-56%) |
 
-*In play right now: 51. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 52. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5053 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 90989 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 91002 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 47450 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 47460 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4708 | 13 | 5% | 3% | -74% | -89% | 3 min |
+| eBasketball Game | ✘ | 4710 | 13 | 5% | 3% | -74% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2333 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
@@ -154,7 +154,7 @@
 | UEFA Conference League Game | partly | 144 | 0 | 12% | 7% | -100% | -78% | 13 min |
 | La Liga Game | ✔ | 141 | 0 | 16% | 9% | -100% | -72% | 8 min |
 | ELH Game | ✘ | 140 | 0 | 1% | 1% | -100% | -99% | 5 min |
-| Men's ODI Cricket Match | ✘ | 139 | 3 | 19% | 8% | +101% | -66% | 57 min |
+| Men's ODI Cricket Match | ✘ | 140 | 3 | 19% | 8% | +100% | -67% | 58 min |
 | TFF 1. Lig Game | ✘ | 139 | 0 | 10% | 5% | -100% | -83% | 12 min |
 | Bundesliga Game | ✔ | 136 | 1 | 15% | 7% | -31% | -75% | 9 min |
 | ATP Challenger Singles Match  | ✘ | 134 | 0 | 11% | 4% | -100% | -81% | 6 min |
@@ -412,36 +412,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-19 11:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 11:40 | Men's ODI Cricket Match | Madhya Pradesh | ✘ | — | — | In play | — |
+| 12-19 11:39 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 11:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 11:38 | eSoccer Game | RB Leipzig (Frost) | ✘ | — | — | In play | — |
+| 12-19 11:38 | eFootball Game | Houston (Pablo) | ✘ | — | — | In play | — |
+| 12-19 11:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 11:37 | eSoccer Game | Manchester City (Arkon) | ✘ | — | — | In play | — |
+| 12-19 11:37 | eSoccer Game | Mönchengladbach (Thiago) | ✘ | — | — | In play | — |
+| 12-19 11:37 | Dota 2 Game | Team Resilience | ✘ | — | — | In play | — |
+| 12-19 11:36 | German Women's Bundesliga Game | Stuttgart | ✘ | — | — | In play | — |
+| 12-19 11:32 | ITF Men's Singles Match | Gabriele Maria Noce | ✘ | — | — | In play | — |
+| 12-19 11:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 11:31 | eSoccer Game | Portugal (Olive) | ✘ | — | — | In play | — |
+| 12-19 11:31 | Counter-Strike 2 Game | GenOne | ✘ | — | — | In play | — |
+| 12-19 11:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 11:27 | Men's ODI Cricket Match | Hyderabad | ✘ | — | — | In play | — |
 | 12-19 11:26 | Men's ODI Cricket Match | Rajasthan | ✘ | — | — | In play | — |
-| 12-19 11:26 | eSoccer Game | Crystal Palace (Skillz) | ✘ | — | — | In play | — |
-| 12-19 11:26 | eBasketball Game | Golden State Warriors (Zach) | ✘ | — | — | In play | — |
-| 12-19 11:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 11:25 | eSoccer Game | Stuttgart (Rendeto) | ✘ | — | — | In play | — |
-| 12-19 11:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 11:25 | eSoccer Game | Mönchengladbach (Ousmane) | ✘ | — | — | In play | — |
-| 12-19 11:24 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 11:23 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
+| 12-19 11:26 | eSoccer Game | Crystal Palace (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 11:26 | eBasketball Game | Golden State Warriors (Zach) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 11:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 11:25 | eSoccer Game | Stuttgart (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 11:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 11:25 | eSoccer Game | Mönchengladbach (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 11:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 11:23 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 11:22 | eFootball Game | Los Angeles (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 11:22 | eSoccer Game | Portugal (Olive) | ✘ | — | — | In play | — |
-| 12-19 11:22 | eBasketball Game | New York Knicks (Miles) | ✘ | — | — | In play | — |
+| 12-19 11:22 | eSoccer Game | Portugal (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 11:22 | eBasketball Game | New York Knicks (Miles) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 11:20 | Men's ODI Cricket Match | Saurashtra | ✘ | — | — | In play | — |
 | 12-19 11:19 | Valorant game winner | QT DIG | ✘ | — | — | In play | — |
-| 12-19 11:19 | eSoccer Game | United States (Mia) | ✘ | — | — | In play | — |
-| 12-19 11:17 | Men's ODI Cricket Match | Odisha | ✘ | — | — | In play | — |
-| 12-19 11:16 | Men's ODI Cricket Match | Maharashtra | ✘ | — | — | In play | — |
-| 12-19 11:16 | ITF Women's Singles Match | Sara Victoria Balan | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 11:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 11:12 | Men's ODI Cricket Match | Bihar | ✘ | — | — | In play | — |
-| 12-19 11:11 | eSoccer Game | Everton (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 11:10 | Japan B League Game | Kobe Storks | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 11:10 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 11:10 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 11:08 | eSoccer Game | Spain (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 11:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 11:01 | Counter-Strike 2 Game | 6yuBoJlbl | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
-| 12-19 10:59 | eSoccer Game | Crystal Palace (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
