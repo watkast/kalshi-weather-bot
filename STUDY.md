@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 19, 7:04 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 19, 7:14 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 96271 | 5057 | 24 (0%) | 1.1% | -$422.55 (-56%) | Hold to the end: -$422.55 (-56%) |
+| 96284 | 5059 | 24 (0%) | 1.1% | -$422.85 (-56%) | Hold to the end: -$422.85 (-56%) |
 
-*In play right now: 69. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 71. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 5057 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 91145 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 5059 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 91154 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 24 | 0% | -$422.55 | -56% |
-| Sell at 2¢ | 716 | 14% | -$572.39 | -75% |
-| Sell at 3¢ | 505 | 10% | -$561.60 | -74% |
-| Sell at 5¢ | 334 | 7% | -$541.45 | -71% |
-| Sell at 10¢ | 150 | 3% | -$562.05 | -74% |
-| Sell at 25¢ | 58 | 1% | -$566.57 | -75% |
-| Sell at 50¢ | 41 | 1% | -$481.80 | -64% |
+| Hold to the end | 24 | 0% | -$422.85 | -56% |
+| Sell at 2¢ | 716 | 14% | -$572.69 | -75% |
+| Sell at 3¢ | 505 | 10% | -$561.90 | -74% |
+| Sell at 5¢ | 334 | 7% | -$541.75 | -71% |
+| Sell at 10¢ | 150 | 3% | -$562.35 | -74% |
+| Sell at 25¢ | 58 | 1% | -$566.87 | -75% |
+| Sell at 50¢ | 41 | 1% | -$482.10 | -64% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 47550 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 47556 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4717 | 13 | 5% | 3% | -74% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2337 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -107,7 +107,7 @@
 | Darts Match | ✘ | 608 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Dota 2 Game | ✘ | 586 | 1 | 2% | 1% | -84% | -97% | 31 min |
 | Serie C Game | ✘ | 565 | 2 | 5% | 3% | -67% | -90% | 8 min |
-| Men's T20 Cricket Match | ✘ | 538 | 2 | 14% | 7% | -65% | -75% | 28 min |
+| Men's T20 Cricket Match | ✘ | 539 | 2 | 14% | 6% | -65% | -75% | 28 min |
 | Women's College Volleyball Match | ✘ | 497 | 2 | 3% | 2% | -62% | -94% | 56 min |
 | NHL Game | ✔ | 466 | 4 | 15% | 8% | -20% | -75% | 5 min |
 | AHL Game | ✘ | 400 | 0 | 4% | 2% | -100% | -94% | 6 min |
@@ -161,7 +161,7 @@
 | Polish Ekstraklasa Game | ✘ | 133 | 0 | 12% | 5% | -100% | -79% | 12 min |
 | DEL Game | ✘ | 130 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | NFL Game | ✔ | 130 | 2 | 18% | 7% | +44% | -69% | 10 min |
-| Bundesliga 2 Game | ✔ | 126 | 1 | 14% | 8% | -26% | -75% | 8 min |
+| Bundesliga 2 Game | ✔ | 128 | 1 | 14% | 8% | -27% | -76% | 8 min |
 | Turkish Super Lig Game | ✘ | 126 | 0 | 18% | 6% | -100% | -68% | 15 min |
 | Liga Leumit Game | ✘ | 124 | 0 | 4% | 2% | -100% | -93% | 16 min |
 | Peru Liga 1 Game | ✘ | 124 | 0 | 15% | 6% | -100% | -75% | 14 min |
@@ -201,10 +201,10 @@
 | Thai League 1 Game | ✘ | 97 | 0 | 12% | 5% | -100% | -79% | 12 min |
 | Scottish Premiership Game | ✘ | 97 | 0 | 8% | 1% | -100% | -86% | 13 min |
 | Serbian SuperLiga Game | ✘ | 97 | 0 | 7% | 2% | -100% | -87% | 16 min |
+| Coupe de France Game | ✘ | 96 | 0 | 3% | 3% | -100% | -95% | 76 min |
 | FIBA Europe Cup Game | ✘ | 95 | 0 | 6% | 3% | -100% | -89% | 11 min |
 | Brazil NBB Basketball Game | ✘ | 95 | 0 | 7% | 3% | -100% | -87% | 18 min |
 | Israeli Premier League Game | ✘ | 94 | 0 | 6% | 2% | -100% | -89% | 12 min |
-| Coupe de France Game | ✘ | 94 | 0 | 3% | 3% | -100% | -94% | 80 min |
 | China League 1 Game | ✘ | 89 | 0 | 9% | 4% | -100% | -84% | 12 min |
 | EFL League Two Game | ✔ | 89 | 0 | 10% | 6% | -100% | -82% | 7 min |
 | Korea K League Game | ✘ | 88 | 1 | 14% | 6% | +6% | -76% | 9 min |
@@ -390,7 +390,7 @@
 
 | Time left in game | Bets | ≥2¢ | ≥5¢ | Won | Sell@2¢ return |
 |---|---|---|---|---|---|
-| Under 5 min | 1794 | 4% | 1% | 0% | -93% |
+| Under 5 min | 1796 | 4% | 1% | 0% | -93% |
 | 5–15 min | 1132 | 16% | 8% | 1% | -72% |
 | 15–30 min | 799 | 24% | 11% | 1% | -58% |
 | 30–60 min | 640 | 20% | 12% | 1% | -65% |
@@ -412,36 +412,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-19 14:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 14:02 | eSoccer Game | Stade Brestois 29 (Frenkie) | ✘ | — | — | In play | — |
+| 12-19 14:14 | EFL Championship Game | Tie | ✔ | 84' · WHU 2 - BIR 0 | — | In play | — |
+| 12-19 14:14 | eSoccer Game | AS Monaco (Danny) | ✘ | — | — | In play | — |
+| 12-19 14:11 | eBasketball Game | Dallas Mavericks (Miles) | ✘ | — | — | In play | — |
+| 12-19 14:10 | Darts Match | Lisa Ashton | ✘ | — | — | In play | — |
+| 12-19 14:09 | eBasketball Game | Indiana Pacers (Jason) | ✘ | — | — | In play | — |
+| 12-19 14:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 14:09 | English National League Game | Boston | ✘ | — | — | In play | — |
+| 12-19 14:09 | EFL Championship Game | Bolton | ✔ | 81' · BOL 2 - WAT 3 | — | In play | — |
+| 12-19 14:09 | Malaysia Super League Game | Tie | ✘ | — | — | In play | — |
+| 12-19 14:08 | Eredivisie Vrouwen Game | Tie | ✘ | — | — | In play | — |
+| 12-19 14:08 | eSoccer Game | FC Bayern (Strudl) | ✘ | — | — | In play | — |
+| 12-19 14:08 | Serie C Game | Cosenza | ✘ | — | — | In play | — |
+| 12-19 14:06 | EFL Championship Game | Tie | ✔ | 79' · CAR 3 - BRC 1 | — | In play | — |
+| 12-19 14:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:02 | eSoccer Game | Stade Brestois 29 (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 14:02 | English National League Game | Sutton | ✘ | — | — | In play | — |
-| 12-19 14:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 14:01 | eSoccer Game | Arsenal (Alicia) | ✘ | — | — | In play | — |
-| 12-19 14:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 14:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:01 | eSoccer Game | Arsenal (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 14:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 14:01 | Lithuania NKL Game | KK Telsiu Telsiai | ✘ | — | — | In play | — |
 | 12-19 14:01 | EFL League One Game | Barnsley | ✔ | 68' · HUD 3 - BAR 2 | — | In play | — |
 | 12-19 14:01 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | — | In play | — |
 | 12-19 14:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-19 14:01 | eSoccer Game | Nantes (Pedri) | ✘ | — | — | In play | — |
+| 12-19 14:01 | eSoccer Game | Nantes (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 14:01 | English National League Game | Eastleigh | ✘ | — | — | In play | — |
 | 12-19 14:00 | Malaysia Super League Game | Kuala Lumpur City | ✘ | — | — | In play | — |
 | 12-19 13:58 | EFL Championship Game | Birmingham | ✔ | 69' · WHU 2 - BIR 0 | — | In play | — |
 | 12-19 13:56 | Counter-Strike 2 Game | Kappa Bar | ✘ | — | — | In play | — |
 | 12-19 13:56 | Counter-Strike 2 Game | Lynn Vision | ✘ | — | — | In play | — |
 | 12-19 13:55 | EFL Championship Game | Bristol City | ✔ | 68' · CAR 3 - BRC 1 | — | In play | — |
-| 12-19 13:54 | Coupe de France Game | Tie | ✘ | — | — | In play | — |
-| 12-19 13:53 | Bundesliga 2 Game | Bielefeld | ✔ | 90'+2' · DSC 1 - WOB 1 | — | In play | — |
-| 12-19 13:53 | Thai League 1 Game | Sisaket United FC | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 13:53 | Bundesliga 2 Game | Wolfsburg | ✔ | 90'+2' · DSC 1 - WOB 1 | — | In play | — |
-| 12-19 13:52 | Bundesliga 2 Game | Tie | ✔ | 90'+3' · SGD 4 - KSC 3 | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 13:52 | Men's T20 Cricket Match | Mustafa Fragrance House Strikers | ✘ | — | — | In play | — |
-| 12-19 13:51 | Thai League 1 Game | Sukhothai | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
-| 12-19 13:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 13:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 13:49 | eSoccer Game | Arsenal (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 13:49 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 13:48 | Counter-Strike 2 Game | FORZE Reload | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 13:48 | English Premier League Game | Tie | ✔ | 57' · NEW 3 - BRE 1 | — | In play | — |
 
 ## Raw data
 
