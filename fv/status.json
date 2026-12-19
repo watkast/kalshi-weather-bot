@@ -1,9 +1,20 @@
 {
- "saved_at": "2026-12-19T17:46:17+00:00",
+ "saved_at": "2026-12-19T17:56:49+00:00",
  "assets": [
-  "TON"
+  "ADA",
+  "BCH",
+  "BNB",
+  "BTC",
+  "DOGE",
+  "ETH",
+  "HYPE",
+  "NEAR",
+  "SOL",
+  "TON",
+  "XRP",
+  "ZEC"
  ],
- "markets": 0,
+ "markets": 9,
  "trades": 2003,
  "trades_v2": 1652,
  "trades_v3": 422,
