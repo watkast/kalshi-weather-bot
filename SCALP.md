@@ -1,6 +1,6 @@
 # Range-Scalp Bot
 
-*Updated Sat Dec 19 00:28 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
+*Updated Sat Dec 19 00:44 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
@@ -10,10 +10,10 @@
 
 | Sell at | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **+5¢** | 90716 | 79138 | 11578 (234) | 1 | $-24331.42 | -4.3% |
-| **+10¢** | 67267 | 53720 | 13547 (291) | 1 | $-22907.75 | -5.4% |
-| **+15¢** | 56323 | 41746 | 14577 (370) | 2 | $-20543.82 | -5.8% |
-| **+20¢** | 50114 | 34791 | 15323 (453) | 2 | $-18429.80 | -5.9% |
+| **+5¢** | 90717 | 79138 | 11579 (234) | 0 | $-24337.99 | -4.3% |
+| **+10¢** | 67268 | 53720 | 13548 (291) | 0 | $-22914.32 | -5.4% |
+| **+15¢** | 56325 | 41746 | 14579 (370) | 0 | $-20557.25 | -5.8% |
+| **+20¢** | 50116 | 34791 | 15325 (453) | 0 | $-18443.23 | -5.9% |
 | **+10¢ (15¢ stop)** | 109718 | 109411 | 307 (187) | 0 | $-39804.64 | -5.8% |
 
 ## Latest trades
@@ -56,7 +56,7 @@
 | 12-19 00:17 | +10 | DOGE | UP | 0.49 | 0.59 | 0.65 |
 | 12-19 00:17 | +5 | DOGE | UP | 0.49 | 0.59 | 0.65 |
 | 12-19 00:17 | +10 stop | ETH | UP | 0.64 | 0.49 | -1.85 |
-| 12-19 00:17 | +20 | ETH | UP | 0.64 | open |  |
-| 12-19 00:17 | +15 | ETH | UP | 0.64 | open |  |
-| 12-19 00:17 | +10 | ETH | UP | 0.64 | open |  |
-| 12-19 00:17 | +5 | ETH | UP | 0.64 | open |  |
+| 12-19 00:17 | +20 | ETH | UP | 0.64 | no | -6.57 |
+| 12-19 00:17 | +15 | ETH | UP | 0.64 | no | -6.57 |
+| 12-19 00:17 | +10 | ETH | UP | 0.64 | no | -6.57 |
+| 12-19 00:17 | +5 | ETH | UP | 0.64 | no | -6.57 |
