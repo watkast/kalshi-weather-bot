@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-19T18:17:54+00:00",
+ "saved_at": "2026-12-19T18:28:27+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -82,12 +82,12 @@
   "XRP": 0.0475,
   "NEAR": 0.1103,
   "DOGE": 0.0914,
-  "BTC": 0.1903,
+  "BTC": 0.1978,
   "BNB": 0.0628,
   "HYPE": 0.0647,
   "SOL": 0.0568,
   "ZEC": 0.083,
-  "ETH": 0.3113
+  "ETH": 0.3156
  },
  "errors": [
   "2026-12-19T16:25:44+00:00 candles ZEC: could not convert string to float: 'a'",
