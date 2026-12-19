@@ -1,18 +1,16 @@
 {
- "saved_at": "2026-12-19T08:10:32+00:00",
+ "saved_at": "2026-12-19T08:21:09+00:00",
  "series_watched": 441,
- "markets_in_or_near_play": 207,
+ "markets_in_or_near_play": 208,
  "batch_lookup": true,
  "espn_games_linked": 0,
  "espn_check": {
-  "at": "2026-12-19T07:39:43+00:00",
-  "started_games": 1,
+  "at": "2026-12-19T08:11:13+00:00",
+  "started_games": 0,
   "matched": 0,
-  "unmatched_sample": [
-   "KXNCAAWBGAME-26DEC19BALLSF"
-  ]
+  "unmatched_sample": []
  },
- "bets": 95898,
- "open": 35,
+ "bets": 95911,
+ "open": 36,
  "errors": []
 }
