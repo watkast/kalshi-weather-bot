@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 19, 1:31 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 19, 1:42 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 95921 | 5053 | 24 (0%) | 1.1% | -$421.95 (-56%) | Hold to the end: -$421.95 (-56%) |
+| 95934 | 5053 | 24 (0%) | 1.1% | -$421.95 (-56%) | Hold to the end: -$421.95 (-56%) |
 
-*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 37. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5053 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 90839 | 4% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 90844 | 4% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 47352 | 52 | 1% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 47354 | 52 | 1% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4698 | 13 | 5% | 3% | -74% | -89% | 3 min |
+| eBasketball Game | ✘ | 4700 | 13 | 5% | 3% | -74% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2331 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
@@ -231,9 +231,9 @@
 | Bundesliga Basketball Game | ✘ | 69 | 0 | 6% | 3% | -100% | -90% | 13 min |
 | Qatar Stars League | ✘ | 69 | 0 | 14% | 9% | -100% | -75% | 10 min |
 | LNBP Basketball Game | ✘ | 68 | 0 | 10% | 3% | -100% | -82% | 12 min |
+| Australia NBL Game | ✘ | 68 | 0 | 6% | 4% | -100% | -90% | 11 min |
 | Czech NBL Game | ✘ | 68 | 0 | 4% | 3% | -100% | -92% | 16 min |
 | Austrian Bundesliga Game | ✘ | 68 | 0 | 10% | 4% | -100% | -82% | 13 min |
-| Australia NBL Game | ✘ | 67 | 0 | 6% | 4% | -100% | -90% | 11 min |
 | Italy Serie A Game | ✘ | 67 | 0 | 3% | 1% | -100% | -95% | 8 min |
 | Slovenian Prva Liga Game | ✘ | 67 | 0 | 9% | 1% | -100% | -84% | 12 min |
 | Australian A League Game | ✘ | 67 | 1 | 13% | 6% | +39% | -77% | 10 min |
@@ -411,11 +411,24 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-19 08:30 | eBasketball Game | Golden State Warriors (Ray) | ✘ | — | — | In play | — |
+| 12-19 08:41 | eSoccer Game | Paris Saint-Germain (Skillz) | ✘ | — | — | In play | — |
+| 12-19 08:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 08:38 | eBasketball Game | Los Angeles Lakers (Zach) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-19 08:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 08:37 | Japan B.League One Game | Aomori Wat's | ✘ | — | — | In play | — |
+| 12-19 08:36 | eSoccer Game | RC Lens (Florie) | ✘ | — | — | In play | — |
+| 12-19 08:36 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | — | In play | — |
+| 12-19 08:36 | eSoccer Game | Montpellier (Mei) | ✘ | — | — | In play | — |
+| 12-19 08:36 | eSoccer Game | Slavia Praha (Rendeto) | ✘ | — | — | In play | — |
+| 12-19 08:36 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 08:34 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 08:33 | eSoccer Game | Liverpool (Ousmane) | ✘ | — | — | In play | — |
+| 12-19 08:32 | Japan J League Game | Tie | ✘ | — | — | In play | — |
+| 12-19 08:30 | eBasketball Game | Golden State Warriors (Ray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 08:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 08:24 | eSoccer Game | OGC Nice (Zaroth) | ✘ | — | — | In play | — |
+| 12-19 08:24 | eSoccer Game | OGC Nice (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 08:24 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 08:24 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-19 08:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 08:23 | Counter-Strike 2 Game | Romania | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 08:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-19 08:22 | eSoccer Game | Arsenal (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -428,19 +441,6 @@
 | 12-19 08:19 | Dota 2 Game | Novus Gaming | ✘ | — | — | In play | — |
 | 12-19 08:16 | Japan B.League One Game | Iwate Bigbulls | ✘ | — | — | In play | — |
 | 12-19 08:15 | Japan B.League One Game | Bambitious Nara | ✘ | — | — | In play | — |
-| 12-19 08:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 08:13 | eSoccer Game | AS Monaco (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 08:12 | ATP Challenger Singles Match  | James Kent Trotter | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 08:12 | Australia NBL Game | Brisbane Bullets | ✘ | — | — | In play | — |
-| 12-19 08:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 08:12 | Japan B.League One Game | Fukui Blowinds | ✘ | — | — | In play | — |
-| 12-19 08:09 | eSoccer Game | Paris Saint-Germain (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 08:09 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 08:09 | eSoccer Game | Montpellier (Mei) | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
-| 12-19 08:09 | eSoccer Game | Real Madrid (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 08:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-19 08:08 | Valorant game winner | Nongshim RedForce | ✘ | — | — | In play | — |
-| 12-19 08:06 | Japan B League Game | Kawasaki Brave Thunders | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
