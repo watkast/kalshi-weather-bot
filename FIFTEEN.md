@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Dec 20, 2:03 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Dec 20, 2:14 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 85410 | 85329 | 322 (0%) | 1.07% | -$5,778.40 (-56%) | Hold to the close: -$5,778.40 (-56%) |
+| 85412 | 85329 | 322 (0%) | 1.07% | -$5,778.40 (-56%) | Hold to the close: -$5,778.40 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 8. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,8 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/20 2:13:19 PM | BTC | DOWN | 1.7 min | +0.143% | — | In play | — |
+| 12/20 2:11:22 PM | ETH | DOWN | 3.6 min | +0.223% | — | In play | — |
 | 12/20 1:57:28 PM | ZEC | UP | 2.5 min | -0.567% | 1¢ | ❌ Lost | -$0.15 |
 | 12/20 1:56:19 PM | XRP | UP | 3.7 min | -0.229% | 1¢ | ❌ Lost | -$0.15 |
 | 12/20 1:56:00 PM | ETH | UP | 4.0 min | -0.282% | 1¢ | ❌ Lost | -$0.15 |
@@ -218,8 +220,6 @@
 | 12/20 1:27:56 PM | XRP | UP | 2.0 min | -0.178% | 1¢ | ❌ Lost | -$0.15 |
 | 12/20 1:26:30 PM | HYPE | UP | 3.5 min | -0.542% | 1¢ | ❌ Lost | -$0.15 |
 | 12/20 1:14:49 PM | ETH | UP | 11 sec | -0.021% | 0¢ | ❌ Lost | $0.00 |
-| 12/20 1:14:49 PM | BNB | DOWN | 11 sec | +0.018% | 0¢ | ❌ Lost | $0.00 |
-| 12/20 1:14:49 PM | BTC | DOWN | 11 sec | +0.030% | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
