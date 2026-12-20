@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 19, 9:37 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 19, 9:47 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -10,7 +10,7 @@
 
 | Rule | Based on | Hit rate | P&L (14 per buy) | Return | Avg per bet | Earlier half / later half |
 |---|---|---|---|---|---|---|
-| ESPN win probability ≥ 5%, hold to the end | 102 finished bets | 1% | -$1.30 | -8% | -1.27¢ | $6.35 / -$7.65 |
+| ESPN win probability ≥ 5%, hold to the end | 103 finished bets | 1% | -$1.45 | -9% | -1.41¢ | $6.35 / -$7.80 |
 
 *Expect about **1 buys a day**, roughly **$0.20/day** at risk; max loss per buy **15¢**.*
 
@@ -18,9 +18,9 @@
 
 | Rule | Bets | P&L | Return |
 |---|---|---|---|
-| ESPN win probability ≥ 5%, sell at 50¢ | 102 | -$8.55 | -56% |
-| ESPN win probability ≥ 5%, sell at 25¢ | 102 | -$8.68 | -57% |
-| ESPN win probability ≥ 2%, hold to the end | 258 | -$10.70 | -28% |
+| ESPN win probability ≥ 5%, sell at 50¢ | 103 | -$8.70 | -56% |
+| ESPN win probability ≥ 5%, sell at 25¢ | 103 | -$8.83 | -57% |
+| ESPN win probability ≥ 2%, hold to the end | 259 | -$10.85 | -28% |
 
 </details>
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 97417 | 5177 | 25 (0%) | 1.1% | -$426.55 (-55%) | Hold to the end: -$426.55 (-55%) |
+| 97431 | 5178 | 25 (0%) | 1.1% | -$426.70 (-55%) | Hold to the end: -$426.70 (-55%) |
 
-*In play right now: 40. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 42. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -46,7 +46,7 @@
 
 | Model | Bets scored | Avg chance it gave | Actual win rate | Accuracy vs market | Verdict |
 |---|---|---|---|---|---|
-| ESPN win probability | 1401 | 2.6% | 0.3% (4) | -158% | ❌ Worse |
+| ESPN win probability | 1402 | 2.6% | 0.3% (4) | -158% | ❌ Worse |
 
 *Accuracy vs market compares the model's predictions with Kalshi's 1¢ price (log-loss skill). Positive = the model predicted outcomes better than the market.*
 
@@ -54,9 +54,9 @@
 
 | Buy only when… | Bets | Won | Hold return | Sell@2¢ | Sell@3¢ | Sell@5¢ |
 |---|---|---|---|---|---|---|
-| **Any 1¢ (no model)** | 1401 | 4 | -73% | -71% | -70% | -70% |
-| ESPN win probability ≥ 2% | 258 | 2 | -28% | -59% | -56% | -58% |
-| ESPN win probability ≥ 5% | 102 | 1 | -8% | -81% | -82% | -79% |
+| **Any 1¢ (no model)** | 1402 | 4 | -73% | -71% | -70% | -70% |
+| ESPN win probability ≥ 2% | 259 | 2 | -28% | -59% | -56% | -58% |
+| ESPN win probability ≥ 5% | 103 | 1 | -9% | -81% | -82% | -79% |
 | ESPN win probability ≥ 10% | 66 | 1 | +41% | -84% | -84% | -87% |
 
 *Compare each row with the first one: a model helps if its filtered bets earn more.*
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 5177 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 92200 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 5178 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 92211 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 25 | 0% | -$426.55 | -55% |
-| Sell at 2¢ | 736 | 14% | -$585.19 | -75% |
-| Sell at 3¢ | 519 | 10% | -$574.14 | -74% |
-| Sell at 5¢ | 345 | 7% | -$552.30 | -71% |
-| Sell at 10¢ | 152 | 3% | -$577.43 | -74% |
-| Sell at 25¢ | 59 | 1% | -$581.26 | -75% |
-| Sell at 50¢ | 42 | 1% | -$493.05 | -63% |
+| Hold to the end | 25 | 0% | -$426.70 | -55% |
+| Sell at 2¢ | 736 | 14% | -$585.34 | -75% |
+| Sell at 3¢ | 519 | 10% | -$574.29 | -74% |
+| Sell at 5¢ | 345 | 7% | -$552.45 | -71% |
+| Sell at 10¢ | 152 | 3% | -$577.58 | -74% |
+| Sell at 25¢ | 59 | 1% | -$581.41 | -75% |
+| Sell at 50¢ | 42 | 1% | -$493.20 | -63% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,10 +92,10 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 48015 | 52 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 48025 | 52 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4762 | 13 | 5% | 3% | -75% | -89% | 3 min |
-| Counter-Strike 2 Game | ✘ | 2356 | 4 | 6% | 3% | -84% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2357 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Men's College Basketball Game | partly | 1573 | 6 | 20% | 9% | -64% | -66% | 24 min |
@@ -111,7 +111,7 @@
 | Women's College Volleyball Match | ✘ | 497 | 2 | 3% | 2% | -62% | -94% | 56 min |
 | NHL Game | ✔ | 473 | 4 | 14% | 8% | -21% | -75% | 5 min |
 | AHL Game | ✘ | 410 | 0 | 4% | 2% | -100% | -94% | 6 min |
-| NBA Game | partly | 383 | 0 | 19% | 8% | -100% | -67% | 10 min |
+| NBA Game | partly | 384 | 0 | 19% | 8% | -100% | -68% | 10 min |
 | College Hockey Game | ✘ | 368 | 0 | 1% | 0% | -100% | -99% | 18 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | Valorant game winner | ✘ | 326 | 0 | 5% | 3% | -100% | -92% | 24 min |
@@ -393,7 +393,7 @@
 
 | Time left in game | Bets | ≥2¢ | ≥5¢ | Won | Sell@2¢ return |
 |---|---|---|---|---|---|
-| Under 5 min | 1842 | 4% | 1% | 0% | -93% |
+| Under 5 min | 1843 | 4% | 1% | 0% | -93% |
 | 5–15 min | 1160 | 16% | 8% | 1% | -72% |
 | 15–30 min | 826 | 24% | 12% | 1% | -58% |
 | 30–60 min | 651 | 20% | 12% | 1% | -65% |
@@ -415,36 +415,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-20 04:36 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-20 04:36 | eSoccer Game | Nottingham Forest (Dzen) | ✘ | — | — | In play | — |
+| 12-20 04:47 | eSoccer Game | France (Rachel) | ✘ | — | — | In play | — |
+| 12-20 04:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 04:46 | eFootball Game | Pittsburgh (Sheerpy) | ✘ | — | — | In play | — |
+| 12-20 04:46 | eSoccer Game | RB Leipzig (Fede) | ✘ | — | — | In play | — |
+| 12-20 04:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 04:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 04:44 | eSoccer Game | Stuttgart (Hurricane) | ✘ | — | — | In play | — |
+| 12-20 04:44 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
+| 12-20 04:44 | Women's College Basketball Game | Ball St. | ✘ | — | — | In play | — |
+| 12-20 04:44 | eBasketball Game | Denver Nuggets (Jimmy) | ✘ | — | — | In play | — |
+| 12-20 04:40 | AHL Game | Coachella Valley Firebirds | ✘ | — | — | In play | — |
+| 12-20 04:39 | eBasketball Game | New Orleans Pelicans (Larry) | ✘ | — | — | In play | — |
+| 12-20 04:38 | NBA Game | Denver | ✔ | 32.0 - 4th · LAL 112 - DEN 106 | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 04:37 | Counter-Strike 2 Game | Mongolia | ✘ | — | — | In play | — |
+| 12-20 04:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 04:36 | eSoccer Game | Nottingham Forest (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 04:34 | Australian Baseball League (ABL) | Adelaide Giants | ✘ | — | — | In play | — |
 | 12-20 04:33 | NFL Game | Chicago | ✔ | 0:09 - 4th · CHI 28 - BUF 34 | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 04:33 | eSoccer Game | Frankfurt (Hurricane) | ✘ | — | — | In play | — |
-| 12-20 04:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-20 04:32 | eSoccer Game | Mönchengladbach (Holis) | ✘ | — | — | In play | — |
-| 12-20 04:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-20 04:31 | eSoccer Game | Spain (Adri) | ✘ | — | — | In play | — |
-| 12-20 04:31 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
+| 12-20 04:33 | eSoccer Game | Frankfurt (Hurricane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 04:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 04:32 | eSoccer Game | Mönchengladbach (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 04:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 04:31 | eSoccer Game | Spain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 04:31 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 04:30 | AHL Game | Ontario Reign | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 04:29 | eSoccer Game | France (Rachel) | ✘ | — | — | In play | — |
-| 12-20 04:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-20 04:29 | Counter-Strike 2 Game | kairo | ✘ | — | — | In play | — |
+| 12-20 04:29 | eSoccer Game | France (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 04:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 04:29 | Counter-Strike 2 Game | kairo | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 04:27 | RAF Match Result | Rashad Evans | ✘ | — | — | In play | — |
 | 12-20 04:23 | eFootball Game | Pittsburgh (Sheerpy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 04:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 04:22 | eSoccer Game | Manchester Utd (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 04:20 | eBasketball Game | Los Angeles Lakers (Josh) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 04:19 | eSoccer Game | Mönchengladbach (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 04:19 | eSoccer Game | Frankfurt (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 04:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 04:19 | eSoccer Game | Argentina (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 04:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 04:17 | eSoccer Game | Stuttgart (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 04:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 04:16 | eSoccer Game | Portugal (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 04:16 | eBasketball Game | Brooklyn Nets (Tyler) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 04:09 | eSoccer Game | Arsenal (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 04:09 | eSoccer Game | Chelsea (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
