@@ -1,13 +1,13 @@
 {
- "saved_at": "2026-12-20T18:11:36+00:00",
+ "saved_at": "2026-12-20T18:22:11+00:00",
  "series_watched": 441,
- "markets_in_or_near_play": 424,
+ "markets_in_or_near_play": 427,
  "batch_lookup": true,
- "espn_games_linked": 39,
+ "espn_games_linked": 41,
  "espn_check": {
-  "at": "2026-12-20T17:40:32+00:00",
-  "started_games": 52,
-  "matched": 19,
+  "at": "2026-12-20T18:12:12+00:00",
+  "started_games": 51,
+  "matched": 20,
   "unmatched_sample": [
    "KXNCAAMBGAME-26DEC20DELBRY",
    "KXNCAAMBGAME-26DEC20BUMASSL",
@@ -21,7 +21,7 @@
    "KXNCAAWBGAME-26DEC20MSSTDAV"
   ]
  },
- "bets": 98315,
- "open": 49,
+ "bets": 98336,
+ "open": 63,
  "errors": []
 }
