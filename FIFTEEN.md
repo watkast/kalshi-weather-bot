@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Dec 20, 12:18 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Dec 20, 12:28 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 85349 | 85268 | 322 (0%) | 1.07% | -$5,771.50 (-56%) | Hold to the close: -$5,771.50 (-56%) |
+| 85351 | 85268 | 322 (0%) | 1.07% | -$5,771.50 (-56%) | Hold to the close: -$5,771.50 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 8. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,8 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/20 12:27:54 PM | HYPE | DOWN | 2.1 min | +0.311% | — | In play | — |
+| 12/20 12:26:11 PM | ZEC | DOWN | 3.8 min | +0.450% | — | In play | — |
 | 12/20 12:14:26 PM | XRP | UP | 34 sec | -0.089% | 0¢ | ❌ Lost | $0.00 |
 | 12/20 12:14:26 PM | HYPE | DOWN | 34 sec | +0.058% | 0¢ | ❌ Lost | -$0.15 |
 | 12/20 12:14:26 PM | ZEC | UP | 34 sec | -0.082% | 1¢ | ❌ Lost | -$0.15 |
@@ -218,8 +220,6 @@
 | 12/20 11:29:39 AM | XRP | UP | 20 sec | -0.076% | 0¢ | ❌ Lost | $0.00 |
 | 12/20 11:29:21 AM | BTC | UP | 38 sec | -0.051% | 0¢ | ❌ Lost | $0.00 |
 | 12/20 11:29:05 AM | BNB | DOWN | 54 sec | +0.031% | 0¢ | ❌ Lost | $0.00 |
-| 12/20 11:28:00 AM | NEAR | DOWN | 2.0 min | +0.245% | 1¢ | ❌ Lost | -$0.15 |
-| 12/20 11:27:44 AM | DOGE | DOWN | 2.2 min | +0.218% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
