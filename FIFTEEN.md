@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Dec 20, 1:31 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Dec 20, 1:42 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 85392 | 85311 | 322 (0%) | 1.07% | -$5,776.00 (-56%) | Hold to the close: -$5,776.00 (-56%) |
+| 85394 | 85311 | 322 (0%) | 1.07% | -$5,776.00 (-56%) | Hold to the close: -$5,776.00 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 8. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,8 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/20 1:41:42 PM | ZEC | DOWN | 3.3 min | +0.490% | — | In play | — |
+| 12/20 1:37:10 PM | HYPE | DOWN | 7.8 min | +0.895% | — | In play | — |
 | 12/20 1:29:54 PM | NEAR | UP | 5 sec | +0.009% | 0¢ | ❌ Lost | -$0.15 |
 | 12/20 1:29:34 PM | BNB | DOWN | 26 sec | +0.022% | 1¢ | ❌ Lost | -$0.15 |
 | 12/20 1:28:47 PM | ETH | UP | 73 sec | -0.113% | 0¢ | ❌ Lost | $0.00 |
@@ -218,8 +220,6 @@
 | 12/20 12:56:52 PM | ZEC | DOWN | 3.1 min | +0.388% | 1¢ | ❌ Lost | -$0.15 |
 | 12/20 12:56:36 PM | DOGE | UP | 3.4 min | -0.255% | 1¢ | ❌ Lost | -$0.15 |
 | 12/20 12:44:38 PM | NEAR | UP | 22 sec | -0.051% | 1¢ | ❌ Lost | -$0.15 |
-| 12/20 12:44:38 PM | HYPE | UP | 22 sec | -0.117% | 0¢ | ❌ Lost | $0.00 |
-| 12/20 12:44:17 PM | BNB | DOWN | 43 sec | -0.088% | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
