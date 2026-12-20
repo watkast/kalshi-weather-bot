@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 20, 2:24 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 20, 2:35 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 97680 | 5182 | 25 (0%) | 1.1% | -$427.30 (-55%) | Hold to the end: -$427.30 (-55%) |
+| 97691 | 5182 | 25 (0%) | 1.1% | -$427.30 (-55%) | Hold to the end: -$427.30 (-55%) |
 
-*In play right now: 42. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 49. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5182 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 92456 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 92460 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 48204 | 52 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 48208 | 52 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4782 | 14 | 5% | 3% | -73% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2361 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -415,16 +415,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-20 09:21 | eSoccer Game | Olympique de Marseille (Skillz) | ✘ | — | — | In play | — |
-| 12-20 09:21 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 09:35 | eBasketball Game | Dallas Mavericks (Mick) | ✘ | — | — | In play | — |
+| 12-20 09:34 | eSoccer Game | Paris Saint-Germain (Rendeto) | ✘ | — | — | In play | — |
+| 12-20 09:34 | eSoccer Game | Manchester City (Thiago) | ✘ | — | — | In play | — |
+| 12-20 09:34 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 09:34 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | — | In play | — |
+| 12-20 09:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 09:32 | Korea KBL Game | Goyang Skygunners | ✘ | — | — | In play | — |
+| 12-20 09:31 | eSoccer Game | FC Bayern (Ousmane) | ✘ | — | — | In play | — |
+| 12-20 09:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 09:31 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | — | In play | — |
+| 12-20 09:25 | Korea KBL Game | KT Sonicboom | ✘ | — | — | In play | — |
+| 12-20 09:21 | eSoccer Game | Olympique de Marseille (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 09:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 09:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 09:18 | eSoccer Game | Arsenal (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 09:18 | eSoccer Game | Liverpool (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 09:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 09:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 09:17 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 09:17 | eSoccer Game | Montpellier (Mei) | ✘ | — | — | In play | — |
-| 12-20 09:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 09:17 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 09:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 09:16 | Men's T20 Cricket Match | Mustafa Fragrance House Strikers | ✘ | — | — | In play | — |
 | 12-20 09:10 | eSoccer Game | Strasbourg (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 09:09 | eSoccer Game | Paris Saint-Germain (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -434,17 +445,6 @@
 | 12-20 09:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 09:04 | eSoccer Game | RC Lens (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 09:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 09:01 | eSoccer Game | Slavia Praha (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 09:01 | eBasketball Game | Brooklyn Nets (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 08:56 | Counter-Strike 2 Game | FlyQuest | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 08:53 | Hong Kong Premier League Game | Tie | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
-| 12-20 08:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 08:53 | eSoccer Game | OGC Nice (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 08:52 | Korea KBL (W) Game | Woori Bank Woori WON | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 08:52 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 08:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 08:51 | eSoccer Game | Liverpool (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 08:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
