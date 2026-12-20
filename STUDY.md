@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 19, 11:04 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 19, 11:15 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 97485 | 5181 | 25 (0%) | 1.1% | -$427.15 (-55%) | Hold to the end: -$427.15 (-55%) |
+| 97497 | 5181 | 25 (0%) | 1.1% | -$427.15 (-55%) | Hold to the end: -$427.15 (-55%) |
 
-*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 40. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5181 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 92269 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 92276 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 48065 | 52 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 48071 | 52 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4767 | 13 | 5% | 3% | -75% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2359 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -231,7 +231,7 @@
 | FIFA Women's Game | ✘ | 72 | 1 | 12% | 7% | +30% | -78% | 43 min |
 | Korea KBL Game | ✘ | 72 | 0 | 4% | 3% | -100% | -93% | 6 min |
 | Indian Super League Game | ✘ | 72 | 0 | 14% | 6% | -100% | -76% | 11 min |
-| Australia NBL Game | ✘ | 69 | 0 | 6% | 4% | -100% | -90% | 11 min |
+| Australia NBL Game | ✘ | 70 | 0 | 6% | 4% | -100% | -90% | 11 min |
 | Italy Serie A Game | ✘ | 69 | 0 | 3% | 1% | -100% | -95% | 8 min |
 | Australian A League Game | ✘ | 69 | 1 | 13% | 6% | +35% | -77% | 10 min |
 | Qatar Stars League | ✘ | 69 | 0 | 14% | 9% | -100% | -75% | 10 min |
@@ -415,10 +415,22 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-20 06:03 | eSoccer Game | Girona (Frost) | ✘ | — | — | In play | — |
-| 12-20 06:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-20 06:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-20 06:00 | eSoccer Game | Arsenal (Mia) | ✘ | — | — | In play | — |
+| 12-20 06:15 | eSoccer Game | Girona (Ousmane) | ✘ | — | — | In play | — |
+| 12-20 06:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 06:13 | eSoccer Game | Chelsea (Olive) | ✘ | — | — | In play | — |
+| 12-20 06:12 | eBasketball Game | Denver Nuggets (Brandon) | ✘ | — | — | In play | — |
+| 12-20 06:11 | Women's College Basketball Game | Notre Dame | ✔ | 0:55 - 4th · USC 77 - ND 70 | — | In play | — |
+| 12-20 06:07 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 06:07 | eBasketball Game | Indiana Pacers (Tyler) | ✘ | — | — | In play | — |
+| 12-20 06:07 | eSoccer Game | Stade Brestois 29 (Zaroth) | ✘ | — | — | In play | — |
+| 12-20 06:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 06:04 | eSoccer Game | FC Barcelona (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 06:04 | eSoccer Game | RC Celta (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 06:04 | eSoccer Game | Manchester City (Annie) | ✘ | — | — | In play | — |
+| 12-20 06:03 | eSoccer Game | Girona (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 06:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 06:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 06:00 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 05:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 05:49 | eSoccer Game | Manchester City (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 05:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -433,18 +445,6 @@
 | 12-20 05:44 | eBasketball Game | Indiana Pacers (Tyler) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 05:44 | eBasketball Game | Denver Nuggets (Josh) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 05:44 | eSoccer Game | Sevilla FC (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 05:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 05:44 | eSoccer Game | Real Sociedad (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 05:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 05:44 | Australia NBL Game | Melbourne United | ✘ | — | — | In play | — |
-| 12-20 05:44 | Counter-Strike 2 Game | 100RA | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 05:20 | Men's College Basketball Game | BYU | ✔ | 0:00 - 2nd · BYU 69 - SDSU 70 | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 05:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 05:19 | eSoccer Game | Chelsea (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 05:15 | eSoccer Game | England (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 05:15 | eSoccer Game | France (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 05:15 | Japan B League Game | Utsunomiya Brex | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-20 05:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
