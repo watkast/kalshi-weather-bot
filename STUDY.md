@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 20, 3:38 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 20, 3:49 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 97744 | 5182 | 25 (0%) | 1.1% | -$427.30 (-55%) | Hold to the end: -$427.30 (-55%) |
+| 97758 | 5182 | 25 (0%) | 1.1% | -$427.30 (-55%) | Hold to the end: -$427.30 (-55%) |
 
-*In play right now: 43. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 53. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5182 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 92519 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 92523 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 48245 | 53 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 48247 | 53 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4788 | 14 | 5% | 3% | -73% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2361 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -265,12 +265,12 @@
 | England Super League Basketball Game | ✘ | 48 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | LKL Lithuania Game | ✘ | 47 | 0 | 2% | 0% | -100% | -96% | 10 min |
 | FIBA Champions League Game | ✘ | 46 | 0 | 2% | 2% | -100% | -96% | 10 min |
+| Malaysia Super League Game | ✘ | 46 | 0 | 11% | 4% | -100% | -81% | 10 min |
 | Call of Duty Games | ✘ | 46 | 0 | 0% | 0% | -100% | -100% | 35 min |
 | Women's ODI Cricket Match | ✘ | 45 | 0 | 13% | 4% | -100% | -77% | 49 min |
 | Croatia Premijer Liga Game | ✘ | 45 | 0 | 2% | 0% | -100% | -96% | 8 min |
 | Latvian Virsliga Game | ✘ | 45 | 0 | 16% | 7% | -100% | -73% | 22 min |
 | UAE Pro League | ✘ | 45 | 0 | 4% | 4% | -100% | -92% | 15 min |
-| Malaysia Super League Game | ✘ | 44 | 0 | 11% | 5% | -100% | -80% | 10 min |
 | Liga Portugal 2 Game | ✘ | 44 | 0 | 7% | 5% | -100% | -88% | 10 min |
 | Scottish Championship Game | ✘ | 42 | 0 | 7% | 5% | -100% | -88% | 14 min |
 | Slovenia 1. SKL Game | ✘ | 41 | 0 | 5% | 5% | -100% | -92% | 15 min |
@@ -415,12 +415,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-20 10:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-20 10:30 | Malaysia Super League Game | Kuching City | ✘ | — | — | In play | — |
+| 12-20 10:48 | Counter-Strike 2 Game | BALU TEAM | ✘ | — | — | In play | — |
+| 12-20 10:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 10:45 | eSoccer Game | Chelsea (Zaroth) | ✘ | — | — | In play | — |
+| 12-20 10:45 | Dota 2 Game | Yakult Brothers.QuestionMark | ✘ | — | — | In play | — |
+| 12-20 10:43 | eSoccer Game | Frankfurt (Frost) | ✘ | — | — | In play | — |
+| 12-20 10:43 | eSoccer Game | Mönchengladbach (Paolo) | ✘ | — | — | In play | — |
+| 12-20 10:43 | eSoccer Game | Stuttgart (Rendeto) | ✘ | — | — | In play | — |
+| 12-20 10:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 10:43 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
+| 12-20 10:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 10:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 10:40 | eSoccer Game | United States (Mia) | ✘ | — | — | In play | — |
+| 12-20 10:39 | Men's T20 Cricket Match | Hobart Hurricanes | ✘ | — | — | In play | — |
+| 12-20 10:39 | Malaysia Super League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 10:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 10:30 | Malaysia Super League Game | Kuching City | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:29 | eSoccer Game | Paris Saint-Germain (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:28 | eSoccer Game | Manchester Utd (Skillz) | ✘ | — | — | In play | — |
+| 12-20 10:28 | eSoccer Game | Manchester Utd (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:25 | Indonesia Super League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:25 | eBasketball Game | Denver Nuggets (Mick) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-20 10:25 | eSoccer Game | FC Bayern (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -431,20 +445,6 @@
 | 12-20 10:19 | eSoccer Game | Manchester City (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:18 | Indonesia Super League Game | Arema FC | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:16 | Japan B.League One Game | Tokushima Gambarous | ✘ | — | — | In play | — |
-| 12-20 10:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:15 | eBasketball Game | New Orleans Pelicans (Barry) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-20 10:15 | Indonesia Super League Game | Borneo Samarinda | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:15 | eSoccer Game | FC Bayern (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:13 | eSoccer Game | Manchester City (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:07 | Valorant game winner | MeatZn | ✘ | — | — | In play | — |
-| 12-20 10:03 | eBasketball Game | Indiana Pacers (Steph) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:03 | Men's ODI Cricket Match | Italy | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:03 | eSoccer Game | Chelsea (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:01 | Hong Kong Premier League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:01 | eSoccer Game | Benfica (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
