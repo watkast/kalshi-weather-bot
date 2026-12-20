@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Dec 20, 8:17 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Dec 20, 8:27 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -16,7 +16,7 @@
 |---|---|---|---|---|---|---|
 | Volatility model ≥ 5%, hold to the close | 6053 finished bets | 1% | $199.25 | +30% | +3.29¢ | $79.80 / $119.45 |
 
-*Expect about **73 buys a day** (~$10.90/day at risk); max loss per buy **15¢**.*
+*Expect about **73 buys a day** (~$10.89/day at risk); max loss per buy **15¢**.*
 
 <details><summary>Runner-up rules</summary>
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 85218 | 85137 | 320 (0%) | 1.07% | -$5,787.50 (-56%) | Hold to the close: -$5,787.50 (-56%) |
+| 85220 | 85137 | 320 (0%) | 1.07% | -$5,787.50 (-56%) | Hold to the close: -$5,787.50 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 8. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,8 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/20 8:27:22 AM | ZEC | UP | 2.6 min | -0.753% | — | In play | — |
+| 12/20 8:25:43 AM | BNB | DOWN | 4.3 min | +0.382% | — | In play | — |
 | 12/20 8:14:37 AM | SOL | UP | 23 sec | -0.051% | 1¢ | ❌ Lost | -$0.15 |
 | 12/20 8:14:37 AM | ETH | DOWN | 23 sec | +0.087% | 0¢ | ❌ Lost | $0.00 |
 | 12/20 8:14:21 AM | BTC | DOWN | 39 sec | +0.098% | 0¢ | ❌ Lost | $0.00 |
@@ -218,8 +220,6 @@
 | 12/20 7:40:30 AM | ETH | UP | 4.5 min | -0.662% | 1¢ | ❌ Lost | -$0.15 |
 | 12/20 7:40:30 AM | BNB | UP | 4.5 min | -0.493% | 1¢ | ❌ Lost | -$0.15 |
 | 12/20 7:29:46 AM | ETH | UP | 14 sec | -0.069% | 0¢ | ❌ Lost | -$0.15 |
-| 12/20 7:29:46 AM | DOGE | UP | 14 sec | -0.092% | 1¢ | ❌ Lost | -$0.15 |
-| 12/20 7:29:27 AM | SOL | DOWN | 32 sec | +0.056% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
