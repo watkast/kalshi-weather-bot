@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 20, 2:45 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 20, 2:56 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 97696 | 5182 | 25 (0%) | 1.1% | -$427.30 (-55%) | Hold to the end: -$427.30 (-55%) |
+| 97706 | 5182 | 25 (0%) | 1.1% | -$427.30 (-55%) | Hold to the end: -$427.30 (-55%) |
 
 *In play right now: 42. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5182 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 92472 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 92482 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 48216 | 52 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 48224 | 52 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4784 | 14 | 5% | 3% | -73% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2361 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -116,7 +116,7 @@
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | Valorant game winner | ✘ | 328 | 0 | 5% | 4% | -100% | -91% | 24 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
-| ITF Women's Singles Match | ✘ | 300 | 2 | 15% | 8% | -38% | -74% | 9 min |
+| ITF Women's Singles Match | ✘ | 301 | 2 | 15% | 8% | -38% | -74% | 8 min |
 | ITF Men's Singles Match | ✘ | 280 | 0 | 15% | 5% | -100% | -75% | 7 min |
 | EFL Championship Game | ✔ | 271 | 1 | 10% | 6% | -66% | -83% | 8 min |
 | Major League Soccer Game | partly | 256 | 1 | 10% | 5% | -64% | -82% | 8 min |
@@ -221,8 +221,8 @@
 | Adriatic ABA Game | ✘ | 79 | 1 | 10% | 4% | +18% | -82% | 9 min |
 | Danish Superliga Game | ✘ | 77 | 0 | 8% | 5% | -100% | -86% | 13 min |
 | Swiss Super League Game | ✘ | 77 | 1 | 9% | 4% | +21% | -84% | 8 min |
+| Korea KBL Game | ✘ | 75 | 0 | 5% | 3% | -100% | -91% | 6 min |
 | Spain Liga ACB Game | ✘ | 74 | 0 | 7% | 3% | -100% | -88% | 14 min |
-| Korea KBL Game | ✘ | 74 | 0 | 5% | 3% | -100% | -91% | 6 min |
 | Liga Nacional de Basquetbol Game | ✘ | 74 | 0 | 1% | 0% | -100% | -98% | 9 min |
 | French Women's Première Ligue Game | ✘ | 74 | 0 | 9% | 7% | -100% | -84% | 15 min |
 | LNB Elite Game | ✘ | 73 | 1 | 4% | 1% | +28% | -93% | 9 min |
@@ -415,8 +415,18 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-20 09:44 | eSoccer Game | Paris Saint-Germain (Olive) | ✘ | — | — | In play | — |
-| 12-20 09:43 | ITF Women's Singles Match | Oceane Babel | ✘ | — | — | In play | — |
+| 12-20 09:53 | Mobile Legends Bang Bang Game | Saigon Phantom | ✘ | — | — | In play | — |
+| 12-20 09:50 | Dota 2 Game | Yakult's Brothers | ✘ | — | — | In play | — |
+| 12-20 09:48 | Men's T20 Cricket Match | Singapore | ✘ | — | — | In play | — |
+| 12-20 09:47 | eSoccer Game | Benfica (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 09:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 09:47 | eSoccer Game | Leverkusen (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 09:47 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 09:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 09:46 | eSoccer Game | FC Bayern (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 09:46 | eSoccer Game | RC Lens (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 09:44 | eSoccer Game | Paris Saint-Germain (Olive) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
+| 12-20 09:43 | ITF Women's Singles Match | Oceane Babel | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 09:42 | Hong Kong Premier League Game | Hong Kong FC | ✘ | — | — | In play | — |
 | 12-20 09:40 | ITF Men's Singles Match | Iannis Miletich | ✘ | — | — | In play | — |
 | 12-20 09:36 | eBasketball Game | New Orleans Pelicans (Melo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -430,21 +440,11 @@
 | 12-20 09:31 | eSoccer Game | FC Bayern (Ousmane) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-20 09:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 09:31 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 09:25 | Korea KBL Game | KT Sonicboom | ✘ | — | — | In play | — |
+| 12-20 09:25 | Korea KBL Game | KT Sonicboom | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-20 09:21 | eSoccer Game | Olympique de Marseille (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 09:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 09:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 09:18 | eSoccer Game | Arsenal (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 09:18 | eSoccer Game | Liverpool (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 09:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 09:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 09:17 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 09:17 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 09:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 09:16 | Men's T20 Cricket Match | Mustafa Fragrance House Strikers | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-20 09:10 | eSoccer Game | Strasbourg (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 09:09 | eSoccer Game | Paris Saint-Germain (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 09:06 | eBasketball Game | New York Knicks (Mick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
