@@ -1,7 +1,7 @@
 {
- "saved_at": "2026-12-20T10:42:51+00:00",
+ "saved_at": "2026-12-20T10:53:07+00:00",
  "windows_watched": 9,
- "trades": 384052,
+ "trades": 384120,
  "errors": [
   "2026-12-20T10:11:39+00:00 refresh KXSOL15M: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
  ]
