@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Dec 20, 1:04 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Dec 20, 1:14 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 84967 | 84886 | 319 (0%) | 1.07% | -$5,773.45 (-56%) | Hold to the close: -$5,773.45 (-56%) |
+| 84976 | 84886 | 319 (0%) | 1.07% | -$5,773.45 (-56%) | Hold to the close: -$5,773.45 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 15. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,15 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/20 1:14:43 AM | XRP | DOWN | 17 sec | -0.038% | — | In play | — |
+| 12/20 1:14:27 AM | BNB | DOWN | 33 sec | -0.049% | — | In play | — |
+| 12/20 1:13:56 AM | ETH | DOWN | 63 sec | +0.091% | — | In play | — |
+| 12/20 1:13:20 AM | SOL | DOWN | 1.7 min | +0.148% | — | In play | — |
+| 12/20 1:13:20 AM | NEAR | DOWN | 1.7 min | +0.327% | — | In play | — |
+| 12/20 1:13:04 AM | BTC | DOWN | 1.9 min | +0.124% | — | In play | — |
+| 12/20 1:11:58 AM | ZEC | DOWN | 3.0 min | +0.250% | — | In play | — |
+| 12/20 1:11:22 AM | DOGE | DOWN | 3.6 min | +0.167% | — | In play | — |
+| 12/20 1:10:15 AM | HYPE | DOWN | 4.7 min | +0.319% | — | In play | — |
 | 12/20 12:59:44 AM | NEAR | DOWN | 16 sec | +0.122% | 0¢ | ❌ Lost | $0.00 |
 | 12/20 12:59:25 AM | DOGE | DOWN | 34 sec | +0.095% | 0¢ | ❌ Lost | $0.00 |
 | 12/20 12:59:25 AM | SOL | DOWN | 34 sec | +0.057% | 0¢ | ❌ Lost | $0.00 |
@@ -211,15 +220,6 @@
 | 12/20 12:28:54 AM | DOGE | DOWN | 65 sec | -0.016% | 0¢ | ❌ Lost | -$0.15 |
 | 12/20 12:28:20 AM | NEAR | UP | 1.6 min | -0.138% | 1¢ | ❌ Lost | -$0.15 |
 | 12/20 12:27:48 AM | SOL | DOWN | 2.2 min | +0.202% | 1¢ | ❌ Lost | -$0.15 |
-| 12/20 12:26:25 AM | HYPE | UP | 3.6 min | -0.316% | 1¢ | ❌ Lost | -$0.15 |
-| 12/20 12:14:43 AM | NEAR | DOWN | 17 sec | +0.008% | 0¢ | ❌ Lost | $0.00 |
-| 12/20 12:14:11 AM | DOGE | UP | 49 sec | -0.026% | 1¢ | ❌ Lost | -$0.15 |
-| 12/20 12:13:19 AM | SOL | UP | 1.7 min | -0.109% | 1¢ | ❌ Lost | -$0.15 |
-| 12/20 12:13:01 AM | XRP | UP | 2.0 min | -0.141% | 1¢ | ❌ Lost | -$0.15 |
-| 12/20 12:12:24 AM | ZEC | UP | 2.6 min | -0.359% | 1¢ | ❌ Lost | -$0.15 |
-| 12/20 12:12:08 AM | BNB | UP | 2.9 min | -0.219% | 0¢ | ❌ Lost | $0.00 |
-| 12/20 12:12:08 AM | BTC | UP | 2.9 min | -0.155% | 1¢ | ❌ Lost | -$0.15 |
-| 12/20 12:11:36 AM | ETH | UP | 3.4 min | -0.204% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
