@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 20, 3:28 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 20, 3:38 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 97738 | 5182 | 25 (0%) | 1.1% | -$427.30 (-55%) | Hold to the end: -$427.30 (-55%) |
+| 97744 | 5182 | 25 (0%) | 1.1% | -$427.30 (-55%) | Hold to the end: -$427.30 (-55%) |
 
-*In play right now: 47. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 43. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5182 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 92509 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 92519 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 48241 | 53 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 48245 | 53 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4786 | 14 | 5% | 3% | -73% | -89% | 3 min |
+| eBasketball Game | ✘ | 4788 | 14 | 5% | 3% | -73% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2361 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
@@ -143,11 +143,11 @@
 | Brasileiro Serie A Game | partly | 168 | 1 | 12% | 6% | -44% | -79% | 9 min |
 | Serie A Game | ✔ | 165 | 0 | 11% | 5% | -100% | -81% | 12 min |
 | English Premier League Game | ✔ | 162 | 2 | 14% | 9% | +15% | -75% | 10 min |
+| Indonesia Super League Game | ✘ | 157 | 1 | 14% | 8% | -41% | -76% | 12 min |
 | CONCACAF Nations League Game | partly | 156 | 2 | 20% | 8% | +20% | -66% | 20 min |
 | ATP Tennis Match | ✘ | 155 | 0 | 15% | 6% | -100% | -73% | 4 min |
 | Men's ODI Cricket Match | ✘ | 155 | 3 | 17% | 7% | +81% | -70% | 63 min |
 | Tweede Divisie Game | ✘ | 153 | 0 | 1% | 1% | -100% | -98% | 8 min |
-| Indonesia Super League Game | ✘ | 153 | 1 | 14% | 8% | -39% | -75% | 12 min |
 | National League Game | ✘ | 150 | 2 | 1% | 1% | +24% | -98% | 6 min |
 | La Liga Game | ✔ | 148 | 0 | 17% | 9% | -100% | -71% | 9 min |
 | TFF 1. Lig Game | ✘ | 147 | 0 | 10% | 5% | -100% | -83% | 12 min |
@@ -415,20 +415,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-20 10:25 | Indonesia Super League Game | Tie | ✘ | — | — | In play | — |
-| 12-20 10:25 | eBasketball Game | Denver Nuggets (Mick) | ✘ | — | — | In play | — |
-| 12-20 10:25 | eSoccer Game | FC Bayern (Thiago) | ✘ | — | — | In play | — |
+| 12-20 10:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 10:30 | Malaysia Super League Game | Kuching City | ✘ | — | — | In play | — |
+| 12-20 10:29 | eSoccer Game | Paris Saint-Germain (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 10:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 10:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 10:28 | eSoccer Game | Manchester Utd (Skillz) | ✘ | — | — | In play | — |
+| 12-20 10:25 | Indonesia Super League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 10:25 | eBasketball Game | Denver Nuggets (Mick) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
+| 12-20 10:25 | eSoccer Game | FC Bayern (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:23 | ITF Women's Singles Match | Matilde Paoletti | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:23 | Valorant game winner | QT DIG | ✘ | — | — | In play | — |
-| 12-20 10:21 | Indonesia Super League Game | Tie | ✘ | — | — | In play | — |
+| 12-20 10:21 | Indonesia Super League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:19 | eSoccer Game | Manchester City (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:18 | Indonesia Super League Game | Arema FC | ✘ | — | — | In play | — |
+| 12-20 10:18 | Indonesia Super League Game | Arema FC | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:16 | Japan B.League One Game | Tokushima Gambarous | ✘ | — | — | In play | — |
 | 12-20 10:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:15 | eBasketball Game | New Orleans Pelicans (Barry) | ✘ | — | — | In play | — |
-| 12-20 10:15 | Indonesia Super League Game | Borneo Samarinda | ✘ | — | — | In play | — |
+| 12-20 10:15 | eBasketball Game | New Orleans Pelicans (Barry) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
+| 12-20 10:15 | Indonesia Super League Game | Borneo Samarinda | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:15 | eSoccer Game | FC Bayern (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:13 | eSoccer Game | Manchester City (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:07 | Valorant game winner | MeatZn | ✘ | — | — | In play | — |
@@ -439,12 +445,6 @@
 | 12-20 10:01 | Hong Kong Premier League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:01 | eSoccer Game | Benfica (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 10:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:01 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:00 | eSoccer Game | Paris Saint-Germain (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:00 | eSoccer Game | Manchester City (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 10:00 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
