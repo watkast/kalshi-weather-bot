@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 19, 7:00 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 19, 7:11 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 97240 | 5164 | 25 (0%) | 1.1% | -$424.60 (-55%) | Hold to the end: -$424.60 (-55%) |
+| 97248 | 5164 | 25 (0%) | 1.1% | -$424.60 (-55%) | Hold to the end: -$424.60 (-55%) |
 
-*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5164 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 92050 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 92059 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 47915 | 52 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 47921 | 52 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4753 | 13 | 5% | 3% | -74% | -89% | 3 min |
+| eBasketball Game | ✘ | 4755 | 13 | 5% | 3% | -74% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2355 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| Men's College Basketball Game | partly | 1563 | 6 | 20% | 9% | -64% | -66% | 24 min |
+| Men's College Basketball Game | partly | 1564 | 6 | 20% | 9% | -64% | -66% | 24 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | Women's College Basketball Game | partly | 1464 | 5 | 14% | 6% | -68% | -75% | 29 min |
 | eFootball Game | ✘ | 1398 | 3 | 3% | 2% | -80% | -95% | 2 min |
@@ -415,13 +415,21 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-20 02:00 | eSoccer Game | Flamengo (Eder) | ✘ | — | — | In play | — |
-| 12-20 02:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-20 01:58 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-20 01:55 | eSoccer Game | São Paulo (Holis) | ✘ | — | — | In play | — |
-| 12-20 01:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-20 01:51 | Men's College Basketball Game | Utah | ✘ | — | — | In play | — |
-| 12-20 01:50 | eSoccer Game | Sevilla FC (Dzen) | ✘ | — | — | In play | — |
+| 12-20 02:10 | eSoccer Game | RC Lens (Adri) | ✘ | — | — | In play | — |
+| 12-20 02:05 | National Lacrosse League Game | Buffalo Bandits | ✘ | — | — | In play | — |
+| 12-20 02:04 | eBasketball Game | Indiana Pacers (Brandon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 02:04 | Colombian Winter League (LPB) | Leones de Barranquilla | ✘ | — | — | In play | — |
+| 12-20 02:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-20 02:03 | eBasketball Game | Denver Nuggets (Tyler) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 02:01 | Men's College Basketball Game | Washington St. | ✘ | — | — | In play | — |
+| 12-20 02:01 | eSoccer Game | Everton (Dzen) | ✘ | — | — | In play | — |
+| 12-20 02:00 | eSoccer Game | Flamengo (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 02:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 01:58 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 01:55 | eSoccer Game | São Paulo (Holis) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
+| 12-20 01:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 01:51 | Men's College Basketball Game | Utah | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-20 01:50 | eSoccer Game | Sevilla FC (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 01:46 | eSoccer Game | Universitario (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 01:46 | eSoccer Game | Botafogo (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 01:46 | eSoccer Game | Flamengo (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -437,14 +445,6 @@
 | 12-20 01:34 | eSoccer Game | Olympique de Marseille (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 01:32 | eSoccer Game | Botafogo (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-20 01:32 | eSoccer Game | Estudiantes (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 01:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 01:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 01:31 | eSoccer Game | São Paulo (Hurricane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 01:31 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 01:30 | Men's T20 Cricket Match | Westside Falcons | ✘ | — | — | In play | — |
-| 12-20 01:29 | Men's College Basketball Game | Arkansas | ✔ | 1:31 - 2nd · ARK 69 - ARIZ 78 | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 01:27 | Men's College Basketball Game | San Francisco | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-20 01:26 | eBasketball Game | Dallas Mavericks (Larry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
