@@ -1,20 +1,27 @@
 {
- "saved_at": "2026-12-20T16:36:49+00:00",
+ "saved_at": "2026-12-20T16:47:15+00:00",
  "series_watched": 441,
- "markets_in_or_near_play": 381,
+ "markets_in_or_near_play": 430,
  "batch_lookup": true,
- "espn_games_linked": 23,
+ "espn_games_linked": 24,
  "espn_check": {
-  "at": "2026-12-20T16:05:47+00:00",
-  "started_games": 10,
+  "at": "2026-12-20T16:37:24+00:00",
+  "started_games": 23,
   "matched": 7,
   "unmatched_sample": [
-   "KXNCAAWBGAME-26DEC20TOWSCOOK",
-   "KXNCAAWBGAME-26DEC20SLUNDSU",
-   "KXNCAAWBGAME-26DEC20MHURMU"
+   "KXNCAAWBGAME-26DEC20STNHARPB",
+   "KXNCAAWBGAME-26DEC20SIUEUNF",
+   "KXNCAAWBGAME-26DEC20UCDHARV",
+   "KXNCAAWBGAME-26DEC20DUQPITT",
+   "KXNCAAWBGAME-26DEC20FORPSU",
+   "KXNCAAWBGAME-26DEC20NEOMWIS",
+   "KXNCAAWBGAME-26DEC20NAVYNCST",
+   "KXNCAAWBGAME-26DEC20HCJOES",
+   "KXNCAAWBGAME-26DEC20RICHCOFC",
+   "KXNCAAWBGAME-26DEC20CHSOFLA"
   ]
  },
- "bets": 98167,
+ "bets": 98179,
  "open": 45,
  "errors": []
 }
