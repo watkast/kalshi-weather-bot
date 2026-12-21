@@ -1,6 +1,6 @@
 # Range-Scalp Bot
 
-*Updated Mon Dec 21 05:56 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
+*Updated Mon Dec 21 05:59 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
@@ -14,12 +14,13 @@
 | **+10¢** | 69951 | 55849 | 14102 (303) | 2 | $-23947.98 | -5.4% |
 | **+15¢** | 58534 | 43366 | 15168 (385) | 2 | $-21455.05 | -5.8% |
 | **+20¢** | 52070 | 36122 | 15948 (470) | 2 | $-19308.02 | -5.9% |
-| **+10¢ (15¢ stop)** | 114053 | 113725 | 328 (198) | 0 | $-41283.91 | -5.8% |
+| **+10¢ (15¢ stop)** | 114054 | 113726 | 328 (198) | 0 | $-41280.32 | -5.8% |
 
 ## Latest trades
 
 | Time (UTC) | Version | Coin | Side | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|
+| 12-21 05:59 | +10 stop | HYPE | UP | 0.61 | 0.99 | 3.59 |
 | 12-21 05:48 | +10 stop | NEAR | UP | 0.64 | 0.76 | 0.90 |
 | 12-21 05:48 | +10 stop | HYPE | UP | 0.70 | 0.82 | 0.89 |
 | 12-21 05:47 | +5 | DOGE | UP | 0.65 | 0.80 | 1.22 |
@@ -59,4 +60,3 @@
 | 12-21 05:45 | +10 | XRP | UP | 0.56 | 0.75 | 1.58 |
 | 12-21 05:45 | +5 | XRP | UP | 0.56 | 0.64 | 0.45 |
 | 12-21 05:45 | +10 stop | HYPE | DOWN | 0.67 | 0.50 | -2.04 |
-| 12-21 05:45 | +20 | HYPE | DOWN | 0.67 | open |  |
