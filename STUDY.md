@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 21, 12:11 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 21, 12:22 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 99172 | 5290 | 25 (0%) | 1.1% | -$443.50 (-56%) | Hold to the end: -$443.50 (-56%) |
+| 99183 | 5290 | 25 (0%) | 1.1% | -$443.50 (-56%) | Hold to the end: -$443.50 (-56%) |
 
-*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 39. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5290 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 93853 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 93854 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -101,7 +101,7 @@
 | Men's College Basketball Game | partly | 1608 | 6 | 20% | 9% | -65% | -66% | 24 min |
 | Women's College Basketball Game | partly | 1542 | 6 | 14% | 6% | -64% | -75% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
-| eFootball Game | ✘ | 1455 | 3 | 3% | 2% | -81% | -95% | 2 min |
+| eFootball Game | ✘ | 1456 | 3 | 3% | 2% | -81% | -95% | 2 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 804 | 5 | 11% | 5% | -42% | -81% | 23 min |
 | Darts Match | ✘ | 616 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -415,6 +415,17 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-21 07:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 07:17 | eSoccer Game | Nantes (Nyvex) | ✘ | — | — | In play | — |
+| 12-21 07:14 | eSoccer Game | Real Betis (Thomas) | ✘ | — | — | In play | — |
+| 12-21 07:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 07:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 07:14 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
+| 12-21 07:14 | eFootball Game | Detroit (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 07:12 | eBasketball Game | Dallas Mavericks (Steph) | ✘ | — | — | In play | — |
+| 12-21 07:12 | eSoccer Game | Sevilla FC (Nazario) | ✘ | — | — | In play | — |
+| 12-21 07:12 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 07:12 | eBasketball Game | New Orleans Pelicans (Shaq) | ✘ | — | — | In play | — |
 | 12-21 07:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-21 07:09 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
 | 12-21 07:00 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
@@ -434,17 +445,6 @@
 | 12-21 06:47 | eBasketball Game | New Orleans Pelicans (Shaq) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 06:46 | eSoccer Game | Stade Brestois 29 (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 06:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:44 | eSoccer Game | CA Osasuna (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:44 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:44 | eSoccer Game | Chelsea (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:42 | eSoccer Game | Getafe CF (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:32 | eSoccer Game | Rennes (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:32 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:31 | eSoccer Game | Getafe CF (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:31 | eSoccer Game | RC Celta (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
