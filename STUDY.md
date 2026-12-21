@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 21, 2:39 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 21, 2:49 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 99300 | 5290 | 25 (0%) | 1.1% | -$443.50 (-56%) | Hold to the end: -$443.50 (-56%) |
+| 99312 | 5290 | 25 (0%) | 1.1% | -$443.50 (-56%) | Hold to the end: -$443.50 (-56%) |
 
-*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 34. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5290 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 93979 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 93988 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 49091 | 55 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 49099 | 55 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4875 | 15 | 5% | 3% | -71% | -89% | 3 min |
+| eBasketball Game | ✘ | 4876 | 15 | 5% | 3% | -71% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2376 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
@@ -415,36 +415,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-21 09:37 | eBasketball Game | New Orleans Pelicans (Melo) | ✘ | — | — | In play | — |
+| 12-21 09:49 | Dota 2 Game | Level UP | ✘ | — | — | In play | — |
+| 12-21 09:49 | Women's ODI Cricket Match | Pondicherry Women | ✘ | — | — | In play | — |
+| 12-21 09:48 | Australian A League Game | Macarthur | ✘ | — | — | In play | — |
+| 12-21 09:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 09:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 09:47 | Men's T20 Cricket Match | Sialkot Bisons | ✘ | — | — | In play | — |
+| 12-21 09:47 | eSoccer Game | Montpellier (Trinity) | ✘ | — | — | In play | — |
+| 12-21 09:46 | eSoccer Game | Leverkusen (Leo) | ✘ | — | — | In play | — |
+| 12-21 09:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 09:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 09:45 | eSoccer Game | FC Bayern (Francesco) | ✘ | — | — | In play | — |
+| 12-21 09:44 | eSoccer Game | RC Lens (Lotta) | ✘ | — | — | In play | — |
+| 12-21 09:37 | eBasketball Game | New Orleans Pelicans (Melo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 09:34 | eBasketball Game | Denver Nuggets (Shaq) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 09:34 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-21 09:33 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
+| 12-21 09:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 09:33 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 09:33 | Men's ODI Cricket Match | Chandigarh | ✘ | — | — | In play | — |
-| 12-21 09:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-21 09:32 | eSoccer Game | Leverkusen (Ricardo) | ✘ | — | — | In play | — |
+| 12-21 09:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 09:32 | eSoccer Game | Leverkusen (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 09:30 | NBL Australia (W) Game | Southside Melbourne Flyers | ✘ | — | — | In play | — |
 | 12-21 09:29 | Men's T20 Cricket Match | Philippines | ✘ | — | — | In play | — |
-| 12-21 09:29 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | — | In play | — |
-| 12-21 09:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-21 09:29 | eSoccer Game | Paris Saint-Germain (Nazario) | ✘ | — | — | In play | — |
-| 12-21 09:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 09:29 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 09:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 09:29 | eSoccer Game | Paris Saint-Germain (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 09:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 09:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 09:21 | eSoccer Game | Olympique de Marseille (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 09:20 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 09:20 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 09:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 09:19 | eSoccer Game | Real Madrid (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 09:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 09:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 09:16 | eSoccer Game | Juventus (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 09:16 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 09:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 09:09 | eSoccer Game | Paris Saint-Germain (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 09:05 | eSoccer Game | Liverpool (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 09:05 | eSoccer Game | Slavia Praha (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 09:04 | ITF Women's Singles Match | Sevil Yuldasheva | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 09:04 | eSoccer Game | RC Lens (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 09:04 | eSoccer Game | Paris Saint-Germain (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
