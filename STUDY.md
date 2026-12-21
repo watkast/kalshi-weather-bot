@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 20, 6:28 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 20, 6:39 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -12,7 +12,7 @@
 |---|---|---|---|---|---|---|
 | ESPN win probability ≥ 5%, hold to the end | 106 finished bets | 1% | -$1.90 | -12% | -1.79¢ | $6.05 / -$7.95 |
 
-*Expect about **1 buys a day**, roughly **$0.20/day** at risk; max loss per buy **15¢**.*
+*Expect about **1 buys a day**, roughly **$0.21/day** at risk; max loss per buy **15¢**.*
 
 <details><summary>Runner-up rules</summary>
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 98877 | 5273 | 25 (0%) | 1.1% | -$440.95 (-56%) | Hold to the end: -$440.95 (-56%) |
+| 98891 | 5274 | 25 (0%) | 1.1% | -$441.10 (-56%) | Hold to the end: -$441.10 (-56%) |
 
-*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 40. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -46,7 +46,7 @@
 
 | Model | Bets scored | Avg chance it gave | Actual win rate | Accuracy vs market | Verdict |
 |---|---|---|---|---|---|
-| ESPN win probability | 1432 | 2.6% | 0.3% (4) | -158% | ❌ Worse |
+| ESPN win probability | 1433 | 2.6% | 0.3% (4) | -158% | ❌ Worse |
 
 *Accuracy vs market compares the model's predictions with Kalshi's 1¢ price (log-loss skill). Positive = the model predicted outcomes better than the market.*
 
@@ -54,7 +54,7 @@
 
 | Buy only when… | Bets | Won | Hold return | Sell@2¢ | Sell@3¢ | Sell@5¢ |
 |---|---|---|---|---|---|---|
-| **Any 1¢ (no model)** | 1432 | 4 | -74% | -71% | -70% | -71% |
+| **Any 1¢ (no model)** | 1433 | 4 | -74% | -71% | -70% | -71% |
 | ESPN win probability ≥ 2% | 266 | 2 | -30% | -60% | -57% | -59% |
 | ESPN win probability ≥ 5% | 106 | 1 | -12% | -82% | -83% | -80% |
 | ESPN win probability ≥ 10% | 67 | 1 | +39% | -84% | -84% | -87% |
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 5273 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 93576 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 5274 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 93577 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 25 | 0% | -$440.95 | -56% |
-| Sell at 2¢ | 746 | 14% | -$596.99 | -75% |
-| Sell at 3¢ | 525 | 10% | -$586.20 | -74% |
-| Sell at 5¢ | 349 | 7% | -$564.10 | -71% |
-| Sell at 10¢ | 153 | 3% | -$590.52 | -75% |
-| Sell at 25¢ | 59 | 1% | -$595.66 | -75% |
-| Sell at 50¢ | 42 | 1% | -$507.45 | -64% |
+| Hold to the end | 25 | 0% | -$441.10 | -56% |
+| Sell at 2¢ | 747 | 14% | -$596.88 | -75% |
+| Sell at 3¢ | 525 | 10% | -$586.35 | -74% |
+| Sell at 5¢ | 349 | 7% | -$564.25 | -71% |
+| Sell at 10¢ | 153 | 3% | -$590.67 | -75% |
+| Sell at 25¢ | 59 | 1% | -$595.81 | -75% |
+| Sell at 50¢ | 42 | 1% | -$507.60 | -64% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -111,7 +111,7 @@
 | Women's College Volleyball Match | ✘ | 498 | 2 | 3% | 2% | -63% | -94% | 56 min |
 | NHL Game | ✔ | 477 | 4 | 14% | 8% | -22% | -75% | 5 min |
 | AHL Game | ✘ | 417 | 0 | 4% | 2% | -100% | -94% | 6 min |
-| NBA Game | partly | 387 | 0 | 19% | 7% | -100% | -68% | 10 min |
+| NBA Game | partly | 388 | 0 | 19% | 7% | -100% | -67% | 10 min |
 | College Hockey Game | ✘ | 368 | 0 | 1% | 0% | -100% | -99% | 18 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | Valorant game winner | ✘ | 333 | 0 | 6% | 5% | -100% | -90% | 26 min |
@@ -227,7 +227,7 @@
 | LNB Elite Game | ✘ | 76 | 1 | 5% | 1% | +23% | -91% | 9 min |
 | Indian Super League Game | ✘ | 76 | 0 | 13% | 5% | -100% | -77% | 9 min |
 | Korea KBL Game | ✘ | 75 | 0 | 5% | 3% | -100% | -91% | 6 min |
-| Liga Nacional de Basquetbol Game | ✘ | 74 | 0 | 1% | 0% | -100% | -98% | 9 min |
+| Liga Nacional de Basquetbol Game | ✘ | 75 | 0 | 3% | 0% | -100% | -95% | 10 min |
 | French Women's Première Ligue Game | ✘ | 74 | 0 | 9% | 7% | -100% | -84% | 15 min |
 | Italy Serie A Game | ✘ | 73 | 0 | 4% | 3% | -100% | -93% | 8 min |
 | Egyptian Premier League Game | ✘ | 73 | 0 | 15% | 8% | -100% | -74% | 9 min |
@@ -395,7 +395,7 @@
 |---|---|---|---|---|---|
 | Under 5 min | 1875 | 4% | 1% | 0% | -93% |
 | 5–15 min | 1185 | 16% | 7% | 1% | -73% |
-| 15–30 min | 839 | 24% | 11% | 1% | -58% |
+| 15–30 min | 840 | 24% | 11% | 1% | -58% |
 | 30–60 min | 664 | 20% | 12% | 1% | -65% |
 | Over 60 min | 678 | 22% | 10% | 0% | -61% |
 
@@ -415,12 +415,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-21 01:36 | Men's College Basketball Game | San Diego | ✘ | — | — | In play | — |
+| 12-21 01:35 | eBasketball Game | Indiana Pacers (Lonzo) | ✘ | — | — | In play | — |
+| 12-21 01:34 | eBasketball Game | Denver Nuggets (Davis) | ✘ | — | — | In play | — |
+| 12-21 01:34 | NHL Game | Los Angeles | ✔ | 1:05 - 3rd · LA 2 - BUF 3 | — | In play | — |
+| 12-21 01:33 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | — | In play | — |
+| 12-21 01:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 01:32 | eSoccer Game | Estudiantes (Holis) | ✘ | — | — | In play | — |
+| 12-21 01:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 01:31 | eSoccer Game | Botafogo (Fede) | ✘ | — | — | In play | — |
+| 12-21 01:31 | NBA Game | Utah | ✔ | 3.2 - 4th · UTAH 115 - CLE 117 | — | In play | — |
+| 12-21 01:30 | Men's T20 Cricket Match | Melbourne Wolves | ✘ | — | — | In play | — |
+| 12-21 01:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 01:30 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | — | In play | — |
+| 12-21 01:29 | eSoccer Game | São Paulo (Hurricane) | ✘ | — | — | In play | — |
 | 12-21 01:27 | Women's College Basketball Game | Northern Illinois | ✘ | — | — | In play | — |
 | 12-21 01:21 | eFootball Game | San Francisco (Joshua) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 01:18 | eSoccer Game | Universitario (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 01:18 | eSoccer Game | Botafogo (Hurricane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 01:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 01:17 | Liga Nacional de Basquetbol Game | CA Platense | ✘ | — | — | In play | — |
+| 12-21 01:17 | Liga Nacional de Basquetbol Game | CA Platense | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
 | 12-21 01:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 01:16 | eSoccer Game | RC Lens (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 01:16 | eSoccer Game | São Paulo (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -431,20 +445,6 @@
 | 12-21 01:03 | eSoccer Game | Universitario (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 01:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 01:03 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 01:02 | eBasketball Game | Los Angeles Lakers (Donovan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 01:02 | eSoccer Game | Botafogo (Fede) | ✘ | — | 7¢ | ❌ Lost | -$0.15 |
-| 12-21 01:02 | eSoccer Game | RC Lens (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 01:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 01:01 | eSoccer Game | Montpellier (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 01:01 | NBA Game | Sacramento | ✔ | 8:48 - 4th · SAC 88 - MIA 104 | — | In play | — |
-| 12-21 00:56 | Puerto Rican Winter League (LBPRC) | Gigantes de Carolina | ✘ | — | — | In play | — |
-| 12-21 00:55 | Dominican Winter League (LIDOM) | Estrellas Orientales | ✘ | — | — | In play | — |
-| 12-21 00:55 | Venezuelan Winter League (LVBP) | Tigres de Aragua | ✘ | — | — | In play | — |
-| 12-21 00:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 00:53 | eSoccer Game | Getafe CF (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 00:51 | Venezuelan Winter League (LVBP) | Caribes de Anzoategui | ✘ | — | — | In play | — |
-| 12-21 00:50 | eSoccer Game | Estudiantes (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 00:50 | eSoccer Game | Flamengo (Hurricane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
