@@ -1,6 +1,6 @@
 # Kalshi Paper Bots — Results
 
-*Updated Sun Dec 20, 12:27 PM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
+*Updated Sun Dec 20, 5:32 PM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
 
 ### → [1¢ Study dashboard](STUDY.md) — every 1¢ moment across all sports, tracked to the final whistle
 
@@ -20,8 +20,8 @@
 
 | Bot | Bets | Settled | Win rate | Paper P&L | Return | Open | Verdict |
 |---|---|---|---|---|---|---|---|
-| **Temperature** | 1399 | 1363 | 36% | -$578.50 | -10.6% | 36 | Losing |
-| **Rain** | 398 | 389 | 30% | -$144.97 | -11.2% | 9 | Losing |
+| **Temperature** | 1403 | 1370 | 36% | -$591.22 | -10.8% | 33 | Losing |
+| **Rain** | 399 | 389 | 30% | -$144.97 | -11.2% | 10 | Losing |
 | **Longshot fade** | 953 | 951 | 93% | -$167.12 | -1.9% | 2 | Break-even |
 
 *Return = profit ÷ money risked on settled bets. Verdicts need at least 20 settled bets.*
@@ -44,21 +44,22 @@
 
 | Day | Market | Bet | Paid | Bot's odds | Outcome | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | LAX <64 | YES | 29¢ | 43% | Open | — |
+| 2026-12-21 | DEN 66-67 | NO | 71¢ | 81% | Open | — |
+| 2026-12-21 | AUS <71 | NO | 45¢ | 57% | Open | — |
+| 2026-12-21 | MIA 74-75 | YES | 13¢ | 23% | Open | — |
 | 2026-12-21 | PHIL 52-53 | YES | 11¢ | 23% | Open | — |
 | 2026-12-21 | PHIL 54-55 | NO | 59¢ | 86% | Open | — |
 | 2026-12-21 | PHIL >55 | NO | 56¢ | 93% | Open | — |
 | 2026-12-21 | LAX 64-65 | NO | 41¢ | 74% | Open | — |
 | 2026-12-21 | LAX 66-67 | YES | 5¢ | 19% | Open | — |
 | 2026-12-21 | DEN 64-65 | NO | 52¢ | 74% | Open | — |
-| 2026-12-21 | MIA 76-77 | NO | 47¢ | 74% | Open | — |
-| 2026-12-21 | MIA 78-79 | NO | 61¢ | 81% | Open | — |
-| 2026-12-21 | CHI 42-43 | YES | 5¢ | 19% | Open | — |
-| 2026-12-21 | CHI 44-45 | NO | 52¢ | 74% | Open | — |
 
 ## Latest rain bets
 
 | Day | Market | Bet | Paid | Bot's odds | Outcome | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | PVD | NO | 38¢ | 50% | Open | — |
 | 2026-12-21 | NYC | YES | 9¢ | 26% | Open | — |
 | 2026-12-21 | EWR | YES | 9¢ | 23% | Open | — |
 | 2026-12-21 | CLL | YES | 17¢ | 34% | Open | — |
@@ -68,7 +69,6 @@
 | 2026-12-20 | LAX | YES | 15¢ | 72% | Open | — |
 | 2026-12-20 | HOU | NO | 14¢ | 35% | Open | — |
 | 2026-12-20 | BOS | YES | 8¢ | 55% | Open | — |
-| 2026-12-19 | SEA | NO | 7¢ | 21% | YES | -$0.75 |
 
 ## The bots
 
