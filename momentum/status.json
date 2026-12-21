@@ -1,7 +1,7 @@
 {
- "saved_at": "2026-12-21T14:01:11+00:00",
+ "saved_at": "2026-12-21T14:11:17+00:00",
  "windows_watched": 9,
- "trades": 106428,
+ "trades": 106456,
  "errors": [
   "2026-12-21T10:29:31+00:00 HTTPSConnectionPool(host='api.elections.kalshi.com', port=443): Read timed out. (read timeout=30)",
   "2026-12-21T10:34:13+00:00 HTTPSConnectionPool(host='api.elections.kalshi.com', port=443): Read timed out. (read timeout=30)"
