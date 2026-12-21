@@ -1,9 +1,9 @@
 {
- "saved_at": "2026-12-21T21:26:27+00:00",
+ "saved_at": "2026-12-21T21:37:06+00:00",
  "series_watched": 441,
  "markets_in_or_near_play": 148,
  "batch_lookup": true,
- "espn_games_linked": 14,
+ "espn_games_linked": 15,
  "espn_check": {
   "at": "2026-12-21T21:11:12+00:00",
   "started_games": 22,
@@ -21,7 +21,7 @@
    "KXNCAAWBGAME-26DEC21NIAGRID"
   ]
  },
- "bets": 99797,
- "open": 28,
+ "bets": 99813,
+ "open": 33,
  "errors": []
 }
