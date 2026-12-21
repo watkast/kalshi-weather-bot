@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 21, 12:01 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 21, 12:11 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 99170 | 5290 | 25 (0%) | 1.1% | -$443.50 (-56%) | Hold to the end: -$443.50 (-56%) |
+| 99172 | 5290 | 25 (0%) | 1.1% | -$443.50 (-56%) | Hold to the end: -$443.50 (-56%) |
 
 *In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5290 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 93851 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 93853 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 48985 | 54 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 48987 | 54 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4864 | 15 | 5% | 3% | -71% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2376 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -415,14 +415,16 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-21 07:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 07:09 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
 | 12-21 07:00 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
 | 12-21 06:59 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-21 06:59 | eSoccer Game | Manchester City (Gigi) | ✘ | — | — | In play | — |
 | 12-21 06:59 | eSoccer Game | Toulouse FC (Skillz) | ✘ | — | — | In play | — |
 | 12-21 06:59 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-21 06:58 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-21 06:58 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-21 06:57 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | — | In play | — |
+| 12-21 06:58 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 06:57 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 06:56 | eSoccer Game | Girona (Leo) | ✘ | — | — | In play | — |
 | 12-21 06:56 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-21 06:56 | eSoccer Game | Getafe CF (Andres) | ✘ | — | — | In play | — |
@@ -443,8 +445,6 @@
 | 12-21 06:32 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 06:31 | eSoccer Game | Getafe CF (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 06:31 | eSoccer Game | RC Celta (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:31 | eSoccer Game | Girona (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:31 | eSoccer Game | FC Barcelona (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
