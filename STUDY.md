@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 20, 11:32 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 20, 11:50 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 99148 | 5290 | 25 (0%) | 1.1% | -$443.50 (-56%) | Hold to the end: -$443.50 (-56%) |
+| 99158 | 5290 | 25 (0%) | 1.1% | -$443.50 (-56%) | Hold to the end: -$443.50 (-56%) |
 
 *In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5290 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 93830 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 93840 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 48967 | 54 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 48977 | 54 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4862 | 15 | 5% | 3% | -71% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2376 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -415,17 +415,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-21 06:32 | eSoccer Game | Rennes (Krocs) | ✘ | — | — | In play | — |
-| 12-21 06:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-21 06:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-21 06:32 | eSoccer Game | Manchester City (Gigi) | ✘ | — | — | In play | — |
-| 12-21 06:31 | eSoccer Game | Getafe CF (Kroupi) | ✘ | — | — | In play | — |
-| 12-21 06:31 | eSoccer Game | RC Celta (Andres) | ✘ | — | — | In play | — |
-| 12-21 06:31 | eSoccer Game | Girona (Nazario) | ✘ | — | — | In play | — |
-| 12-21 06:31 | eSoccer Game | FC Barcelona (Leo) | ✘ | — | — | In play | — |
+| 12-21 06:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 06:47 | eBasketball Game | Denver Nuggets (Melo) | ✘ | — | — | In play | — |
+| 12-21 06:47 | eBasketball Game | New Orleans Pelicans (Shaq) | ✘ | — | — | In play | — |
+| 12-21 06:46 | eSoccer Game | Stade Brestois 29 (Skillz) | ✘ | — | — | In play | — |
+| 12-21 06:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 06:44 | eSoccer Game | CA Osasuna (Thomas) | ✘ | — | — | In play | — |
+| 12-21 06:44 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
+| 12-21 06:44 | eSoccer Game | Chelsea (Millie) | ✘ | — | — | In play | — |
+| 12-21 06:42 | eSoccer Game | Getafe CF (Nazario) | ✘ | — | — | In play | — |
+| 12-21 06:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 06:32 | eSoccer Game | Rennes (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 06:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 06:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 06:32 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 06:31 | eSoccer Game | Getafe CF (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 06:31 | eSoccer Game | RC Celta (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 06:31 | eSoccer Game | Girona (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 06:31 | eSoccer Game | FC Barcelona (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 06:29 | eFootball Game | Baltimore (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-21 06:27 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
+| 12-21 06:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 06:27 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 06:22 | eSoccer Game | Toulouse FC (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 06:22 | eSoccer Game | Nantes (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 06:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -435,16 +445,6 @@
 | 12-21 06:17 | eSoccer Game | Girona (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 06:17 | eSoccer Game | RC Celta (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 06:16 | eSoccer Game | Chelsea (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:11 | eBasketball Game | Dallas Mavericks (Lonzo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:11 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | 16¢ | ❌ Lost | -$0.15 |
-| 12-21 06:08 | eBasketball Game | Indiana Pacers (Davis) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-21 06:08 | eSoccer Game | Rennes (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:05 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:05 | eFootball Game | Baltimore (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:04 | ITF Women's Singles Match | Mandegar Farzami | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 06:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
