@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 20, 8:02 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 20, 8:13 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -12,7 +12,7 @@
 |---|---|---|---|---|---|---|
 | ESPN win probability ≥ 5%, hold to the end | 107 finished bets | 1% | -$2.05 | -13% | -1.92¢ | $6.05 / -$8.10 |
 
-*Expect about **1 buys a day**, roughly **$0.21/day** at risk; max loss per buy **15¢**.*
+*Expect about **1 buys a day**, roughly **$0.20/day** at risk; max loss per buy **15¢**.*
 
 <details><summary>Runner-up rules</summary>
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 98960 | 5282 | 25 (0%) | 1.1% | -$442.30 (-56%) | Hold to the end: -$442.30 (-56%) |
+| 98971 | 5282 | 25 (0%) | 1.1% | -$442.30 (-56%) | Hold to the end: -$442.30 (-56%) |
 
-*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 37. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5282 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 93646 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 93652 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 48824 | 54 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 48828 | 54 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4848 | 15 | 5% | 3% | -71% | -89% | 3 min |
+| eBasketball Game | ✘ | 4850 | 15 | 5% | 3% | -71% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2375 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
@@ -415,13 +415,24 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-21 03:02 | eBasketball Game | Golden State Warriors (Wemby) | ✘ | — | — | In play | — |
+| 12-21 03:10 | eSoccer Game | England (Moana) | ✘ | — | — | In play | — |
+| 12-21 03:10 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 03:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 03:09 | eSoccer Game | Manchester City (Dzen) | ✘ | — | — | In play | — |
+| 12-21 03:09 | eSoccer Game | FSV Mainz 05 (Hurricane) | ✘ | — | — | In play | — |
+| 12-21 03:09 | eSoccer Game | Dortmund (Eder) | ✘ | — | — | In play | — |
+| 12-21 03:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 03:07 | eSoccer Game | Leverkusen (Holis) | ✘ | — | — | In play | — |
+| 12-21 03:07 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 03:06 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
+| 12-21 03:05 | Counter-Strike 2 Game | FarmVille | ✘ | — | — | In play | — |
+| 12-21 03:02 | eBasketball Game | Golden State Warriors (Wemby) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 03:02 | eFootball Game | Chicago (Sheerpy) | ✘ | — | — | In play | — |
-| 12-21 03:00 | eSoccer Game | Arsenal (Dzen) | ✘ | — | — | In play | — |
-| 12-21 03:00 | eSoccer Game | Crystal Palace (Echo) | ✘ | — | — | In play | — |
-| 12-21 02:57 | eBasketball Game | Los Angeles Lakers (Rodzilla) | ✘ | — | — | In play | — |
-| 12-21 02:57 | eSoccer Game | Montpellier (Rachel) | ✘ | — | — | In play | — |
-| 12-21 02:55 | eSoccer Game | Nantes (Moana) | ✘ | — | — | In play | — |
+| 12-21 03:00 | eSoccer Game | Arsenal (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 03:00 | eSoccer Game | Crystal Palace (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 02:57 | eBasketball Game | Los Angeles Lakers (Rodzilla) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 02:57 | eSoccer Game | Montpellier (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-21 02:55 | eSoccer Game | Nantes (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 02:54 | eSoccer Game | São Paulo (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 02:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 02:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -434,17 +445,6 @@
 | 12-21 02:42 | eFootball Game | Kansas City (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 02:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 02:41 | eSoccer Game | Montpellier (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 02:40 | NHL Game | New Jersey | ✔ | 0:06 - 3rd · NSH 3 - NJ 2 | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 02:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 02:36 | Venezuelan Winter League (LVBP) | Tiburones De La Guaira | ✘ | — | — | In play | — |
-| 12-21 02:36 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 9¢ | ❌ Lost | -$0.15 |
-| 12-21 02:32 | eSoccer Game | Everton (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 02:32 | eBasketball Game | Denver Nuggets (Wemby) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 02:32 | NHL Game | Anaheim | ✔ | 5:00 - 3rd · ANA 1 - EDM 3 | 3¢ | ❌ Lost | -$0.15 |
-| 12-21 02:31 | eSoccer Game | Manchester Utd (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 02:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 02:27 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 02:26 | eBasketball Game | Indiana Pacers (Cade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
