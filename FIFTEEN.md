@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Dec 20, 5:04 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Dec 20, 5:14 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 85541 | 85460 | 322 (0%) | 1.07% | -$5,792.65 (-56%) | Hold to the close: -$5,792.65 (-56%) |
+| 85557 | 85460 | 322 (0%) | 1.07% | -$5,792.65 (-56%) | Hold to the close: -$5,792.65 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 22. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,22 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/20 5:14:38 PM | WTI | DOWN | 22 sec | — | — | In play | — |
+| 12/20 5:14:38 PM | PALLADIUM | DOWN | 22 sec | — | — | In play | — |
+| 12/20 5:14:38 PM | BRENT | DOWN | 22 sec | — | — | In play | — |
+| 12/20 5:14:14 PM | SILVER | UP | 46 sec | — | — | In play | — |
+| 12/20 5:12:55 PM | BTC | UP | 2.1 min | -0.402% | — | In play | — |
+| 12/20 5:12:39 PM | COPPER | UP | 2.3 min | — | — | In play | — |
+| 12/20 5:12:23 PM | DOGE | UP | 2.6 min | -0.303% | — | In play | — |
+| 12/20 5:12:23 PM | ZEC | UP | 2.6 min | -0.474% | — | In play | — |
+| 12/20 5:12:23 PM | BNB | UP | 2.6 min | -0.224% | — | In play | — |
+| 12/20 5:12:23 PM | ETH | UP | 2.6 min | -0.336% | — | In play | — |
+| 12/20 5:11:35 PM | SOL | UP | 3.4 min | -0.312% | — | In play | — |
+| 12/20 5:11:17 PM | HYPE | UP | 3.7 min | -0.508% | — | In play | — |
+| 12/20 5:11:17 PM | XRP | UP | 3.7 min | -0.321% | — | In play | — |
+| 12/20 5:10:29 PM | NEAR | UP | 4.5 min | -0.720% | — | In play | — |
+| 12/20 5:09:22 PM | USDCAD | UP | 5.6 min | — | — | In play | — |
+| 12/20 5:09:08 PM | AUDUSD | DOWN | 5.8 min | — | — | In play | — |
 | 12/20 4:59:46 PM | SILVER | DOWN | 14 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/20 4:59:46 PM | PLATINUM | DOWN | 14 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/20 4:59:25 PM | COPPER | DOWN | 35 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -204,22 +220,6 @@
 | 12/20 4:57:15 PM | BTC | DOWN | 2.7 min | +0.198% | 1¢ | ❌ Lost | -$0.15 |
 | 12/20 4:55:20 PM | ZEC | DOWN | 4.7 min | +0.535% | 1¢ | ❌ Lost | -$0.15 |
 | 12/20 4:54:59 PM | HYPE | DOWN | 5.0 min | +0.526% | 1¢ | ❌ Lost | -$0.15 |
-| 12/20 4:54:27 PM | NEAR | DOWN | 5.5 min | +0.600% | 1¢ | ❌ Lost | -$0.15 |
-| 12/20 4:53:20 PM | GOLD | DOWN | 6.7 min | — | 1¢ | ❌ Lost | -$0.15 |
-| 12/20 4:44:59 PM | SILVER | DOWN | 0 sec | — | 0¢ | ❌ Lost | $0.00 |
-| 12/20 4:44:59 PM | WTI | DOWN | 0 sec | — | 0¢ | ❌ Lost | $0.00 |
-| 12/20 4:44:59 PM | PALLADIUM | DOWN | 0 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/20 4:44:59 PM | BRENT | DOWN | 0 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/20 4:44:59 PM | BTC | UP | 0 sec | -0.011% | 0¢ | ❌ Lost | $0.00 |
-| 12/20 4:44:59 PM | NATGAS | UP | 0 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/20 4:44:59 PM | USDCAD | UP | 0 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/20 4:44:43 PM | XRP | DOWN | 17 sec | +0.026% | 0¢ | ❌ Lost | $0.00 |
-| 12/20 4:44:43 PM | BNB | DOWN | 17 sec | -0.042% | 0¢ | ❌ Lost | $0.00 |
-| 12/20 4:44:43 PM | SOL | DOWN | 17 sec | +0.064% | 0¢ | ❌ Lost | $0.00 |
-| 12/20 4:44:43 PM | ETH | DOWN | 17 sec | +0.087% | 0¢ | ❌ Lost | $0.00 |
-| 12/20 4:44:43 PM | PLATINUM | DOWN | 17 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/20 4:44:19 PM | HYPE | DOWN | 40 sec | +0.077% | 1¢ | ❌ Lost | -$0.15 |
-| 12/20 4:44:19 PM | USDJPY | UP | 40 sec | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
