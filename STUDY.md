@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 21, 10:42 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 21, 10:53 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 99534 | 5290 | 25 (0%) | 1.1% | -$443.50 (-56%) | Hold to the end: -$443.50 (-56%) |
+| 99542 | 5290 | 25 (0%) | 1.1% | -$443.50 (-56%) | Hold to the end: -$443.50 (-56%) |
 
-*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 40. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5290 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 94209 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 94212 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 49253 | 55 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 49255 | 55 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4892 | 15 | 5% | 3% | -71% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2379 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| Men's College Basketball Game | partly | 1608 | 6 | 20% | 9% | -65% | -66% | 24 min |
+| Men's College Basketball Game | partly | 1609 | 6 | 20% | 9% | -65% | -66% | 24 min |
 | Women's College Basketball Game | partly | 1542 | 6 | 14% | 6% | -64% | -75% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | eFootball Game | ✘ | 1471 | 3 | 3% | 2% | -81% | -95% | 2 min |
@@ -415,13 +415,21 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-21 17:50 | eSoccer Game | Hoffenheim (Mantis) | ✘ | — | — | In play | — |
+| 12-21 17:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 17:50 | Women's College Basketball Game | Holy Cross | ✘ | — | — | In play | — |
+| 12-21 17:48 | eSoccer Game | Manchester City (Ousmane) | ✘ | — | — | In play | — |
+| 12-21 17:48 | eSoccer Game | Sunderland (Paolo) | ✘ | — | — | In play | — |
+| 12-21 17:47 | eSoccer Game | Nottingham Forest (Nate) | ✘ | — | — | In play | — |
+| 12-21 17:47 | eSoccer Game | Manchester Utd (Thiago) | ✘ | — | — | In play | — |
+| 12-21 17:45 | TFF 1. Lig Game | Sariyer | ✘ | — | — | In play | — |
 | 12-21 17:38 | Women's College Basketball Game | Stetson | ✘ | — | — | In play | — |
 | 12-21 17:37 | eFootball Game | New England (Joey) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 17:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-21 17:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 17:34 | eBasketball Game | Indiana Pacers (Gavi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 17:34 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 17:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 17:34 | eSoccer Game | Frankfurt (Strudl) | ✘ | — | — | In play | — |
+| 12-21 17:34 | eSoccer Game | Frankfurt (Strudl) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 17:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 17:33 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 17:33 | eSoccer Game | Paris Saint-Germain (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -437,14 +445,6 @@
 | 12-21 17:21 | Women's College Basketball Game | Siena | ✘ | — | — | In play | — |
 | 12-21 17:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-21 17:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 17:19 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 17:19 | eSoccer Game | Chelsea (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 17:18 | eSoccer Game | RC Lens (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 17:18 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 17:16 | eSoccer Game | Crystal Palace (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 17:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 17:16 | eFootball Game | Dallas (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-21 17:10 | College Football Game | Middle Tennessee | ✔ | 6:07 - 2nd · APP 24 - MTSU 0 | — | In play | — |
 
 ## Raw data
 
