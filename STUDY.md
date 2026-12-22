@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 21, 7:42 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 21, 7:53 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 100048 | 5315 | 25 (0%) | 1.1% | -$447.25 (-56%) | Hold to the end: -$447.25 (-56%) |
+| 100060 | 5316 | 25 (0%) | 1.1% | -$447.40 (-56%) | Hold to the end: -$447.40 (-56%) |
 
-*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 5315 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 94703 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 5316 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 94709 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 25 | 0% | -$447.25 | -56% |
-| Sell at 2¢ | 755 | 14% | -$600.95 | -75% |
-| Sell at 3¢ | 531 | 10% | -$590.16 | -74% |
-| Sell at 5¢ | 351 | 7% | -$569.10 | -71% |
-| Sell at 10¢ | 154 | 3% | -$595.51 | -75% |
-| Sell at 25¢ | 59 | 1% | -$601.96 | -76% |
-| Sell at 50¢ | 42 | 1% | -$513.75 | -64% |
+| Hold to the end | 25 | 0% | -$447.40 | -56% |
+| Sell at 2¢ | 755 | 14% | -$601.10 | -75% |
+| Sell at 3¢ | 531 | 10% | -$590.31 | -74% |
+| Sell at 5¢ | 351 | 7% | -$569.25 | -71% |
+| Sell at 10¢ | 154 | 3% | -$595.66 | -75% |
+| Sell at 25¢ | 59 | 1% | -$602.11 | -76% |
+| Sell at 50¢ | 42 | 1% | -$513.90 | -64% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 49572 | 55 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 49574 | 55 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4922 | 15 | 5% | 3% | -72% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2381 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| Men's College Basketball Game | partly | 1652 | 6 | 19% | 9% | -66% | -66% | 25 min |
+| Men's College Basketball Game | partly | 1653 | 6 | 19% | 9% | -66% | -66% | 25 min |
 | Women's College Basketball Game | partly | 1585 | 7 | 14% | 6% | -59% | -75% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | eFootball Game | ✘ | 1489 | 4 | 3% | 2% | -75% | -95% | 2 min |
@@ -109,7 +109,7 @@
 | Dota 2 Game | ✘ | 612 | 1 | 2% | 1% | -85% | -97% | 31 min |
 | Men's T20 Cricket Match | ✘ | 559 | 2 | 14% | 6% | -67% | -76% | 28 min |
 | Women's College Volleyball Match | ✘ | 498 | 2 | 3% | 2% | -63% | -94% | 56 min |
-| NHL Game | ✔ | 483 | 4 | 14% | 7% | -23% | -75% | 5 min |
+| NHL Game | ✔ | 484 | 4 | 14% | 7% | -23% | -75% | 5 min |
 | AHL Game | ✘ | 420 | 0 | 4% | 2% | -100% | -93% | 6 min |
 | NBA Game | partly | 397 | 0 | 19% | 7% | -100% | -67% | 10 min |
 | College Hockey Game | ✘ | 368 | 0 | 1% | 0% | -100% | -99% | 18 min |
@@ -117,7 +117,7 @@
 | Valorant game winner | ✘ | 336 | 0 | 6% | 5% | -100% | -90% | 25 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
 | ITF Women's Singles Match | ✘ | 312 | 2 | 15% | 7% | -40% | -74% | 8 min |
-| ITF Men's Singles Match | ✘ | 284 | 0 | 15% | 5% | -100% | -74% | 7 min |
+| ITF Men's Singles Match | ✘ | 285 | 0 | 15% | 5% | -100% | -74% | 7 min |
 | EFL Championship Game | ✔ | 271 | 1 | 10% | 6% | -66% | -83% | 8 min |
 | Major League Soccer Game | partly | 256 | 1 | 10% | 5% | -64% | -82% | 8 min |
 | English National League Game | ✘ | 245 | 1 | 7% | 5% | -62% | -87% | 10 min |
@@ -256,9 +256,9 @@
 | Austria BSL Game | ✘ | 55 | 0 | 5% | 4% | -100% | -91% | 10 min |
 | BNXT League Game | ✘ | 55 | 0 | 7% | 2% | -100% | -87% | 11 min |
 | KNVB Cup Game | ✘ | 55 | 0 | 18% | 13% | -100% | -68% | 15 min |
+| Venezuelan Winter League (LVBP) | ✘ | 54 | 1 | 4% | 2% | +73% | -94% | 52 min |
 | Belgium Challenger Pro League Game | ✘ | 54 | 2 | 15% | 6% | +246% | -74% | 12 min |
 | England Super League Basketball Game | ✘ | 53 | 0 | 0% | 0% | -100% | -100% | 8 min |
-| Venezuelan Winter League (LVBP) | ✘ | 53 | 1 | 4% | 2% | +76% | -93% | 53 min |
 | Slovakia SBL Game | ✘ | 51 | 0 | 2% | 0% | -100% | -97% | 15 min |
 | EFL Trophy Game | ✘ | 51 | 0 | 10% | 4% | -100% | -83% | 43 min |
 | Slovakia Niké liga Game | ✘ | 51 | 0 | 8% | 4% | -100% | -86% | 15 min |
@@ -345,8 +345,8 @@
 | CONMEBOL Libertadores Game | ✘ | 9 | 0 | 33% | 0% | -100% | -42% | 11 min |
 | Denmark Basketligaen Game | ✘ | 9 | 0 | 11% | 0% | -100% | -81% | 21 min |
 | Copa do Brasil Game | ✘ | 9 | 0 | 22% | 0% | -100% | -61% | 19 min |
+| Womens TGL Match | ✘ | 9 | 0 | 11% | 0% | -100% | -81% | 42 min |
 | Bosnia Division I Game | ✘ | 9 | 0 | 0% | 0% | -100% | -100% | 22 min |
-| Womens TGL Match | ✘ | 8 | 0 | 12% | 0% | -100% | -78% | 46 min |
 | Puerto Rico BSN (W) Game | ✘ | 8 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Padel Match | ✘ | 8 | 0 | 0% | 0% | -100% | -100% | 2 min |
 | Professional Football Game | ✔ | 6 | 0 | 17% | 0% | -100% | -71% | 6 min |
@@ -393,7 +393,7 @@
 
 | Time left in game | Bets | ≥2¢ | ≥5¢ | Won | Sell@2¢ return |
 |---|---|---|---|---|---|
-| Under 5 min | 1885 | 4% | 1% | 0% | -93% |
+| Under 5 min | 1886 | 4% | 1% | 0% | -93% |
 | 5–15 min | 1193 | 16% | 7% | 1% | -73% |
 | 15–30 min | 846 | 24% | 11% | 1% | -58% |
 | 30–60 min | 667 | 20% | 12% | 1% | -65% |
@@ -415,8 +415,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-22 02:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-22 02:38 | eSoccer Game | Olympique de Marseille (Quinnie) | ✘ | — | — | In play | — |
+| 12-22 02:53 | eSoccer Game | RC Lens (Nicol) | ✘ | — | — | In play | — |
+| 12-22 02:52 | eSoccer Game | Universitario (Kylian) | ✘ | — | — | In play | — |
+| 12-22 02:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 02:51 | eSoccer Game | São Paulo (Danny) | ✘ | — | — | In play | — |
+| 12-22 02:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 02:49 | Venezuelan Winter League (LVBP) | Navegantes de Magallanes | ✘ | — | — | In play | — |
+| 12-22 02:47 | ITF Men's Singles Match | Yurii Dzhavakian | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 02:46 | Men's College Basketball Game | UT Rio Grande Valley | ✘ | — | — | In play | — |
+| 12-22 02:45 | Womens TGL Match | Los Angeles Golf Club (W) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 02:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 02:44 | NHL Game | Florida | ✔ | 1:51 - 3rd · STL 6 - FLA 5 | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 02:43 | eSoccer Game | Manchester City (Arkon) | ✘ | — | — | In play | — |
+| 12-22 02:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 02:38 | eSoccer Game | Olympique de Marseille (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 02:37 | eFootball Game | Kansas City (Joshua) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 02:36 | NBA Game | Portland | ✔ | 10:04 - 4th · POR 75 - BKN 96 | — | In play | — |
 | 12-22 02:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -433,18 +445,6 @@
 | 12-22 02:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 02:26 | eSoccer Game | Nantes (Lucy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 02:24 | NBA Game | Philadelphia | ✔ | 1:40 - 4th · PHI 90 - CHA 101 | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:23 | eBasketball Game | New Orleans Pelicans (Kyle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:22 | eSoccer Game | RC Lens (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:21 | Men's College Basketball Game | East Texas A&M | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:21 | Women's College Basketball Game | Houston | ✘ | — | — | In play | — |
-| 12-22 02:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:18 | eSoccer Game | Crystal Palace (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:17 | eFootball Game | New England (Sheerpy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:16 | Dominican Winter League (LIDOM) | Estrellas Orientales | ✘ | — | — | In play | — |
-| 12-22 02:14 | eSoccer Game | Montpellier (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:14 | eSoccer Game | Flamengo (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
