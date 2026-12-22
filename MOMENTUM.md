@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Tue Dec 22 01:56 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Tue Dec 22 02:06 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
 | **20¢+ jump, sell +5¢** | 65827 | 57307 | 8520 (269) | 0 | $132.37 | +0.0% |
-| **20¢+ jump, ride past +5¢** | 39652 | 21531 | 18121 (8165) | 3 | $-12680.74 | -5.0% |
+| **20¢+ jump, ride past +5¢** | 39655 | 21531 | 18124 (8168) | 0 | $-12674.51 | -5.0% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -18,13 +18,13 @@
 
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
-| 12-22 01:46 | J20R | ETH | UP | 24¢ | 0.72 | open |  |
+| 12-22 01:46 | J20R | ETH | UP | 24¢ | 0.72 | yes | 2.65 |
 | 12-22 01:46 | J20 | ETH | UP | 24¢ | 0.72 | 0.84 | 0.95 |
-| 12-22 01:46 | J20R | XRP | UP | 31¢ | 0.86 | open |  |
+| 12-22 01:46 | J20R | XRP | UP | 31¢ | 0.86 | yes | 1.31 |
 | 12-22 01:46 | J20 | XRP | UP | 31¢ | 0.86 | 0.95 | 0.73 |
 | 12-22 01:46 | J20R | SOL | UP | 26¢ | 0.81 | 0.96 | 1.39 |
 | 12-22 01:46 | J20 | SOL | UP | 26¢ | 0.81 | 0.86 | 0.30 |
-| 12-22 01:46 | J20R | DOGE | UP | 29¢ | 0.76 | open |  |
+| 12-22 01:46 | J20R | DOGE | UP | 29¢ | 0.76 | yes | 2.27 |
 | 12-22 01:46 | J20 | DOGE | UP | 29¢ | 0.76 | 0.82 | 0.36 |
 | 12-22 01:44 | J20 | BTC | UP | 33¢ | 0.03 | 0.40 | 3.48 |
 | 12-22 01:44 | J20 | BTC | UP | 33¢ | 0.16 | 0.40 | 2.13 |
