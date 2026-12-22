@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Tue Dec 22, 2:20 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Tue Dec 22, 2:41 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 88124 | 88035 | 331 (0%) | 1.07% | -$5,983.15 (-56%) | Hold to the close: -$5,983.15 (-56%) |
+| 88127 | 88035 | 331 (0%) | 1.07% | -$5,983.15 (-56%) | Hold to the close: -$5,983.15 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/22 2:41:44 PM | GOLD | UP | 3.3 min | — | — | In play | — |
+| 12/22 2:41:13 PM | ZEC | DOWN | 3.8 min | +2.233% | — | In play | — |
+| 12/22 2:40:18 PM | NEAR | DOWN | 4.7 min | +1.646% | — | In play | — |
 | 12/22 2:14:52 PM | EURUSD | UP | 8 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/22 2:14:52 PM | GBPUSD | UP | 8 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/22 2:14:52 PM | PALLADIUM | UP | 8 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 12/22 1:59:33 PM | NEAR | DOWN | 27 sec | +0.695% | 0¢ | ❌ Lost | $0.00 |
 | 12/22 1:59:33 PM | BNB | DOWN | 27 sec | +0.156% | 0¢ | ❌ Lost | $0.00 |
 | 12/22 1:59:33 PM | EURUSD | DOWN | 27 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/22 1:59:33 PM | GOLD | DOWN | 27 sec | — | 0¢ | ❌ Lost | $0.00 |
-| 12/22 1:59:33 PM | NATGAS | UP | 27 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/22 1:58:57 PM | BTC | DOWN | 62 sec | +0.334% | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
