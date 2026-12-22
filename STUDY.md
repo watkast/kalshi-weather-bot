@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 22, 1:19 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 22, 1:30 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 100243 | 5327 | 26 (0%) | 1.1% | -$435.05 (-54%) | Hold to the end: -$435.05 (-54%) |
+| 100255 | 5327 | 26 (0%) | 1.1% | -$435.05 (-54%) | Hold to the end: -$435.05 (-54%) |
 
-*In play right now: 15. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5327 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 94901 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 94902 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -120,7 +120,7 @@
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | Valorant game winner | ✘ | 336 | 0 | 6% | 5% | -100% | -90% | 25 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
-| ITF Women's Singles Match | ✘ | 316 | 2 | 15% | 8% | -41% | -74% | 8 min |
+| ITF Women's Singles Match | ✘ | 317 | 2 | 15% | 8% | -41% | -74% | 8 min |
 | ITF Men's Singles Match | ✘ | 286 | 0 | 15% | 5% | -100% | -75% | 7 min |
 | EFL Championship Game | ✔ | 271 | 1 | 10% | 6% | -66% | -83% | 8 min |
 | Major League Soccer Game | partly | 256 | 1 | 10% | 5% | -64% | -82% | 8 min |
@@ -419,7 +419,19 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-22 08:18 | ITF Women's Singles Match | Patricia Maria Tig | ✘ | — | — | In play | — |
+| 12-22 08:26 | eSoccer Game | OGC Nice (Elmatador) | ✘ | — | — | In play | — |
+| 12-22 08:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 08:24 | ITF Men's Singles Match | Aril Kayra Tuna | ✘ | — | — | In play | — |
+| 12-22 08:24 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 08:23 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 08:23 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
+| 12-22 08:23 | eSoccer Game | Real Madrid (Leo) | ✘ | — | — | In play | — |
+| 12-22 08:23 | eSoccer Game | Juventus (Ricardo) | ✘ | — | — | In play | — |
+| 12-22 08:22 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 08:21 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | — | In play | — |
+| 12-22 08:20 | eSoccer Game | Arsenal (Andres) | ✘ | — | — | In play | — |
+| 12-22 08:20 | Australia NBL Game | Brisbane Bullets | ✘ | — | — | In play | — |
+| 12-22 08:18 | ITF Women's Singles Match | Patricia Maria Tig | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 08:10 | eBasketball Game | Los Angeles Lakers (Tatum) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 08:10 | eSoccer Game | RCD Mallorca (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 08:10 | eSoccer Game | Real Sociedad (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -437,18 +449,6 @@
 | 12-22 07:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 07:54 | eSoccer Game | Real Sociedad (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 07:54 | eSoccer Game | Real Madrid (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 07:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 07:53 | eSoccer Game | Manchester Utd (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 07:44 | eSoccer Game | Tie | ✘ | — | 8¢ | ❌ Lost | -$0.15 |
-| 12-22 07:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 07:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 07:43 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 07:43 | eSoccer Game | Real Madrid (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 07:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 07:43 | eSoccer Game | Nantes (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 07:43 | eBasketball Game | Denver Nuggets (Bryce) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 07:39 | eSoccer Game | Chelsea (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 07:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
