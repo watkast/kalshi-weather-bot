@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 22, 1:51 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 22, 2:01 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 100273 | 5327 | 26 (0%) | 1.1% | -$435.05 (-54%) | Hold to the end: -$435.05 (-54%) |
+| 100280 | 5327 | 26 (0%) | 1.1% | -$435.05 (-54%) | Hold to the end: -$435.05 (-54%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 18. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5327 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 94925 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 94935 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -96,7 +96,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 49740 | 55 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 49748 | 55 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4938 | 15 | 6% | 3% | -72% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2381 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -105,7 +105,7 @@
 | Men's College Basketball Game | partly | 1664 | 6 | 20% | 9% | -66% | -66% | 25 min |
 | Women's College Basketball Game | partly | 1586 | 7 | 14% | 6% | -59% | -75% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
-| eFootball Game | ✘ | 1495 | 4 | 3% | 2% | -75% | -95% | 2 min |
+| eFootball Game | ✘ | 1496 | 4 | 3% | 2% | -75% | -95% | 2 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 806 | 5 | 11% | 5% | -42% | -81% | 23 min |
 | Darts Match | ✘ | 616 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -121,7 +121,7 @@
 | Valorant game winner | ✘ | 336 | 0 | 6% | 5% | -100% | -90% | 25 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
 | ITF Women's Singles Match | ✘ | 317 | 2 | 15% | 8% | -41% | -74% | 8 min |
-| ITF Men's Singles Match | ✘ | 286 | 0 | 15% | 5% | -100% | -75% | 7 min |
+| ITF Men's Singles Match | ✘ | 287 | 0 | 15% | 5% | -100% | -74% | 7 min |
 | EFL Championship Game | ✔ | 271 | 1 | 10% | 6% | -66% | -83% | 8 min |
 | Major League Soccer Game | partly | 256 | 1 | 10% | 5% | -64% | -82% | 8 min |
 | English National League Game | ✘ | 245 | 1 | 7% | 5% | -62% | -87% | 10 min |
@@ -419,12 +419,19 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-22 08:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-22 08:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-22 08:50 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | — | In play | — |
-| 12-22 08:50 | eSoccer Game | Montpellier (Trinity) | ✘ | — | — | In play | — |
-| 12-22 08:50 | eSoccer Game | Liverpool (Leo) | ✘ | — | — | In play | — |
-| 12-22 08:50 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | — | In play | — |
+| 12-22 09:00 | eSoccer Game | RC Lens (Adri) | ✘ | — | — | In play | — |
+| 12-22 08:58 | eFootball Game | New England (Fred) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 08:56 | eSoccer Game | Olympique de Marseille (Elmatador) | ✘ | — | — | In play | — |
+| 12-22 08:55 | eSoccer Game | OGC Nice (Mantis) | ✘ | — | — | In play | — |
+| 12-22 08:53 | ITF Men's Singles Match | Luca Ugel | ✘ | — | — | In play | — |
+| 12-22 08:51 | eSoccer Game | Slavia Praha (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 08:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 08:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 08:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 08:50 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 08:50 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 08:50 | eSoccer Game | Liverpool (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 08:50 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 08:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 08:40 | eSoccer Game | Paris Saint-Germain (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 08:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -439,16 +446,9 @@
 | 12-22 08:33 | eBasketball Game | New York Knicks (Conor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 08:26 | eSoccer Game | OGC Nice (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 08:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 08:24 | ITF Men's Singles Match | Aril Kayra Tuna | ✘ | — | — | In play | — |
+| 12-22 08:24 | ITF Men's Singles Match | Aril Kayra Tuna | ✘ | — | 8¢ | ❌ Lost | -$0.15 |
 | 12-22 08:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 08:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 08:23 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 08:23 | eSoccer Game | Real Madrid (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 08:23 | eSoccer Game | Juventus (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 08:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 08:21 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 08:20 | eSoccer Game | Arsenal (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 08:20 | Australia NBL Game | Brisbane Bullets | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
