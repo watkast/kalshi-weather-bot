@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 22, 2:55 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 22, 3:06 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 100323 | 5327 | 26 (0%) | 1.1% | -$435.05 (-54%) | Hold to the end: -$435.05 (-54%) |
+| 100336 | 5327 | 26 (0%) | 1.1% | -$435.05 (-54%) | Hold to the end: -$435.05 (-54%) |
 
-*In play right now: 16. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5327 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 94980 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 94981 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -296,8 +296,8 @@
 | Slovakian Cup Game | ✘ | 30 | 0 | 7% | 3% | -100% | -88% | 16 min |
 | GBL Basketball Game | ✘ | 30 | 0 | 3% | 0% | -100% | -94% | 13 min |
 | Poland PLK Game | ✘ | 30 | 0 | 7% | 0% | -100% | -88% | 14 min |
+| NBL Australia (W) Game | ✘ | 29 | 0 | 3% | 0% | -100% | -94% | 17 min |
 | Australia A League Women Game | ✘ | 29 | 0 | 3% | 0% | -100% | -94% | 5 min |
-| NBL Australia (W) Game | ✘ | 28 | 0 | 4% | 0% | -100% | -94% | 17 min |
 | Bulgaria First League Game | ✘ | 28 | 0 | 14% | 11% | -100% | -75% | 10 min |
 | RAF Match Result | ✘ | 28 | 0 | 11% | 7% | -100% | -81% | 712 min |
 | Portugal LPB Game | ✘ | 26 | 0 | 8% | 4% | -100% | -87% | 26 min |
@@ -419,6 +419,19 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-22 10:04 | eSoccer Game | Chelsea (Mantis) | ✘ | — | — | In play | — |
+| 12-22 10:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 10:03 | eBasketball Game | Denver Nuggets (Conor) | ✘ | — | — | In play | — |
+| 12-22 10:03 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
+| 12-22 10:02 | eSoccer Game | Manchester City (Andres) | ✘ | — | — | In play | — |
+| 12-22 10:02 | eSoccer Game | Leverkusen (Nazario) | ✘ | — | — | In play | — |
+| 12-22 10:02 | Dota 2 Game | 4Pirates | ✘ | — | — | In play | — |
+| 12-22 10:02 | eSoccer Game | Montpellier (Trinity) | ✘ | — | — | In play | — |
+| 12-22 10:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 10:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 10:00 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | — | In play | — |
+| 12-22 09:58 | eSoccer Game | Benfica (Thomas) | ✘ | — | — | In play | — |
+| 12-22 09:56 | eBasketball Game | New Orleans Pelicans (Jalen) | ✘ | — | — | In play | — |
 | 12-22 09:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 09:46 | eSoccer Game | Leverkusen (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 09:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -436,19 +449,6 @@
 | 12-22 09:32 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 09:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 09:32 | eSoccer Game | Paris Saint-Germain (Nazario) | ✘ | — | 13¢ | ❌ Lost | -$0.15 |
-| 12-22 09:32 | eBasketball Game | Dallas Mavericks (Tatum) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 09:32 | eBasketball Game | New Orleans Pelicans (Jalen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 09:31 | eSoccer Game | FC Bayern (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 09:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 09:19 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 09:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 09:19 | ITF Men's Singles Match | Mikhail Fufygin | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 09:18 | eSoccer Game | Real Madrid (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 09:18 | Men's T20 Cricket Match | Hyderabad Hawks | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 09:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 09:17 | Men's T20 Cricket Match | Sialkot Bisons | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 09:17 | NBL Australia (W) Game | Adelaide Lightning | ✘ | — | — | In play | — |
-| 12-22 09:16 | ITF Men's Singles Match | Samuil Chestovaliev | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
