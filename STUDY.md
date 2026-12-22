@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 22, 2:16 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 22, 2:26 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 100839 | 5329 | 26 (0%) | 1.1% | -$435.35 (-54%) | Hold to the end: -$435.35 (-54%) |
+| 100852 | 5329 | 26 (0%) | 1.1% | -$435.35 (-54%) | Hold to the end: -$435.35 (-54%) |
 
-*In play right now: 39. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 42. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5329 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 95471 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 95481 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -96,9 +96,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 50071 | 55 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 50079 | 55 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4970 | 15 | 6% | 3% | -72% | -88% | 3 min |
+| eBasketball Game | ✘ | 4972 | 15 | 6% | 3% | -72% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2385 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
@@ -419,14 +419,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-22 21:16 | eSoccer Game | Benfica (Kovboj) | ✘ | — | — | In play | — |
-| 12-22 21:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-22 21:16 | eSoccer Game | Sunderland (Nate) | ✘ | — | — | In play | — |
-| 12-22 21:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-22 21:12 | eBasketball Game | Denver Nuggets (Steph) | ✘ | — | — | In play | — |
+| 12-22 21:25 | LNB Elite 2 Game | Rouen Metropole Basket | ✘ | — | — | In play | — |
+| 12-22 21:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 21:23 | eSoccer Game | United States (Demi) | ✘ | — | — | In play | — |
+| 12-22 21:20 | Ligue Magnus Game | Aigles de Nice | ✘ | — | — | In play | — |
+| 12-22 21:20 | Men's College Basketball Game | Jackson St. | ✘ | — | — | In play | — |
+| 12-22 21:18 | LNB Elite 2 Game | Fos Provence Basket | ✘ | — | — | In play | — |
+| 12-22 21:18 | LNB Elite 2 Game | Stade Rochelais Basket | ✘ | — | — | In play | — |
+| 12-22 21:18 | National League Game | SC Rapperswil-Jona Lakers | ✘ | — | — | In play | — |
+| 12-22 21:17 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 21:17 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 21:16 | Dota 2 Game | Zero Tenacity | ✘ | — | — | In play | — |
+| 12-22 21:16 | eBasketball Game | New Orleans Pelicans (Clyde) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 21:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 21:16 | eSoccer Game | Benfica (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 21:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 21:16 | eSoccer Game | Sunderland (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 21:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 21:12 | eBasketball Game | Denver Nuggets (Steph) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 21:12 | LNB Elite 2 Game | ALM Evreux Basket | ✘ | — | — | In play | — |
 | 12-22 21:12 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 21:12 | eSoccer Game | Crystal Palace (Paolo) | ✘ | — | — | In play | — |
+| 12-22 21:12 | eSoccer Game | Crystal Palace (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 21:11 | Ligue Magnus Game | Spartiates de Marseille | ✘ | — | — | In play | — |
 | 12-22 21:08 | LNB Elite 2 Game | Saint-Chamond | ✘ | — | — | In play | — |
 | 12-22 21:08 | Women's College Basketball Game | Wyoming | ✘ | — | — | In play | — |
@@ -436,19 +449,6 @@
 | 12-22 21:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 21:03 | eSoccer Game | Manchester City (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 21:02 | Men's College Basketball Game | UC Riverside | ✔ | 19:41 - 1st · UCR 0 - UCLA 0 | — | In play | — |
-| 12-22 21:02 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 21:02 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 21:02 | eSoccer Game | Sunderland (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 21:02 | eSoccer Game | Manchester City (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 21:01 | eSoccer Game | Chelsea (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 21:01 | eSoccer Game | Crystal Palace (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 21:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 20:59 | eSoccer Game | Portugal (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 20:57 | LNB Elite 2 Game | Asc Denain Voltaire Ph | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 20:54 | LNB Elite 2 Game | Caen Basket Calvados | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 20:54 | Women's College Basketball Game | Belmont | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 20:54 | Men's College Basketball Game | Tennessee-Martin | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 20:53 | FIBA Champions League Game | SK Slavia Prague | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
