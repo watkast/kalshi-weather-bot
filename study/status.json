@@ -1,16 +1,19 @@
 {
- "saved_at": "2026-12-22T12:55:07+00:00",
+ "saved_at": "2026-12-22T16:24:40+00:00",
  "series_watched": 441,
- "markets_in_or_near_play": 128,
- "batch_lookup": false,
+ "markets_in_or_near_play": 158,
+ "batch_lookup": true,
  "espn_games_linked": 0,
  "espn_check": {
-  "at": "2026-12-22T12:38:40+00:00",
-  "started_games": 0,
+  "at": "2026-12-22T16:14:30+00:00",
+  "started_games": 2,
   "matched": 0,
-  "unmatched_sample": []
+  "unmatched_sample": [
+   "KXNCAAWBGAME-26DEC22CAMPRICH",
+   "KXNCAAWBGAME-26DEC22MASSLNE"
+  ]
  },
- "bets": 100471,
- "open": 23,
+ "bets": 100484,
+ "open": 26,
  "errors": []
 }
