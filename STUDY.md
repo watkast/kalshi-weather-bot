@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 21, 8:15 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 21, 8:26 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 100081 | 5319 | 25 (0%) | 1.1% | -$447.85 (-56%) | Hold to the end: -$447.85 (-56%) |
+| 100095 | 5319 | 25 (0%) | 1.1% | -$447.85 (-56%) | Hold to the end: -$447.85 (-56%) |
 
-*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 36. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5319 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 94727 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 94740 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,14 +92,14 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 49586 | 55 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 49594 | 55 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4924 | 15 | 5% | 3% | -72% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2381 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| Men's College Basketball Game | partly | 1656 | 6 | 20% | 9% | -66% | -66% | 25 min |
-| Women's College Basketball Game | partly | 1585 | 7 | 14% | 6% | -59% | -75% | 30 min |
+| Men's College Basketball Game | partly | 1660 | 6 | 20% | 9% | -66% | -66% | 25 min |
+| Women's College Basketball Game | partly | 1586 | 7 | 14% | 6% | -59% | -75% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | eFootball Game | ✘ | 1489 | 4 | 3% | 2% | -75% | -95% | 2 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
@@ -415,36 +415,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-22 03:26 | eBasketball Game | Los Angeles Lakers (Rodzilla) | ✘ | — | — | In play | — |
+| 12-22 03:24 | eSoccer Game | Crystal Palace (Arkon) | ✘ | — | — | In play | — |
+| 12-22 03:24 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 03:24 | eFootball Game | Atlanta (Knox) | ✘ | — | — | In play | — |
+| 12-22 03:23 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 03:22 | Men's College Basketball Game | Stephen F. Austin | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 03:22 | eSoccer Game | France (Quinnie) | ✘ | — | — | In play | — |
+| 12-22 03:21 | eSoccer Game | United States (Alicia) | ✘ | — | — | In play | — |
+| 12-22 03:21 | eSoccer Game | Portugal (Lexi) | ✘ | — | — | In play | — |
+| 12-22 03:21 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 03:19 | eSoccer Game | FSV Mainz 05 (Declan) | ✘ | — | — | In play | — |
+| 12-22 03:18 | eBasketball Game | Brooklyn Nets (Davis) | ✘ | — | — | In play | — |
+| 12-22 03:18 | eSoccer Game | 1. FC Köln (Frenkie) | ✘ | — | — | In play | — |
+| 12-22 03:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-22 03:12 | Men's College Basketball Game | Green Bay | ✘ | — | — | In play | — |
 | 12-22 03:10 | NBA Game | Milwaukee | ✔ | 4:12 - 4th · MIL 93 - SA 105 | — | In play | — |
-| 12-22 03:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-22 03:08 | eSoccer Game | FSV Mainz 05 (Declan) | ✘ | — | — | In play | — |
+| 12-22 03:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 03:08 | eSoccer Game | FSV Mainz 05 (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 03:08 | Dominican Winter League (LIDOM) | Aguilas Cibaenas | ✘ | — | — | In play | — |
-| 12-22 03:08 | eSoccer Game | Spain (Nicol) | ✘ | — | — | In play | — |
-| 12-22 03:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-22 03:07 | eSoccer Game | France (Quinnie) | ✘ | — | — | In play | — |
-| 12-22 03:07 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-22 03:06 | eSoccer Game | United States (Alicia) | ✘ | — | — | In play | — |
-| 12-22 03:06 | eSoccer Game | 1. FC Köln (Danny) | ✘ | — | — | In play | — |
+| 12-22 03:08 | eSoccer Game | Spain (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 03:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 03:07 | eSoccer Game | France (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 03:07 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 03:06 | eSoccer Game | United States (Alicia) | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
+| 12-22 03:06 | eSoccer Game | 1. FC Köln (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 02:59 | eSoccer Game | Arsenal (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 02:59 | eBasketball Game | Brooklyn Nets (Davis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 02:59 | eSoccer Game | Crystal Palace (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:58 | Men's College Basketball Game | Oregon St. | ✘ | — | — | In play | — |
+| 12-22 02:58 | Men's College Basketball Game | Oregon St. | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 02:58 | eBasketball Game | Los Angeles Lakers (Rodzilla) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:57 | Men's College Basketball Game | Lipscomb | ✘ | — | — | In play | — |
-| 12-22 02:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:54 | NBA Game | New Orleans | ✔ | 9:28 - 4th · MEM 81 - NO 62 | — | In play | — |
-| 12-22 02:54 | eSoccer Game | Montpellier (July) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-22 02:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:53 | eSoccer Game | RC Lens (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:52 | eSoccer Game | Universitario (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:51 | eSoccer Game | São Paulo (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:49 | Venezuelan Winter League (LVBP) | Navegantes de Magallanes | ✘ | — | — | In play | — |
-| 12-22 02:47 | ITF Men's Singles Match | Yurii Dzhavakian | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 02:46 | Men's College Basketball Game | UT Rio Grande Valley | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-22 02:45 | Womens TGL Match | Los Angeles Golf Club (W) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
