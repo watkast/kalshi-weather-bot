@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 22, 4:32 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 22, 4:43 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,7 +34,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 100982 | 5334 | 26 (0%) | 1.1% | -$436.10 (-55%) | Hold to the end: -$436.10 (-55%) |
+| 100992 | 5334 | 26 (0%) | 1.1% | -$436.10 (-55%) | Hold to the end: -$436.10 (-55%) |
 
 *In play right now: 33. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5334 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 95615 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 95625 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -96,7 +96,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 50155 | 56 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 50165 | 56 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4980 | 15 | 6% | 3% | -72% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2385 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -420,36 +420,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-22 23:32 | eSoccer Game | CA Osasuna (Krocs) | ✘ | — | — | In play | — |
-| 12-22 23:32 | eSoccer Game | RC Celta (Zaroth) | ✘ | — | — | In play | — |
+| 12-22 23:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 23:41 | eSoccer Game | Everton (Lucy) | ✘ | — | — | In play | — |
+| 12-22 23:41 | Men's College Basketball Game | Long Beach St. | ✘ | — | — | In play | — |
+| 12-22 23:40 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 23:40 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 23:39 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | — | In play | — |
+| 12-22 23:39 | eSoccer Game | Palmeiras (Frenkie) | ✘ | — | — | In play | — |
+| 12-22 23:39 | eSoccer Game | Chelsea (Lexi) | ✘ | — | — | In play | — |
+| 12-22 23:37 | eSoccer Game | Flamengo (Kylian) | ✘ | — | — | In play | — |
+| 12-22 23:35 | eBasketball Game | Dallas Mavericks (Ray) | ✘ | — | — | In play | — |
+| 12-22 23:32 | eSoccer Game | CA Osasuna (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 23:32 | eSoccer Game | RC Celta (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 23:28 | Men's College Basketball Game | Central Michigan | ✘ | — | — | In play | — |
 | 12-22 23:28 | Men's College Basketball Game | Marist | ✘ | — | — | In play | — |
 | 12-22 23:28 | Men's College Basketball Game | Morgan St. | ✘ | — | — | In play | — |
-| 12-22 23:28 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-22 23:27 | eSoccer Game | Spurs (July) | ✘ | — | — | In play | — |
+| 12-22 23:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 23:27 | eSoccer Game | Spurs (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 23:25 | eFootball Game | Detroit (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 23:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-22 23:25 | eSoccer Game | Chelsea (Lexi) | ✘ | — | — | In play | — |
-| 12-22 23:23 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-22 23:23 | eSoccer Game | Flamengo (Declan) | ✘ | — | — | In play | — |
-| 12-22 23:23 | eSoccer Game | Arsenal (Alicia) | ✘ | — | — | In play | — |
-| 12-22 23:22 | eSoccer Game | Boca Juniors (Frenkie) | ✘ | — | — | In play | — |
+| 12-22 23:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 23:25 | eSoccer Game | Chelsea (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 23:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 23:23 | eSoccer Game | Flamengo (Declan) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
+| 12-22 23:23 | eSoccer Game | Arsenal (Alicia) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
+| 12-22 23:22 | eSoccer Game | Boca Juniors (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 23:21 | eBasketball Game | Indiana Pacers (IceKimi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 23:18 | eSoccer Game | Getafe CF (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 23:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 23:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 23:13 | eSoccer Game | Palmeiras (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 23:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 23:12 | eSoccer Game | Boca Juniors (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 23:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 23:11 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 23:10 | eFootball Game | Seattle (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 23:09 | eBasketball Game | Dallas Mavericks (Ray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 23:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 23:07 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 23:05 | Men's College Basketball Game | Oakland | ✔ | 19:41 - 1st · OAK 0 - MSU 0 | — | In play | — |
-| 12-22 23:02 | Men's College Basketball Game | Indiana St. | ✔ | 19:58 - 1st · INST 0 - KU 0 | — | In play | — |
-| 12-22 23:01 | Men's College Basketball Game | Louisiana | ✔ | 19:57 - 1st · UL 0 - LSU 0 | — | In play | — |
 
 ## Raw data
 
