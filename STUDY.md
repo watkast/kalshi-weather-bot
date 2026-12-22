@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 22, 3:29 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 22, 3:40 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 100915 | 5332 | 26 (0%) | 1.1% | -$435.80 (-54%) | Hold to the end: -$435.80 (-54%) |
+| 100925 | 5332 | 26 (0%) | 1.1% | -$435.80 (-54%) | Hold to the end: -$435.80 (-54%) |
 
-*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 37. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5332 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 95551 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 95556 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -96,7 +96,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 50113 | 56 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 50117 | 56 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4976 | 15 | 6% | 3% | -72% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2385 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -105,7 +105,7 @@
 | Men's College Basketball Game | partly | 1687 | 6 | 19% | 9% | -67% | -66% | 25 min |
 | Women's College Basketball Game | partly | 1610 | 7 | 15% | 6% | -59% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
-| eFootball Game | ✘ | 1513 | 4 | 3% | 2% | -75% | -95% | 2 min |
+| eFootball Game | ✘ | 1514 | 4 | 3% | 2% | -75% | -95% | 2 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 807 | 5 | 11% | 5% | -42% | -81% | 23 min |
 | Dota 2 Game | ✘ | 623 | 1 | 2% | 1% | -85% | -97% | 31 min |
@@ -420,13 +420,23 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-22 22:29 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | — | In play | — |
+| 12-22 22:37 | Women's College Basketball Game | Saint Mary's | ✘ | — | — | In play | — |
+| 12-22 22:34 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 22:34 | eSoccer Game | Real Betis (Zaroth) | ✘ | — | — | In play | — |
+| 12-22 22:31 | eSoccer Game | Boca Juniors (Declan) | ✘ | — | — | In play | — |
+| 12-22 22:31 | eSoccer Game | Flamengo (Kylian) | ✘ | — | — | In play | — |
+| 12-22 22:31 | Liga Portugal Game | Tie | ✘ | — | — | In play | — |
+| 12-22 22:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 22:30 | eSoccer Game | Universitario (Danny) | ✘ | — | — | In play | — |
+| 12-22 22:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 22:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 22:29 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 22:29 | Women's College Basketball Game | Lindenwood | ✘ | — | — | In play | — |
 | 12-22 22:28 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | — | In play | — |
-| 12-22 22:28 | eFootball Game | Baltimore (Speed) | ✘ | — | — | In play | — |
+| 12-22 22:28 | eFootball Game | Baltimore (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 22:28 | Men's College Basketball Game | LIU | ✘ | — | — | In play | — |
-| 12-22 22:22 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-22 22:22 | eSoccer Game | Sevilla FC (Krocs) | ✘ | — | — | In play | — |
+| 12-22 22:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 22:22 | eSoccer Game | Sevilla FC (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 22:18 | Liga Portugal Game | Estoril | ✘ | — | — | In play | — |
 | 12-22 22:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 22:18 | eSoccer Game | Spurs (July) | ✘ | — | 99¢ | ✅ Won | $13.85 |
@@ -440,16 +450,6 @@
 | 12-22 22:13 | eSoccer Game | Boca Juniors (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 22:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 22:12 | eFootball Game | Baltimore (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 22:12 | eBasketball Game | New Orleans Pelicans (Mick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 22:12 | eBasketball Game | Denver Nuggets (Barry) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-22 22:01 | Ligue Magnus Game | Rapaces de Gap | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 22:01 | eSoccer Game | River Plate (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 22:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 22:01 | eSoccer Game | Chelsea (Lexi) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-22 22:01 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 22:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 21:58 | Ligue Magnus Game | Anglet Hormadi Elite | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 21:55 | Italy Super Cup Game | Reg Time: Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
