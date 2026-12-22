@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Tue Dec 22 02:57 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Tue Dec 22 03:07 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
 | **20¢+ jump, sell +5¢** | 65868 | 57342 | 8526 (269) | 0 | $116.18 | +0.0% |
-| **20¢+ jump, ride past +5¢** | 39679 | 21544 | 18135 (8173) | 2 | $-12693.31 | -5.0% |
+| **20¢+ jump, ride past +5¢** | 39681 | 21544 | 18137 (8174) | 0 | $-12694.75 | -5.0% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -18,7 +18,7 @@
 
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
-| 12-22 02:51 | J20R | ZEC | DOWN | 29¢ | 0.67 | open |  |
+| 12-22 02:51 | J20R | ZEC | DOWN | 29¢ | 0.67 | no | 3.14 |
 | 12-22 02:50 | J20 | ZEC | DOWN | 29¢ | 0.67 | 0.74 | 0.40 |
 | 12-22 02:50 | J20 | ZEC | DOWN | 31¢ | 0.40 | 0.71 | 2.78 |
 | 12-22 02:50 | J20 | ZEC | DOWN | 31¢ | 0.41 | 0.59 | 1.46 |
@@ -26,7 +26,7 @@
 | 12-22 02:50 | J20 | ZEC | DOWN | 31¢ | 0.53 | 0.59 | 0.25 |
 | 12-22 02:48 | J20R | ZEC | DOWN | 24¢ | 0.43 | 0.68 | 2.16 |
 | 12-22 02:48 | J20 | ZEC | DOWN | 24¢ | 0.43 | 0.54 | 0.74 |
-| 12-22 02:45 | J20R | ETH | UP | 44¢ | 0.44 | open |  |
+| 12-22 02:45 | J20R | ETH | UP | 44¢ | 0.44 | no | -4.58 |
 | 12-22 02:45 | J20 | ETH | UP | 44¢ | 0.44 | 0.51 | 0.34 |
 | 12-22 02:39 | J20 | NEAR | UP | 26¢ | 0.85 | 0.90 | 0.36 |
 | 12-22 02:39 | J20R | NEAR | UP | 22¢ | 0.78 | 0.83 | 0.27 |
