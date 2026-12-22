@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Tue Dec 22, 3:02 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Tue Dec 22, 3:12 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -16,7 +16,7 @@
 |---|---|---|---|---|---|---|
 | Volatility model ≥ 5%, hold to the close | 6188 finished bets | 1% | $185.90 | +28% | +3.00¢ | $87.05 / $98.85 |
 
-*Expect about **73 buys a day** (~$10.91/day at risk); max loss per buy **15¢**.*
+*Expect about **73 buys a day** (~$10.90/day at risk); max loss per buy **15¢**.*
 
 <details><summary>Runner-up rules</summary>
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 87488 | 87399 | 329 (0%) | 1.07% | -$5,932.55 (-56%) | Hold to the close: -$5,932.55 (-56%) |
+| 87492 | 87399 | 329 (0%) | 1.07% | -$5,932.55 (-56%) | Hold to the close: -$5,932.55 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 10. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,10 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/22 3:12:13 AM | BRENT | DOWN | 2.8 min | — | — | In play | — |
+| 12/22 3:11:07 AM | PLATINUM | UP | 3.9 min | — | — | In play | — |
+| 12/22 3:11:07 AM | WTI | DOWN | 3.9 min | — | — | In play | — |
+| 12/22 3:10:51 AM | USDCAD | UP | 4.1 min | — | — | In play | — |
 | 12/22 2:59:50 AM | EURUSD | DOWN | 9 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/22 2:59:50 AM | WTI | DOWN | 9 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/22 2:59:50 AM | BRENT | DOWN | 9 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -216,10 +220,6 @@
 | 12/22 2:44:13 AM | COPPER | UP | 46 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/22 2:44:13 AM | AUDUSD | UP | 46 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/22 2:44:13 AM | USDCAD | UP | 46 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/22 2:44:13 AM | EURUSD | DOWN | 46 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/22 2:44:13 AM | WTI | DOWN | 46 sec | — | 1¢ | ❌ Lost | -$0.15 |
-| 12/22 2:43:57 AM | NEAR | UP | 63 sec | -0.220% | 1¢ | ❌ Lost | -$0.15 |
-| 12/22 2:43:36 AM | SILVER | UP | 83 sec | — | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
