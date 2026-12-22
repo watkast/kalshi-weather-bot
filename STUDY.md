@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 21, 9:32 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 21, 9:43 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 100153 | 5325 | 26 (0%) | 1.1% | -$434.75 (-54%) | Hold to the end: -$434.75 (-54%) |
+| 100160 | 5325 | 26 (0%) | 1.1% | -$434.75 (-54%) | Hold to the end: -$434.75 (-54%) |
 
-*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5325 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 94804 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 94814 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -96,7 +96,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 49644 | 55 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 49652 | 55 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4928 | 15 | 5% | 3% | -72% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2381 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -235,11 +235,11 @@
 | French Women's Première Ligue Game | ✘ | 74 | 0 | 9% | 7% | -100% | -84% | 15 min |
 | Italy Serie A Game | ✘ | 73 | 0 | 4% | 3% | -100% | -93% | 8 min |
 | Egyptian Premier League Game | ✘ | 73 | 0 | 15% | 8% | -100% | -74% | 9 min |
+| Mexican Pacific League | ✘ | 73 | 0 | 0% | 0% | -100% | -100% | 3 min |
 | Australia NBL Game | ✘ | 72 | 0 | 6% | 4% | -100% | -90% | 11 min |
 | Czech NBL Game | ✘ | 72 | 0 | 4% | 3% | -100% | -93% | 16 min |
 | FIFA Women's Game | ✘ | 72 | 1 | 12% | 7% | +30% | -78% | 43 min |
 | Australian A League Game | ✘ | 71 | 1 | 13% | 6% | +31% | -78% | 10 min |
-| Mexican Pacific League | ✘ | 71 | 0 | 0% | 0% | -100% | -100% | 3 min |
 | Qatar Stars League | ✘ | 69 | 0 | 14% | 9% | -100% | -75% | 10 min |
 | LNBP Basketball Game | ✘ | 68 | 0 | 10% | 3% | -100% | -82% | 12 min |
 | Austrian Bundesliga Game | ✘ | 68 | 0 | 10% | 4% | -100% | -82% | 13 min |
@@ -419,14 +419,21 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-22 04:32 | eSoccer Game | United States (Alicia) | ✘ | — | — | In play | — |
-| 12-22 04:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-22 04:31 | eSoccer Game | Spain (Nicol) | ✘ | — | — | In play | — |
-| 12-22 04:31 | eSoccer Game | Freiburg (Danny) | ✘ | — | — | In play | — |
-| 12-22 04:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-22 04:31 | eSoccer Game | Stuttgart (Kylian) | ✘ | — | — | In play | — |
+| 12-22 04:42 | eSoccer Game | RB Leipzig (Frenkie) | ✘ | — | — | In play | — |
+| 12-22 04:41 | eFootball Game | Los Angeles (Sheerpy) | ✘ | — | — | In play | — |
+| 12-22 04:37 | eSoccer Game | Nottingham Forest (Arkon) | ✘ | — | — | In play | — |
+| 12-22 04:37 | eSoccer Game | Spurs (Krocs) | ✘ | — | — | In play | — |
+| 12-22 04:35 | ITF Women's Singles Match | Sia Nulkar | ✘ | — | — | In play | — |
+| 12-22 04:33 | eSoccer Game | France (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 04:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 04:32 | eSoccer Game | United States (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 04:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 04:31 | eSoccer Game | Spain (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 04:31 | eSoccer Game | Freiburg (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 04:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 04:31 | eSoccer Game | Stuttgart (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 04:28 | NHL Game | Utah | ✔ | 6:32 - 3rd · UTA 1 - VAN 4 | — | In play | — |
-| 12-22 04:23 | Mexican Pacific League | Jaguares de Nayarit | ✘ | — | — | In play | — |
+| 12-22 04:23 | Mexican Pacific League | Jaguares de Nayarit | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 04:23 | NFL Game | Kansas City | ✔ | 0:05 - 4th · NE 23 - KC 20 | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 04:21 | eSoccer Game | Newcastle Utd (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 04:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -442,13 +449,6 @@
 | 12-22 04:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 04:15 | eSoccer Game | England (Lucy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 04:09 | eSoccer Game | Arsenal (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 04:09 | eSoccer Game | Chelsea (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 04:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 04:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 04:04 | NFL Game | New England | ✔ | 1:49 - 4th · NE 16 - KC 20 | 99¢ | ✅ Won | $13.85 |
-| 12-22 04:04 | eSoccer Game | Argentina (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 04:04 | eSoccer Game | 1. FC Köln (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 04:04 | eSoccer Game | Dortmund (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
