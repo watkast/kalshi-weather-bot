@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 22, 4:23 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 22, 4:35 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 100392 | 5327 | 26 (0%) | 1.1% | -$435.05 (-54%) | Hold to the end: -$435.05 (-54%) |
+| 100402 | 5327 | 26 (0%) | 1.1% | -$435.05 (-54%) | Hold to the end: -$435.05 (-54%) |
 
-*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5327 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 95042 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 95048 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -96,7 +96,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 49822 | 55 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 49828 | 55 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4946 | 15 | 6% | 3% | -72% | -89% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2382 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -419,10 +419,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-22 11:35 | eSoccer Game | Portugal (Kate) | ✘ | — | — | In play | — |
+| 12-22 11:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 11:35 | eSoccer Game | RB Leipzig (Leo) | ✘ | — | — | In play | — |
+| 12-22 11:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 11:26 | eBasketball Game | Los Angeles Lakers (Dirk) | ✘ | — | — | In play | — |
+| 12-22 11:25 | eSoccer Game | Mönchengladbach (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 11:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 11:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-22 11:24 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 11:23 | eSoccer Game | England (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 11:23 | eSoccer Game | Crystal Palace (Elmatador) | ✘ | — | — | In play | — |
-| 12-22 11:22 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-22 11:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 11:22 | Counter-Strike 2 Game | Nice Try | ✘ | — | — | In play | — |
-| 12-22 11:22 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
+| 12-22 11:22 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 11:22 | eBasketball Game | Brooklyn Nets (Conor) | ✘ | — | — | In play | — |
 | 12-22 11:21 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-22 11:21 | eSoccer Game | Stuttgart (Nazario) | ✘ | — | — | In play | — |
@@ -439,16 +449,6 @@
 | 12-22 10:55 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 10:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-22 10:55 | eFootball Game | Tampa Bay (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 10:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 10:53 | eBasketball Game | Golden State Warriors (Tatum) | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
-| 12-22 10:53 | eSoccer Game | Portugal (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 10:49 | Counter-Strike 2 Game | VOIT | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 10:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 10:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 10:44 | eSoccer Game | Chelsea (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 10:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 10:43 | eSoccer Game | Mönchengladbach (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-22 10:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
