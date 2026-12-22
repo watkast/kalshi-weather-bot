@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Tue Dec 22, 11:32 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Tue Dec 22, 11:42 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 87897 | 87808 | 329 (0%) | 1.07% | -$5,983.25 (-57%) | Hold to the close: -$5,983.25 (-57%) |
+| 87900 | 87808 | 329 (0%) | 1.07% | -$5,983.25 (-57%) | Hold to the close: -$5,983.25 (-57%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/22 11:42:08 AM | WTI | UP | 2.9 min | — | — | In play | — |
+| 12/22 11:41:36 AM | ETH | DOWN | 3.4 min | +0.284% | — | In play | — |
+| 12/22 11:41:01 AM | INX | DOWN | 4.0 min | — | — | In play | — |
 | 12/22 11:29:42 AM | GOLD | DOWN | 18 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/22 11:29:42 AM | PALLADIUM | DOWN | 18 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/22 11:29:26 AM | BRENT | DOWN | 34 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 12/22 11:14:26 AM | USDMXN | UP | 33 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/22 11:14:26 AM | BNB | DOWN | 33 sec | -0.002% | 0¢ | ❌ Lost | $0.00 |
 | 12/22 11:14:26 AM | ETH | UP | 33 sec | -0.071% | 0¢ | ❌ Lost | $0.00 |
-| 12/22 11:14:10 AM | BRENT | DOWN | 49 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/22 11:14:10 AM | AUDUSD | DOWN | 49 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/22 11:13:35 AM | 30YRRATE | DOWN | 84 sec | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
