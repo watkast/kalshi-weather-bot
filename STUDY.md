@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 22, 6:42 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 22, 6:52 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 101108 | 5337 | 26 (0%) | 1.1% | -$436.55 (-55%) | Hold to the end: -$436.55 (-55%) |
+| 101117 | 5338 | 26 (0%) | 1.1% | -$436.70 (-55%) | Hold to the end: -$436.70 (-55%) |
 
-*In play right now: 39. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 43. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -50,7 +50,7 @@
 
 | Model | Bets scored | Avg chance it gave | Actual win rate | Accuracy vs market | Verdict |
 |---|---|---|---|---|---|
-| ESPN win probability | 1480 | 2.6% | 0.3% (5) | -134% | ❌ Worse |
+| ESPN win probability | 1481 | 2.6% | 0.3% (5) | -134% | ❌ Worse |
 
 *Accuracy vs market compares the model's predictions with Kalshi's 1¢ price (log-loss skill). Positive = the model predicted outcomes better than the market.*
 
@@ -58,7 +58,7 @@
 
 | Buy only when… | Bets | Won | Hold return | Sell@2¢ | Sell@3¢ | Sell@5¢ |
 |---|---|---|---|---|---|---|
-| **Any 1¢ (no model)** | 1480 | 5 | -68% | -70% | -69% | -70% |
+| **Any 1¢ (no model)** | 1481 | 5 | -68% | -71% | -69% | -70% |
 | ESPN win probability ≥ 2% | 279 | 3 | +0% | -60% | -57% | -58% |
 | ESPN win probability ≥ 5% | 109 | 1 | -14% | -83% | -83% | -80% |
 | ESPN win probability ≥ 10% | 67 | 1 | +39% | -84% | -84% | -87% |
@@ -73,8 +73,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 5337 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 95732 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 5338 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 95736 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -82,13 +82,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 26 | 0% | -$436.55 | -55% |
-| Sell at 2¢ | 760 | 14% | -$602.95 | -75% |
-| Sell at 3¢ | 536 | 10% | -$591.51 | -74% |
-| Sell at 5¢ | 356 | 7% | -$569.15 | -71% |
-| Sell at 10¢ | 157 | 3% | -$594.88 | -74% |
-| Sell at 25¢ | 61 | 1% | -$598.64 | -75% |
-| Sell at 50¢ | 44 | 1% | -$503.55 | -63% |
+| Hold to the end | 26 | 0% | -$436.70 | -55% |
+| Sell at 2¢ | 760 | 14% | -$603.10 | -75% |
+| Sell at 3¢ | 536 | 10% | -$591.66 | -74% |
+| Sell at 5¢ | 356 | 7% | -$569.30 | -71% |
+| Sell at 10¢ | 157 | 3% | -$595.03 | -74% |
+| Sell at 25¢ | 61 | 1% | -$598.79 | -75% |
+| Sell at 50¢ | 44 | 1% | -$503.70 | -63% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -96,18 +96,18 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 50243 | 56 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 50245 | 56 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 4988 | 15 | 6% | 3% | -72% | -88% | 3 min |
+| eBasketball Game | ✘ | 4989 | 15 | 6% | 3% | -72% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2385 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Men's College Basketball Game | partly | 1709 | 6 | 19% | 9% | -67% | -66% | 25 min |
 | Women's College Basketball Game | partly | 1617 | 7 | 15% | 6% | -60% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
-| eFootball Game | ✘ | 1522 | 5 | 3% | 2% | -69% | -95% | 2 min |
+| eFootball Game | ✘ | 1523 | 5 | 3% | 2% | -69% | -95% | 2 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
-| College Football Game | partly | 807 | 5 | 11% | 5% | -42% | -81% | 23 min |
+| College Football Game | partly | 808 | 5 | 11% | 5% | -42% | -81% | 23 min |
 | Dota 2 Game | ✘ | 623 | 1 | 2% | 1% | -85% | -97% | 31 min |
 | Darts Match | ✘ | 616 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 616 | 3 | 6% | 3% | -55% | -90% | 8 min |
@@ -398,7 +398,7 @@
 
 | Time left in game | Bets | ≥2¢ | ≥5¢ | Won | Sell@2¢ return |
 |---|---|---|---|---|---|
-| Under 5 min | 1890 | 4% | 1% | 0% | -93% |
+| Under 5 min | 1891 | 4% | 1% | 0% | -93% |
 | 5–15 min | 1195 | 16% | 7% | 1% | -73% |
 | 15–30 min | 849 | 24% | 11% | 1% | -58% |
 | 30–60 min | 670 | 21% | 12% | 1% | -64% |
@@ -420,11 +420,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-23 01:39 | eSoccer Game | Real Betis (Arkon) | ✘ | — | — | In play | — |
-| 12-23 01:39 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 01:52 | Men's College Basketball Game | Chattanooga | ✘ | — | — | In play | — |
+| 12-23 01:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 01:50 | eSoccer Game | Real Madrid (Arkon) | ✘ | — | — | In play | — |
+| 12-23 01:47 | Men's College Basketball Game | Southern Illinois | ✘ | — | — | In play | — |
+| 12-23 01:46 | Liga Nacional de Basquetbol Game | Argentino Junin | ✘ | — | — | In play | — |
+| 12-23 01:44 | eSoccer Game | Botafogo (Pedri) | ✘ | — | — | In play | — |
+| 12-23 01:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 01:43 | eSoccer Game | Universitario (Danny) | ✘ | — | — | In play | — |
+| 12-23 01:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 01:39 | eSoccer Game | Real Betis (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 01:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 01:38 | Men's College Basketball Game | Princeton | ✘ | — | — | In play | — |
-| 12-23 01:37 | College Football Game | Toledo | ✔ | 1:14 - 4th · TOL 13 - GASO 21 | — | In play | — |
-| 12-23 01:35 | eFootball Game | Kansas City (Mace) | ✘ | — | — | In play | — |
+| 12-23 01:37 | College Football Game | Toledo | ✔ | 1:14 - 4th · TOL 13 - GASO 21 | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 01:35 | eFootball Game | Kansas City (Mace) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 01:34 | eBasketball Game | Denver Nuggets (Jason) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 01:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 01:32 | Women's College Basketball Game | Southern Illinois | ✘ | — | — | In play | — |
@@ -436,20 +445,11 @@
 | 12-23 01:31 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 01:31 | eSoccer Game | Montpellier (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 01:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 01:25 | eBasketball Game | New Orleans Pelicans (Miles) | ✘ | — | — | In play | — |
+| 12-23 01:25 | eBasketball Game | New Orleans Pelicans (Miles) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 01:22 | Men's College Basketball Game | Bethune-Cookman | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 01:20 | Men's College Basketball Game | UC San Diego | ✘ | — | — | In play | — |
 | 12-23 01:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 01:18 | eSoccer Game | Olympique de Marseille (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 01:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 01:17 | eSoccer Game | Botafogo (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 01:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 01:17 | Men's College Basketball Game | Little Rock | ✘ | — | — | In play | — |
-| 12-23 01:17 | eSoccer Game | OL Lyonnes (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 01:16 | eSoccer Game | São Paulo (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 01:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 01:14 | Men's College Basketball Game | Purdue Fort Wayne | ✘ | — | — | In play | — |
-| 12-23 01:14 | eFootball Game | New England (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
