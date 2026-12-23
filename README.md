@@ -1,6 +1,6 @@
 # Kalshi Paper Bots — Results
 
-*Updated Tue Dec 22, 6:33 PM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
+*Updated Wed Dec 23, 3:22 AM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
 
 ### → [1¢ Study dashboard](STUDY.md) — every 1¢ moment across all sports, tracked to the final whistle
 
@@ -21,7 +21,7 @@
 | Bot | Bets | Settled | Win rate | Paper P&L | Return | Open | Verdict |
 |---|---|---|---|---|---|---|---|
 | **Temperature** | 1433 | 1403 | 36% | -$596.27 | -10.6% | 30 | Losing |
-| **Rain** | 412 | 399 | 30% | -$135.90 | -10.3% | 13 | Losing |
+| **Rain** | 413 | 399 | 30% | -$135.90 | -10.3% | 14 | Losing |
 | **Longshot fade** | 953 | 951 | 93% | -$167.12 | -1.9% | 2 | Break-even |
 
 *Return = profit ÷ money risked on settled bets. Verdicts need at least 20 settled bets.*
@@ -59,6 +59,7 @@
 
 | Day | Market | Bet | Paid | Bot's odds | Outcome | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-24 | CHI | YES | 21¢ | 61% | Open | — |
 | 2026-12-23 | TTN | NO | 8¢ | 28% | Open | — |
 | 2026-12-23 | MIA | YES | 20¢ | 35% | Open | — |
 | 2026-12-23 | AUS | NO | 36¢ | 50% | Open | — |
@@ -68,7 +69,6 @@
 | 2026-12-22 | SATX | NO | 55¢ | 67% | Open | — |
 | 2026-12-22 | OKC | NO | 7¢ | 28% | Open | — |
 | 2026-12-22 | MIN | YES | 42¢ | 57% | Open | — |
-| 2026-12-22 | LEX | YES | 9¢ | 31% | Open | — |
 
 ## The bots
 
