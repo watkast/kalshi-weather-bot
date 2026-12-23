@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Tue Dec 22, 9:01 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Tue Dec 22, 9:11 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 88542 | 88453 | 337 (0%) | 1.07% | -$5,952.40 (-56%) | Hold to the close: -$5,952.40 (-56%) |
+| 88547 | 88453 | 337 (0%) | 1.07% | -$5,952.40 (-56%) | Hold to the close: -$5,952.40 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 11. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,11 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/22 9:11:39 PM | SOL | DOWN | 3.4 min | +0.347% | — | In play | — |
+| 12/22 9:11:24 PM | XRP | DOWN | 3.6 min | +0.302% | — | In play | — |
+| 12/22 9:11:06 PM | USDCAD | DOWN | 3.9 min | — | — | In play | — |
+| 12/22 9:10:17 PM | AUDUSD | UP | 4.7 min | — | — | In play | — |
+| 12/22 9:10:17 PM | GBPUSD | UP | 4.7 min | — | — | In play | — |
 | 12/22 8:59:51 PM | HYPE | DOWN | 8 sec | +0.027% | 0¢ | ❌ Lost | $0.00 |
 | 12/22 8:59:51 PM | XRP | DOWN | 8 sec | +0.026% | 0¢ | ❌ Lost | $0.00 |
 | 12/22 8:59:51 PM | USDMXN | UP | 8 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -215,11 +220,6 @@
 | 12/22 8:44:04 PM | HYPE | DOWN | 55 sec | +0.078% | 1¢ | ❌ Lost | -$0.15 |
 | 12/22 8:44:04 PM | NEAR | DOWN | 55 sec | +0.229% | 0¢ | ❌ Lost | $0.00 |
 | 12/22 8:44:04 PM | COPPER | UP | 55 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/22 8:44:04 PM | SOL | DOWN | 55 sec | +0.109% | 1¢ | ❌ Lost | -$0.15 |
-| 12/22 8:44:04 PM | PALLADIUM | UP | 55 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/22 8:43:48 PM | USDCAD | DOWN | 71 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/22 8:43:48 PM | ETH | DOWN | 71 sec | +0.043% | 1¢ | ❌ Lost | -$0.15 |
-| 12/22 8:43:48 PM | XRP | DOWN | 71 sec | +0.158% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
