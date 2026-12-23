@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 22, 8:45 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 22, 8:56 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 101238 | 5346 | 26 (0%) | 1.1% | -$437.90 (-55%) | Hold to the end: -$437.90 (-55%) |
+| 101250 | 5348 | 26 (0%) | 1.1% | -$438.20 (-55%) | Hold to the end: -$438.20 (-55%) |
 
-*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 5346 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 95862 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 5348 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 95875 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 26 | 0% | -$437.90 | -55% |
-| Sell at 2¢ | 761 | 14% | -$604.04 | -75% |
-| Sell at 3¢ | 537 | 10% | -$592.47 | -74% |
-| Sell at 5¢ | 357 | 7% | -$569.85 | -71% |
-| Sell at 10¢ | 157 | 3% | -$596.23 | -74% |
-| Sell at 25¢ | 61 | 1% | -$599.99 | -75% |
-| Sell at 50¢ | 44 | 1% | -$504.90 | -63% |
+| Hold to the end | 26 | 0% | -$438.20 | -55% |
+| Sell at 2¢ | 761 | 14% | -$604.34 | -75% |
+| Sell at 3¢ | 537 | 10% | -$592.77 | -74% |
+| Sell at 5¢ | 357 | 7% | -$570.15 | -71% |
+| Sell at 10¢ | 157 | 3% | -$596.53 | -74% |
+| Sell at 25¢ | 61 | 1% | -$600.29 | -75% |
+| Sell at 50¢ | 44 | 1% | -$505.20 | -63% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 50313 | 57 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 50323 | 57 | 2% | 1% | -89% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4997 | 15 | 6% | 3% | -72% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2385 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -100,7 +100,7 @@
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Men's College Basketball Game | partly | 1737 | 6 | 19% | 9% | -68% | -66% | 25 min |
 | Women's College Basketball Game | partly | 1620 | 7 | 15% | 6% | -60% | -74% | 30 min |
-| eFootball Game | ✘ | 1527 | 5 | 3% | 2% | -69% | -95% | 2 min |
+| eFootball Game | ✘ | 1528 | 5 | 3% | 2% | -69% | -95% | 2 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 808 | 5 | 11% | 5% | -42% | -81% | 23 min |
@@ -109,7 +109,7 @@
 | Serie C Game | ✘ | 616 | 3 | 6% | 3% | -55% | -90% | 8 min |
 | Men's T20 Cricket Match | ✘ | 567 | 2 | 14% | 6% | -67% | -76% | 28 min |
 | Women's College Volleyball Match | ✘ | 498 | 2 | 3% | 2% | -63% | -94% | 56 min |
-| NHL Game | ✔ | 490 | 4 | 14% | 8% | -24% | -75% | 5 min |
+| NHL Game | ✔ | 492 | 4 | 14% | 8% | -24% | -75% | 5 min |
 | AHL Game | ✘ | 420 | 0 | 4% | 2% | -100% | -93% | 6 min |
 | NBA Game | partly | 405 | 0 | 19% | 8% | -100% | -67% | 10 min |
 | College Hockey Game | ✘ | 368 | 0 | 1% | 0% | -100% | -99% | 18 min |
@@ -262,7 +262,7 @@
 | Belgium Challenger Pro League Game | ✘ | 54 | 2 | 15% | 6% | +246% | -74% | 12 min |
 | Slovakia SBL Game | ✘ | 53 | 0 | 2% | 0% | -100% | -97% | 15 min |
 | England Super League Basketball Game | ✘ | 53 | 0 | 0% | 0% | -100% | -100% | 8 min |
-| Women's ODI Cricket Match | ✘ | 51 | 0 | 12% | 4% | -100% | -80% | 50 min |
+| Women's ODI Cricket Match | ✘ | 52 | 0 | 12% | 4% | -100% | -80% | 54 min |
 | Slovakia Niké liga Game | ✘ | 51 | 0 | 8% | 4% | -100% | -86% | 15 min |
 | Rugby French 14 Match | ✘ | 50 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | Liga Portugal 2 Game | ✘ | 50 | 0 | 10% | 6% | -100% | -83% | 8 min |
@@ -307,12 +307,12 @@
 | EFL Cup Game | ✘ | 22 | 0 | 18% | 0% | -100% | -68% | 17 min |
 | USL Super League Women Game | ✘ | 22 | 0 | 9% | 5% | -100% | -84% | 8 min |
 | AFC Champions League Two Game | ✘ | 22 | 0 | 14% | 5% | -100% | -76% | 14 min |
+| Colombian Winter League (LPB) | ✘ | 22 | 0 | 0% | 0% | -100% | -100% | 19 min |
 | FIBA Game | ✘ | 22 | 0 | 14% | 9% | -100% | -76% | 16 min |
 | Finnish Ykkosliiga Game | ✘ | 21 | 1 | 10% | 5% | +344% | -83% | 6 min |
 | Colombia LBP Basketball Game | ✘ | 21 | 0 | 0% | 0% | -100% | -100% | 15 min |
 | Philippines PBA Game | ✘ | 21 | 0 | 5% | 0% | -100% | -92% | 11 min |
 | Uruguay LUB Basketball Game | ✘ | 21 | 0 | 19% | 5% | -100% | -67% | 12 min |
-| Colombian Winter League (LPB) | ✘ | 21 | 0 | 0% | 0% | -100% | -100% | 21 min |
 | CFL Game | ✘ | 20 | 0 | 5% | 0% | -100% | -91% | 8 min |
 | Romania Division A Game | ✘ | 20 | 0 | 5% | 5% | -100% | -91% | 13 min |
 | Australian Baseball League (ABL) | ✘ | 20 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -394,10 +394,10 @@
 
 | Time left in game | Bets | ≥2¢ | ≥5¢ | Won | Sell@2¢ return |
 |---|---|---|---|---|---|
-| Under 5 min | 1895 | 4% | 1% | 0% | -93% |
+| Under 5 min | 1896 | 4% | 1% | 0% | -93% |
 | 5–15 min | 1196 | 16% | 7% | 1% | -73% |
 | 15–30 min | 850 | 24% | 12% | 1% | -58% |
-| 30–60 min | 671 | 21% | 12% | 1% | -64% |
+| 30–60 min | 672 | 21% | 12% | 1% | -64% |
 | Over 60 min | 702 | 22% | 10% | 0% | -61% |
 
 ## Speed & liquidity
@@ -416,36 +416,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-23 03:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-23 03:44 | eSoccer Game | Spain (Nicol) | ✘ | — | — | In play | — |
-| 12-23 03:44 | eSoccer Game | Manchester Utd (Arkon) | ✘ | — | — | In play | — |
-| 12-23 03:44 | eSoccer Game | Manchester City (Krocs) | ✘ | — | — | In play | — |
-| 12-23 03:37 | Colombian Winter League (LPB) | Toros de Sincelejo | ✘ | — | — | In play | — |
+| 12-23 03:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 03:55 | eSoccer Game | Everton (Zaroth) | ✘ | — | — | In play | — |
+| 12-23 03:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 03:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 03:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 03:49 | Men's College Basketball Game | Creighton | ✘ | — | — | In play | — |
+| 12-23 03:49 | eSoccer Game | France (Quinnie) | ✘ | — | — | In play | — |
+| 12-23 03:49 | eSoccer Game | FSV Mainz 05 (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 03:49 | eSoccer Game | Leverkusen (Rooney) | ✘ | — | — | In play | — |
+| 12-23 03:47 | NHL Game | Nashville | ✔ | In SO · WPG 2 - NSH 2 | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 03:46 | Men's T20 Cricket Match | Uzbekistan | ✘ | — | — | In play | — |
+| 12-23 03:45 | eFootball Game | Los Angeles (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 03:44 | eSoccer Game | Tie | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
+| 12-23 03:44 | eSoccer Game | Spain (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 03:44 | eSoccer Game | Manchester Utd (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 03:44 | eSoccer Game | Manchester City (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 03:37 | Colombian Winter League (LPB) | Toros de Sincelejo | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 03:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 03:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 03:35 | eSoccer Game | FSV Mainz 05 (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 03:35 | eSoccer Game | Argentina (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 03:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 03:35 | NBA Game | Oklahoma City | ✔ | 1:42 - 4th · DET 123 - OKC 114 | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 03:33 | eSoccer Game | Dortmund (Frenkie) | ✘ | — | — | In play | — |
-| 12-23 03:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-23 03:31 | eSoccer Game | Spain (Nicol) | ✘ | — | — | In play | — |
+| 12-23 03:33 | eSoccer Game | Dortmund (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 03:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 03:31 | eSoccer Game | Spain (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 03:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 03:26 | eBasketball Game | Brooklyn Nets (Jason) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 03:25 | eSoccer Game | Chelsea (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 03:25 | eBasketball Game | New York Knicks (Miles) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 03:24 | Colombian Winter League (LPB) | Leones de Barranquilla | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 03:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 03:23 | eSoccer Game | France (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 03:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 03:23 | eSoccer Game | FSV Mainz 05 (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 03:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 03:21 | eSoccer Game | 1. FC Köln (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 03:21 | eFootball Game | Atlanta (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 03:20 | eSoccer Game | Portugal (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 03:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 03:18 | eSoccer Game | Leverkusen (Pedri) | ✘ | — | 99¢ | ✅ Won | $13.85 |
-| 12-23 03:14 | Men's College Basketball Game | Western Michigan | ✔ | 16:34 - 1st · WMU 4 - USC 11 | — | In play | — |
 
 ## Raw data
 
