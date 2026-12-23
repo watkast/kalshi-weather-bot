@@ -1,18 +1,16 @@
 {
- "saved_at": "2026-12-23T07:14:49+00:00",
+ "saved_at": "2026-12-23T07:25:20+00:00",
  "series_watched": 441,
- "markets_in_or_near_play": 153,
+ "markets_in_or_near_play": 156,
  "batch_lookup": true,
  "espn_games_linked": 5,
  "espn_check": {
-  "at": "2026-12-23T06:44:53+00:00",
-  "started_games": 1,
+  "at": "2026-12-23T07:17:13+00:00",
+  "started_games": 0,
   "matched": 0,
-  "unmatched_sample": [
-   "KXNCAAMBGAME-26DEC23ALSTHAW"
-  ]
+  "unmatched_sample": []
  },
- "bets": 101432,
- "open": 28,
+ "bets": 101436,
+ "open": 20,
  "errors": []
 }
