@@ -1,7 +1,7 @@
 {
- "saved_at": "2026-12-23T16:56:53+00:00",
+ "saved_at": "2026-12-23T17:01:13+00:00",
  "windows_watched": 9,
- "trades": 109266,
+ "trades": 109276,
  "errors": [
   "2026-12-23T11:42:40+00:00 ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
  ]
