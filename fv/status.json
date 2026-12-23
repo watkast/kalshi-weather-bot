@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-23T17:15:06+00:00",
+ "saved_at": "2026-12-23T19:25:37+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -22,17 +22,17 @@
  "trades_v5": 286,
  "trades_v6": 477,
  "trades_v7": 90,
- "trades_v8": 2179,
+ "trades_v8": 2180,
  "trades_v9": 375,
  "account_equity": 389.72,
  "account_halted": true,
  "extra_exchanges": {
-  "DOGE": [
+  "SOL": [
    "bitstamp",
    "gemini",
    "kraken"
   ],
-  "ETH": [
+  "DOGE": [
    "bitstamp",
    "gemini",
    "kraken"
@@ -47,7 +47,7 @@
    "gemini",
    "kraken"
   ],
-  "SOL": [
+  "ETH": [
    "bitstamp",
    "gemini",
    "kraken"
@@ -57,6 +57,10 @@
    "gemini"
   ],
   "NEAR": [
+   "bitstamp",
+   "gemini"
+  ],
+  "ZEC": [
    "bitstamp",
    "gemini"
   ],
@@ -70,24 +74,20 @@
   "HYPE": [
    "bitstamp",
    "gemini"
-  ],
-  "ZEC": [
-   "bitstamp",
-   "gemini"
   ]
  },
  "open": 0,
  "results_known": 56835,
  "sigma_pct": {
-  "ETH": 0.0621,
-  "SOL": 0.0646,
-  "BTC": 0.0629,
-  "XRP": 0.0605,
-  "DOGE": 0.0721,
-  "BNB": 0.047,
-  "HYPE": 0.0902,
-  "NEAR": 0.1413,
-  "ZEC": 0.2202
+  "NEAR": 0.1462,
+  "ETH": 0.0485,
+  "SOL": 0.0842,
+  "XRP": 0.0686,
+  "BNB": 0.0602,
+  "BTC": 0.0484,
+  "ZEC": 0.2132,
+  "HYPE": 0.1252,
+  "DOGE": 0.0696
  },
  "errors": []
 }
