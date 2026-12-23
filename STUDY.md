@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 22, 7:17 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 22, 7:27 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 101149 | 5339 | 26 (0%) | 1.1% | -$436.85 (-55%) | Hold to the end: -$436.85 (-55%) |
+| 101158 | 5339 | 26 (0%) | 1.1% | -$436.85 (-55%) | Hold to the end: -$436.85 (-55%) |
 
-*In play right now: 44. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 38. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -74,7 +74,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5339 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 95766 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 95781 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -96,13 +96,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 50257 | 56 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 50267 | 56 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4991 | 15 | 6% | 3% | -72% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2385 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| Men's College Basketball Game | partly | 1720 | 6 | 19% | 9% | -67% | -66% | 25 min |
+| Men's College Basketball Game | partly | 1725 | 6 | 19% | 9% | -68% | -66% | 25 min |
 | Women's College Basketball Game | partly | 1620 | 7 | 15% | 6% | -60% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | eFootball Game | ✘ | 1524 | 5 | 3% | 2% | -69% | -95% | 2 min |
@@ -420,17 +420,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-23 02:14 | Men's College Basketball Game | Longwood | ✘ | — | — | In play | — |
-| 12-23 02:14 | eSoccer Game | Flamengo (Pedri) | ✘ | — | — | In play | — |
-| 12-23 02:14 | eSoccer Game | Universitario (Declan) | ✘ | — | — | In play | — |
+| 12-23 02:27 | eSoccer Game | Nantes (Lucy) | ✘ | — | — | In play | — |
+| 12-23 02:26 | eSoccer Game | RC Lens (Nicol) | ✘ | — | — | In play | — |
+| 12-23 02:26 | eSoccer Game | OL Lyonnes (Alicia) | ✘ | — | — | In play | — |
+| 12-23 02:26 | ITF Men's Singles Match | Shaheed Alam | ✘ | — | — | In play | — |
+| 12-23 02:26 | eBasketball Game | Indiana Pacers (Ray) | ✘ | — | — | In play | — |
+| 12-23 02:25 | Uruguay LUB Basketball Game | Club Malvin | ✘ | — | — | In play | — |
+| 12-23 02:23 | Men's College Basketball Game | Harvard | ✘ | — | — | In play | — |
+| 12-23 02:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 02:17 | eSoccer Game | Crystal Palace (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 02:14 | Men's College Basketball Game | Longwood | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 02:14 | eSoccer Game | Flamengo (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 02:14 | eSoccer Game | Universitario (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 02:14 | Puerto Rican Winter League (LBPRC) | Leones de Ponce | ✘ | — | — | In play | — |
-| 12-23 02:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-23 02:14 | eSoccer Game | Montpellier (July) | ✘ | — | — | In play | — |
-| 12-23 02:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 02:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 02:14 | eSoccer Game | Montpellier (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 02:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 02:13 | Men's College Basketball Game | Elon | ✘ | — | — | In play | — |
-| 12-23 02:12 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-23 02:12 | eSoccer Game | São Paulo (Rooney) | ✘ | — | — | In play | — |
-| 12-23 02:11 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | — | In play | — |
+| 12-23 02:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 02:12 | eSoccer Game | São Paulo (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 02:11 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 02:11 | NHL Game | Toronto | ✔ | 9:00 - 3rd · TOR 1 - DET 3 | — | In play | — |
 | 12-23 02:10 | Venezuelan Winter League (LVBP) | Caribes de Anzoategui | ✘ | — | — | In play | — |
 | 12-23 02:05 | Dominican Winter League (LIDOM) | Aguilas Cibaenas | ✘ | — | — | In play | — |
@@ -441,15 +450,6 @@
 | 12-23 02:01 | Men's College Basketball Game | La Salle | ✘ | — | — | In play | — |
 | 12-23 02:01 | eSoccer Game | Everton (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 02:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 01:59 | Men's College Basketball Game | Penn St. | ✘ | — | — | In play | — |
-| 12-23 01:59 | eSoccer Game | Estudiantes (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 01:59 | Men's College Basketball Game | Furman | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 01:59 | eBasketball Game | New Orleans Pelicans (Miles) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 01:59 | eBasketball Game | Denver Nuggets (Jason) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 01:57 | eSoccer Game | Universitario (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 01:57 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 01:56 | Men's College Basketball Game | UC Santa Barbara | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 01:56 | Liga Nacional de Basquetbol Game | CA Platense | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
