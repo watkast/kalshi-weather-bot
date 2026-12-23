@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Wed Dec 23 05:10 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Wed Dec 23 05:20 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **20¢+ jump, sell +5¢** | 66801 | 58183 | 8618 (277) | 2 | $421.87 | +0.1% |
-| **20¢+ jump, ride past +5¢** | 40201 | 21825 | 18376 (8290) | 3 | $-12746.27 | -5.0% |
+| **20¢+ jump, sell +5¢** | 66803 | 58184 | 8619 (277) | 0 | $418.45 | +0.1% |
+| **20¢+ jump, ride past +5¢** | 40204 | 21826 | 18378 (8292) | 0 | $-12741.81 | -5.0% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -18,12 +18,12 @@
 
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
-| 12-23 05:10 | J20R | DOGE | DOWN | 29¢ | 0.87 | open |  |
-| 12-23 05:09 | J20R | NEAR | DOWN | 34¢ | 0.86 | open |  |
-| 12-23 05:09 | J20 | NEAR | DOWN | 34¢ | 0.86 | open |  |
-| 12-23 05:09 | J20R | ETH | DOWN | 20¢ | 0.71 | open |  |
+| 12-23 05:10 | J20R | DOGE | DOWN | 29¢ | 0.87 | 0.92 | 0.40 |
+| 12-23 05:09 | J20R | NEAR | DOWN | 34¢ | 0.86 | no | 1.31 |
+| 12-23 05:09 | J20 | NEAR | DOWN | 34¢ | 0.86 | 0.94 | 0.65 |
+| 12-23 05:09 | J20R | ETH | DOWN | 20¢ | 0.71 | no | 2.75 |
 | 12-23 05:09 | J20 | ETH | DOWN | 20¢ | 0.71 | 0.82 | 0.84 |
-| 12-23 05:09 | J20 | DOGE | UP | 20¢ | 0.39 | open |  |
+| 12-23 05:09 | J20 | DOGE | UP | 20¢ | 0.39 | no | -4.07 |
 | 12-23 05:08 | J20 | DOGE | UP | 20¢ | 0.33 | 0.50 | 1.36 |
 | 12-23 05:08 | J20 | DOGE | UP | 20¢ | 0.29 | 0.50 | 1.77 |
 | 12-23 05:08 | J20R | DOGE | UP | 20¢ | 0.26 | 0.43 | 1.38 |
