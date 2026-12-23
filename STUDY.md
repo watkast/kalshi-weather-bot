@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 23, 1:36 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 23, 1:47 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 102009 | 5354 | 26 (0%) | 1.1% | -$439.10 (-55%) | Hold to the end: -$439.10 (-55%) |
+| 102028 | 5354 | 26 (0%) | 1.1% | -$439.10 (-55%) | Hold to the end: -$439.10 (-55%) |
 
-*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 42. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5354 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 96620 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 96632 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 50841 | 58 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 50849 | 58 | 2% | 1% | -89% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 5046 | 15 | 6% | 3% | -72% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2397 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -159,8 +159,8 @@
 | NFL Game | ✔ | 145 | 3 | 17% | 7% | +93% | -70% | 9 min |
 | UEFA Conference League Game | partly | 144 | 0 | 12% | 7% | -100% | -78% | 13 min |
 | ATP Challenger Singles Match  | ✘ | 142 | 0 | 11% | 4% | -100% | -80% | 6 min |
+| DEL Game | ✘ | 138 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Turkish Super Lig Game | ✘ | 137 | 1 | 20% | 7% | -32% | -66% | 14 min |
-| DEL Game | ✘ | 136 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Bundesliga 2 Game | ✔ | 134 | 1 | 14% | 7% | -30% | -75% | 9 min |
 | Polish Ekstraklasa Game | ✘ | 133 | 0 | 12% | 5% | -100% | -79% | 12 min |
 | Coupe de France Game | ✘ | 133 | 1 | 5% | 4% | -30% | -91% | 64 min |
@@ -329,12 +329,12 @@
 | Coppa Italia Lega Pro Game | ✘ | 16 | 0 | 6% | 6% | -100% | -89% | 9 min |
 | France National Division 1 Game | ✘ | 16 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | Serbia KLS Game | ✘ | 15 | 0 | 7% | 7% | -100% | -88% | 6 min |
+| Morocco Botola Pro Game | ✘ | 14 | 0 | 7% | 0% | -100% | -88% | 49 min |
 | Hungary NB I. A Game | ✘ | 13 | 0 | 15% | 8% | -100% | -73% | 10 min |
 | PREM Rugby Match | ✘ | 12 | 0 | 0% | 0% | -100% | -100% | 17 min |
 | Champions League Hockey | ✘ | 12 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | FIDE World Chess Championship Match | ✘ | 12 | 0 | 8% | 0% | -100% | -86% | 100 min |
 | National Lacrosse League Game | ✘ | 12 | 0 | 0% | 0% | -100% | -100% | 112 min |
-| Morocco Botola Pro Game | ✘ | 12 | 0 | 8% | 0% | -100% | -86% | 49 min |
 | Bosnia Division I Game | ✘ | 11 | 0 | 0% | 0% | -100% | -100% | 22 min |
 | France Top 14 Rugby Match | ✘ | 11 | 0 | 9% | 9% | -100% | -84% | 28 min |
 | CONMEBOL Sudamericana Game | ✘ | 10 | 0 | 0% | 0% | -100% | -100% | 10 min |
@@ -416,36 +416,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-23 20:46 | DEL Game | Straubing Tigers | ✘ | — | — | In play | — |
+| 12-23 20:46 | FIBA Champions League Game | Cholet Basket | ✘ | — | — | In play | — |
+| 12-23 20:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 20:46 | eBasketball Game | Denver Nuggets (Barry) | ✘ | — | — | In play | — |
+| 12-23 20:46 | LNB Elite Game | BCM Gravelines Dunkerque | ✘ | — | — | In play | — |
+| 12-23 20:46 | EuroCup Basketball Game | Maxima Roma | ✘ | — | — | In play | — |
+| 12-23 20:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 20:44 | eSoccer Game | France (Gigi) | ✘ | — | — | In play | — |
+| 12-23 20:44 | National League Game | Fribourg Gottéron | ✘ | — | — | In play | — |
+| 12-23 20:43 | LNB Elite Game | Roanne Chorale | ✘ | — | — | In play | — |
+| 12-23 20:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 20:43 | eSoccer Game | Manchester City (Nazario) | ✘ | — | — | In play | — |
+| 12-23 20:43 | eSoccer Game | United States (Demi) | ✘ | — | — | In play | — |
+| 12-23 20:41 | FIBA Champions League Game | Spartak Subotica | ✘ | — | — | In play | — |
+| 12-23 20:41 | Men's College Basketball Game | Georgetown | ✔ | 5:59 - 1st · GTWN 14 - CONN 31 | — | In play | — |
+| 12-23 20:39 | National League Game | HC Lausanne | ✘ | — | — | In play | — |
+| 12-23 20:39 | DEL Game | Schwenninger Wild Wings | ✘ | — | — | In play | — |
+| 12-23 20:38 | eFootball Game | Tampa Bay (Joey) | ✘ | — | — | In play | — |
+| 12-23 20:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 20:36 | Euroleague Game | Baskonia Vitoria-Gasteiz | ✘ | — | — | In play | — |
-| 12-23 20:36 | eSoccer Game | Manchester City (SilentShooter) | ✘ | — | — | In play | — |
+| 12-23 20:36 | eSoccer Game | Manchester City (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 20:36 | National League Game | SC Rapperswil-Jona Lakers | ✘ | — | — | In play | — |
-| 12-23 20:34 | eSoccer Game | Sunderland (Kroupi) | ✘ | — | — | In play | — |
-| 12-23 20:34 | eSoccer Game | Everton (Leo) | ✘ | — | — | In play | — |
-| 12-23 20:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 20:34 | eSoccer Game | Sunderland (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 20:34 | eSoccer Game | Everton (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 20:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 20:33 | DEL Game | ERC Ingolstadt | ✘ | — | — | In play | — |
-| 12-23 20:32 | eSoccer Game | Manchester City (Andres) | ✘ | — | — | In play | — |
-| 12-23 20:32 | eSoccer Game | Spain (Lotta) | ✘ | — | — | In play | — |
-| 12-23 20:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 20:32 | eSoccer Game | Manchester City (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 20:32 | eSoccer Game | Spain (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 20:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 20:32 | BNXT League Game | Zorg En Zekerheid Leiden | ✘ | — | — | In play | — |
-| 12-23 20:22 | Men's College Basketball Game | Robert Morris | ✘ | — | — | In play | — |
-| 12-23 20:20 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 20:20 | eSoccer Game | England (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 20:20 | eFootball Game | Atlanta (Joey) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 20:20 | EuroCup Basketball Game | KK Cedevita Olimpija Ljubljana | ✘ | — | — | In play | — |
-| 12-23 20:19 | DEL Game | Kolner Haie | ✘ | — | — | In play | — |
-| 12-23 20:19 | FIBA Europe Cup Game | Manchester Basketball | ✘ | — | — | In play | — |
-| 12-23 20:19 | eBasketball Game | Brooklyn Nets (Mick) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-23 20:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 20:19 | eSoccer Game | Crystal Palace (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 20:19 | eSoccer Game | Manchester City (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 20:19 | eSoccer Game | FC Bayern (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 20:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 20:18 | eSoccer Game | Chelsea (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 20:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 20:17 | eSoccer Game | Spain (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 20:12 | DEL Game | Lowen Frankfurt | ✘ | — | — | In play | — |
-| 12-23 20:09 | eSoccer Game | Real Madrid (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 20:09 | eSoccer Game | Liverpool (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
