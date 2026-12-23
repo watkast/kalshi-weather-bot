@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 23, 6:39 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 23, 6:49 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 101690 | 5353 | 26 (0%) | 1.1% | -$438.95 (-55%) | Hold to the end: -$438.95 (-55%) |
+| 101700 | 5353 | 26 (0%) | 1.1% | -$438.95 (-55%) | Hold to the end: -$438.95 (-55%) |
 
-*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5353 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 96314 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 96315 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -168,7 +168,7 @@
 | EuroCup Basketball Game | ✘ | 131 | 0 | 7% | 5% | -100% | -88% | 11 min |
 | Liga Leumit Game | ✘ | 130 | 0 | 4% | 2% | -100% | -93% | 15 min |
 | Italy Serie A2 Game | ✘ | 130 | 1 | 2% | 1% | -28% | -97% | 6 min |
-| Chinese Basketball Association Game  | ✘ | 128 | 0 | 9% | 3% | -100% | -84% | 10 min |
+| Chinese Basketball Association Game  | ✘ | 129 | 0 | 10% | 4% | -100% | -83% | 11 min |
 | Euroleague Game | ✘ | 124 | 0 | 19% | 6% | -100% | -68% | 13 min |
 | Peru Liga 1 Game | ✘ | 124 | 0 | 15% | 6% | -100% | -75% | 14 min |
 | R6 Game | ✘ | 121 | 1 | 10% | 4% | -23% | -83% | 8 min |
@@ -416,6 +416,16 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-23 13:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 13:48 | eSoccer Game | Spurs (Elmatador) | ✘ | — | — | In play | — |
+| 12-23 13:47 | eSoccer Game | Manchester Utd (NINJA) | ✘ | — | — | In play | — |
+| 12-23 13:47 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
+| 12-23 13:44 | eSoccer Game | Hoffenheim (Luis) | ✘ | — | — | In play | — |
+| 12-23 13:44 | eSoccer Game | Leverkusen (Vini) | ✘ | — | — | In play | — |
+| 12-23 13:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 13:43 | eSoccer Game | Werder Bremen (Bradley) | ✘ | — | — | In play | — |
+| 12-23 13:42 | eBasketball Game | Dallas Mavericks (Jalen) | ✘ | — | — | In play | — |
+| 12-23 13:41 | Chinese Basketball Association Game  | Guangdong Southern Tigers | ✘ | — | — | In play | — |
 | 12-23 13:37 | Chinese Basketball Association Game  | Nanjing Monkey Kings | ✘ | — | — | In play | — |
 | 12-23 13:37 | Malaysia Super League Game | Tie | ✘ | — | — | In play | — |
 | 12-23 13:36 | eBasketball Game | Indiana Pacers (Tatum) | ✘ | — | — | In play | — |
@@ -436,16 +446,6 @@
 | 12-23 13:20 | Thai League 1 Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 13:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 13:19 | eSoccer Game | Spurs (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:16 | eFootball Game | Seattle (Fred) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:15 | China CBA (W) Game | Hefei Cultural Tourism | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:14 | Greek Cup Game | Reg Time: Niki Volou | ✘ | — | — | In play | — |
-| 12-23 13:14 | eBasketball Game | New Orleans Pelicans (Tim) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:14 | eSoccer Game | FC Bayern (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:13 | Thai League 1 Game | Sukhothai | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:12 | China CBA (W) Game | Shanghai Pudong Development Bank | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:11 | eSoccer Game | Werder Bremen (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:11 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
