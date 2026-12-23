@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 23, 6:28 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 23, 6:39 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 101682 | 5353 | 26 (0%) | 1.1% | -$438.95 (-55%) | Hold to the end: -$438.95 (-55%) |
+| 101690 | 5353 | 26 (0%) | 1.1% | -$438.95 (-55%) | Hold to the end: -$438.95 (-55%) |
 
-*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5353 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 96298 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 96314 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,10 +92,10 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 50631 | 57 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 50640 | 57 | 2% | 1% | -89% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 5024 | 15 | 6% | 3% | -72% | -88% | 3 min |
-| Counter-Strike 2 Game | ✘ | 2393 | 4 | 6% | 3% | -84% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2394 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Men's College Basketball Game | partly | 1749 | 6 | 19% | 9% | -68% | -66% | 25 min |
@@ -168,7 +168,7 @@
 | EuroCup Basketball Game | ✘ | 131 | 0 | 7% | 5% | -100% | -88% | 11 min |
 | Liga Leumit Game | ✘ | 130 | 0 | 4% | 2% | -100% | -93% | 15 min |
 | Italy Serie A2 Game | ✘ | 130 | 1 | 2% | 1% | -28% | -97% | 6 min |
-| Chinese Basketball Association Game  | ✘ | 125 | 0 | 9% | 2% | -100% | -85% | 10 min |
+| Chinese Basketball Association Game  | ✘ | 128 | 0 | 9% | 3% | -100% | -84% | 10 min |
 | Euroleague Game | ✘ | 124 | 0 | 19% | 6% | -100% | -68% | 13 min |
 | Peru Liga 1 Game | ✘ | 124 | 0 | 15% | 6% | -100% | -75% | 14 min |
 | R6 Game | ✘ | 121 | 1 | 10% | 4% | -23% | -83% | 8 min |
@@ -291,17 +291,17 @@
 | T10 Match | ✘ | 31 | 0 | 10% | 6% | -100% | -83% | 11 min |
 | Slovakian Cup Game | ✘ | 30 | 0 | 7% | 3% | -100% | -88% | 16 min |
 | GBL Basketball Game | ✘ | 30 | 0 | 3% | 0% | -100% | -94% | 13 min |
+| NBL Australia (W) Game | ✘ | 30 | 0 | 7% | 3% | -100% | -88% | 17 min |
 | Poland PLK Game | ✘ | 30 | 0 | 7% | 0% | -100% | -88% | 14 min |
-| NBL Australia (W) Game | ✘ | 29 | 0 | 3% | 0% | -100% | -94% | 17 min |
 | Australia A League Women Game | ✘ | 29 | 0 | 3% | 0% | -100% | -94% | 5 min |
 | Bulgaria First League Game | ✘ | 28 | 0 | 14% | 11% | -100% | -75% | 10 min |
 | Latvian-Estonian Basketball League Game | ✘ | 28 | 0 | 4% | 4% | -100% | -94% | 9 min |
 | RAF Match Result | ✘ | 28 | 0 | 11% | 7% | -100% | -81% | 712 min |
 | Portugal LPB Game | ✘ | 26 | 0 | 8% | 4% | -100% | -87% | 26 min |
+| China CBA (W) Game | ✘ | 25 | 0 | 0% | 0% | -100% | -100% | 21 min |
 | Women's Bundesliga Basketball Game | ✘ | 24 | 0 | 4% | 4% | -100% | -93% | 7 min |
 | Scottish Women Premier League Game | ✘ | 24 | 0 | 12% | 0% | -100% | -78% | 9 min |
 | Ukraine SuperLeague Game | ✘ | 23 | 0 | 9% | 0% | -100% | -85% | 14 min |
-| China CBA (W) Game | ✘ | 23 | 0 | 0% | 0% | -100% | -100% | 23 min |
 | Israel National League Game | ✘ | 23 | 1 | 9% | 4% | +306% | -85% | 18 min |
 | Professional Baseball Game | partly | 22 | 0 | 14% | 9% | -100% | -76% | 2 min |
 | EFL Cup Game | ✘ | 22 | 0 | 18% | 0% | -100% | -68% | 17 min |
@@ -416,36 +416,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-23 13:28 | eSoccer Game | FC Bayern (Castle) | ✘ | — | — | In play | — |
-| 12-23 13:27 | eSoccer Game | Argentina (Kitana) | ✘ | — | — | In play | — |
-| 12-23 13:26 | eSoccer Game | France (Maddy) | ✘ | — | — | In play | — |
-| 12-23 13:25 | eSoccer Game | Portugal (Kate) | ✘ | — | — | In play | — |
-| 12-23 13:25 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
-| 12-23 13:23 | Chinese Basketball Association Game  | Fujian Sturgeons | ✘ | — | — | In play | — |
-| 12-23 13:22 | Chinese Basketball Association Game  | Guangzhou Loong Lions | ✘ | — | — | In play | — |
-| 12-23 13:21 | Counter-Strike 2 Game | DNK | ✘ | — | — | In play | — |
-| 12-23 13:20 | Chinese Basketball Association Game  | Ningbo Rockets | ✘ | — | — | In play | — |
+| 12-23 13:37 | Chinese Basketball Association Game  | Nanjing Monkey Kings | ✘ | — | — | In play | — |
+| 12-23 13:37 | Malaysia Super League Game | Tie | ✘ | — | — | In play | — |
+| 12-23 13:36 | eBasketball Game | Indiana Pacers (Tatum) | ✘ | — | — | In play | — |
+| 12-23 13:36 | Greek Cup Game | Reg Time: Tie | ✘ | — | — | In play | — |
+| 12-23 13:31 | eSoccer Game | Newcastle Utd (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 13:29 | eSoccer Game | Hoffenheim (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 13:29 | eSoccer Game | Werder Bremen (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 13:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 13:28 | eSoccer Game | FC Bayern (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 13:27 | eSoccer Game | Argentina (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 13:26 | eSoccer Game | France (Maddy) | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
+| 12-23 13:25 | eSoccer Game | Portugal (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 13:25 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 13:23 | Chinese Basketball Association Game  | Fujian Sturgeons | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 13:22 | Chinese Basketball Association Game  | Guangzhou Loong Lions | ✘ | — | 8¢ | ❌ Lost | -$0.15 |
+| 12-23 13:21 | Counter-Strike 2 Game | DNK | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 13:20 | Chinese Basketball Association Game  | Ningbo Rockets | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 13:20 | Thai League 1 Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 13:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 13:19 | eSoccer Game | Spurs (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 13:16 | eFootball Game | Seattle (Fred) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:15 | China CBA (W) Game | Hefei Cultural Tourism | ✘ | — | — | In play | — |
+| 12-23 13:15 | China CBA (W) Game | Hefei Cultural Tourism | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 13:14 | Greek Cup Game | Reg Time: Niki Volou | ✘ | — | — | In play | — |
 | 12-23 13:14 | eBasketball Game | New Orleans Pelicans (Tim) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 13:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 13:14 | eSoccer Game | FC Bayern (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 13:13 | Thai League 1 Game | Sukhothai | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:12 | China CBA (W) Game | Shanghai Pudong Development Bank | ✘ | — | — | In play | — |
+| 12-23 13:12 | China CBA (W) Game | Shanghai Pudong Development Bank | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 13:11 | eSoccer Game | Werder Bremen (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 13:11 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:11 | eSoccer Game | England (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:11 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:11 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:09 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:07 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:04 | eSoccer Game | Manchester Utd (NINJA) | ✘ | — | 10¢ | ❌ Lost | -$0.15 |
-| 12-23 13:03 | eSoccer Game | Werder Bremen (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 13:03 | eSoccer Game | FC Bayern (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
