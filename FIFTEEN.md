@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Wed Dec 23, 3:45 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Wed Dec 23, 3:55 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -16,7 +16,7 @@
 |---|---|---|---|---|---|---|
 | Volatility model ≥ 5%, hold to the close | 6285 finished bets | 1% | $174.95 | +26% | +2.78¢ | $81.95 / $93.00 |
 
-*Expect about **73 buys a day** (~$10.88/day at risk); max loss per buy **15¢**.*
+*Expect about **73 buys a day** (~$10.89/day at risk); max loss per buy **15¢**.*
 
 <details><summary>Runner-up rules</summary>
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 89620 | 89530 | 339 (0%) | 1.07% | -$6,058.20 (-56%) | Hold to the close: -$6,058.20 (-56%) |
+| 89626 | 89531 | 339 (0%) | 1.07% | -$6,058.35 (-56%) | Hold to the close: -$6,058.35 (-56%) |
 
-*In play or awaiting result: 7. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 12. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -85,8 +85,8 @@
 |---|---|---|---|---|---|---|---|
 | Crypto | 52242 | 5% | 3% | 2% | 1% | 1% | 1% |
 | Commodities | 21307 | 4% | 2% | 2% | 1% | 0% | 0% |
-| Financials | 15981 | 3% | 2% | 1% | 1% | 0% | 0% |
-| **All** | 89530 | 4% | 3% | 2% | 1% | 1% | 0% |
+| Financials | 15982 | 3% | 2% | 1% | 1% | 0% | 0% |
+| **All** | 89531 | 4% | 3% | 2% | 1% | 1% | 0% |
 
 ## Exit strategies
 
@@ -94,13 +94,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return | Typical wait |
 |---|---|---|---|---|---|
-| Hold to the close | 339 | 0% | -$6,058.20 | -56% | — |
-| Sell at 2¢ | 3815 | 4% | -$9,406.30 | -87% | 47 sec |
-| Sell at 3¢ | 2552 | 3% | -$9,402.92 | -87% | 49 sec |
-| Sell at 5¢ | 1697 | 2% | -$9,267.15 | -86% | 63 sec |
-| Sell at 10¢ | 1014 | 1% | -$8,915.86 | -83% | 66 sec |
-| Sell at 25¢ | 551 | 1% | -$8,224.39 | -76% | 80 sec |
-| Sell at 50¢ | 350 | 0% | -$7,419.70 | -69% | 1.6 min |
+| Hold to the close | 339 | 0% | -$6,058.35 | -56% | — |
+| Sell at 2¢ | 3815 | 4% | -$9,406.45 | -87% | 47 sec |
+| Sell at 3¢ | 2552 | 3% | -$9,403.07 | -87% | 49 sec |
+| Sell at 5¢ | 1697 | 2% | -$9,267.30 | -86% | 63 sec |
+| Sell at 10¢ | 1014 | 1% | -$8,916.01 | -83% | 66 sec |
+| Sell at 25¢ | 551 | 1% | -$8,224.54 | -76% | 80 sec |
+| Sell at 50¢ | 350 | 0% | -$7,419.85 | -69% | 1.6 min |
 
 ![Exit strategies](fifteen/charts/exits.png)
 
@@ -112,7 +112,7 @@
 | 5–10 min | 5115 | 21 | 10% | 4% | -61% | -82% | -83% |
 | 2–5 min | 29313 | 151 | 8% | 3% | -49% | -85% | -85% |
 | 1–2 min | 21774 | 79 | 3% | 2% | -59% | -91% | -91% |
-| Under 1 min | 33313 | 88 | 1% | 0% | -61% | -87% | -87% |
+| Under 1 min | 33314 | 88 | 1% | 0% | -61% | -87% | -87% |
 
 ## By market
 
@@ -138,7 +138,7 @@
 | NATGAS | 2568 | 11 | 3% | 1% | -60% | -81% | -80% |
 | PALLADIUM | 2506 | 5 | 2% | 1% | -81% | -93% | -93% |
 | AUDUSD | 2206 | 10 | 3% | 1% | -58% | -91% | -90% |
-| USDCAD | 2075 | 5 | 3% | 1% | -78% | -91% | -90% |
+| USDCAD | 2076 | 5 | 3% | 1% | -78% | -91% | -90% |
 | BRENT | 1710 | 3 | 2% | 1% | -84% | -91% | -91% |
 | 30YRRATE | 783 | 2 | 2% | 1% | -76% | -96% | -94% |
 | 10YRRATE | 763 | 2 | 3% | 1% | -76% | -82% | -81% |
@@ -151,7 +151,7 @@
 
 | Side | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ | Sell@3¢ |
 |---|---|---|---|---|---|---|---|
-| UP (bought YES) | 45263 | 185 | 4% | 2% | -53% | -88% | -87% |
+| UP (bought YES) | 45264 | 185 | 4% | 2% | -53% | -88% | -87% |
 | DOWN (bought NO) | 44267 | 154 | 4% | 2% | -60% | -86% | -87% |
 
 ## By how far price had to move (crypto)
@@ -172,7 +172,7 @@
 |---|---|---|---|---|---|---|---|
 | Night (12–6am MT) | 22513 | 65 | 4% | 2% | -67% | -88% | -88% |
 | Morning (6am–12pm) | 21005 | 99 | 5% | 2% | -46% | -86% | -86% |
-| Afternoon (12–6pm) | 21652 | 106 | 4% | 2% | -42% | -84% | -84% |
+| Afternoon (12–6pm) | 21653 | 106 | 4% | 2% | -42% | -84% | -84% |
 | Evening (6pm–12am) | 24360 | 69 | 4% | 2% | -67% | -89% | -89% |
 
 ## Speed & liquidity
@@ -190,7 +190,13 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12/23 3:44:55 PM | USDCAD | UP | 5 sec | — | 0¢ | In play | — |
+| 12/23 3:54:26 PM | ETH | UP | 5.5 min | -0.402% | — | In play | — |
+| 12/23 3:54:26 PM | DOGE | UP | 5.5 min | -0.335% | — | In play | — |
+| 12/23 3:54:26 PM | NEAR | UP | 5.5 min | -0.692% | — | In play | — |
+| 12/23 3:53:52 PM | BNB | UP | 6.1 min | -0.418% | — | In play | — |
+| 12/23 3:53:52 PM | ZEC | UP | 6.1 min | -0.843% | — | In play | — |
+| 12/23 3:53:52 PM | HYPE | UP | 6.1 min | -0.657% | — | In play | — |
+| 12/23 3:44:55 PM | USDCAD | UP | 5 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/23 3:43:10 PM | HYPE | UP | 1.8 min | -0.296% | 0¢ | ❌ Lost | -$0.15 |
 | 12/23 3:42:39 PM | ZEC | UP | 2.3 min | -0.589% | 1¢ | ❌ Lost | -$0.15 |
 | 12/23 3:42:39 PM | NEAR | UP | 2.3 min | -0.508% | 0¢ | ❌ Lost | $0.00 |
@@ -214,12 +220,6 @@
 | 12/23 3:09:51 PM | NEAR | DOWN | 5.2 min | +0.707% | 1¢ | ❌ Lost | -$0.15 |
 | 12/23 3:09:20 PM | XRP | DOWN | 5.7 min | +0.572% | 1¢ | ❌ Lost | -$0.15 |
 | 12/23 3:09:20 PM | ZEC | DOWN | 5.7 min | +1.234% | 1¢ | ❌ Lost | -$0.15 |
-| 12/23 3:09:20 PM | SOL | DOWN | 5.7 min | +0.554% | 1¢ | ❌ Lost | -$0.15 |
-| 12/23 3:09:03 PM | BNB | DOWN | 5.9 min | +0.230% | 1¢ | ❌ Lost | -$0.15 |
-| 12/23 3:09:03 PM | BTC | DOWN | 5.9 min | +0.512% | 1¢ | ❌ Lost | -$0.15 |
-| 12/23 3:05:58 PM | DOGE | DOWN | 9.0 min | +0.756% | 2¢ | ❌ Lost | -$0.15 |
-| 12/23 3:04:50 PM | ETH | DOWN | 10.2 min | +1.082% | 1¢ | ❌ Lost | -$0.15 |
-| 12/23 2:59:53 PM | ZEC | DOWN | 7 sec | +0.115% | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
