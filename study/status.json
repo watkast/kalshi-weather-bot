@@ -1,18 +1,18 @@
 {
- "saved_at": "2026-12-23T21:29:06+00:00",
+ "saved_at": "2026-12-23T21:39:37+00:00",
  "series_watched": 441,
- "markets_in_or_near_play": 186,
+ "markets_in_or_near_play": 137,
  "batch_lookup": true,
  "espn_games_linked": 3,
  "espn_check": {
-  "at": "2026-12-23T21:02:14+00:00",
+  "at": "2026-12-23T21:35:25+00:00",
   "started_games": 3,
   "matched": 2,
   "unmatched_sample": [
    "KXNCAAMBGAME-26DEC23UNMBSU"
   ]
  },
- "bets": 102086,
- "open": 32,
+ "bets": 102097,
+ "open": 25,
  "errors": []
 }
