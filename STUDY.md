@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 23, 7:53 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 23, 8:03 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 101760 | 5353 | 26 (0%) | 1.1% | -$438.95 (-55%) | Hold to the end: -$438.95 (-55%) |
+| 101773 | 5353 | 26 (0%) | 1.1% | -$438.95 (-55%) | Hold to the end: -$438.95 (-55%) |
 
-*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5353 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 96378 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 96394 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 50682 | 57 | 2% | 1% | -90% | -97% | 3 min |
+| eSoccer Game | ✘ | 50688 | 57 | 2% | 1% | -90% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 5030 | 15 | 6% | 3% | -72% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2395 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -121,7 +121,7 @@
 | EFL Championship Game | ✔ | 271 | 1 | 10% | 6% | -66% | -83% | 8 min |
 | Major League Soccer Game | partly | 256 | 1 | 10% | 5% | -64% | -82% | 8 min |
 | English National League Game | ✘ | 245 | 1 | 7% | 5% | -62% | -87% | 10 min |
-| KHL Game | ✘ | 234 | 0 | 3% | 1% | -100% | -94% | 6 min |
+| KHL Game | ✘ | 235 | 0 | 3% | 1% | -100% | -94% | 6 min |
 | Japan J2 League Game | ✘ | 234 | 1 | 12% | 5% | -60% | -79% | 8 min |
 | UEFA Nations League Game | ✔ | 215 | 0 | 13% | 7% | -100% | -78% | 10 min |
 | LaLiga 2 Game | partly | 209 | 1 | 17% | 8% | -55% | -71% | 9 min |
@@ -199,8 +199,8 @@
 | UEFA Europa League Game | partly | 104 | 1 | 15% | 8% | -10% | -73% | 12 min |
 | APF Division de Honor Game | ✘ | 103 | 0 | 17% | 5% | -100% | -70% | 12 min |
 | Liga Expansion Game | ✘ | 103 | 0 | 7% | 3% | -100% | -88% | 13 min |
+| FIBA Europe Cup Game | ✘ | 103 | 0 | 6% | 3% | -100% | -90% | 11 min |
 | Brazil NBB Basketball Game | ✘ | 103 | 0 | 9% | 3% | -100% | -85% | 18 min |
-| FIBA Europe Cup Game | ✘ | 102 | 0 | 6% | 3% | -100% | -90% | 11 min |
 | Copa Del Rey Game | ✘ | 101 | 0 | 6% | 5% | -100% | -90% | 39 min |
 | Mobile Legends Bang Bang Game | ✘ | 101 | 0 | 0% | 0% | -100% | -100% | 4 min |
 | Slovakian 2. Liga Game | ✘ | 100 | 0 | 5% | 4% | -100% | -91% | 44 min |
@@ -265,11 +265,11 @@
 | England Super League Basketball Game | ✘ | 53 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | Slovakia Niké liga Game | ✘ | 51 | 0 | 8% | 4% | -100% | -86% | 15 min |
 | Rugby French 14 Match | ✘ | 50 | 0 | 0% | 0% | -100% | -100% | 8 min |
+| Malaysia Super League Game | ✘ | 50 | 0 | 10% | 4% | -100% | -83% | 10 min |
 | Liga Portugal 2 Game | ✘ | 50 | 0 | 10% | 6% | -100% | -83% | 8 min |
 | LKL Lithuania Game | ✘ | 49 | 0 | 2% | 0% | -100% | -96% | 10 min |
-| Malaysia Super League Game | ✘ | 48 | 0 | 10% | 4% | -100% | -82% | 10 min |
+| UAE Pro League | ✘ | 49 | 0 | 4% | 4% | -100% | -93% | 14 min |
 | Dominican Winter League (LIDOM) | ✘ | 48 | 0 | 0% | 0% | -100% | -100% | 50 min |
-| UAE Pro League | ✘ | 47 | 0 | 4% | 4% | -100% | -93% | 14 min |
 | Call of Duty Games | ✘ | 46 | 0 | 0% | 0% | -100% | -100% | 35 min |
 | Croatia Premijer Liga Game | ✘ | 45 | 0 | 2% | 0% | -100% | -96% | 8 min |
 | Latvian Virsliga Game | ✘ | 45 | 0 | 16% | 7% | -100% | -73% | 22 min |
@@ -323,11 +323,11 @@
 | England Women League Cup Game | ✘ | 18 | 0 | 6% | 6% | -100% | -90% | 60 min |
 | Italy Serie A (W) Game | ✘ | 18 | 0 | 6% | 0% | -100% | -90% | 12 min |
 | United Rugby Championship Match | ✘ | 17 | 0 | 0% | 0% | -100% | -100% | 8 min |
+| Greek Cup Game | ✘ | 17 | 0 | 6% | 0% | -100% | -90% | 13 min |
 | Bare Knuckle Fight Match | ✘ | 17 | 0 | 12% | 0% | -100% | -80% | 23 min |
 | Brasileiro Serie C Game | ✘ | 16 | 0 | 19% | 12% | -100% | -68% | 5 min |
 | Coppa Italia Lega Pro Game | ✘ | 16 | 0 | 6% | 6% | -100% | -89% | 9 min |
 | France National Division 1 Game | ✘ | 16 | 0 | 0% | 0% | -100% | -100% | 8 min |
-| Greek Cup Game | ✘ | 15 | 0 | 7% | 0% | -100% | -88% | 12 min |
 | Serbia KLS Game | ✘ | 14 | 0 | 7% | 7% | -100% | -88% | 6 min |
 | Hungary NB I. A Game | ✘ | 13 | 0 | 15% | 8% | -100% | -73% | 10 min |
 | PREM Rugby Match | ✘ | 12 | 0 | 0% | 0% | -100% | -100% | 17 min |
@@ -364,6 +364,7 @@
 | Women's PPL Match | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 16 min |
 | ATP Singles Match | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 4 min |
 | FIFA Intercontinental Cup Game | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 60 min |
+| East Asia Super League Game | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 88 min |
 | European North Basketball League Game | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 49 min |
 | Men's Test Cricket Match | ✘ | 3 | 0 | 33% | 0% | -100% | -42% | 2766 min |
 | Club Friendlies | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 12 min |
@@ -380,7 +381,6 @@
 | Sweden Superettan Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 121 min |
 | Liga Sudamericana Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | FIVB Women's Club World Championship Match | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 34 min |
-| East Asia Super League Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 88 min |
 | Italy Super Cup Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 4 min |
 | England Super League Rugby Match | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Rugby NRL Match | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 7 min |
@@ -416,36 +416,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-23 15:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 15:02 | eSoccer Game | Hoffenheim (Kovboj) | ✘ | — | — | In play | — |
+| 12-23 15:01 | Counter-Strike 2 Game | VOIT | ✘ | — | — | In play | — |
+| 12-23 14:59 | eSoccer Game | Rennes (Leo) | ✘ | — | — | In play | — |
+| 12-23 14:59 | eSoccer Game | Toulouse FC (Ricardo) | ✘ | — | — | In play | — |
+| 12-23 14:59 | eSoccer Game | Stade Brestois 29 (Francesco) | ✘ | — | — | In play | — |
+| 12-23 14:58 | eFootball Game | Buffalo (Lamar) | ✘ | — | — | In play | — |
+| 12-23 14:56 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 14:56 | Malaysia Super League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 14:56 | eSoccer Game | AS Monaco (Andres) | ✘ | — | — | In play | — |
+| 12-23 14:55 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | — | In play | — |
+| 12-23 14:53 | KHL Game | Admiral Vladivostok | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 14:53 | Malaysia Super League Game | Kuching City | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 14:50 | Dota 2 Game | Recrent Club | ✘ | — | — | In play | — |
-| 12-23 14:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-23 14:48 | eSoccer Game | FC Bayern (Kovboj) | ✘ | — | — | In play | — |
-| 12-23 14:45 | UAE Pro League | Tie | ✘ | — | — | In play | — |
+| 12-23 14:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 14:48 | eSoccer Game | FC Bayern (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 14:45 | UAE Pro League | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 14:45 | eSoccer Game | AS Monaco (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 14:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 14:45 | eSoccer Game | Manchester City (Gigi) | ✘ | — | — | In play | — |
-| 12-23 14:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 14:45 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 14:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 14:45 | UAE Pro League | Baniyas | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 14:45 | UAE Pro League | Ittihad Kalba | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 14:44 | eBasketball Game | Dallas Mavericks (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 14:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 14:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-23 14:43 | eSoccer Game | Toulouse FC (Ricardo) | ✘ | — | — | In play | — |
+| 12-23 14:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 14:43 | eSoccer Game | Toulouse FC (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 14:43 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 14:42 | eBasketball Game | Indiana Pacers (Mick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 14:42 | UAE Pro League | Dubai United | ✘ | — | — | In play | — |
-| 12-23 14:42 | Dota 2 Game | Level UP | ✘ | — | — | In play | — |
-| 12-23 14:38 | eFootball Game | Buffalo (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 14:35 | eSoccer Game | FC Koln (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 14:35 | eSoccer Game | Werder Bremen (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 14:31 | eSoccer Game | AS Monaco (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 14:31 | eSoccer Game | Toulouse FC (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 14:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 14:29 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 14:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 14:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 14:27 | Dota 2 Game | Legends Gaming | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 14:27 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 14:26 | eSoccer Game | Rennes (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 14:42 | UAE Pro League | Dubai United | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
