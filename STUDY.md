@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 23, 5:04 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 23, 5:14 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 101598 | 5353 | 26 (0%) | 1.1% | -$438.95 (-55%) | Hold to the end: -$438.95 (-55%) |
+| 101604 | 5353 | 26 (0%) | 1.1% | -$438.95 (-55%) | Hold to the end: -$438.95 (-55%) |
 
-*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5353 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 96215 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 96225 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,19 +92,19 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 50569 | 57 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 50575 | 57 | 2% | 1% | -89% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 5019 | 15 | 6% | 3% | -72% | -88% | 3 min |
-| Counter-Strike 2 Game | ✘ | 2391 | 4 | 6% | 3% | -84% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2392 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Men's College Basketball Game | partly | 1749 | 6 | 19% | 9% | -68% | -66% | 25 min |
 | Women's College Basketball Game | partly | 1620 | 7 | 15% | 6% | -60% | -74% | 30 min |
-| eFootball Game | ✘ | 1543 | 5 | 3% | 2% | -70% | -95% | 2 min |
+| eFootball Game | ✘ | 1544 | 5 | 3% | 2% | -70% | -95% | 2 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 809 | 5 | 11% | 5% | -42% | -81% | 23 min |
-| Dota 2 Game | ✘ | 623 | 1 | 2% | 1% | -85% | -97% | 31 min |
+| Dota 2 Game | ✘ | 624 | 1 | 2% | 1% | -85% | -97% | 31 min |
 | Darts Match | ✘ | 616 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 616 | 3 | 6% | 3% | -55% | -90% | 8 min |
 | Men's T20 Cricket Match | ✘ | 573 | 2 | 14% | 6% | -67% | -75% | 28 min |
@@ -224,11 +224,11 @@
 | Egyptian Premier League Game | ✘ | 81 | 0 | 17% | 10% | -100% | -70% | 6 min |
 | Spain Liga ACB Game | ✘ | 80 | 0 | 6% | 2% | -100% | -89% | 14 min |
 | Mexican Pacific League | ✘ | 80 | 0 | 0% | 0% | -100% | -100% | 3 min |
+| Korea KBL Game | ✘ | 78 | 0 | 6% | 4% | -100% | -89% | 6 min |
 | Japan B.League One Game | ✘ | 78 | 0 | 4% | 3% | -100% | -93% | 381 min |
 | Bundesliga Basketball Game | ✘ | 77 | 0 | 9% | 5% | -100% | -84% | 13 min |
 | LNB Elite Game | ✘ | 77 | 1 | 5% | 1% | +21% | -91% | 9 min |
 | Danish Superliga Game | ✘ | 77 | 0 | 8% | 5% | -100% | -86% | 13 min |
-| Korea KBL Game | ✘ | 77 | 0 | 6% | 4% | -100% | -89% | 6 min |
 | Czech NBL Game | ✘ | 76 | 0 | 5% | 3% | -100% | -91% | 16 min |
 | Indian Super League Game | ✘ | 76 | 0 | 13% | 5% | -100% | -77% | 9 min |
 | French Women's Première Ligue Game | ✘ | 74 | 0 | 9% | 7% | -100% | -84% | 15 min |
@@ -416,21 +416,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-23 12:14 | eSoccer Game | Spain (Adri) | ✘ | — | — | In play | — |
+| 12-23 12:13 | eSoccer Game | England (Rachel) | ✘ | — | — | In play | — |
+| 12-23 12:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 12:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 12:08 | eSoccer Game | Chelsea (NINJA) | ✘ | — | — | In play | — |
+| 12-23 12:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-23 12:03 | eSoccer Game | RB Leipzig (Endrick) | ✘ | — | — | In play | — |
-| 12-23 12:02 | eFootball Game | Houston (Marlon) | ✘ | — | — | In play | — |
-| 12-23 12:01 | eSoccer Game | Argentina (Kitana) | ✘ | — | — | In play | — |
-| 12-23 12:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 12:02 | eFootball Game | Houston (Marlon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 12:01 | eSoccer Game | Argentina (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 12:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 12:01 | eSoccer Game | Frankfurt (Bradley) | ✘ | — | — | In play | — |
 | 12-23 12:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-23 12:00 | eSoccer Game | Portugal (Kate) | ✘ | — | — | In play | — |
-| 12-23 12:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-23 11:59 | Korea KBL Game | Daegu Pegasus | ✘ | — | — | In play | — |
-| 12-23 11:57 | eSoccer Game | Everton (Mordor) | ✘ | — | — | In play | — |
-| 12-23 11:57 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 12:00 | eSoccer Game | Portugal (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 12:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 11:59 | Korea KBL Game | Daegu Pegasus | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 11:57 | eSoccer Game | Everton (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 11:57 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 11:57 | Chinese Basketball Association Game  | Sichuan Blue Whales | ✘ | — | — | In play | — |
-| 12-23 11:57 | Dota 2 Game | Spirit Academy | ✘ | — | — | In play | — |
+| 12-23 11:57 | Dota 2 Game | Spirit Academy | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 11:57 | Counter-Strike 2 Game | The Chosen Few | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 11:57 | Counter-Strike 2 Game | Chaos Enforcers | ✘ | — | — | In play | — |
+| 12-23 11:57 | Counter-Strike 2 Game | Chaos Enforcers | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 11:57 | East Asia Super League Game | Taipei Fubon Braves | ✘ | — | — | In play | — |
 | 12-23 09:50 | ITF Men's Singles Match | Nicolas Robert | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 09:48 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -440,12 +446,6 @@
 | 12-23 09:47 | eSoccer Game | Nantes (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 09:45 | eSoccer Game | FC Bayern (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 09:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 09:44 | eFootball Game | Chicago (Fred) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 09:44 | eSoccer Game | RC Lens (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 09:42 | Men's T20 Cricket Match | Hyderabad Hawks | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 09:39 | ITF Women's Singles Match | Defne Cirpanli | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 09:36 | Counter-Strike 2 Game | alienn academy | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 09:34 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
