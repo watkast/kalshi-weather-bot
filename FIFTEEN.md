@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Wed Dec 23, 6:03 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Wed Dec 23, 6:13 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 89026 | 88937 | 337 (0%) | 1.07% | -$6,013.75 (-56%) | Hold to the close: -$6,013.75 (-56%) |
+| 89031 | 88937 | 337 (0%) | 1.07% | -$6,013.75 (-56%) | Hold to the close: -$6,013.75 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 11. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,11 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/23 6:13:46 AM | USDJPY | DOWN | 73 sec | — | — | In play | — |
+| 12/23 6:13:14 AM | NEAR | UP | 1.8 min | -0.445% | — | In play | — |
+| 12/23 6:13:14 AM | HYPE | UP | 1.8 min | -0.251% | — | In play | — |
+| 12/23 6:12:58 AM | PALLADIUM | UP | 2.0 min | — | — | In play | — |
+| 12/23 6:11:52 AM | COPPER | UP | 3.1 min | — | — | In play | — |
 | 12/23 5:59:58 AM | EURUSD | UP | 1 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/23 5:59:58 AM | GBPUSD | UP | 1 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/23 5:59:58 AM | SILVER | DOWN | 1 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -215,11 +220,6 @@
 | 12/23 5:54:56 AM | SOL | UP | 5.1 min | -0.376% | 1¢ | ❌ Lost | -$0.15 |
 | 12/23 5:53:53 AM | 5YRRATE | UP | 6.1 min | — | 1¢ | ❌ Lost | -$0.15 |
 | 12/23 5:44:46 AM | BTC | UP | 13 sec | -0.036% | 0¢ | ❌ Lost | $0.00 |
-| 12/23 5:44:46 AM | COPPER | UP | 13 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/23 5:44:46 AM | PLATINUM | DOWN | 13 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/23 5:44:46 AM | GBPUSD | DOWN | 13 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/23 5:44:46 AM | SOL | UP | 13 sec | -0.061% | 0¢ | ❌ Lost | $0.00 |
-| 12/23 5:44:30 AM | NATGAS | DOWN | 30 sec | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
