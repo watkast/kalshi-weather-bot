@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 23, 10:28 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 23, 10:38 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 101901 | 5353 | 26 (0%) | 1.1% | -$438.95 (-55%) | Hold to the end: -$438.95 (-55%) |
+| 101914 | 5353 | 26 (0%) | 1.1% | -$438.95 (-55%) | Hold to the end: -$438.95 (-55%) |
 
-*In play right now: 22. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5353 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 96526 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 96529 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -100,7 +100,7 @@
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Men's College Basketball Game | partly | 1749 | 6 | 19% | 9% | -68% | -66% | 25 min |
 | Women's College Basketball Game | partly | 1620 | 7 | 15% | 6% | -60% | -74% | 30 min |
-| eFootball Game | ✘ | 1556 | 5 | 3% | 2% | -70% | -95% | 2 min |
+| eFootball Game | ✘ | 1557 | 5 | 3% | 2% | -70% | -95% | 2 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 809 | 5 | 11% | 5% | -42% | -81% | 23 min |
@@ -263,12 +263,12 @@
 | Women's ODI Cricket Match | ✘ | 53 | 0 | 11% | 4% | -100% | -80% | 50 min |
 | Slovakia SBL Game | ✘ | 53 | 0 | 2% | 0% | -100% | -97% | 15 min |
 | England Super League Basketball Game | ✘ | 53 | 0 | 0% | 0% | -100% | -100% | 8 min |
+| UAE Pro League | ✘ | 51 | 0 | 4% | 4% | -100% | -93% | 14 min |
 | Slovakia Niké liga Game | ✘ | 51 | 0 | 8% | 4% | -100% | -86% | 15 min |
 | Rugby French 14 Match | ✘ | 50 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | Malaysia Super League Game | ✘ | 50 | 0 | 10% | 4% | -100% | -83% | 10 min |
 | Liga Portugal 2 Game | ✘ | 50 | 0 | 10% | 6% | -100% | -83% | 8 min |
 | LKL Lithuania Game | ✘ | 49 | 0 | 2% | 0% | -100% | -96% | 10 min |
-| UAE Pro League | ✘ | 49 | 0 | 4% | 4% | -100% | -93% | 14 min |
 | Dominican Winter League (LIDOM) | ✘ | 48 | 0 | 0% | 0% | -100% | -100% | 50 min |
 | Call of Duty Games | ✘ | 46 | 0 | 0% | 0% | -100% | -100% | 35 min |
 | Croatia Premijer Liga Game | ✘ | 45 | 0 | 2% | 0% | -100% | -96% | 8 min |
@@ -416,14 +416,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-23 17:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 17:38 | eSoccer Game | Frankfurt (Kovboj) | ✘ | — | — | In play | — |
+| 12-23 17:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 17:32 | eSoccer Game | Spurs (Nazario) | ✘ | — | — | In play | — |
+| 12-23 17:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 17:32 | eBasketball Game | Indiana Pacers (Barry) | ✘ | — | — | In play | — |
+| 12-23 17:32 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
+| 12-23 17:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 17:32 | UAE Pro League | Al Wasl | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 17:31 | eSoccer Game | Newcastle Utd (Ricardo) | ✘ | — | — | In play | — |
+| 12-23 17:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 17:29 | eSoccer Game | Paris Saint-Germain (Millie) | ✘ | — | — | In play | — |
+| 12-23 17:28 | eBasketball Game | Dallas Mavericks (Mick) | ✘ | — | — | In play | — |
 | 12-23 17:28 | FIBA Champions League Game | KK Cibona | ✘ | — | — | In play | — |
-| 12-23 17:28 | eFootball Game | Cincinnati (Lamar) | ✘ | — | — | In play | — |
+| 12-23 17:28 | eFootball Game | Cincinnati (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 17:19 | eSoccer Game | Everton (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 17:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 17:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 17:19 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 17:18 | eSoccer Game | Chelsea (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 17:17 | UAE Pro League | Ajman | ✘ | — | — | In play | — |
+| 12-23 17:17 | UAE Pro League | Ajman | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-23 17:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 17:15 | eSoccer Game | Crystal Palace (Kroupi) | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
 | 12-23 17:15 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -433,19 +446,6 @@
 | 12-23 17:06 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 17:06 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 17:04 | eSoccer Game | Sunderland (Andres) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-23 17:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 17:04 | eSoccer Game | RC Lens (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 17:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 17:03 | eFootball Game | Cincinnati (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 17:02 | eBasketball Game | Brooklyn Nets (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 17:02 | eBasketball Game | New York Knicks (Mick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 17:02 | eSoccer Game | Chelsea (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 16:58 | FIBA Europe Cup Game | Nitra Blue Wings | ✘ | — | — | In play | — |
-| 12-23 16:56 | Greek Cup Game | Reg Time: Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 16:55 | eSoccer Game | RB Leipzig (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 16:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 16:54 | Greek Cup Game | Reg Time: Kifisia | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 16:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
