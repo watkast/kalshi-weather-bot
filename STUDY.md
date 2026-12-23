@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 22, 9:35 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 22, 9:45 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 101284 | 5348 | 26 (0%) | 1.1% | -$438.20 (-55%) | Hold to the end: -$438.20 (-55%) |
+| 101294 | 5348 | 26 (0%) | 1.1% | -$438.20 (-55%) | Hold to the end: -$438.20 (-55%) |
 
-*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 33. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5348 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 95905 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 95913 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 50344 | 57 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 50352 | 57 | 2% | 1% | -89% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 4999 | 15 | 6% | 3% | -72% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2385 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -416,15 +416,25 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-23 04:45 | eSoccer Game | United States (Alicia) | ✘ | — | — | In play | — |
+| 12-23 04:44 | eSoccer Game | Portugal (Lexi) | ✘ | — | — | In play | — |
+| 12-23 04:44 | eSoccer Game | Stuttgart (Declan) | ✘ | — | — | In play | — |
+| 12-23 04:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 04:42 | eBasketball Game | Indiana Pacers (Jason) | ✘ | — | — | In play | — |
+| 12-23 04:42 | eSoccer Game | RB Leipzig (Frenkie) | ✘ | — | — | In play | — |
+| 12-23 04:40 | Men's College Basketball Game | UC Davis | ✘ | — | — | In play | — |
+| 12-23 04:39 | Men's College Basketball Game | Sacramento St. | ✘ | — | — | In play | — |
+| 12-23 04:38 | eBasketball Game | Dallas Mavericks (Miles) | ✘ | — | — | In play | — |
+| 12-23 04:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-23 04:34 | eSoccer Game | Spurs (Arkon) | ✘ | — | — | In play | — |
-| 12-23 04:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-23 04:32 | eSoccer Game | France (Quinnie) | ✘ | — | — | In play | — |
-| 12-23 04:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-23 04:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-23 04:31 | eSoccer Game | Freiburg (Danny) | ✘ | — | — | In play | — |
-| 12-23 04:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-23 04:30 | eSoccer Game | Frankfurt (Declan) | ✘ | — | — | In play | — |
-| 12-23 04:30 | eSoccer Game | Spain (Nicol) | ✘ | — | — | In play | — |
+| 12-23 04:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 04:32 | eSoccer Game | France (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 04:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 04:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 04:31 | eSoccer Game | Freiburg (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 04:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 04:30 | eSoccer Game | Frankfurt (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 04:30 | eSoccer Game | Spain (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 04:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 04:23 | eSoccer Game | Newcastle Utd (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 04:21 | eBasketball Game | New York Knicks (Gavi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -436,16 +446,6 @@
 | 12-23 04:17 | eSoccer Game | Tie | ✘ | — | 39¢ | ❌ Lost | -$0.15 |
 | 12-23 04:17 | Men's College Basketball Game | Evansville | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 04:16 | Women's T20 Match | Pearl Panthers | ✘ | — | — | In play | — |
-| 12-23 04:16 | eSoccer Game | Frankfurt (Frenkie) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-23 04:16 | Mexican Pacific League | Caneros de los Mochis | ✘ | — | — | In play | — |
-| 12-23 04:13 | eSoccer Game | Spain (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 04:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 04:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 04:08 | eSoccer Game | Arsenal (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 04:05 | eFootball Game | Los Angeles (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 04:05 | eSoccer Game | FC Augsburg (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 04:05 | eSoccer Game | Leverkusen (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 04:05 | eSoccer Game | Argentina (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
