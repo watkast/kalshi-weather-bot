@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 23, 2:50 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 23, 3:00 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -32,7 +32,7 @@
 |---|---|---|---|---|---|
 | 102111 | 5354 | 26 (0%) | 1.1% | -$439.10 (-55%) | Hold to the end: -$439.10 (-55%) |
 
-*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5354 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 96722 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 96737 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 50889 | 58 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 50897 | 58 | 2% | 1% | -89% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 5050 | 15 | 6% | 3% | -72% | -88% | 3 min |
+| eBasketball Game | ✘ | 5052 | 15 | 6% | 3% | -72% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2398 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
@@ -160,16 +160,16 @@
 | UEFA Conference League Game | partly | 144 | 0 | 12% | 7% | -100% | -78% | 13 min |
 | DEL Game | ✘ | 143 | 0 | 1% | 1% | -100% | -99% | 6 min |
 | ATP Challenger Singles Match  | ✘ | 142 | 0 | 11% | 4% | -100% | -80% | 6 min |
-| Italy Serie A2 Game | ✘ | 138 | 1 | 1% | 1% | -32% | -97% | 6 min |
+| Italy Serie A2 Game | ✘ | 140 | 1 | 1% | 1% | -33% | -98% | 6 min |
 | Turkish Super Lig Game | ✘ | 137 | 1 | 20% | 7% | -32% | -66% | 14 min |
-| EuroCup Basketball Game | ✘ | 134 | 0 | 7% | 5% | -100% | -88% | 11 min |
+| EuroCup Basketball Game | ✘ | 136 | 0 | 7% | 5% | -100% | -89% | 11 min |
 | Bundesliga 2 Game | ✔ | 134 | 1 | 14% | 7% | -30% | -75% | 9 min |
 | Polish Ekstraklasa Game | ✘ | 133 | 0 | 12% | 5% | -100% | -79% | 12 min |
 | Coupe de France Game | ✘ | 133 | 1 | 5% | 4% | -30% | -91% | 64 min |
 | Eredivisie Game | ✔ | 132 | 1 | 10% | 6% | -29% | -83% | 6 min |
 | Chinese Basketball Association Game  | ✘ | 131 | 0 | 10% | 4% | -100% | -83% | 11 min |
 | Liga Leumit Game | ✘ | 130 | 0 | 4% | 2% | -100% | -93% | 15 min |
-| Euroleague Game | ✘ | 127 | 0 | 19% | 6% | -100% | -67% | 13 min |
+| Euroleague Game | ✘ | 128 | 0 | 20% | 6% | -100% | -66% | 13 min |
 | Peru Liga 1 Game | ✘ | 124 | 0 | 15% | 6% | -100% | -75% | 14 min |
 | R6 Game | ✘ | 121 | 1 | 10% | 4% | -23% | -83% | 8 min |
 | SHL Game | ✘ | 121 | 0 | 2% | 2% | -100% | -96% | 6 min |
@@ -416,25 +416,25 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-23 21:49 | EuroCup Basketball Game | U-BT Cluj-Napoca | ✘ | — | — | In play | — |
-| 12-23 21:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-23 21:49 | EuroCup Basketball Game | U-BT Cluj-Napoca | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
+| 12-23 21:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 21:49 | eSoccer Game | Manchester City (Annie) | ✘ | — | — | In play | — |
 | 12-23 21:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-23 21:47 | eSoccer Game | Arsenal (Mia) | ✘ | — | — | In play | — |
+| 12-23 21:47 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 21:47 | Morocco Botola Pro Game | Tie | ✘ | — | — | In play | — |
-| 12-23 21:46 | Italy Serie A2 Game | Real Sebastiani Rieti | ✘ | — | — | In play | — |
-| 12-23 21:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-23 21:43 | eSoccer Game | Chelsea (Francesco) | ✘ | — | — | In play | — |
-| 12-23 21:43 | eSoccer Game | Manchester City (Andres) | ✘ | — | — | In play | — |
-| 12-23 21:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-23 21:42 | eSoccer Game | Paris Saint-Germain (Ryft) | ✘ | — | — | In play | — |
-| 12-23 21:42 | eBasketball Game | Indiana Pacers (Mick) | ✘ | — | — | In play | — |
-| 12-23 21:41 | eSoccer Game | Everton (Ricardo) | ✘ | — | — | In play | — |
-| 12-23 21:39 | eBasketball Game | Dallas Mavericks (Barry) | ✘ | — | — | In play | — |
+| 12-23 21:46 | Italy Serie A2 Game | Real Sebastiani Rieti | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 21:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 21:43 | eSoccer Game | Chelsea (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 21:43 | eSoccer Game | Manchester City (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 21:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 21:42 | eSoccer Game | Paris Saint-Germain (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 21:42 | eBasketball Game | Indiana Pacers (Mick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 21:41 | eSoccer Game | Everton (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-23 21:39 | eBasketball Game | Dallas Mavericks (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 21:35 | Counter-Strike 2 Game | Team VladRagovsky | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 21:34 | BNXT League Game | Limburg United | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 21:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-23 21:32 | EuroCup Basketball Game | Fraport Skyliners | ✘ | — | — | In play | — |
+| 12-23 21:32 | EuroCup Basketball Game | Fraport Skyliners | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 21:31 | eSoccer Game | Leverkusen (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-23 21:31 | Morocco Botola Pro Game | USAT | ✘ | — | — | In play | — |
 | 12-23 21:30 | BNXT League Game | Rotterdam City Basketball | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
