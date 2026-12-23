@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Wed Dec 23 00:45 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Wed Dec 23 00:55 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
 | **20¢+ jump, sell +5¢** | 66608 | 58004 | 8604 (276) | 0 | $338.16 | +0.1% |
-| **20¢+ jump, ride past +5¢** | 40089 | 21763 | 18326 (8263) | 1 | $-12751.01 | -5.0% |
+| **20¢+ jump, ride past +5¢** | 40090 | 21763 | 18327 (8264) | 0 | $-12745.39 | -5.0% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -26,7 +26,7 @@
 | 12-23 00:41 | J20 | HYPE | UP | 42¢ | 0.53 | 0.67 | 1.07 |
 | 12-23 00:41 | J20R | BTC | UP | 37¢ | 0.37 | 0.84 | 4.43 |
 | 12-23 00:41 | J20 | BTC | UP | 37¢ | 0.37 | 0.45 | 0.45 |
-| 12-23 00:41 | J20R | ETH | UP | 40¢ | 0.42 | open |  |
+| 12-23 00:41 | J20R | ETH | UP | 40¢ | 0.42 | yes | 5.62 |
 | 12-23 00:41 | J20 | ETH | UP | 40¢ | 0.43 | 0.86 | 4.03 |
 | 12-23 00:41 | J20 | BNB | UP | 22¢ | 0.59 | 0.84 | 2.23 |
 | 12-23 00:41 | J20R | BNB | UP | 32¢ | 0.37 | 0.53 | 1.25 |
