@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 24, 12:52 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 24, 1:03 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 103104 | 5375 | 26 (0%) | 1.1% | -$442.25 (-55%) | Hold to the end: -$442.25 (-55%) |
+| 103112 | 5375 | 26 (0%) | 1.1% | -$442.25 (-55%) | Hold to the end: -$442.25 (-55%) |
 
 *In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5375 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 97705 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 97713 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 51639 | 59 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 51647 | 59 | 2% | 1% | -89% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 5126 | 15 | 6% | 3% | -73% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2401 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -416,16 +416,24 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-24 19:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 19:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 19:51 | eSoccer Game | England (Moana) | ✘ | — | — | In play | — |
-| 12-24 19:50 | eSoccer Game | Brighton (Nazario) | ✘ | — | — | In play | — |
-| 12-24 19:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 19:49 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
+| 12-24 20:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 20:02 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
+| 12-24 20:01 | Egyptian Premier League Game | Tie | ✘ | — | — | In play | — |
+| 12-24 19:59 | Egyptian Premier League Game | Al Ahly (EGY) | ✘ | — | — | In play | — |
+| 12-24 19:59 | Egyptian Premier League Game | Ceramica Cleopatra | ✘ | — | — | In play | — |
+| 12-24 19:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 19:54 | eSoccer Game | Juventus (Echo) | ✘ | — | — | In play | — |
+| 12-24 19:54 | Egyptian Premier League Game | Petrojet | ✘ | — | — | In play | — |
+| 12-24 19:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:51 | eSoccer Game | England (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:50 | eSoccer Game | Brighton (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:49 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 19:48 | Europe Adriatic League 2 Game | KK Mornar Barsko zlato | ✘ | — | — | In play | — |
 | 12-24 19:48 | Men's T20 Cricket Match | Karwan | ✘ | — | — | In play | — |
-| 12-24 19:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 19:48 | eSoccer Game | Arsenal (Thomas) | ✘ | — | — | In play | — |
+| 12-24 19:48 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:48 | eSoccer Game | Arsenal (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 19:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 19:38 | eSoccer Game | Argentina (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 19:38 | eSoccer Game | England (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -438,14 +446,6 @@
 | 12-24 19:31 | eSoccer Game | Brighton (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 19:27 | eSoccer Game | Real Madrid (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 19:27 | eSoccer Game | Arsenal (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:26 | eBasketball Game | Brooklyn Nets (Conor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:23 | eSoccer Game | Nottingham Forest (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:23 | eSoccer Game | Fulham (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:23 | eBasketball Game | New York Knicks (Jalen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:23 | eSoccer Game | France (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:20 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
