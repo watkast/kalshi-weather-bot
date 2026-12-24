@@ -1,20 +1,19 @@
 {
- "saved_at": "2026-12-24T22:49:00+00:00",
+ "saved_at": "2026-12-24T23:04:48+00:00",
  "series": 51,
  "markets_watched": 9,
  "batch_lookup": true,
- "bets": 90642,
+ "bets": 90650,
  "open": 0,
  "coinbase_spot": {
   "ZEC": true,
-  "DOGE": true,
-  "XRP": true,
-  "HYPE": true,
-  "SOL": true,
+  "ETH": true,
+  "BNB": true,
   "NEAR": true,
   "BTC": true,
-  "ETH": true,
-  "BNB": true
+  "SOL": true,
+  "DOGE": true,
+  "HYPE": true
  },
  "errors": []
 }
