@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Wed Dec 23, 7:47 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Wed Dec 23, 7:57 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 89895 | 89806 | 339 (0%) | 1.07% | -$6,091.80 (-56%) | Hold to the close: -$6,091.80 (-56%) |
+| 89899 | 89806 | 339 (0%) | 1.07% | -$6,091.80 (-56%) | Hold to the close: -$6,091.80 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 10. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,10 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/23 7:57:35 PM | USDMXN | UP | 2.4 min | — | — | In play | — |
+| 12/23 7:57:35 PM | AUDUSD | DOWN | 2.4 min | — | — | In play | — |
+| 12/23 7:55:01 PM | GOLD | DOWN | 5.0 min | — | — | In play | — |
+| 12/23 7:52:30 PM | SILVER | DOWN | 7.5 min | — | — | In play | — |
 | 12/23 7:44:43 PM | PALLADIUM | DOWN | 17 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/23 7:44:43 PM | WTI | UP | 17 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/23 7:44:26 PM | XRP | DOWN | 34 sec | +0.168% | 0¢ | ❌ Lost | $0.00 |
@@ -216,10 +220,6 @@
 | 12/23 7:29:00 PM | GOLD | DOWN | 59 sec | — | 1¢ | ❌ Lost | -$0.15 |
 | 12/23 7:28:44 PM | ZEC | UP | 75 sec | -0.263% | 1¢ | ❌ Lost | -$0.15 |
 | 12/23 7:28:28 PM | BTC | UP | 1.5 min | -0.139% | 1¢ | ❌ Lost | -$0.15 |
-| 12/23 7:28:28 PM | USDMXN | DOWN | 1.5 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/23 7:27:39 PM | NATGAS | DOWN | 2.3 min | — | 5¢ | ❌ Lost | -$0.15 |
-| 12/23 7:26:45 PM | NEAR | UP | 3.2 min | -0.434% | 1¢ | ❌ Lost | -$0.15 |
-| 12/23 7:26:29 PM | SOL | UP | 3.5 min | -0.288% | 4¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
