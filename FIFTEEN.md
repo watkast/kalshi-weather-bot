@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Thu Dec 24, 5:01 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Thu Dec 24, 5:12 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 90250 | 90161 | 340 (0%) | 1.07% | -$6,117.10 (-56%) | Hold to the close: -$6,117.10 (-56%) |
+| 90254 | 90161 | 340 (0%) | 1.07% | -$6,117.10 (-56%) | Hold to the close: -$6,117.10 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 10. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,10 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/24 5:12:13 AM | NEAR | UP | 2.8 min | -0.692% | — | In play | — |
+| 12/24 5:12:13 AM | PLATINUM | UP | 2.8 min | — | — | In play | — |
+| 12/24 5:12:13 AM | USDMXN | UP | 2.8 min | — | — | In play | — |
+| 12/24 5:08:54 AM | USDCAD | DOWN | 6.1 min | — | — | In play | — |
 | 12/24 4:59:48 AM | BRENT | DOWN | 11 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/24 4:59:48 AM | GBPUSD | UP | 11 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/24 4:59:48 AM | USDJPY | DOWN | 11 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -216,10 +220,6 @@
 | 12/24 4:44:55 AM | NEAR | DOWN | 5 sec | +0.027% | 0¢ | ❌ Lost | $0.00 |
 | 12/24 4:44:39 AM | HYPE | UP | 21 sec | -0.051% | 0¢ | ❌ Lost | -$0.15 |
 | 12/24 4:44:39 AM | USDJPY | UP | 21 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/24 4:44:39 AM | WTI | UP | 21 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/24 4:44:23 AM | DOGE | UP | 37 sec | -0.066% | 0¢ | ❌ Lost | $0.00 |
-| 12/24 4:44:06 AM | SOL | UP | 53 sec | -0.091% | 1¢ | ❌ Lost | -$0.15 |
-| 12/24 4:44:06 AM | USDMXN | UP | 53 sec | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
