@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 24, 1:56 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 24, 2:07 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 103158 | 5375 | 26 (0%) | 1.1% | -$442.25 (-55%) | Hold to the end: -$442.25 (-55%) |
+| 103168 | 5375 | 26 (0%) | 1.1% | -$442.25 (-55%) | Hold to the end: -$442.25 (-55%) |
 
-*In play right now: 19. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5375 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 97764 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 97766 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 51684 | 60 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 51686 | 60 | 2% | 1% | -89% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 5130 | 15 | 6% | 3% | -73% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2401 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -416,9 +416,19 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-24 21:06 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 21:05 | eSoccer Game | Manchester City (SilentShooter) | ✘ | — | — | In play | — |
+| 12-24 21:02 | eSoccer Game | Argentina (Kitana) | ✘ | — | — | In play | — |
+| 12-24 21:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 21:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 21:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 21:01 | eSoccer Game | Sunderland (Andres) | ✘ | — | — | In play | — |
+| 12-24 21:01 | eSoccer Game | Crystal Palace (Ricardo) | ✘ | — | — | In play | — |
+| 12-24 20:58 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 20:58 | eSoccer Game | Spain (Adri) | ✘ | — | — | In play | — |
 | 12-24 20:55 | Dota 2 Game | Recrent Club | ✘ | — | — | In play | — |
-| 12-24 20:55 | eSoccer Game | Benfica (Echo) | ✘ | — | — | In play | — |
-| 12-24 20:55 | eSoccer Game | Leverkusen (Ryft) | ✘ | — | — | In play | — |
+| 12-24 20:55 | eSoccer Game | Benfica (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 20:55 | eSoccer Game | Leverkusen (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 20:49 | eBasketball Game | New Orleans Pelicans (Tatum) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 20:48 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 20:48 | eFootball Game | Atlanta (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -436,16 +446,6 @@
 | 12-24 20:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 20:33 | eSoccer Game | France (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 20:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:31 | eSoccer Game | Spain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:31 | eSoccer Game | Everton (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:30 | eSoccer Game | Chelsea (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:29 | eFootball Game | Green Bay (Sheerpy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:25 | Dota 2 Game | Troll Division | ✘ | — | — | In play | — |
-| 12-24 20:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:21 | eSoccer Game | FC Bayern (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:21 | eBasketball Game | New York Knicks (Bryce) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
