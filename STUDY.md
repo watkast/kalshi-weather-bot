@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 24, 10:53 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 24, 11:04 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 103005 | 5375 | 26 (0%) | 1.1% | -$442.25 (-55%) | Hold to the end: -$442.25 (-55%) |
+| 103012 | 5375 | 26 (0%) | 1.1% | -$442.25 (-55%) | Hold to the end: -$442.25 (-55%) |
 
-*In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5375 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 97610 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 97616 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 51565 | 59 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 51571 | 59 | 2% | 1% | -89% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 5118 | 15 | 6% | 3% | -73% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2401 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -416,13 +416,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-24 17:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 17:51 | eSoccer Game | Werder Bremen (Echo) | ✘ | — | — | In play | — |
+| 12-24 18:03 | eBasketball Game | New Orleans Pelicans (Jalen) | ✘ | — | — | In play | — |
+| 12-24 18:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 18:01 | eSoccer Game | Everton (Thomas) | ✘ | — | — | In play | — |
+| 12-24 18:01 | eSoccer Game | Chelsea (Kroupi) | ✘ | — | — | In play | — |
+| 12-24 18:00 | eSoccer Game | Nottingham Forest (Andres) | ✘ | — | — | In play | — |
+| 12-24 17:57 | eBasketball Game | Denver Nuggets (Conor) | ✘ | — | — | In play | — |
+| 12-24 17:54 | ITF Men's Singles Match | Tomasz Berkieta | ✘ | — | — | In play | — |
+| 12-24 17:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 17:51 | eSoccer Game | Werder Bremen (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 17:49 | ITF Men's Singles Match | Nazim Makhlouf | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 17:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 17:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 17:46 | eSoccer Game | Manchester Utd (Francesco) | ✘ | — | — | In play | — |
-| 12-24 17:46 | eSoccer Game | Sunderland (Ricardo) | ✘ | — | — | In play | — |
+| 12-24 17:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 17:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 17:46 | eSoccer Game | Manchester Utd (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 17:46 | eSoccer Game | Sunderland (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 17:41 | Counter-Strike 2 Game | Team Shadowkek | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 17:39 | eSoccer Game | Freiburg (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 17:36 | eSoccer Game | Frankfurt (Ryft) | ✘ | — | 27¢ | ❌ Lost | -$0.15 |
@@ -439,13 +446,6 @@
 | 12-24 17:35 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 15:13 | eSoccer Game | Strasbourg (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 15:13 | eSoccer Game | OGC Nice (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 15:12 | Dota 2 Game | ggsel | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-24 15:11 | eSoccer Game | Manchester Utd (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 15:11 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 15:11 | eSoccer Game | Manchester City (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 15:11 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 15:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 15:09 | eSoccer Game | Paris Saint-Germain (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
