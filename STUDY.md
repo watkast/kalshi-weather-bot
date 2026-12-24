@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 23, 10:21 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 23, 10:32 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 102493 | 5371 | 26 (0%) | 1.1% | -$441.65 (-55%) | Hold to the end: -$441.65 (-55%) |
+| 102505 | 5371 | 26 (0%) | 1.1% | -$441.65 (-55%) | Hold to the end: -$441.65 (-55%) |
 
-*In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5371 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 97102 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 97107 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 51182 | 58 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 51186 | 58 | 2% | 1% | -89% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 5082 | 15 | 6% | 3% | -72% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2398 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -213,7 +213,7 @@
 | Hungarian NB I Game | ✘ | 88 | 0 | 12% | 6% | -100% | -78% | 9 min |
 | Egyptian Premier League Game | ✘ | 87 | 0 | 18% | 10% | -100% | -68% | 6 min |
 | Spanish Liga F Game | ✘ | 86 | 0 | 13% | 7% | -100% | -78% | 14 min |
-| Mexican Pacific League | ✘ | 84 | 0 | 0% | 0% | -100% | -100% | 3 min |
+| Mexican Pacific League | ✘ | 85 | 0 | 0% | 0% | -100% | -100% | 3 min |
 | Adriatic ABA Game | ✘ | 83 | 1 | 10% | 4% | +12% | -83% | 9 min |
 | Swiss Super League Game | ✘ | 83 | 1 | 8% | 4% | +12% | -85% | 8 min |
 | Croatia HNL Game | ✘ | 82 | 1 | 10% | 4% | +14% | -83% | 16 min |
@@ -416,16 +416,28 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-24 05:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 05:18 | eSoccer Game | Spurs (Skillz) | ✘ | — | — | In play | — |
+| 12-24 05:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 05:29 | eSoccer Game | Nottingham Forest (Skillz) | ✘ | — | — | In play | — |
+| 12-24 05:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 05:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 05:29 | eFootball Game | Houston (Speed) | ✘ | — | — | In play | — |
+| 12-24 05:29 | eSoccer Game | Valencia CF (Rendeto) | ✘ | — | — | In play | — |
+| 12-24 05:29 | eSoccer Game | England (Mei) | ✘ | — | — | In play | — |
+| 12-24 05:28 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 05:27 | eSoccer Game | Real Sociedad (Ousmane) | ✘ | — | — | In play | — |
+| 12-24 05:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 05:26 | eSoccer Game | United States (Mia) | ✘ | — | — | In play | — |
+| 12-24 05:24 | Mexican Pacific League | Mayos de Navojoa | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 05:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 05:18 | eSoccer Game | Spurs (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 05:17 | Mexican Pacific League | Aguilas de Mexicali | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 05:17 | eBasketball Game | Denver Nuggets (Ray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 05:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 05:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 05:15 | eBasketball Game | New Orleans Pelicans (IceKimi) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-24 05:15 | Mexican Pacific League | Jaguares de Nayarit | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 05:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 05:14 | eSoccer Game | Freiburg (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 05:14 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
+| 12-24 05:14 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 05:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 05:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 05:11 | eSoccer Game | United States (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -434,18 +446,6 @@
 | 12-24 05:04 | eSoccer Game | Nottingham Forest (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 05:04 | Women's T20 Match | Wolf Wonders | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 05:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 05:01 | College Football Game | Liberty | ✔ | 8:24 - 4th · LIB 10 - UNM 27 | — | In play | — |
-| 12-24 05:00 | eSoccer Game | Frankfurt (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 05:00 | eSoccer Game | RB Leipzig (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 05:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 04:59 | Mexican Pacific League | Caneros de los Mochis | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 04:59 | eSoccer Game | England (Mei) | ✘ | — | 9¢ | ❌ Lost | -$0.15 |
-| 12-24 04:58 | eSoccer Game | Tie | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
-| 12-24 04:58 | eSoccer Game | Stuttgart (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 04:57 | NBA Game | Los Angeles L | ✔ | 47.9 - 3rd · DEN 105 - LAL 80 | — | In play | — |
-| 12-24 04:57 | eSoccer Game | Spain (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 04:56 | Women's T20 Match | Firebirds | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 04:56 | eFootball Game | Houston (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
