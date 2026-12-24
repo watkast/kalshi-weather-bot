@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 24, 12:30 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 24, 12:41 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 103084 | 5375 | 26 (0%) | 1.1% | -$442.25 (-55%) | Hold to the end: -$442.25 (-55%) |
+| 103094 | 5375 | 26 (0%) | 1.1% | -$442.25 (-55%) | Hold to the end: -$442.25 (-55%) |
 
-*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5375 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 97682 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 97694 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,9 +92,9 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 51619 | 59 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 51629 | 59 | 2% | 1% | -89% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| eBasketball Game | ✘ | 5124 | 15 | 6% | 3% | -73% | -88% | 3 min |
+| eBasketball Game | ✘ | 5126 | 15 | 6% | 3% | -73% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2401 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
@@ -416,18 +416,28 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-24 19:27 | eSoccer Game | Real Madrid (Ryft) | ✘ | — | — | In play | — |
-| 12-24 19:27 | eSoccer Game | Arsenal (Echo) | ✘ | — | — | In play | — |
-| 12-24 19:26 | eBasketball Game | Brooklyn Nets (Conor) | ✘ | — | — | In play | — |
-| 12-24 19:24 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 19:23 | eSoccer Game | Nottingham Forest (Ricardo) | ✘ | — | — | In play | — |
-| 12-24 19:23 | eSoccer Game | Fulham (Thomas) | ✘ | — | — | In play | — |
-| 12-24 19:23 | eBasketball Game | New York Knicks (Jalen) | ✘ | — | — | In play | — |
-| 12-24 19:23 | eSoccer Game | France (Maddy) | ✘ | — | — | In play | — |
-| 12-24 19:21 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 19:20 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
-| 12-24 19:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 19:16 | eSoccer Game | Brighton (Nazario) | ✘ | — | — | In play | — |
+| 12-24 19:39 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 19:38 | eSoccer Game | Argentina (Kitana) | ✘ | — | — | In play | — |
+| 12-24 19:38 | eSoccer Game | England (Moana) | ✘ | — | — | In play | — |
+| 12-24 19:38 | eSoccer Game | Slavia Praha (Ryft) | ✘ | — | — | In play | — |
+| 12-24 19:37 | eSoccer Game | Nottingham Forest (Ricardo) | ✘ | — | — | In play | — |
+| 12-24 19:37 | eSoccer Game | Arsenal (Leo) | ✘ | — | — | In play | — |
+| 12-24 19:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 19:35 | eSoccer Game | Portugal (Kate) | ✘ | — | — | In play | — |
+| 12-24 19:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 19:31 | eSoccer Game | Brighton (Andres) | ✘ | — | — | In play | — |
+| 12-24 19:27 | eSoccer Game | Real Madrid (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:27 | eSoccer Game | Arsenal (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:26 | eBasketball Game | Brooklyn Nets (Conor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:23 | eSoccer Game | Nottingham Forest (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:23 | eSoccer Game | Fulham (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:23 | eBasketball Game | New York Knicks (Jalen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:23 | eSoccer Game | France (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:20 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:16 | eSoccer Game | Brighton (Nazario) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-24 19:15 | KHL Game | Shanghai Dragons | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-24 19:15 | eFootball Game | Chicago (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 19:11 | eSoccer Game | France (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -436,16 +446,6 @@
 | 12-24 19:10 | KHL Game | Lokomotiv Yaroslavl | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 19:09 | eSoccer Game | Slavia Praha (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 19:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:07 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:07 | eSoccer Game | Aston Villa (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:07 | eSoccer Game | Tie | ✘ | — | 9¢ | ❌ Lost | -$0.15 |
-| 12-24 19:07 | eSoccer Game | Brighton (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:06 | Europe Adriatic League 2 Game | KK Basket Zivinice | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
-| 12-24 19:06 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:01 | Dota 2 Game | Legends Gaming | ✘ | — | — | In play | — |
-| 12-24 18:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 18:58 | eBasketball Game | Brooklyn Nets (Conor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 18:58 | eSoccer Game | Manchester Utd (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
