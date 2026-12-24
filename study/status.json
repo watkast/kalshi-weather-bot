@@ -1,19 +1,18 @@
 {
- "saved_at": "2026-12-24T02:20:40+00:00",
+ "saved_at": "2026-12-24T02:31:22+00:00",
  "series_watched": 441,
- "markets_in_or_near_play": 126,
+ "markets_in_or_near_play": 123,
  "batch_lookup": true,
  "espn_games_linked": 16,
  "espn_check": {
-  "at": "2026-12-24T01:50:08+00:00",
-  "started_games": 17,
+  "at": "2026-12-24T02:22:52+00:00",
+  "started_games": 16,
   "matched": 15,
   "unmatched_sample": [
-   "KXNCAAMBGAME-26DEC23IDHOASU",
-   "KXNCAAMBGAME-26DEC23SELADAY"
+   "KXNCAAMBGAME-26DEC23IDHOASU"
   ]
  },
- "bets": 102329,
- "open": 27,
+ "bets": 102343,
+ "open": 31,
  "errors": []
 }
