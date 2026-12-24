@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Wed Dec 23, 11:05 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Thu Dec 24, 2:02 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -16,7 +16,7 @@
 |---|---|---|---|---|---|---|
 | Volatility model ≥ 5%, hold to the close | 6313 finished bets | 1% | $186.40 | +27% | +2.95¢ | $81.05 / $105.35 |
 
-*Expect about **73 buys a day** (~$10.89/day at risk); max loss per buy **15¢**.*
+*Expect about **73 buys a day** (~$10.88/day at risk); max loss per buy **15¢**.*
 
 <details><summary>Runner-up rules</summary>
 
@@ -34,7 +34,7 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 90099 | 90010 | 340 (0%) | 1.07% | -$6,099.70 (-56%) | Hold to the close: -$6,099.70 (-56%) |
+| 90100 | 90011 | 340 (0%) | 1.07% | -$6,099.85 (-56%) | Hold to the close: -$6,099.85 (-56%) |
 
 *In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
 
@@ -84,9 +84,9 @@
 | Market type | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Crypto | 52479 | 5% | 3% | 2% | 1% | 1% | 1% |
-| Commodities | 21449 | 4% | 2% | 2% | 1% | 0% | 0% |
+| Commodities | 21450 | 4% | 2% | 2% | 1% | 0% | 0% |
 | Financials | 16082 | 3% | 2% | 1% | 1% | 0% | 0% |
-| **All** | 90010 | 4% | 3% | 2% | 1% | 1% | 0% |
+| **All** | 90011 | 4% | 3% | 2% | 1% | 1% | 0% |
 
 ## Exit strategies
 
@@ -94,13 +94,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return | Typical wait |
 |---|---|---|---|---|---|
-| Hold to the close | 340 | 0% | -$6,099.70 | -56% | — |
-| Sell at 2¢ | 3832 | 4% | -$9,457.38 | -87% | 47 sec |
-| Sell at 3¢ | 2563 | 3% | -$9,454.13 | -87% | 49 sec |
-| Sell at 5¢ | 1703 | 2% | -$9,318.75 | -86% | 63 sec |
-| Sell at 10¢ | 1016 | 1% | -$8,968.74 | -83% | 65 sec |
-| Sell at 25¢ | 553 | 1% | -$8,273.27 | -76% | 80 sec |
-| Sell at 50¢ | 352 | 0% | -$7,461.70 | -69% | 1.6 min |
+| Hold to the close | 340 | 0% | -$6,099.85 | -56% | — |
+| Sell at 2¢ | 3832 | 4% | -$9,457.53 | -87% | 47 sec |
+| Sell at 3¢ | 2563 | 3% | -$9,454.28 | -87% | 49 sec |
+| Sell at 5¢ | 1703 | 2% | -$9,318.90 | -86% | 63 sec |
+| Sell at 10¢ | 1016 | 1% | -$8,968.89 | -83% | 65 sec |
+| Sell at 25¢ | 553 | 1% | -$8,273.42 | -76% | 80 sec |
+| Sell at 50¢ | 352 | 0% | -$7,461.85 | -69% | 1.6 min |
 
 ![Exit strategies](fifteen/charts/exits.png)
 
@@ -110,7 +110,7 @@
 |---|---|---|---|---|---|---|---|
 | Over 10 min | 15 | 0 | 27% | 20% | -100% | -54% | -31% |
 | 5–10 min | 5145 | 21 | 10% | 4% | -61% | -82% | -83% |
-| 2–5 min | 29449 | 151 | 8% | 3% | -49% | -85% | -85% |
+| 2–5 min | 29450 | 151 | 8% | 3% | -49% | -85% | -85% |
 | 1–2 min | 21889 | 80 | 3% | 2% | -59% | -91% | -91% |
 | Under 1 min | 33512 | 88 | 1% | 0% | -62% | -87% | -87% |
 
@@ -130,7 +130,7 @@
 | GOLD | 3101 | 10 | 6% | 2% | -60% | -83% | -84% |
 | WTI | 3097 | 11 | 4% | 1% | -55% | -78% | -80% |
 | SILVER | 3033 | 12 | 5% | 2% | -52% | -84% | -84% |
-| PLATINUM | 2765 | 5 | 3% | 2% | -83% | -95% | -94% |
+| PLATINUM | 2766 | 5 | 3% | 2% | -83% | -95% | -94% |
 | EURUSD | 2711 | 11 | 3% | 1% | -62% | -92% | -91% |
 | GBPUSD | 2678 | 10 | 3% | 1% | -65% | -95% | -95% |
 | COPPER | 2616 | 7 | 2% | 1% | -75% | -82% | -82% |
@@ -152,7 +152,7 @@
 | Side | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ | Sell@3¢ |
 |---|---|---|---|---|---|---|---|
 | UP (bought YES) | 45487 | 185 | 4% | 2% | -53% | -88% | -87% |
-| DOWN (bought NO) | 44523 | 155 | 4% | 2% | -60% | -87% | -87% |
+| DOWN (bought NO) | 44524 | 155 | 4% | 2% | -60% | -87% | -87% |
 
 ## By how far price had to move (crypto)
 
@@ -173,7 +173,7 @@
 | Night (12–6am MT) | 22513 | 65 | 4% | 2% | -67% | -88% | -88% |
 | Morning (6am–12pm) | 21005 | 99 | 5% | 2% | -46% | -86% | -86% |
 | Afternoon (12–6pm) | 21790 | 106 | 4% | 2% | -42% | -84% | -84% |
-| Evening (6pm–12am) | 24702 | 70 | 4% | 2% | -67% | -89% | -89% |
+| Evening (6pm–12am) | 24703 | 70 | 4% | 2% | -67% | -89% | -89% |
 
 ## Speed & liquidity
 
@@ -190,6 +190,7 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/23 11:10:29 PM | PLATINUM | DOWN | 4.5 min | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/23 10:59:47 PM | AUDUSD | UP | 13 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/23 10:59:45 PM | COPPER | DOWN | 15 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/23 10:59:43 PM | NATGAS | UP | 17 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -219,7 +220,6 @@
 | 12/23 10:43:30 PM | BNB | DOWN | 89 sec | +0.068% | 1¢ | ❌ Lost | -$0.15 |
 | 12/23 10:43:26 PM | SILVER | UP | 1.6 min | — | 0¢ | ❌ Lost | $0.00 |
 | 12/23 10:43:04 PM | USDCAD | DOWN | 1.9 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/23 10:42:40 PM | XRP | DOWN | 2.3 min | +0.268% | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
