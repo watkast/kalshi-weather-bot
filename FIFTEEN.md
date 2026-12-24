@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Thu Dec 24, 3:47 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Thu Dec 24, 3:57 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 90159 | 90070 | 340 (0%) | 1.07% | -$6,105.70 (-56%) | Hold to the close: -$6,105.70 (-56%) |
+| 90166 | 90070 | 340 (0%) | 1.07% | -$6,105.70 (-56%) | Hold to the close: -$6,105.70 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 13. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,13 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/24 3:57:41 AM | ETH | UP | 2.3 min | -0.205% | — | In play | — |
+| 12/24 3:56:53 AM | BNB | UP | 3.1 min | -0.229% | — | In play | — |
+| 12/24 3:56:37 AM | DOGE | UP | 3.4 min | -0.243% | — | In play | — |
+| 12/24 3:56:37 AM | ZEC | UP | 3.4 min | -0.654% | — | In play | — |
+| 12/24 3:54:42 AM | USDCAD | DOWN | 5.3 min | — | — | In play | — |
+| 12/24 3:54:26 AM | XRP | UP | 5.5 min | -0.355% | — | In play | — |
+| 12/24 3:53:36 AM | EURUSD | UP | 6.4 min | — | — | In play | — |
 | 12/24 3:44:46 AM | HYPE | UP | 14 sec | -0.078% | 0¢ | ❌ Lost | $0.00 |
 | 12/24 3:44:46 AM | NATGAS | UP | 14 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/24 3:44:46 AM | PALLADIUM | DOWN | 14 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -213,13 +220,6 @@
 | 12/24 3:43:04 AM | USDMXN | UP | 1.9 min | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/24 3:42:32 AM | DOGE | UP | 2.5 min | -0.248% | 0¢ | ❌ Lost | $0.00 |
 | 12/24 3:42:16 AM | COPPER | DOWN | 2.7 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/24 3:40:21 AM | EURUSD | DOWN | 4.7 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/24 3:29:42 AM | COPPER | UP | 17 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/24 3:29:42 AM | DOGE | UP | 17 sec | -0.058% | 0¢ | ❌ Lost | $0.00 |
-| 12/24 3:29:42 AM | NEAR | UP | 17 sec | -0.110% | 0¢ | ❌ Lost | $0.00 |
-| 12/24 3:29:42 AM | XRP | UP | 17 sec | -0.076% | 0¢ | ❌ Lost | $0.00 |
-| 12/24 3:29:42 AM | ZEC | UP | 17 sec | -0.190% | 0¢ | ❌ Lost | $0.00 |
-| 12/24 3:29:26 AM | BTC | DOWN | 34 sec | +0.052% | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
