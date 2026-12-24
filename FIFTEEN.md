@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Thu Dec 24, 2:31 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Thu Dec 24, 2:42 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -16,7 +16,7 @@
 |---|---|---|---|---|---|---|
 | Volatility model ≥ 5%, hold to the close | 6333 finished bets | 1% | $184.45 | +27% | +2.91¢ | $80.00 / $104.45 |
 
-*Expect about **72 buys a day** (~$10.85/day at risk); max loss per buy **15¢**.*
+*Expect about **72 buys a day** (~$10.84/day at risk); max loss per buy **15¢**.*
 
 <details><summary>Runner-up rules</summary>
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 90700 | 90611 | 341 (0%) | 1.07% | -$6,156.05 (-56%) | Hold to the close: -$6,156.05 (-56%) |
+| 90701 | 90611 | 341 (0%) | 1.07% | -$6,156.05 (-56%) | Hold to the close: -$6,156.05 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 7. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,7 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/24 2:40:35 PM | XRP | UP | 4.4 min | -0.463% | — | In play | — |
 | 12/24 2:29:49 PM | EURUSD | UP | 11 sec | — | 0¢ | ✅ Won | $13.85 |
 | 12/24 2:29:49 PM | WTI | UP | 11 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/24 2:29:49 PM | ZEC | DOWN | 11 sec | -0.042% | 0¢ | ❌ Lost | $0.00 |
@@ -219,7 +220,6 @@
 | 12/24 1:59:32 PM | GBPUSD | DOWN | 28 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/24 1:59:16 PM | NEAR | DOWN | 44 sec | +0.105% | 1¢ | ❌ Lost | -$0.15 |
 | 12/24 1:59:16 PM | WTI | DOWN | 44 sec | — | 1¢ | ❌ Lost | -$0.15 |
-| 12/24 1:58:36 PM | EURUSD | DOWN | 84 sec | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
