@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 24, 2:07 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 24, 2:18 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 103168 | 5375 | 26 (0%) | 1.1% | -$442.25 (-55%) | Hold to the end: -$442.25 (-55%) |
+| 103179 | 5375 | 26 (0%) | 1.1% | -$442.25 (-55%) | Hold to the end: -$442.25 (-55%) |
 
 *In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5375 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 97766 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 97777 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 51686 | 60 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 51696 | 60 | 2% | 1% | -89% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 5130 | 15 | 6% | 3% | -73% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2401 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -104,7 +104,7 @@
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 813 | 5 | 11% | 5% | -43% | -80% | 23 min |
-| Dota 2 Game | ✘ | 640 | 1 | 2% | 1% | -85% | -96% | 31 min |
+| Dota 2 Game | ✘ | 641 | 1 | 2% | 1% | -85% | -96% | 31 min |
 | Darts Match | ✘ | 616 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 616 | 3 | 6% | 3% | -55% | -90% | 8 min |
 | Men's T20 Cricket Match | ✘ | 580 | 2 | 14% | 6% | -68% | -76% | 27 min |
@@ -416,16 +416,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-24 21:06 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 21:05 | eSoccer Game | Manchester City (SilentShooter) | ✘ | — | — | In play | — |
-| 12-24 21:02 | eSoccer Game | Argentina (Kitana) | ✘ | — | — | In play | — |
-| 12-24 21:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 21:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 21:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 21:01 | eSoccer Game | Sunderland (Andres) | ✘ | — | — | In play | — |
-| 12-24 21:01 | eSoccer Game | Crystal Palace (Ricardo) | ✘ | — | — | In play | — |
-| 12-24 20:58 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 20:58 | eSoccer Game | Spain (Adri) | ✘ | — | — | In play | — |
+| 12-24 21:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 21:15 | eBasketball Game | Denver Nuggets (Dirk) | ✘ | — | — | In play | — |
+| 12-24 21:14 | eFootball Game | Tampa Bay (Knox) | ✘ | — | — | In play | — |
+| 12-24 21:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 21:14 | eSoccer Game | Crystal Palace (Thomas) | ✘ | — | — | In play | — |
+| 12-24 21:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 21:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 21:14 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
+| 12-24 21:14 | eSoccer Game | Chelsea (Nazario) | ✘ | — | — | In play | — |
+| 12-24 21:13 | eSoccer Game | England (Moana) | ✘ | — | — | In play | — |
+| 12-24 21:09 | eBasketball Game | New Orleans Pelicans (Tim) | ✘ | — | — | In play | — |
+| 12-24 21:06 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 21:05 | eSoccer Game | Manchester City (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 21:02 | eSoccer Game | Argentina (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 21:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 21:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 21:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 21:01 | eSoccer Game | Sunderland (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 21:01 | eSoccer Game | Crystal Palace (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 20:58 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 20:58 | eSoccer Game | Spain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 20:55 | Dota 2 Game | Recrent Club | ✘ | — | — | In play | — |
 | 12-24 20:55 | eSoccer Game | Benfica (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 20:55 | eSoccer Game | Leverkusen (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -435,17 +446,6 @@
 | 12-24 20:47 | eBasketball Game | Dallas Mavericks (Jalen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 20:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 20:47 | eSoccer Game | France (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:47 | eSoccer Game | Crystal Palace (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:46 | eSoccer Game | Everton (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:43 | eSoccer Game | United States (Rose) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-24 20:42 | Dota 2 Game | CyberHero | ✘ | — | — | In play | — |
-| 12-24 20:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:35 | eSoccer Game | Paris Saint-Germain (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:33 | eSoccer Game | France (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 20:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
