@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 24, 3:50 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 24, 4:00 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 102741 | 5375 | 26 (0%) | 1.1% | -$442.25 (-55%) | Hold to the end: -$442.25 (-55%) |
+| 102749 | 5375 | 26 (0%) | 1.1% | -$442.25 (-55%) | Hold to the end: -$442.25 (-55%) |
 
-*In play right now: 34. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5375 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 97332 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 97345 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 51364 | 58 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 51376 | 58 | 2% | 1% | -89% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 5100 | 15 | 6% | 3% | -73% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2398 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -117,7 +117,7 @@
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | Valorant game winner | ✘ | 337 | 0 | 6% | 5% | -100% | -90% | 25 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
-| ITF Men's Singles Match | ✘ | 311 | 0 | 14% | 5% | -100% | -75% | 7 min |
+| ITF Men's Singles Match | ✘ | 312 | 0 | 14% | 5% | -100% | -76% | 7 min |
 | EFL Championship Game | ✔ | 271 | 1 | 10% | 6% | -66% | -83% | 8 min |
 | Major League Soccer Game | partly | 256 | 1 | 10% | 5% | -64% | -82% | 8 min |
 | English National League Game | ✘ | 245 | 1 | 7% | 5% | -62% | -87% | 10 min |
@@ -416,20 +416,28 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-24 10:59 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 10:58 | eSoccer Game | Crystal Palace (Elmatador) | ✘ | — | — | In play | — |
+| 12-24 10:56 | Men's ODI Cricket Match | Assam | ✘ | — | — | In play | — |
+| 12-24 10:55 | eBasketball Game | New York Knicks (Jimmy) | ✘ | — | — | In play | — |
+| 12-24 10:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 10:54 | eSoccer Game | Portugal (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 10:54 | eSoccer Game | Argentina (July) | ✘ | — | — | In play | — |
+| 12-24 10:53 | eSoccer Game | Spain (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 10:49 | eBasketball Game | Brooklyn Nets (Walt) | ✘ | — | — | In play | — |
-| 12-24 10:49 | ITF Men's Singles Match | Matteo Mura | ✘ | — | — | In play | — |
-| 12-24 10:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 10:44 | eSoccer Game | Frankfurt (Endrick) | ✘ | — | — | In play | — |
-| 12-24 10:44 | eSoccer Game | Mönchengladbach (Vini) | ✘ | — | — | In play | — |
-| 12-24 10:44 | eSoccer Game | Chelsea (Elmatador) | ✘ | — | — | In play | — |
-| 12-24 10:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 10:49 | ITF Men's Singles Match | Matteo Mura | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 10:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 10:44 | eSoccer Game | Frankfurt (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 10:44 | eSoccer Game | Mönchengladbach (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 10:44 | eSoccer Game | Chelsea (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 10:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 10:42 | eFootball Game | Pittsburgh (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 10:42 | eSoccer Game | Argentina (July) | ✘ | — | — | In play | — |
-| 12-24 10:41 | eSoccer Game | Portugal (Lexi) | ✘ | — | — | In play | — |
-| 12-24 10:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 10:42 | eSoccer Game | Argentina (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 10:41 | eSoccer Game | Portugal (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 10:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 10:41 | Men's ODI Cricket Match | Pondicherry | ✘ | — | — | In play | — |
-| 12-24 10:40 | eSoccer Game | Stuttgart (Castle) | ✘ | — | — | In play | — |
-| 12-24 10:40 | eSoccer Game | United States (Alicia) | ✘ | — | — | In play | — |
+| 12-24 10:40 | eSoccer Game | Stuttgart (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 10:40 | eSoccer Game | United States (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 10:35 | Men's ODI Cricket Match | Arunachal Pradesh | ✘ | — | — | In play | — |
 | 12-24 10:33 | eSoccer Game | Manchester Utd (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 10:33 | eSoccer Game | Everton (Strudl) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -438,14 +446,6 @@
 | 12-24 10:29 | eSoccer Game | Benfica (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 10:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 10:29 | eBasketball Game | Dallas Mavericks (Larry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 10:29 | eSoccer Game | Leverkusen (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 10:23 | ITF Men's Singles Match | Alexander Wagner | ✘ | — | — | In play | — |
-| 12-24 10:18 | eSoccer Game | Crystal Palace (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 10:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 10:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 10:15 | eSoccer Game | Manchester City (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 10:14 | eSoccer Game | FC Bayern (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 10:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
