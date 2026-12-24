@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 23, 11:25 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 23, 11:35 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 102546 | 5375 | 26 (0%) | 1.1% | -$442.25 (-55%) | Hold to the end: -$442.25 (-55%) |
+| 102557 | 5375 | 26 (0%) | 1.1% | -$442.25 (-55%) | Hold to the end: -$442.25 (-55%) |
 
-*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5375 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 97145 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 97157 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 51216 | 58 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 51226 | 58 | 2% | 1% | -89% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 5086 | 15 | 6% | 3% | -72% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2398 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -100,7 +100,7 @@
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Men's College Basketball Game | partly | 1758 | 6 | 19% | 9% | -68% | -66% | 25 min |
 | Women's College Basketball Game | partly | 1623 | 7 | 15% | 6% | -60% | -74% | 30 min |
-| eFootball Game | ✘ | 1585 | 5 | 3% | 2% | -71% | -95% | 2 min |
+| eFootball Game | ✘ | 1586 | 5 | 3% | 2% | -71% | -95% | 2 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 813 | 5 | 11% | 5% | -43% | -80% | 23 min |
@@ -113,7 +113,7 @@
 | NBA Game | partly | 421 | 0 | 19% | 7% | -100% | -67% | 10 min |
 | AHL Game | ✘ | 420 | 0 | 4% | 2% | -100% | -93% | 6 min |
 | College Hockey Game | ✘ | 368 | 0 | 1% | 0% | -100% | -99% | 18 min |
-| ITF Women's Singles Match | ✘ | 348 | 2 | 15% | 7% | -46% | -74% | 8 min |
+| ITF Women's Singles Match | ✘ | 349 | 2 | 15% | 7% | -47% | -74% | 8 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | Valorant game winner | ✘ | 337 | 0 | 6% | 5% | -100% | -90% | 25 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
@@ -416,18 +416,29 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-24 06:23 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 06:22 | eSoccer Game | Toulouse FC (Mordor) | ✘ | — | — | In play | — |
-| 12-24 06:20 | ITF Women's Singles Match | Ikumi Yamazaki | ✘ | — | — | In play | — |
-| 12-24 06:17 | eSoccer Game | CA Osasuna (Bradley) | ✘ | — | — | In play | — |
-| 12-24 06:17 | eSoccer Game | RC Celta (Hector) | ✘ | — | — | In play | — |
-| 12-24 06:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 06:16 | eSoccer Game | Chelsea (Lexi) | ✘ | — | — | In play | — |
-| 12-24 06:16 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | — | In play | — |
-| 12-24 06:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 06:15 | eSoccer Game | Spurs (July) | ✘ | — | — | In play | — |
+| 12-24 06:32 | eSoccer Game | Everton (Lucy) | ✘ | — | — | In play | — |
+| 12-24 06:32 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | — | In play | — |
+| 12-24 06:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 06:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 06:31 | eSoccer Game | Girona (Castle) | ✘ | — | — | In play | — |
+| 12-24 06:31 | eSoccer Game | RC Celta (Hector) | ✘ | — | — | In play | — |
+| 12-24 06:31 | eSoccer Game | Rennes (Strudl) | ✘ | — | — | In play | — |
+| 12-24 06:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 06:29 | eSoccer Game | Getafe CF (Vini) | ✘ | — | — | In play | — |
+| 12-24 06:28 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | — | In play | — |
+| 12-24 06:25 | eFootball Game | Baltimore (Fred) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 06:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 06:22 | eSoccer Game | Toulouse FC (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 06:20 | ITF Women's Singles Match | Ikumi Yamazaki | ✘ | — | 7¢ | ❌ Lost | -$0.15 |
+| 12-24 06:17 | eSoccer Game | CA Osasuna (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 06:17 | eSoccer Game | RC Celta (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 06:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 06:16 | eSoccer Game | Chelsea (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 06:16 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 06:16 | eSoccer Game | Tie | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
+| 12-24 06:15 | eSoccer Game | Spurs (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 06:13 | eBasketball Game | Dallas Mavericks (Miles) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 06:13 | eSoccer Game | Girona (Luis) | ✘ | — | — | In play | — |
+| 12-24 06:13 | eSoccer Game | Girona (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 06:10 | eBasketball Game | Indiana Pacers (Jason) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 06:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 06:07 | eSoccer Game | Stade Brestois 29 (Elmatador) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
@@ -435,17 +446,6 @@
 | 12-24 06:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 06:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 06:04 | NBA Game | Golden State | ✔ | 6.5 - 4th · GS 109 - LAC 113 | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 06:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 06:04 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 06:03 | eSoccer Game | Chelsea (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 06:03 | eSoccer Game | CA Osasuna (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 06:02 | eSoccer Game | Arsenal (Alicia) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-24 06:00 | eSoccer Game | FC Barcelona (Castle) | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
-| 12-24 05:58 | ITF Women's Singles Match | Dalila Jakupovic | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 05:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 05:51 | eSoccer Game | Everton (Lucy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 05:48 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 05:47 | ITF Women's Singles Match | Maiko Uchijima | ✘ | — | — | In play | — |
 
 ## Raw data
 
