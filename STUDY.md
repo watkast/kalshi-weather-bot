@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 24, 12:41 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 24, 12:52 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 103094 | 5375 | 26 (0%) | 1.1% | -$442.25 (-55%) | Hold to the end: -$442.25 (-55%) |
+| 103104 | 5375 | 26 (0%) | 1.1% | -$442.25 (-55%) | Hold to the end: -$442.25 (-55%) |
 
-*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5375 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 97694 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 97705 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 51629 | 59 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 51639 | 59 | 2% | 1% | -89% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 5126 | 15 | 6% | 3% | -73% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2401 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -104,7 +104,7 @@
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 813 | 5 | 11% | 5% | -43% | -80% | 23 min |
-| Dota 2 Game | ✘ | 638 | 1 | 2% | 1% | -85% | -96% | 31 min |
+| Dota 2 Game | ✘ | 639 | 1 | 2% | 1% | -85% | -96% | 31 min |
 | Darts Match | ✘ | 616 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 616 | 3 | 6% | 3% | -55% | -90% | 8 min |
 | Men's T20 Cricket Match | ✘ | 579 | 2 | 14% | 6% | -68% | -76% | 28 min |
@@ -416,16 +416,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-24 19:39 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 19:38 | eSoccer Game | Argentina (Kitana) | ✘ | — | — | In play | — |
-| 12-24 19:38 | eSoccer Game | England (Moana) | ✘ | — | — | In play | — |
-| 12-24 19:38 | eSoccer Game | Slavia Praha (Ryft) | ✘ | — | — | In play | — |
-| 12-24 19:37 | eSoccer Game | Nottingham Forest (Ricardo) | ✘ | — | — | In play | — |
-| 12-24 19:37 | eSoccer Game | Arsenal (Leo) | ✘ | — | — | In play | — |
-| 12-24 19:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 19:35 | eSoccer Game | Portugal (Kate) | ✘ | — | — | In play | — |
-| 12-24 19:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-24 19:31 | eSoccer Game | Brighton (Andres) | ✘ | — | — | In play | — |
+| 12-24 19:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 19:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 19:51 | eSoccer Game | England (Moana) | ✘ | — | — | In play | — |
+| 12-24 19:50 | eSoccer Game | Brighton (Nazario) | ✘ | — | — | In play | — |
+| 12-24 19:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 19:49 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
+| 12-24 19:48 | Europe Adriatic League 2 Game | KK Mornar Barsko zlato | ✘ | — | — | In play | — |
+| 12-24 19:48 | Men's T20 Cricket Match | Karwan | ✘ | — | — | In play | — |
+| 12-24 19:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-24 19:48 | eSoccer Game | Arsenal (Thomas) | ✘ | — | — | In play | — |
+| 12-24 19:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:38 | eSoccer Game | Argentina (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:38 | eSoccer Game | England (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:38 | eSoccer Game | Slavia Praha (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:37 | eSoccer Game | Nottingham Forest (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:37 | eSoccer Game | Arsenal (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:35 | eSoccer Game | Portugal (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-24 19:31 | eSoccer Game | Brighton (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 19:27 | eSoccer Game | Real Madrid (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 19:27 | eSoccer Game | Arsenal (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 19:26 | eBasketball Game | Brooklyn Nets (Conor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -436,16 +446,6 @@
 | 12-24 19:23 | eSoccer Game | France (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 19:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-24 19:20 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:16 | eSoccer Game | Brighton (Nazario) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-24 19:15 | KHL Game | Shanghai Dragons | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-24 19:15 | eFootball Game | Chicago (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:11 | eSoccer Game | France (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:10 | eSoccer Game | England (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:10 | KHL Game | Lokomotiv Yaroslavl | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:09 | eSoccer Game | Slavia Praha (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-24 19:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
