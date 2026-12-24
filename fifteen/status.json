@@ -1,9 +1,9 @@
 {
- "saved_at": "2026-12-24T02:35:51+00:00",
+ "saved_at": "2026-12-24T02:47:29+00:00",
  "series": 51,
  "markets_watched": 23,
  "batch_lookup": false,
- "bets": 89769,
+ "bets": 89787,
  "open": 0,
  "coinbase_spot": {
   "XRP": true,
@@ -17,14 +17,20 @@
   "HYPE": true
  },
  "errors": [
-  "2026-12-24T02:33:30+00:00 batch off: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?tickers=KXWTI15M-26DEC232145-45%2CKXPLATINUM15M-26DEC232145-45%2CKXNATGAS15M-26DEC232145-45%2CKXETH15M-26DEC232145-45%2CKXUSDCAD15M-26DEC232145-30%2CKXSOL15M-26DEC232145-45%2CKXUSDJPY15M-26DEC232145-30%2CKXGOLD15M-26DEC232145-45%2CKXNEAR15M-26DEC232145-45%2CKXCOPPER15M-26DEC232145-45%2CKXBNB15M-26DEC232145-45%2CKXZEC15M-26DEC232145-45%2CKXUSDMXN15M-26DEC232145-30%2CKXHYPE15M-26DEC232145-45%2CKXBRENT15M-26DEC232145-45%2CKXEURUSD15M-26DEC232145-30%2CKXGBPUSD15M-26DEC232145-30%2CKXBTC15M-26DEC232145-45%2CKXAUDUSD15M-26DEC232145-30%2CKXXRP15M-26DEC232145-45%2CKXDOGE15M-26DEC232145-45%2CKXSILVER15M-26DEC232145-45%2CKXPALLADIUM15M-26DEC232145-45&limit=1000",
-  "2026-12-24T02:33:48+00:00 refresh KX2YRRATE15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KX2YRRATE15M&status=open&limit=1000",
-  "2026-12-24T02:34:07+00:00 refresh KXADA15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXADA15M&status=open&limit=1000",
-  "2026-12-24T02:34:23+00:00 refresh KXUSDMYR15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDMYR15M&status=open&limit=1000",
-  "2026-12-24T02:34:40+00:00 refresh KXBCH15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXBCH15M&status=open&limit=1000",
-  "2026-12-24T02:34:58+00:00 refresh KXUSDIDR15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDIDR15M&status=open&limit=1000",
-  "2026-12-24T02:35:14+00:00 refresh KXKPOWMID15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXKPOWMID15M&status=open&limit=1000",
-  "2026-12-24T02:35:32+00:00 refresh KXUSDHKD15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDHKD15M&status=open&limit=1000",
-  "2026-12-24T02:35:50+00:00 quotes KXUSDCAD15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDCAD15M&status=open&limit=1000"
+  "2026-12-24T02:40:56+00:00 refresh KXUSDTWD15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDTWD15M&status=open&limit=1000",
+  "2026-12-24T02:41:44+00:00 quotes KXUSDMXN15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDMXN15M&status=open&limit=1000",
+  "2026-12-24T02:42:15+00:00 refresh KXUSDCNH15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDCNH15M&status=open&limit=1000",
+  "2026-12-24T02:42:30+00:00 refresh KXUSDCNY15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDCNY15M&status=open&limit=1000",
+  "2026-12-24T02:43:05+00:00 refresh KXDJIA15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXDJIA15M&status=open&limit=1000",
+  "2026-12-24T02:43:20+00:00 refresh KXUSDPHP15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDPHP15M&status=open&limit=1000",
+  "2026-12-24T02:43:36+00:00 refresh KXUSDHUF15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDHUF15M&status=open&limit=1000",
+  "2026-12-24T02:43:51+00:00 refresh KXUSDZAR15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDZAR15M&status=open&limit=1000",
+  "2026-12-24T02:44:14+00:00 refresh KXUSDTWD15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDTWD15M&status=open&limit=1000",
+  "2026-12-24T02:44:43+00:00 quotes KXUSDCAD15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDCAD15M&status=open&limit=1000",
+  "2026-12-24T02:45:08+00:00 quotes KXPLATINUM15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXPLATINUM15M&status=open&limit=1000",
+  "2026-12-24T02:45:43+00:00 refresh KXUSDCNH15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDCNH15M&status=open&limit=1000",
+  "2026-12-24T02:45:59+00:00 refresh KXUSDCNY15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDCNY15M&status=open&limit=1000",
+  "2026-12-24T02:46:14+00:00 refresh KXUSDHKD15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDHKD15M&status=open&limit=1000",
+  "2026-12-24T02:47:12+00:00 refresh KXUSDMYR15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDMYR15M&status=open&limit=1000"
  ]
 }
