@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-25T05:01:43+00:00",
+ "saved_at": "2026-12-25T06:48:13+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -22,17 +22,12 @@
  "trades_v5": 286,
  "trades_v6": 491,
  "trades_v7": 90,
- "trades_v8": 2220,
+ "trades_v8": 2221,
  "trades_v9": 375,
  "account_equity": 389.72,
  "account_halted": true,
  "extra_exchanges": {
-  "DOGE": [
-   "bitstamp",
-   "gemini",
-   "kraken"
-  ],
-  "BTC": [
+  "SOL": [
    "bitstamp",
    "gemini",
    "kraken"
@@ -42,17 +37,26 @@
    "gemini",
    "kraken"
   ],
+  "BTC": [
+   "bitstamp",
+   "gemini",
+   "kraken"
+  ],
   "XRP": [
    "bitstamp",
    "gemini",
    "kraken"
   ],
-  "SOL": [
+  "DOGE": [
    "bitstamp",
    "gemini",
    "kraken"
   ],
   "NEAR": [
+   "bitstamp",
+   "gemini"
+  ],
+  "BCH": [
    "bitstamp",
    "gemini"
   ],
@@ -64,32 +68,26 @@
    "bitstamp",
    "gemini"
   ],
-  "ADA": [
-   "bitstamp"
-  ],
-  "BCH": [
-   "bitstamp",
-   "gemini"
-  ],
   "ZEC": [
    "bitstamp",
    "gemini"
+  ],
+  "ADA": [
+   "bitstamp"
   ]
  },
  "open": 0,
- "results_known": 57856,
+ "results_known": 57866,
  "sigma_pct": {
-  "ZEC": 0.134,
-  "XRP": 0.0633,
-  "SOL": 0.0725,
-  "NEAR": 0.1006,
-  "HYPE": 0.0563,
-  "ETH": 0.0471,
-  "DOGE": 0.0808,
-  "BTC": 0.0543,
-  "BNB": 0.0545
+  "ZEC": 0.0957,
+  "XRP": 0.064,
+  "SOL": 0.0444,
+  "NEAR": 0.0867,
+  "HYPE": 0.0574,
+  "ETH": 0.0531,
+  "DOGE": 0.0743,
+  "BTC": 0.0463,
+  "BNB": 0.0523
  },
- "errors": [
-  "hourly KXBNBD: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXBNBD&status=open&limit=1000"
- ]
+ "errors": []
 }
