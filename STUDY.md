@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 25, 3:57 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 25, 4:08 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 103743 | 5378 | 26 (0%) | 1.1% | -$442.70 (-55%) | Hold to the end: -$442.70 (-55%) |
+| 103749 | 5378 | 26 (0%) | 1.1% | -$442.70 (-55%) | Hold to the end: -$442.70 (-55%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 19. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5378 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 98344 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 98352 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 52160 | 61 | 2% | 1% | -89% | -97% | 3 min |
-| eBasketball Game | ✘ | 5179 | 15 | 6% | 3% | -73% | -88% | 3 min |
+| eSoccer Game | ✘ | 52166 | 61 | 2% | 1% | -89% | -97% | 3 min |
+| eBasketball Game | ✘ | 5181 | 15 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2404 | 4 | 6% | 3% | -84% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -416,11 +416,17 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-25 10:57 | eSoccer Game | Spain (Nicol) | ✘ | — | — | In play | — |
-| 12-25 10:57 | eSoccer Game | Argentina (July) | ✘ | — | — | In play | — |
-| 12-25 10:57 | eSoccer Game | England (Lucy) | ✘ | — | — | In play | — |
-| 12-25 10:53 | eSoccer Game | Portugal (Lexi) | ✘ | — | — | In play | — |
-| 12-25 10:52 | eBasketball Game | Los Angeles Lakers (Brandon) | ✘ | — | — | In play | — |
+| 12-25 11:08 | eFootball Game | Atlanta (Charlie) | ✘ | — | — | In play | — |
+| 12-25 11:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-25 11:03 | eSoccer Game | Spain (Nicol) | ✘ | — | — | In play | — |
+| 12-25 10:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-25 10:58 | eBasketball Game | Golden State Warriors (Tyler) | ✘ | — | 9¢ | ❌ Lost | -$0.15 |
+| 12-25 10:58 | eSoccer Game | Arsenal (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-25 10:57 | eSoccer Game | Spain (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-25 10:57 | eSoccer Game | Argentina (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-25 10:57 | eSoccer Game | England (Lucy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-25 10:53 | eSoccer Game | Portugal (Lexi) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
+| 12-25 10:52 | eBasketball Game | Los Angeles Lakers (Brandon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-25 10:51 | ITF Women's Singles Match | Ma RuoXi | ✘ | — | — | In play | — |
 | 12-25 10:50 | eFootball Game | Pittsburgh (Fred) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-25 10:46 | Counter-Strike 2 Game | Kaleido | ✘ | — | — | In play | — |
@@ -440,12 +446,6 @@
 | 12-25 10:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-25 10:28 | eSoccer Game | Leverkusen (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-25 10:27 | eSoccer Game | Tie | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
-| 12-25 10:27 | eSoccer Game | Benfica (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 10:26 | eBasketball Game | Indiana Pacers (Josh) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 10:24 | Counter-Strike 2 Game | Passion Academy | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 10:24 | eFootball Game | Green Bay (Marlon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 10:24 | Australia NBL Game | Sydney Kings | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 10:19 | eSoccer Game | Manchester City (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
