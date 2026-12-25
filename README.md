@@ -1,6 +1,6 @@
 # Kalshi Paper Bots — Results
 
-*Updated Fri Dec 25, 3:48 AM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
+*Updated Fri Dec 25, 11:51 AM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
 
 ### → [1¢ Study dashboard](STUDY.md) — every 1¢ moment across all sports, tracked to the final whistle
 
@@ -20,8 +20,8 @@
 
 | Bot | Bets | Settled | Win rate | Paper P&L | Return | Open | Verdict |
 |---|---|---|---|---|---|---|---|
-| **Temperature** | 1470 | 1433 | 36% | -$576.12 | -10.0% | 37 | Losing |
-| **Rain** | 422 | 412 | 29% | -$155.08 | -11.4% | 10 | Losing |
+| **Temperature** | 1483 | 1442 | 36% | -$577.20 | -10.0% | 41 | Losing |
+| **Rain** | 422 | 417 | 29% | -$175.52 | -12.8% | 5 | Losing |
 | **Longshot fade** | 953 | 951 | 93% | -$167.12 | -1.9% | 2 | Break-even |
 
 *Return = profit ÷ money risked on settled bets. Verdicts need at least 20 settled bets.*
@@ -44,16 +44,16 @@
 
 | Day | Market | Bet | Paid | Bot's odds | Outcome | P&L |
 |---|---|---|---|---|---|---|
-| 2026-12-25 | DEN 52-53 | NO | 57¢ | 74% | Open | — |
-| 2026-12-25 | AUS 65-66 | YES | 8¢ | 19% | Open | — |
-| 2026-12-25 | NY 57-58 | NO | 76¢ | 100% | Open | — |
-| 2026-12-25 | PHIL 45-46 | NO | 81¢ | 97% | Open | — |
-| 2026-12-25 | PHIL 47-48 | NO | 51¢ | 100% | Open | — |
-| 2026-12-25 | PHIL 49-50 | NO | 83¢ | 100% | Open | — |
-| 2026-12-25 | PHIL <45 | YES | 6¢ | 97% | Open | — |
-| 2026-12-25 | LAX 67-68 | YES | 14¢ | 26% | Open | — |
-| 2026-12-25 | LAX <67 | NO | 16¢ | 57% | Open | — |
-| 2026-12-25 | DEN 54-55 | NO | 70¢ | 81% | Open | — |
+| 2026-12-26 | PHIL 48-49 | NO | 65¢ | 77% | Open | — |
+| 2026-12-26 | PHIL 50-51 | NO | 46¢ | 86% | Open | — |
+| 2026-12-26 | LAX 67-68 | YES | 12¢ | 23% | Open | — |
+| 2026-12-26 | LAX 69-70 | NO | 54¢ | 74% | Open | — |
+| 2026-12-26 | LAX 71-72 | NO | 62¢ | 81% | Open | — |
+| 2026-12-26 | DEN 44-45 | NO | 59¢ | 74% | Open | — |
+| 2026-12-26 | DEN <44 | NO | 53¢ | 69% | Open | — |
+| 2026-12-26 | AUS 75-76 | NO | 38¢ | 81% | Open | — |
+| 2026-12-26 | MIA 75-76 | NO | 41¢ | 74% | Open | — |
+| 2026-12-26 | CHI 45-46 | NO | 55¢ | 77% | Open | — |
 
 ## Latest rain bets
 
@@ -64,11 +64,11 @@
 | 2026-12-25 | MIA | YES | 58¢ | 73% | Open | — |
 | 2026-12-25 | LEX | YES | 10¢ | 36% | Open | — |
 | 2026-12-25 | CMH | YES | 9¢ | 20% | Open | — |
-| 2026-12-24 | MIA | YES | 75¢ | 95% | Open | — |
-| 2026-12-24 | MKE | YES | 25¢ | 49% | Open | — |
-| 2026-12-24 | LEX | YES | 34¢ | 57% | Open | — |
-| 2026-12-24 | ATL | NO | 42¢ | 57% | Open | — |
-| 2026-12-24 | CHI | YES | 21¢ | 61% | Open | — |
+| 2026-12-24 | MIA | YES | 75¢ | 95% | NO | -$7.64 |
+| 2026-12-24 | MKE | YES | 25¢ | 49% | NO | -$2.64 |
+| 2026-12-24 | LEX | YES | 34¢ | 57% | NO | -$3.56 |
+| 2026-12-24 | ATL | NO | 42¢ | 57% | YES | -$4.38 |
+| 2026-12-24 | CHI | YES | 21¢ | 61% | NO | -$2.22 |
 
 ## The bots
 
