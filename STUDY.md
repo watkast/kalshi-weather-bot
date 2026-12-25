@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 25, 10:59 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 25, 11:10 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 103936 | 5378 | 26 (0%) | 1.1% | -$442.70 (-55%) | Hold to the end: -$442.70 (-55%) |
+| 103944 | 5378 | 26 (0%) | 1.1% | -$442.70 (-55%) | Hold to the end: -$442.70 (-55%) |
 
-*In play right now: 18. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5378 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 98540 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 98542 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 52306 | 61 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 52308 | 61 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5195 | 15 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2406 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -416,10 +416,18 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-25 18:07 | Serbia KLS Game | KK Cacak 94 | ✘ | — | — | In play | — |
+| 12-25 18:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-25 18:04 | eSoccer Game | Juventus (Dzen) | ✘ | — | — | In play | — |
+| 12-25 18:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-25 18:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-25 18:01 | eSoccer Game | Nottingham Forest (Hector) | ✘ | — | — | In play | — |
+| 12-25 18:01 | eSoccer Game | Chelsea (Endrick) | ✘ | — | — | In play | — |
+| 12-25 18:00 | eBasketball Game | Denver Nuggets (Tim) | ✘ | — | — | In play | — |
 | 12-25 17:57 | eBasketball Game | New Orleans Pelicans (Jalen) | ✘ | — | — | In play | — |
 | 12-25 17:53 | eFootball Game | New England (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 17:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-25 17:49 | eSoccer Game | Werder Bremen (Dzen) | ✘ | — | — | In play | — |
+| 12-25 17:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-25 17:49 | eSoccer Game | Werder Bremen (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-25 17:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-25 17:47 | eSoccer Game | Sunderland (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-25 17:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -438,14 +446,6 @@
 | 12-25 17:31 | eSoccer Game | OL Lyonnes (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-25 17:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-25 17:27 | UAE Pro League | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 17:19 | eSoccer Game | Chelsea (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 17:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 17:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 17:18 | eSoccer Game | Crystal Palace (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 17:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 17:16 | eSoccer Game | Olympique de Marseille (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 17:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 17:16 | eSoccer Game | OL Lyonnes (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
