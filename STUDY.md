@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 24, 9:32 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 24, 9:43 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 103508 | 5378 | 26 (0%) | 1.1% | -$442.70 (-55%) | Hold to the end: -$442.70 (-55%) |
+| 103513 | 5378 | 26 (0%) | 1.1% | -$442.70 (-55%) | Hold to the end: -$442.70 (-55%) |
 
-*In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 19. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5378 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 98110 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 98116 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 51976 | 60 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 51982 | 60 | 2% | 1% | -89% | -97% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | eBasketball Game | ✘ | 5160 | 15 | 6% | 3% | -73% | -88% | 3 min |
 | Counter-Strike 2 Game | ✘ | 2401 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -416,11 +416,16 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-25 04:31 | eSoccer Game | Mönchengladbach (Frost) | ✘ | — | — | In play | — |
-| 12-25 04:31 | eSoccer Game | Spain (Florie) | ✘ | — | — | In play | — |
-| 12-25 04:31 | eSoccer Game | United States (Mia) | ✘ | — | — | In play | — |
-| 12-25 04:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-25 04:30 | eSoccer Game | Stuttgart (Nate) | ✘ | — | — | In play | — |
+| 12-25 04:42 | eFootball Game | Baltimore (Speed) | ✘ | — | — | In play | — |
+| 12-25 04:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-25 04:35 | eBasketball Game | New Orleans Pelicans (Mick) | ✘ | — | — | In play | — |
+| 12-25 04:34 | eSoccer Game | Spurs (Skillz) | ✘ | — | — | In play | — |
+| 12-25 04:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-25 04:31 | eSoccer Game | Mönchengladbach (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-25 04:31 | eSoccer Game | Spain (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-25 04:31 | eSoccer Game | United States (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-25 04:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-25 04:30 | eSoccer Game | Stuttgart (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-25 04:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-25 04:23 | eSoccer Game | Manchester Utd (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-25 04:22 | eBasketball Game | New York Knicks (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -441,11 +446,6 @@
 | 12-25 04:05 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-25 04:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-25 04:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 04:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 04:03 | eSoccer Game | Dortmund (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 04:03 | eSoccer Game | Portugal (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 04:03 | eSoccer Game | Leverkusen (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-25 04:02 | eFootball Game | Los Angeles (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
