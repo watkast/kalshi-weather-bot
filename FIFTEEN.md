@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Thu Dec 24, 7:46 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Thu Dec 24, 7:57 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 90907 | 90818 | 342 (0%) | 1.07% | -$6,165.75 (-56%) | Hold to the close: -$6,165.75 (-56%) |
+| 90909 | 90818 | 342 (0%) | 1.07% | -$6,165.75 (-56%) | Hold to the close: -$6,165.75 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 8. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,8 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/24 7:55:12 PM | XRP | UP | 4.8 min | -0.405% | — | In play | — |
+| 12/24 7:54:56 PM | BNB | UP | 5.0 min | -0.241% | — | In play | — |
 | 12/24 7:44:40 PM | XRP | UP | 20 sec | -0.049% | 1¢ | ❌ Lost | -$0.15 |
 | 12/24 7:44:24 PM | ZEC | UP | 36 sec | -0.126% | 0¢ | ❌ Lost | $0.00 |
 | 12/24 7:44:08 PM | ETH | UP | 52 sec | -0.069% | 1¢ | ❌ Lost | -$0.15 |
@@ -218,8 +220,6 @@
 | 12/24 7:13:18 PM | BRENT | UP | 1.7 min | — | 1¢ | ❌ Lost | -$0.15 |
 | 12/24 7:13:03 PM | BNB | UP | 1.9 min | -0.181% | 1¢ | ❌ Lost | $0.00 |
 | 12/24 7:13:03 PM | BTC | UP | 1.9 min | -0.267% | 1¢ | ❌ Lost | -$0.15 |
-| 12/24 7:12:43 PM | ZEC | DOWN | 2.3 min | +0.371% | 4¢ | ❌ Lost | -$0.15 |
-| 12/24 6:59:48 PM | HYPE | UP | 11 sec | -0.045% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
