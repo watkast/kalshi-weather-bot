@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-25T01:48:27+00:00",
+ "saved_at": "2026-12-25T01:58:55+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -79,15 +79,15 @@
  "open": 0,
  "results_known": 57742,
  "sigma_pct": {
-  "ZEC": 0.1475,
-  "XRP": 0.0681,
-  "SOL": 0.0689,
-  "NEAR": 0.0899,
-  "HYPE": 0.059,
-  "ETH": 0.0524,
-  "DOGE": 0.0634,
-  "BTC": 0.0601,
-  "BNB": 0.0585
+  "ZEC": 0.1386,
+  "XRP": 0.0546,
+  "SOL": 0.0619,
+  "NEAR": 0.0884,
+  "HYPE": 0.0567,
+  "ETH": 0.0559,
+  "DOGE": 0.0624,
+  "BTC": 0.0606,
+  "BNB": 0.0575
  },
  "errors": [
   "hourly KXBNBD: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXBNBD&status=open&limit=1000"
