@@ -1,23 +1,20 @@
 {
- "saved_at": "2026-12-25T11:22:33+00:00",
+ "saved_at": "2026-12-25T13:51:18+00:00",
  "series": 51,
  "markets_watched": 12,
- "batch_lookup": false,
- "bets": 91093,
+ "batch_lookup": true,
+ "bets": 91105,
  "open": 0,
  "coinbase_spot": {
-  "BTC": true,
-  "ETH": true,
-  "NEAR": true,
-  "BNB": true,
+  "ZEC": true,
   "HYPE": true,
   "DOGE": true,
-  "ZEC": true,
+  "XRP": true,
+  "ETH": true,
+  "BNB": true,
   "SOL": true,
-  "XRP": true
+  "NEAR": true,
+  "BTC": true
  },
- "errors": [
-  "2026-12-25T08:14:59+00:00 batch off: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?tickers=KXZEC15M-26DEC250315-15%2CKXXRP15M-26DEC250315-15%2CKXWTI15M-26DEC250315-15%2CKXSOL15M-26DEC250315-15%2CKXNEAR15M-26DEC250315-15%2CKXNATGAS15M-26DEC250315-15%2CKXHYPE15M-26DEC250315-15%2CKXETH15M-26DEC250315-15%2CKXDOGE15M-26DEC250315-15%2CKXBTC15M-26DEC250315-15%2CKXBRENT15M-26DEC250315-15%2CKXBNB15M-26DEC250315-15&limit=1000",
-  "2026-12-25T08:15:20+00:00 refresh KXUSDTHB15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDTHB15M&status=open&limit=1000"
- ]
+ "errors": []
 }
