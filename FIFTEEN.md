@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Fri Dec 25, 1:02 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Fri Dec 25, 1:12 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 91070 | 90981 | 342 (0%) | 1.07% | -$6,183.30 (-56%) | Hold to the close: -$6,183.30 (-56%) |
+| 91074 | 90981 | 342 (0%) | 1.07% | -$6,183.30 (-56%) | Hold to the close: -$6,183.30 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 10. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,10 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/25 1:12:45 AM | DOGE | UP | 2.2 min | -0.249% | — | In play | — |
+| 12/25 1:12:45 AM | SOL | UP | 2.2 min | -0.280% | — | In play | — |
+| 12/25 1:11:08 AM | BRENT | UP | 3.9 min | — | — | In play | — |
+| 12/25 1:11:08 AM | WTI | UP | 3.9 min | — | — | In play | — |
 | 12/25 12:59:41 AM | NATGAS | DOWN | 18 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/25 12:59:25 AM | WTI | DOWN | 34 sec | — | 1¢ | ❌ Lost | -$0.15 |
 | 12/25 12:58:10 AM | BRENT | DOWN | 1.8 min | — | 0¢ | ❌ Lost | -$0.15 |
@@ -216,10 +220,6 @@
 | 12/25 12:27:49 AM | NEAR | UP | 2.2 min | -0.644% | 1¢ | ❌ Lost | $0.00 |
 | 12/25 12:27:49 AM | XRP | UP | 2.2 min | -0.465% | 0¢ | ❌ Lost | -$0.15 |
 | 12/25 12:27:49 AM | ZEC | UP | 2.2 min | -0.862% | 0¢ | ❌ Lost | -$0.15 |
-| 12/25 12:27:18 AM | BRENT | DOWN | 2.7 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/25 12:27:18 AM | HYPE | UP | 2.7 min | -0.293% | 1¢ | ❌ Lost | -$0.15 |
-| 12/25 12:27:02 AM | DOGE | UP | 3.0 min | -0.289% | 0¢ | ❌ Lost | -$0.15 |
-| 12/25 12:27:02 AM | ETH | UP | 3.0 min | -0.277% | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
