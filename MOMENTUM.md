@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Fri Dec 25 15:53 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Fri Dec 25 16:03 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **20¢+ jump, sell +5¢** | 68493 | 59655 | 8838 (284) | 0 | $528.04 | +0.1% |
-| **20¢+ jump, ride past +5¢** | 41170 | 22314 | 18856 (8519) | 0 | $-13106.04 | -5.0% |
+| **20¢+ jump, sell +5¢** | 68495 | 59657 | 8838 (284) | 0 | $528.73 | +0.1% |
+| **20¢+ jump, ride past +5¢** | 41170 | 22314 | 18856 (8519) | 1 | $-13106.04 | -5.0% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -18,6 +18,9 @@
 
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
+| 12-25 16:03 | J20 | ZEC | UP | 21¢ | 0.45 | 0.53 | 0.44 |
+| 12-25 16:03 | J20R | ZEC | UP | 21¢ | 0.46 | open |  |
+| 12-25 16:03 | J20 | ZEC | UP | 21¢ | 0.47 | 0.53 | 0.25 |
 | 12-25 15:43 | J20 | ZEC | DOWN | 51¢ | 0.65 | 0.78 | 1.01 |
 | 12-25 15:43 | J20 | XRP | UP | 20¢ | 0.11 | 0.44 | 3.05 |
 | 12-25 15:43 | J20 | XRP | UP | 20¢ | 0.19 | 0.44 | 2.21 |
@@ -55,6 +58,3 @@
 | 12-25 15:06 | J20 | ZEC | DOWN | 25¢ | 0.61 | 0.66 | 0.17 |
 | 12-25 15:06 | J20 | ZEC | DOWN | 22¢ | 0.44 | 0.51 | 0.34 |
 | 12-25 15:06 | J20R | ZEC | DOWN | 22¢ | 0.43 | 0.60 | 1.35 |
-| 12-25 15:06 | J20 | ZEC | DOWN | 22¢ | 0.43 | 0.51 | 0.44 |
-| 12-25 15:05 | J20R | SOL | DOWN | 22¢ | 0.45 | 0.63 | 1.45 |
-| 12-25 15:05 | J20 | SOL | DOWN | 22¢ | 0.46 | 0.56 | 0.64 |
