@@ -1,6 +1,6 @@
 # Kalshi Paper Bots — Results
 
-*Updated Thu Dec 24, 11:57 AM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
+*Updated Thu Dec 24, 6:29 PM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
 
 ### → [1¢ Study dashboard](STUDY.md) — every 1¢ moment across all sports, tracked to the final whistle
 
@@ -20,7 +20,7 @@
 
 | Bot | Bets | Settled | Win rate | Paper P&L | Return | Open | Verdict |
 |---|---|---|---|---|---|---|---|
-| **Temperature** | 1467 | 1429 | 36% | -$580.85 | -10.1% | 38 | Losing |
+| **Temperature** | 1470 | 1433 | 36% | -$576.12 | -10.0% | 37 | Losing |
 | **Rain** | 421 | 412 | 29% | -$155.08 | -11.4% | 9 | Losing |
 | **Longshot fade** | 953 | 951 | 93% | -$167.12 | -1.9% | 2 | Break-even |
 
@@ -44,6 +44,9 @@
 
 | Day | Market | Bet | Paid | Bot's odds | Outcome | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | DEN 52-53 | NO | 57¢ | 74% | Open | — |
+| 2026-12-25 | AUS 65-66 | YES | 8¢ | 19% | Open | — |
+| 2026-12-25 | NY 57-58 | NO | 76¢ | 100% | Open | — |
 | 2026-12-25 | PHIL 45-46 | NO | 81¢ | 97% | Open | — |
 | 2026-12-25 | PHIL 47-48 | NO | 51¢ | 100% | Open | — |
 | 2026-12-25 | PHIL 49-50 | NO | 83¢ | 100% | Open | — |
@@ -51,9 +54,6 @@
 | 2026-12-25 | LAX 67-68 | YES | 14¢ | 26% | Open | — |
 | 2026-12-25 | LAX <67 | NO | 16¢ | 57% | Open | — |
 | 2026-12-25 | DEN 54-55 | NO | 70¢ | 81% | Open | — |
-| 2026-12-25 | AUS 63-64 | NO | 43¢ | 77% | Open | — |
-| 2026-12-25 | MIA 67-68 | NO | 79¢ | 95% | Open | — |
-| 2026-12-25 | MIA 69-70 | NO | 71¢ | 99% | Open | — |
 
 ## Latest rain bets
 
