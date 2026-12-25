@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Fri Dec 25 17:34 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Fri Dec 25 17:44 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **20¢+ jump, sell +5¢** | 68590 | 59745 | 8845 (284) | 0 | $563.38 | +0.1% |
-| **20¢+ jump, ride past +5¢** | 41223 | 22349 | 18874 (8528) | 1 | $-13104.89 | -5.0% |
+| **20¢+ jump, sell +5¢** | 68592 | 59747 | 8845 (284) | 0 | $564.07 | +0.1% |
+| **20¢+ jump, ride past +5¢** | 41223 | 22349 | 18874 (8528) | 2 | $-13104.89 | -5.0% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -18,6 +18,9 @@
 
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
+| 12-25 17:39 | J20 | SOL | DOWN | 29¢ | 0.73 | 0.81 | 0.55 |
+| 12-25 17:36 | J20R | SOL | UP | 22¢ | 0.52 | open |  |
+| 12-25 17:36 | J20 | SOL | UP | 22¢ | 0.52 | 0.57 | 0.14 |
 | 12-25 17:30 | J20R | BTC | UP | 32¢ | 0.27 | open |  |
 | 12-25 17:30 | J20 | BTC | UP | 32¢ | 0.27 | 0.32 | 0.20 |
 | 12-25 17:28 | J20R | ZEC | DOWN | 20¢ | 0.90 | no | 0.93 |
@@ -55,6 +58,3 @@
 | 12-25 16:48 | J20 | ETH | UP | 22¢ | 0.63 | 0.73 | 0.69 |
 | 12-25 16:48 | J20R | NEAR | UP | 25¢ | 0.58 | 0.69 | 0.77 |
 | 12-25 16:48 | J20 | NEAR | UP | 25¢ | 0.58 | 0.63 | 0.15 |
-| 12-25 16:48 | J20R | SOL | UP | 24¢ | 0.59 | 0.76 | 1.40 |
-| 12-25 16:48 | J20 | SOL | UP | 24¢ | 0.59 | 0.68 | 0.57 |
-| 12-25 16:48 | J20R | ZEC | UP | 26¢ | 0.52 | 0.61 | 0.55 |
