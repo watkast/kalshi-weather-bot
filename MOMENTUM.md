@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Fri Dec 25 02:49 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Fri Dec 25 02:59 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **20¢+ jump, sell +5¢** | 68083 | 59298 | 8785 (282) | 0 | $490.60 | +0.1% |
-| **20¢+ jump, ride past +5¢** | 40950 | 22205 | 18745 (8472) | 1 | $-12971.69 | -5.0% |
+| **20¢+ jump, sell +5¢** | 68084 | 59299 | 8785 (282) | 0 | $491.42 | +0.1% |
+| **20¢+ jump, ride past +5¢** | 40951 | 22206 | 18745 (8472) | 1 | $-12970.85 | -5.0% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -18,7 +18,9 @@
 
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
-| 12-25 02:47 | J20R | ZEC | DOWN | 20¢ | 0.70 | open |  |
+| 12-25 02:51 | J20R | HYPE | DOWN | 23¢ | 0.81 | open |  |
+| 12-25 02:51 | J20 | HYPE | DOWN | 23¢ | 0.81 | 0.91 | 0.82 |
+| 12-25 02:47 | J20R | ZEC | DOWN | 20¢ | 0.70 | 0.81 | 0.84 |
 | 12-25 02:47 | J20 | ZEC | DOWN | 20¢ | 0.70 | 0.82 | 0.94 |
 | 12-25 02:46 | J20R | SOL | DOWN | 21¢ | 0.62 | 0.67 | 0.17 |
 | 12-25 02:46 | J20 | SOL | DOWN | 21¢ | 0.62 | 0.68 | 0.27 |
@@ -56,5 +58,3 @@
 | 12-25 02:22 | J20R | HYPE | UP | 22¢ | 0.66 | 0.78 | 0.91 |
 | 12-25 02:22 | J20 | HYPE | UP | 22¢ | 0.66 | 0.80 | 1.12 |
 | 12-25 02:22 | J20R | XRP | UP | 26¢ | 0.69 | 0.75 | 0.31 |
-| 12-25 02:22 | J20 | XRP | UP | 26¢ | 0.69 | 0.74 | 0.21 |
-| 12-25 02:22 | J20R | BNB | UP | 20¢ | 0.77 | no | -7.83 |
