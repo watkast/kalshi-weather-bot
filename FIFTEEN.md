@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Fri Dec 25, 11:02 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Fri Dec 25, 11:13 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 91840 | 91751 | 346 (0%) | 1.07% | -$6,211.90 (-56%) | Hold to the close: -$6,211.90 (-56%) |
+| 91843 | 91751 | 346 (0%) | 1.07% | -$6,211.90 (-56%) | Hold to the close: -$6,211.90 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/25 11:13:03 PM | HYPE | UP | 1.9 min | -0.243% | — | In play | — |
+| 12/25 11:12:47 PM | BNB | UP | 2.2 min | -0.212% | — | In play | — |
+| 12/25 11:12:31 PM | XRP | DOWN | 2.5 min | +0.199% | — | In play | — |
 | 12/25 10:59:41 PM | BNB | UP | 19 sec | -0.013% | 1¢ | ❌ Lost | -$0.15 |
 | 12/25 10:59:41 PM | BTC | UP | 19 sec | -0.011% | 1¢ | ❌ Lost | -$0.15 |
 | 12/25 10:59:25 PM | ETH | DOWN | 35 sec | +0.067% | 0¢ | ❌ Lost | $0.00 |
@@ -217,9 +220,6 @@
 | 12/25 10:27:42 PM | DOGE | DOWN | 2.3 min | +0.108% | 1¢ | ❌ Lost | -$0.15 |
 | 12/25 10:27:42 PM | NEAR | DOWN | 2.3 min | +0.382% | 1¢ | ❌ Lost | -$0.15 |
 | 12/25 10:27:42 PM | XRP | DOWN | 2.3 min | +0.150% | 1¢ | ❌ Lost | -$0.15 |
-| 12/25 10:14:51 PM | NEAR | UP | 9 sec | +0.013% | 0¢ | ❌ Lost | $0.00 |
-| 12/25 10:13:59 PM | BNB | UP | 61 sec | -0.132% | 1¢ | ❌ Lost | -$0.15 |
-| 12/25 10:13:24 PM | HYPE | UP | 1.6 min | -0.136% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
