@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Sat Dec 26 03:39 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Sat Dec 26 03:49 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **20¢+ jump, sell +5¢** | 69076 | 60186 | 8890 (284) | 1 | $711.89 | +0.2% |
-| **20¢+ jump, ride past +5¢** | 41475 | 22475 | 19000 (8587) | 5 | $-13217.69 | -5.0% |
+| **20¢+ jump, sell +5¢** | 69077 | 60187 | 8890 (284) | 2 | $712.65 | +0.2% |
+| **20¢+ jump, ride past +5¢** | 41480 | 22478 | 19002 (8588) | 2 | $-13218.69 | -5.0% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -18,14 +18,18 @@
 
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
-| 12-26 03:34 | J20R | BTC | UP | 23¢ | 0.78 | open |  |
+| 12-26 03:49 | J20R | BNB | DOWN | 27¢ | 0.68 | open |  |
+| 12-26 03:49 | J20 | BNB | DOWN | 27¢ | 0.68 | open |  |
+| 12-26 03:49 | J20R | BTC | DOWN | 29¢ | 0.77 | open |  |
+| 12-26 03:49 | J20 | BTC | DOWN | 29¢ | 0.77 | open |  |
+| 12-26 03:34 | J20R | BTC | UP | 23¢ | 0.78 | 0.83 | 0.27 |
 | 12-26 03:34 | J20 | BTC | UP | 23¢ | 0.78 | 0.84 | 0.37 |
-| 12-26 03:34 | J20R | SOL | UP | 20¢ | 0.74 | open |  |
-| 12-26 03:34 | J20 | SOL | UP | 20¢ | 0.74 | open |  |
+| 12-26 03:34 | J20R | SOL | UP | 20¢ | 0.74 | 0.96 | 2.02 |
+| 12-26 03:34 | J20 | SOL | UP | 20¢ | 0.74 | 0.84 | 0.76 |
 | 12-26 03:34 | J20 | ETH | UP | 22¢ | 0.71 | 0.80 | 0.63 |
-| 12-26 03:34 | J20R | HYPE | UP | 22¢ | 0.50 | open |  |
+| 12-26 03:34 | J20R | HYPE | UP | 22¢ | 0.50 | 0.65 | 1.16 |
 | 12-26 03:34 | J20 | HYPE | UP | 22¢ | 0.50 | 0.57 | 0.34 |
-| 12-26 03:34 | J20R | ZEC | UP | 22¢ | 0.89 | open |  |
+| 12-26 03:34 | J20R | ZEC | UP | 22¢ | 0.89 | yes | 1.03 |
 | 12-26 03:34 | J20 | ZEC | UP | 22¢ | 0.89 | 0.94 | 0.44 |
 | 12-26 03:33 | J20R | NEAR | UP | 20¢ | 0.77 | 0.89 | 1.00 |
 | 12-26 03:33 | J20 | NEAR | UP | 20¢ | 0.77 | 0.83 | 0.37 |
@@ -34,7 +38,7 @@
 | 12-26 03:32 | J20 | HYPE | DOWN | 33¢ | 0.58 | 0.65 | 0.36 |
 | 12-26 03:32 | J20 | ETH | DOWN | 20¢ | 0.53 | 0.60 | 0.35 |
 | 12-26 03:32 | J20 | HYPE | DOWN | 33¢ | 0.59 | 0.65 | 0.27 |
-| 12-26 03:32 | J20R | ETH | DOWN | 20¢ | 0.53 | open |  |
+| 12-26 03:32 | J20R | ETH | DOWN | 20¢ | 0.53 | yes | -5.48 |
 | 12-26 03:32 | J20 | ETH | DOWN | 20¢ | 0.53 | 0.60 | 0.35 |
 | 12-26 03:32 | J20R | HYPE | DOWN | 22¢ | 0.59 | 0.65 | 0.27 |
 | 12-26 03:32 | J20 | HYPE | DOWN | 22¢ | 0.59 | 0.65 | 0.27 |
@@ -54,7 +58,3 @@
 | 12-26 03:27 | J20R | BNB | DOWN | 24¢ | 0.77 | 0.82 | 0.26 |
 | 12-26 03:27 | J20 | BNB | DOWN | 24¢ | 0.77 | 0.82 | 0.26 |
 | 12-26 03:27 | J20R | BTC | DOWN | 24¢ | 0.27 | 0.33 | 0.30 |
-| 12-26 03:27 | J20 | BTC | DOWN | 24¢ | 0.27 | 0.35 | 0.50 |
-| 12-26 03:25 | J20 | BNB | DOWN | 21¢ | 0.56 | 0.66 | 0.66 |
-| 12-26 03:25 | J20 | BNB | DOWN | 31¢ | 0.57 | 0.66 | 0.56 |
-| 12-26 03:25 | J20 | BNB | DOWN | 31¢ | 0.56 | 0.66 | 0.66 |
