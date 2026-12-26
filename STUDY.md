@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Dec 25, 10:58 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Dec 25, 11:08 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 104500 | 5385 | 26 (0%) | 1.1% | -$443.75 (-55%) | Hold to the end: -$443.75 (-55%) |
+| 104510 | 5386 | 26 (0%) | 1.1% | -$443.90 (-55%) | Hold to the end: -$443.90 (-55%) |
 
-*In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -46,7 +46,7 @@
 
 | Model | Bets scored | Avg chance it gave | Actual win rate | Accuracy vs market | Verdict |
 |---|---|---|---|---|---|
-| ESPN win probability | 1519 | 2.6% | 0.3% (5) | -134% | ❌ Worse |
+| ESPN win probability | 1520 | 2.6% | 0.3% (5) | -134% | ❌ Worse |
 
 *Accuracy vs market compares the model's predictions with Kalshi's 1¢ price (log-loss skill). Positive = the model predicted outcomes better than the market.*
 
@@ -54,7 +54,7 @@
 
 | Buy only when… | Bets | Won | Hold return | Sell@2¢ | Sell@3¢ | Sell@5¢ |
 |---|---|---|---|---|---|---|
-| **Any 1¢ (no model)** | 1519 | 5 | -69% | -70% | -69% | -70% |
+| **Any 1¢ (no model)** | 1520 | 5 | -69% | -70% | -69% | -70% |
 | ESPN win probability ≥ 2% | 289 | 3 | -3% | -60% | -56% | -60% |
 | ESPN win probability ≥ 5% | 113 | 1 | -17% | -83% | -84% | -81% |
 | ESPN win probability ≥ 10% | 69 | 1 | +35% | -85% | -85% | -87% |
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 5385 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 99095 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 5386 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 99103 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 26 | 0% | -$443.75 | -55% |
-| Sell at 2¢ | 768 | 14% | -$608.07 | -75% |
-| Sell at 3¢ | 544 | 10% | -$595.59 | -74% |
-| Sell at 5¢ | 358 | 7% | -$575.05 | -71% |
-| Sell at 10¢ | 157 | 3% | -$602.08 | -75% |
-| Sell at 25¢ | 61 | 1% | -$605.84 | -75% |
-| Sell at 50¢ | 44 | 1% | -$510.75 | -63% |
+| Hold to the end | 26 | 0% | -$443.90 | -55% |
+| Sell at 2¢ | 769 | 14% | -$607.96 | -75% |
+| Sell at 3¢ | 545 | 10% | -$595.35 | -74% |
+| Sell at 5¢ | 359 | 7% | -$574.55 | -71% |
+| Sell at 10¢ | 158 | 3% | -$600.92 | -74% |
+| Sell at 25¢ | 61 | 1% | -$605.99 | -75% |
+| Sell at 50¢ | 44 | 1% | -$510.90 | -63% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 52771 | 61 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 52778 | 61 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5243 | 15 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2408 | 4 | 6% | 3% | -84% | -90% | 12 min |
@@ -110,7 +110,7 @@
 | Men's T20 Cricket Match | ✘ | 585 | 2 | 14% | 6% | -68% | -76% | 27 min |
 | Women's College Volleyball Match | ✘ | 498 | 2 | 3% | 2% | -63% | -94% | 56 min |
 | NHL Game | ✔ | 494 | 4 | 14% | 7% | -24% | -75% | 5 min |
-| NBA Game | partly | 425 | 0 | 19% | 7% | -100% | -67% | 10 min |
+| NBA Game | partly | 426 | 0 | 19% | 8% | -100% | -67% | 10 min |
 | AHL Game | ✘ | 420 | 0 | 4% | 2% | -100% | -93% | 6 min |
 | College Hockey Game | ✘ | 368 | 0 | 1% | 0% | -100% | -99% | 18 min |
 | ITF Women's Singles Match | ✘ | 368 | 2 | 15% | 7% | -49% | -75% | 8 min |
@@ -139,9 +139,9 @@
 | Liiga Game | ✘ | 175 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Serie A Game | ✔ | 174 | 0 | 11% | 6% | -100% | -81% | 12 min |
 | Argentine Nacional B Game | ✘ | 173 | 0 | 9% | 5% | -100% | -85% | 8 min |
+| Japan B League Game | ✘ | 173 | 1 | 10% | 3% | -46% | -83% | 14 min |
 | League of Legends Game | ✘ | 172 | 0 | 7% | 2% | -100% | -88% | 12 min |
 | English Premier League Game | ✔ | 172 | 2 | 15% | 9% | +9% | -74% | 10 min |
-| Japan B League Game | ✘ | 172 | 1 | 10% | 3% | -46% | -83% | 14 min |
 | Brasileiro Serie B Game | ✘ | 170 | 1 | 8% | 3% | -45% | -87% | 10 min |
 | Brasileiro Serie A Game | partly | 168 | 1 | 12% | 6% | -44% | -79% | 9 min |
 | Indonesia Super League Game | ✘ | 168 | 1 | 14% | 8% | -44% | -75% | 12 min |
@@ -395,7 +395,7 @@
 | Time left in game | Bets | ≥2¢ | ≥5¢ | Won | Sell@2¢ return |
 |---|---|---|---|---|---|
 | Under 5 min | 1902 | 4% | 1% | 0% | -93% |
-| 5–15 min | 1207 | 16% | 7% | 1% | -73% |
+| 5–15 min | 1208 | 16% | 7% | 1% | -73% |
 | 15–30 min | 855 | 24% | 11% | 1% | -58% |
 | 30–60 min | 682 | 20% | 12% | 1% | -65% |
 | Over 60 min | 707 | 22% | 10% | 0% | -61% |
@@ -416,10 +416,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-26 05:56 | NBA Game | Golden State | ✔ | 4:57 - 4th · DEN 110 - GS 96 | — | In play | — |
+| 12-26 06:07 | Japan B.League One Game | Earthfriends Tokyo Z | ✘ | — | — | In play | — |
+| 12-26 06:07 | eSoccer Game | Manchester City (Gigi) | ✘ | — | — | In play | — |
+| 12-26 06:07 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-26 06:03 | eSoccer Game | FC Barcelona (Shaq) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 06:03 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 06:03 | eSoccer Game | Chelsea (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 06:03 | eFootball Game | Philadelphia (Walter) | ✘ | — | — | In play | — |
+| 12-26 06:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 06:00 | eSoccer Game | Girona (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 06:00 | Japan B League Game | Shinshu Brave Warriors | ✘ | — | — | In play | — |
+| 12-26 05:56 | NBA Game | Golden State | ✔ | 4:57 - 4th · DEN 110 - GS 96 | 10¢ | ❌ Lost | -$0.15 |
 | 12-26 05:55 | ITF Women's Singles Match | Franziska Sziedat | ✘ | — | — | In play | — |
-| 12-26 05:51 | eSoccer Game | Manchester City (Gigi) | ✘ | — | — | In play | — |
-| 12-26 05:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-26 05:51 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 05:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 05:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 05:48 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 05:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -436,16 +446,6 @@
 | 12-26 05:29 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 05:29 | eSoccer Game | Valencia CF (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 05:28 | eSoccer Game | Athletic Club (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 05:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 05:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 05:25 | eSoccer Game | Real Sociedad (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 05:25 | Japan B League Game | Osaka Evessa | ✘ | — | — | In play | — |
-| 12-26 05:22 | eSoccer Game | Portugal (Olive) | ✘ | — | 7¢ | ❌ Lost | -$0.15 |
-| 12-26 05:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 05:18 | eSoccer Game | Chelsea (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 05:17 | Japan B League Game | Saga Ballooners | ✘ | — | — | In play | — |
-| 12-26 05:16 | eBasketball Game | Dallas Mavericks (Melo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 05:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
