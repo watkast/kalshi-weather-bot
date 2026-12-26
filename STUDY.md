@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 26, 10:47 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 26, 10:57 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 105219 | 5467 | 26 (0%) | 1.1% | -$456.05 (-56%) | Hold to the end: -$456.05 (-56%) |
+| 105223 | 5467 | 26 (0%) | 1.1% | -$456.05 (-56%) | Hold to the end: -$456.05 (-56%) |
 
-*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5467 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 99728 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 99733 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,14 +92,14 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 53181 | 62 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 53185 | 62 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5286 | 15 | 6% | 3% | -74% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2421 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Men's College Basketball Game | partly | 1758 | 6 | 19% | 9% | -68% | -66% | 25 min |
-| eFootball Game | ✘ | 1708 | 7 | 4% | 2% | -62% | -94% | 2 min |
+| eFootball Game | ✘ | 1709 | 7 | 4% | 2% | -62% | -94% | 2 min |
 | Women's College Basketball Game | partly | 1623 | 7 | 15% | 6% | -60% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
@@ -416,10 +416,14 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-26 17:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-26 17:46 | eSoccer Game | Manchester Utd (Bradley) | ✘ | — | — | In play | — |
-| 12-26 17:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-26 17:44 | eSoccer Game | Sunderland (Vini) | ✘ | — | — | In play | — |
+| 12-26 17:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-26 17:51 | Liiga Game | Porin Assat | ✘ | — | — | In play | — |
+| 12-26 17:48 | eFootball Game | Cincinnati (Knox) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
+| 12-26 17:48 | eSoccer Game | Hoffenheim (Dzen) | ✘ | — | — | In play | — |
+| 12-26 17:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 17:46 | eSoccer Game | Manchester Utd (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 17:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 17:44 | eSoccer Game | Sunderland (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 17:44 | Austria BSL Game | Eagles Graz | ✘ | — | — | In play | — |
 | 12-26 17:44 | Austria BSL Game | BBC Nord Dragonz | ✘ | — | — | In play | — |
 | 12-26 17:40 | Dota 2 Game | Spirit Academy | ✘ | — | — | In play | — |
@@ -442,10 +446,6 @@
 | 12-26 17:23 | eBasketball Game | Indiana Pacers (Jimmy) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-26 17:23 | EFL League Two Game | Crewe | ✔ | 90'+6' · CAX 1 - FLE 1 | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 17:23 | EFL League Two Game | Fleetwood | ✔ | 90'+6' · CAX 1 - FLE 1 | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 17:22 | ELH Game | BK Mlada Boleslav | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 17:21 | eFootball Game | Cincinnati (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 17:21 | Counter-Strike 2 Game | Lunacy Team | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 17:19 | eSoccer Game | Everton (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
