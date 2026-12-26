@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 26, 6:19 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 26, 6:29 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 104897 | 5386 | 26 (0%) | 1.1% | -$443.90 (-55%) | Hold to the end: -$443.90 (-55%) |
+| 104909 | 5386 | 26 (0%) | 1.1% | -$443.90 (-55%) | Hold to the end: -$443.90 (-55%) |
 
-*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5386 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 99480 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 99493 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 53051 | 62 | 2% | 1% | -89% | -97% | 3 min |
-| eBasketball Game | ✘ | 5271 | 15 | 6% | 3% | -73% | -88% | 3 min |
+| eSoccer Game | ✘ | 53061 | 62 | 2% | 1% | -89% | -97% | 3 min |
+| eBasketball Game | ✘ | 5273 | 15 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2414 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -164,9 +164,9 @@
 | Turkish Super Lig Game | ✘ | 137 | 1 | 20% | 7% | -32% | -66% | 14 min |
 | EuroCup Basketball Game | ✘ | 136 | 0 | 7% | 5% | -100% | -89% | 11 min |
 | Bundesliga 2 Game | ✔ | 134 | 1 | 14% | 7% | -30% | -75% | 9 min |
+| Chinese Basketball Association Game  | ✘ | 133 | 0 | 10% | 4% | -100% | -83% | 11 min |
 | Polish Ekstraklasa Game | ✘ | 133 | 0 | 12% | 5% | -100% | -79% | 12 min |
 | Coupe de France Game | ✘ | 133 | 1 | 5% | 4% | -30% | -91% | 64 min |
-| Chinese Basketball Association Game  | ✘ | 132 | 0 | 10% | 4% | -100% | -83% | 10 min |
 | Eredivisie Game | ✔ | 132 | 1 | 10% | 6% | -29% | -83% | 6 min |
 | Liga Leumit Game | ✘ | 130 | 0 | 4% | 2% | -100% | -93% | 15 min |
 | Euroleague Game | ✘ | 128 | 0 | 20% | 6% | -100% | -66% | 13 min |
@@ -416,36 +416,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-26 13:28 | eSoccer Game | 1. FC Köln (Antonio) | ✘ | — | — | In play | — |
+| 12-26 13:28 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-26 13:28 | Men's T20 Cricket Match | Perth Scorchers | ✘ | — | — | In play | — |
+| 12-26 13:26 | eSoccer Game | Werder Bremen (Fede) | ✘ | — | — | In play | — |
+| 12-26 13:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-26 13:25 | eSoccer Game | Portugal (Millie) | ✘ | — | — | In play | — |
+| 12-26 13:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-26 13:24 | eSoccer Game | England (Trinity) | ✘ | — | — | In play | — |
+| 12-26 13:21 | Chinese Basketball Association Game  | Qingdao Eagles | ✘ | — | — | In play | — |
+| 12-26 13:20 | Counter-Strike 2 Game | RBA | ✘ | — | — | In play | — |
+| 12-26 13:20 | eSoccer Game | Chelsea (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 13:20 | eSoccer Game | Spurs (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 13:18 | Thai League 1 Game | Tie | ✘ | — | — | In play | — |
-| 12-26 13:17 | eBasketball Game | Denver Nuggets (Rodzilla) | ✘ | — | — | In play | — |
-| 12-26 13:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-26 13:15 | eSoccer Game | FC Bayern (Bony) | ✘ | — | — | In play | — |
-| 12-26 13:15 | eSoccer Game | Hoffenheim (Holis) | ✘ | — | — | In play | — |
-| 12-26 13:14 | eBasketball Game | New Orleans Pelicans (Donovan) | ✘ | — | — | In play | — |
-| 12-26 13:14 | eSoccer Game | England (Trinity) | ✘ | — | — | In play | — |
-| 12-26 13:13 | eSoccer Game | France (Gigi) | ✘ | — | — | In play | — |
-| 12-26 13:13 | eSoccer Game | Werder Bremen (Shaq) | ✘ | — | — | In play | — |
+| 12-26 13:17 | eBasketball Game | Denver Nuggets (Rodzilla) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 13:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 13:15 | eSoccer Game | FC Bayern (Bony) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 13:15 | eSoccer Game | Hoffenheim (Holis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 13:14 | eBasketball Game | New Orleans Pelicans (Donovan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 13:14 | eSoccer Game | England (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 13:13 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 13:13 | eSoccer Game | Werder Bremen (Shaq) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 13:13 | Poland PLK Game | Wilki Morskie Szczecin | ✘ | — | — | In play | — |
 | 12-26 13:13 | Chinese Basketball Association Game  | Guangdong Southern Tigers | ✘ | — | — | In play | — |
-| 12-26 13:11 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-26 13:09 | eSoccer Game | United States (Demi) | ✘ | — | — | In play | — |
+| 12-26 13:11 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 13:09 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 13:08 | eFootball Game | Baltimore (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 13:08 | eSoccer Game | Manchester Utd (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 13:08 | eSoccer Game | Nottingham Forest (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 13:05 | Chinese Basketball Association Game  | Jilin Northeast Tigers | ✘ | — | — | In play | — |
+| 12-26 13:05 | Chinese Basketball Association Game  | Jilin Northeast Tigers | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 13:03 | Thai League 1 Game | Ayutthaya Utd | ✘ | — | — | In play | — |
-| 12-26 13:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 13:01 | eSoccer Game | Werder Bremen (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 12:59 | eSoccer Game | England (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 12:57 | eSoccer Game | Leverkusen (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 12:57 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 12:57 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 12:57 | eSoccer Game | Portugal (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 12:54 | eSoccer Game | France (Gigi) | ✘ | — | 34¢ | ❌ Lost | -$0.15 |
-| 12-26 12:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 12:49 | eSoccer Game | Newcastle Utd (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 12:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 12:47 | eSoccer Game | 1. FC Köln (Shaq) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
