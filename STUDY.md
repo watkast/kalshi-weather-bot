@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 26, 11:08 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 26, 11:18 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 105233 | 5467 | 26 (0%) | 1.1% | -$456.05 (-56%) | Hold to the end: -$456.05 (-56%) |
+| 105249 | 5467 | 26 (0%) | 1.1% | -$456.05 (-56%) | Hold to the end: -$456.05 (-56%) |
 
-*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 36. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5467 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 99736 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 99746 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 53187 | 62 | 2% | 1% | -89% | -97% | 3 min |
-| eBasketball Game | ✘ | 5286 | 15 | 6% | 3% | -74% | -88% | 3 min |
+| eSoccer Game | ✘ | 53193 | 62 | 2% | 1% | -89% | -97% | 3 min |
+| eBasketball Game | ✘ | 5288 | 15 | 6% | 3% | -74% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2421 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -129,7 +129,7 @@
 | LaLiga 2 Game | partly | 209 | 1 | 17% | 8% | -55% | -71% | 9 min |
 | Liga DIMAYOR Game | ✘ | 207 | 1 | 10% | 3% | -55% | -83% | 8 min |
 | Japan J League Game | ✘ | 206 | 2 | 15% | 5% | -9% | -75% | 10 min |
-| Serie B Game | ✘ | 204 | 0 | 12% | 5% | -100% | -80% | 10 min |
+| Serie B Game | ✘ | 206 | 0 | 12% | 5% | -100% | -80% | 10 min |
 | WTA Tennis Match | ✘ | 203 | 0 | 13% | 3% | -100% | -77% | 5 min |
 | Argentina Primera Division Game | ✘ | 197 | 2 | 16% | 8% | -5% | -73% | 9 min |
 | Men's ODI Cricket Match | ✘ | 195 | 3 | 14% | 6% | +44% | -75% | 71 min |
@@ -416,36 +416,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-26 18:06 | eSoccer Game | Real Madrid (Echo) | ✘ | — | — | In play | — |
-| 12-26 18:06 | eSoccer Game | Juventus (Nyvex) | ✘ | — | — | In play | — |
+| 12-26 18:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-26 18:17 | Scottish Premiership Game | Kilmarnock | ✘ | — | — | In play | — |
+| 12-26 18:17 | Austria BSL Game | Swans Gmunden | ✘ | — | — | In play | — |
+| 12-26 18:17 | eSoccer Game | Arsenal (Dzen) | ✘ | — | — | In play | — |
+| 12-26 18:16 | eSoccer Game | Nantes (Lucy) | ✘ | — | — | In play | — |
+| 12-26 18:16 | eSoccer Game | Montpellier (July) | ✘ | — | — | In play | — |
+| 12-26 18:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-26 18:15 | eFootball Game | New England (Joshua) | ✘ | — | — | In play | — |
+| 12-26 18:15 | eSoccer Game | Crystal Palace (Castle) | ✘ | — | — | In play | — |
+| 12-26 18:14 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | — | In play | — |
+| 12-26 18:14 | eSoccer Game | RC Lens (Nicol) | ✘ | — | — | In play | — |
+| 12-26 18:13 | LNB Elite Game | Sluc Nancy Basket | ✘ | — | — | In play | — |
+| 12-26 18:11 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-26 18:11 | eSoccer Game | Manchester Utd (Luis) | ✘ | — | — | In play | — |
+| 12-26 18:09 | Bosnia Division I Game | KK Borac WWIN | ✘ | — | — | In play | — |
+| 12-26 18:09 | Israel Super League Game | Ironi Ness Ziona | ✘ | — | — | In play | — |
+| 12-26 18:06 | eSoccer Game | Real Madrid (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 18:06 | eSoccer Game | Juventus (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 18:04 | Counter-Strike 2 Game | WW Team | ✘ | — | — | In play | — |
-| 12-26 18:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-26 18:01 | eBasketball Game | Dallas Mavericks (Larry) | ✘ | — | — | In play | — |
-| 12-26 18:01 | eSoccer Game | Newcastle Utd (Bradley) | ✘ | — | — | In play | — |
-| 12-26 18:01 | eSoccer Game | Nottingham Forest (Castle) | ✘ | — | — | In play | — |
-| 12-26 18:00 | eSoccer Game | Everton (Vini) | ✘ | — | — | In play | — |
-| 12-26 17:58 | eBasketball Game | Indiana Pacers (Brandon) | ✘ | — | — | In play | — |
+| 12-26 18:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 18:01 | eBasketball Game | Dallas Mavericks (Larry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 18:01 | eSoccer Game | Newcastle Utd (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 18:01 | eSoccer Game | Nottingham Forest (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 18:00 | eSoccer Game | Everton (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 17:58 | eBasketball Game | Indiana Pacers (Brandon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 17:58 | Poland PLK Game | Anwil Wloclawek | ✘ | — | — | In play | — |
 | 12-26 17:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 17:51 | Liiga Game | Porin Assat | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 17:48 | eFootball Game | Cincinnati (Knox) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
 | 12-26 17:48 | eSoccer Game | Hoffenheim (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 17:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 17:46 | eSoccer Game | Manchester Utd (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 17:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 17:44 | eSoccer Game | Sunderland (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 17:44 | Austria BSL Game | Eagles Graz | ✘ | — | — | In play | — |
-| 12-26 17:44 | Austria BSL Game | BBC Nord Dragonz | ✘ | — | — | In play | — |
-| 12-26 17:40 | Dota 2 Game | Spirit Academy | ✘ | — | — | In play | — |
-| 12-26 17:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 17:36 | eBasketball Game | Dallas Mavericks (Tyler) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 17:35 | Serie B Game | Tie | ✘ | — | — | In play | — |
-| 12-26 17:34 | eSoccer Game | Freiburg (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 17:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 17:33 | Bundesliga Basketball Game | TBB Trier | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 17:32 | eSoccer Game | Newcastle Utd (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 17:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 17:32 | eSoccer Game | Olympique de Marseille (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
