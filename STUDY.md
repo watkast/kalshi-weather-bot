@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 26, 7:15 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 26, 7:25 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 104960 | 5386 | 26 (0%) | 1.1% | -$443.90 (-55%) | Hold to the end: -$443.90 (-55%) |
+| 104978 | 5386 | 26 (0%) | 1.1% | -$443.90 (-55%) | Hold to the end: -$443.90 (-55%) |
 
-*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 40. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5386 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 99543 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 99552 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,14 +92,14 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 53090 | 62 | 2% | 1% | -89% | -97% | 3 min |
-| eBasketball Game | ✘ | 5275 | 15 | 6% | 3% | -73% | -88% | 3 min |
+| eSoccer Game | ✘ | 53091 | 62 | 2% | 1% | -89% | -97% | 3 min |
+| eBasketball Game | ✘ | 5277 | 15 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| Counter-Strike 2 Game | ✘ | 2416 | 4 | 6% | 3% | -85% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2417 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Men's College Basketball Game | partly | 1758 | 6 | 19% | 9% | -68% | -66% | 25 min |
-| eFootball Game | ✘ | 1703 | 7 | 4% | 2% | -62% | -94% | 2 min |
+| eFootball Game | ✘ | 1704 | 7 | 4% | 2% | -62% | -94% | 2 min |
 | Women's College Basketball Game | partly | 1623 | 7 | 15% | 6% | -60% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
@@ -120,8 +120,8 @@
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
 | EFL Championship Game | ✔ | 271 | 1 | 10% | 6% | -66% | -83% | 8 min |
 | Major League Soccer Game | partly | 256 | 1 | 10% | 5% | -64% | -82% | 8 min |
+| English National League Game | ✘ | 247 | 1 | 7% | 5% | -62% | -87% | 10 min |
 | KHL Game | ✘ | 245 | 0 | 4% | 2% | -100% | -92% | 6 min |
-| English National League Game | ✘ | 245 | 1 | 7% | 5% | -62% | -87% | 10 min |
 | Japan J2 League Game | ✘ | 234 | 1 | 12% | 5% | -60% | -79% | 8 min |
 | UEFA Nations League Game | ✔ | 215 | 0 | 13% | 7% | -100% | -78% | 10 min |
 | Women's T20 Match | ✘ | 212 | 0 | 15% | 7% | -100% | -74% | 28 min |
@@ -207,7 +207,7 @@
 | Uruguay Primera Division Game | ✘ | 98 | 0 | 12% | 6% | -100% | -79% | 10 min |
 | Serbian SuperLiga Game | ✘ | 97 | 0 | 7% | 2% | -100% | -87% | 16 min |
 | England Women's Super League Game | ✘ | 96 | 0 | 14% | 6% | -100% | -77% | 21 min |
-| Vietnam V-League 1 Game | ✘ | 92 | 1 | 8% | 3% | +1% | -87% | 12 min |
+| Vietnam V-League 1 Game | ✘ | 94 | 1 | 7% | 3% | -1% | -87% | 12 min |
 | Egyptian Premier League Game | ✘ | 91 | 0 | 18% | 10% | -100% | -70% | 5 min |
 | Japan B.League One Game | ✘ | 90 | 0 | 4% | 2% | -100% | -92% | 364 min |
 | China League 1 Game | ✘ | 89 | 0 | 9% | 4% | -100% | -84% | 12 min |
@@ -416,36 +416,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-26 14:14 | eBasketball Game | Dallas Mavericks (Lonzo) | ✘ | — | — | In play | — |
+| 12-26 14:25 | Counter-Strike 2 Game | RCSF x crazytime | ✘ | — | — | In play | — |
+| 12-26 14:24 | Belgian Pro League Game | Club Brugge | ✘ | — | — | In play | — |
+| 12-26 14:23 | English National League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 14:23 | English National League Game | Tie | ✘ | — | — | In play | — |
+| 12-26 14:22 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-26 14:21 | eSoccer Game | Leverkusen (Dzen) | ✘ | — | — | In play | — |
+| 12-26 14:21 | Dota 2 Game | Eclipse | ✘ | — | — | In play | — |
+| 12-26 14:19 | EFL Championship Game | Tie | ✔ | 90'+3' · MID 0 - SHU 1 | — | In play | — |
+| 12-26 14:18 | English National League Game | Worthing | ✘ | — | — | In play | — |
+| 12-26 14:18 | eSoccer Game | AS Monaco (Vini) | ✘ | — | — | In play | — |
+| 12-26 14:18 | Counter-Strike 2 Game | JUMBO TEAM | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 14:17 | eSoccer Game | Rennes (Luis) | ✘ | — | — | In play | — |
+| 12-26 14:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-26 14:16 | eSoccer Game | Nantes (Hector) | ✘ | — | — | In play | — |
+| 12-26 14:15 | eSoccer Game | Everton (Lucy) | ✘ | — | — | In play | — |
+| 12-26 14:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-26 14:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-26 14:15 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | — | In play | — |
+| 12-26 14:14 | eBasketball Game | Dallas Mavericks (Lonzo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 14:14 | EFL Championship Game | Middlesbrough | ✔ | 88' · MID 0 - SHU 1 | — | In play | — |
-| 12-26 14:14 | eFootball Game | Philadelphia (Sheerpy) | ✘ | — | — | In play | — |
-| 12-26 14:14 | English National League Game | Aldershot | ✘ | — | — | In play | — |
+| 12-26 14:14 | eFootball Game | Philadelphia (Sheerpy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 14:14 | English National League Game | Aldershot | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 14:14 | English Premier League Game | Tie | ✔ | 86' · LEE 0 - AVL 2 | — | In play | — |
 | 12-26 14:14 | EFL Championship Game | Burnley | ✔ | 88' · BUR 1 - BOL 2 | — | In play | — |
-| 12-26 14:11 | eBasketball Game | Indiana Pacers (Davis) | ✘ | — | — | In play | — |
+| 12-26 14:11 | eBasketball Game | Indiana Pacers (Davis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 14:08 | Thai League 1 Game | Rayong FC | ✘ | — | — | In play | — |
 | 12-26 14:06 | eSoccer Game | FC Bayern (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 14:06 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 14:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 14:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 14:05 | eSoccer Game | Spurs (July) | ✘ | — | — | In play | — |
-| 12-26 14:04 | eSoccer Game | Toulouse FC (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 14:04 | eSoccer Game | Stade Brestois 29 (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 14:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 14:03 | Turkey TBL Game | Kecioren Belediyesi Baglum Spor Kulubu | ✘ | — | — | In play | — |
-| 12-26 14:02 | Counter-Strike 2 Game | LUNTIKI | ✘ | — | — | In play | — |
-| 12-26 14:02 | Dota 2 Game | 4Pirates | ✘ | — | — | In play | — |
-| 12-26 14:01 | eSoccer Game | Chelsea (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 14:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 13:59 | Vietnam V-League 1 Game | Tie | ✘ | — | — | In play | — |
-| 12-26 13:58 | Thai League 1 Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 13:58 | Indonesia Super League Game | Persija | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 13:58 | Indonesia Super League Game | PSS Sleman | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 13:56 | KHL Game | Avtomobilist Yekaterinburg | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 13:55 | Vietnam V-League 1 Game | Cong an TP Ho Chi Minh | ✘ | — | — | In play | — |
-| 12-26 13:55 | Thai League 1 Game | Port FC | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 13:52 | Indonesia Super League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 13:51 | Indonesia Super League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
