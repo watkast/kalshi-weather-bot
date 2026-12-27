@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 26, 9:43 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 26, 9:53 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 105811 | 5492 | 26 (0%) | 1.1% | -$459.80 (-56%) | Hold to the end: -$459.80 (-56%) |
+| 105825 | 5492 | 26 (0%) | 1.1% | -$459.80 (-56%) | Hold to the end: -$459.80 (-56%) |
 
-*In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5492 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 100299 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 100305 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 53606 | 63 | 2% | 1% | -89% | -97% | 3 min |
-| eBasketball Game | ✘ | 5328 | 15 | 6% | 3% | -74% | -88% | 3 min |
+| eSoccer Game | ✘ | 53610 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eBasketball Game | ✘ | 5329 | 15 | 6% | 3% | -74% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2424 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -287,12 +287,12 @@
 | Poland PLK Game | ✘ | 34 | 0 | 9% | 0% | -100% | -85% | 14 min |
 | EuroLeague (W) Game | ✘ | 32 | 0 | 6% | 0% | -100% | -89% | 24 min |
 | DFB Pokal Game | ✘ | 32 | 0 | 16% | 6% | -100% | -73% | 18 min |
+| NBL Australia (W) Game | ✘ | 31 | 0 | 6% | 3% | -100% | -89% | 18 min |
 | Ukrainian Premier League Game | ✘ | 31 | 0 | 3% | 0% | -100% | -94% | 14 min |
 | EuroBasket (W) Game | ✘ | 31 | 0 | 10% | 0% | -100% | -83% | 11 min |
 | T10 Match | ✘ | 31 | 0 | 10% | 6% | -100% | -83% | 11 min |
 | Slovakian Cup Game | ✘ | 30 | 0 | 7% | 3% | -100% | -88% | 16 min |
 | GBL Basketball Game | ✘ | 30 | 0 | 3% | 0% | -100% | -94% | 13 min |
-| NBL Australia (W) Game | ✘ | 30 | 0 | 7% | 3% | -100% | -88% | 17 min |
 | Australia A League Women Game | ✘ | 29 | 0 | 3% | 0% | -100% | -94% | 5 min |
 | Latvian-Estonian Basketball League Game | ✘ | 29 | 0 | 3% | 3% | -100% | -94% | 10 min |
 | China CBA (W) Game | ✘ | 29 | 0 | 3% | 3% | -100% | -94% | 15 min |
@@ -416,9 +416,23 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-27 04:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 04:51 | eFootball Game | Philadelphia (Pablo) | ✘ | — | — | In play | — |
+| 12-27 04:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 04:50 | ITF Men's Singles Match | Denis Vishenchuk Vishenko | ✘ | — | — | In play | — |
+| 12-27 04:49 | eSoccer Game | Liverpool (Arkon) | ✘ | — | — | In play | — |
+| 12-27 04:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 04:47 | eSoccer Game | Mönchengladbach (Francesco) | ✘ | — | — | In play | — |
+| 12-27 04:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 04:46 | eBasketball Game | Denver Nuggets (Bryce) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 04:46 | eSoccer Game | RB Leipzig (Thomas) | ✘ | — | — | In play | — |
+| 12-27 04:45 | eBasketball Game | Indiana Pacers (Conor) | ✘ | — | — | In play | — |
+| 12-27 04:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 04:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 04:44 | eSoccer Game | Argentina (Kitana) | ✘ | — | — | In play | — |
+| 12-27 04:44 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 04:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 04:36 | eFootball Game | Houston (Mace) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 04:36 | eSoccer Game | Nottingham Forest (Arkon) | ✘ | — | — | In play | — |
+| 12-27 04:36 | eSoccer Game | Nottingham Forest (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 04:36 | Australia A League Women Game | Tie | ✘ | — | — | In play | — |
 | 12-27 04:26 | Australia A League Women Game | Sydney FC | ✘ | — | — | In play | — |
 | 12-27 04:26 | eBasketball Game | Los Angeles Lakers (Dirk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -432,20 +446,6 @@
 | 12-27 04:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 04:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 04:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 04:16 | eSoccer Game | Mönchengladbach (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 04:15 | eSoccer Game | Spain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 04:13 | eSoccer Game | England (Rachel) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-27 04:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 04:08 | eSoccer Game | Arsenal (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 04:06 | ITF Men's Singles Match | Claudio Renardi Lumanau | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-27 04:05 | eSoccer Game | France (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 04:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 04:04 | eSoccer Game | FC Augsburg (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 04:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 04:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 04:03 | eSoccer Game | 1. FC Köln (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 04:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 04:02 | NFL Game | Minnesota | ✔ | 1:52 - 4th · WSH 17 - MIN 10 | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
