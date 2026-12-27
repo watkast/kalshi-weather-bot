@@ -1,10 +1,10 @@
 {
- "saved_at": "2026-12-27T09:48:46+00:00",
+ "saved_at": "2026-12-27T09:59:23+00:00",
  "series": 51,
  "markets_watched": 9,
  "batch_lookup": true,
- "bets": 92643,
- "open": 0,
+ "bets": 92652,
+ "open": 9,
  "coinbase_spot": {
   "NEAR": true,
   "ETH": true,
@@ -16,5 +16,7 @@
   "SOL": true,
   "BTC": true
  },
- "errors": []
+ "errors": [
+  "2026-12-27T09:59:16+00:00 refresh KXUSDKRW15M: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ ]
 }
