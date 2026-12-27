@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sat Dec 26, 6:01 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sat Dec 26, 6:12 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 92451 | 92362 | 346 (0%) | 1.07% | -$6,278.95 (-56%) | Hold to the close: -$6,278.95 (-56%) |
+| 92453 | 92362 | 346 (0%) | 1.07% | -$6,278.95 (-56%) | Hold to the close: -$6,278.95 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 8. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,8 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/26 6:11:29 PM | ZEC | UP | 3.5 min | -0.408% | — | In play | — |
+| 12/26 6:10:56 PM | DOGE | UP | 4.1 min | -0.310% | — | In play | — |
 | 12/26 5:59:23 PM | HYPE | DOWN | 37 sec | -0.007% | 1¢ | ❌ Lost | -$0.15 |
 | 12/26 5:58:44 PM | ZEC | UP | 75 sec | -0.196% | 0¢ | ❌ Lost | $0.00 |
 | 12/26 5:58:28 PM | BTC | UP | 1.5 min | -0.128% | 1¢ | ❌ Lost | -$0.15 |
@@ -218,8 +220,6 @@
 | 12/26 5:12:59 PM | DOGE | UP | 2.0 min | -0.160% | 1¢ | ❌ Lost | -$0.15 |
 | 12/26 5:11:56 PM | BNB | DOWN | 3.0 min | +0.051% | 1¢ | ❌ Lost | -$0.15 |
 | 12/26 4:59:46 PM | BNB | DOWN | 14 sec | -0.015% | 0¢ | ❌ Lost | $0.00 |
-| 12/26 4:59:46 PM | BTC | DOWN | 14 sec | +0.041% | 0¢ | ❌ Lost | -$0.15 |
-| 12/26 4:59:30 PM | DOGE | DOWN | 30 sec | +0.016% | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
