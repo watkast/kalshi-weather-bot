@@ -1,6 +1,6 @@
 # Kalshi Paper Bots — Results
 
-*Updated Sat Dec 26, 3:02 PM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
+*Updated Sat Dec 26, 10:59 PM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
 
 ### → [1¢ Study dashboard](STUDY.md) — every 1¢ moment across all sports, tracked to the final whistle
 
@@ -20,7 +20,7 @@
 
 | Bot | Bets | Settled | Win rate | Paper P&L | Return | Open | Verdict |
 |---|---|---|---|---|---|---|---|
-| **Temperature** | 1502 | 1466 | 36% | -$581.22 | -9.9% | 36 | Losing |
+| **Temperature** | 1504 | 1470 | 36% | -$583.75 | -9.9% | 34 | Losing |
 | **Rain** | 432 | 420 | 29% | -$173.53 | -12.5% | 12 | Losing |
 | **Longshot fade** | 953 | 951 | 93% | -$167.12 | -1.9% | 2 | Break-even |
 
@@ -44,6 +44,8 @@
 
 | Day | Market | Bet | Paid | Bot's odds | Outcome | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | LAX 73-74 | NO | 67¢ | 77% | Open | — |
+| 2026-12-27 | DEN 51-52 | NO | 61¢ | 74% | Open | — |
 | 2026-12-27 | PHIL 50-51 | YES | 5¢ | 23% | Open | — |
 | 2026-12-27 | DEN 49-50 | YES | 8¢ | 19% | Open | — |
 | 2026-12-27 | MIA 78-79 | NO | 59¢ | 74% | Open | — |
@@ -52,8 +54,6 @@
 | 2026-12-27 | LAX 71-72 | NO | 59¢ | 81% | Open | — |
 | 2026-12-27 | DEN 53-54 | NO | 62¢ | 81% | Open | — |
 | 2026-12-27 | AUS 61-62 | YES | 15¢ | 26% | Open | — |
-| 2026-12-27 | AUS 63-64 | NO | 37¢ | 77% | Open | — |
-| 2026-12-27 | MIA 80-81 | NO | 54¢ | 74% | Open | — |
 
 ## Latest rain bets
 
