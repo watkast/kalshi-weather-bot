@@ -1,6 +1,6 @@
 # Range-Scalp Bot
 
-*Updated Sun Dec 27 09:24 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
+*Updated Sun Dec 27 09:27 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
@@ -10,19 +10,19 @@
 
 | Sell at | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **+5¢** | 102959 | 89867 | 13092 (270) | 5 | $-27323.30 | -4.2% |
-| **+10¢** | 76100 | 60748 | 15352 (329) | 7 | $-26111.48 | -5.5% |
+| **+5¢** | 102960 | 89868 | 13092 (270) | 4 | $-27322.78 | -4.2% |
+| **+10¢** | 76101 | 60749 | 15352 (329) | 6 | $-26110.38 | -5.5% |
 | **+15¢** | 63647 | 47153 | 16494 (412) | 7 | $-23317.84 | -5.8% |
 | **+20¢** | 56619 | 39258 | 17361 (512) | 7 | $-21007.95 | -5.9% |
-| **+10¢ (15¢ stop)** | 123885 | 123519 | 366 (219) | 2 | $-44050.59 | -5.7% |
+| **+10¢ (15¢ stop)** | 123887 | 123521 | 366 (219) | 0 | $-44052.15 | -5.7% |
 
 ## Latest trades
 
 | Time (UTC) | Version | Coin | Side | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|
-| 12-27 09:24 | +10 stop | ZEC | DOWN | 0.70 | open |  |
-| 12-27 09:24 | +5 | ZEC | DOWN | 0.70 | open |  |
-| 12-27 09:23 | +10 stop | NEAR | UP | 0.54 | open |  |
+| 12-27 09:24 | +10 stop | ZEC | DOWN | 0.70 | 0.45 | -2.83 |
+| 12-27 09:24 | +5 | ZEC | DOWN | 0.70 | 0.78 | 0.52 |
+| 12-27 09:23 | +10 stop | NEAR | UP | 0.54 | 0.70 | 1.27 |
 | 12-27 09:23 | +10 stop | BNB | UP | 0.71 | 0.83 | 0.95 |
 | 12-27 09:23 | +10 stop | ZEC | UP | 0.55 | 0.34 | -2.40 |
 | 12-27 09:22 | +10 | NEAR | DOWN | 0.54 | open |  |
