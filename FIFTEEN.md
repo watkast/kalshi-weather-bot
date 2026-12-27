@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sat Dec 26, 11:16 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sat Dec 26, 11:27 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 92632 | 92543 | 347 (0%) | 1.07% | -$6,280.25 (-56%) | Hold to the close: -$6,280.25 (-56%) |
+| 92634 | 92543 | 347 (0%) | 1.07% | -$6,280.25 (-56%) | Hold to the close: -$6,280.25 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 8. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,8 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/26 11:27:12 PM | BNB | DOWN | 2.8 min | +0.077% | — | In play | — |
+| 12/26 11:26:57 PM | NEAR | DOWN | 3.0 min | +0.383% | — | In play | — |
 | 12/26 11:14:35 PM | ZEC | UP | 24 sec | -0.029% | 0¢ | ❌ Lost | $0.00 |
 | 12/26 11:14:04 PM | DOGE | DOWN | 56 sec | +0.095% | 0¢ | ❌ Lost | -$0.15 |
 | 12/26 11:13:02 PM | HYPE | UP | 2.0 min | -0.184% | 1¢ | ❌ Lost | -$0.15 |
@@ -218,8 +220,6 @@
 | 12/26 10:29:49 PM | ZEC | DOWN | 11 sec | +0.030% | 0¢ | ❌ Lost | $0.00 |
 | 12/26 10:29:33 PM | NEAR | UP | 27 sec | -0.058% | 0¢ | ❌ Lost | $0.00 |
 | 12/26 10:29:33 PM | XRP | DOWN | 27 sec | +0.037% | 1¢ | ❌ Lost | -$0.15 |
-| 12/26 10:28:59 PM | BTC | DOWN | 60 sec | +0.070% | 1¢ | ❌ Lost | -$0.15 |
-| 12/26 10:28:59 PM | HYPE | DOWN | 60 sec | +0.039% | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
