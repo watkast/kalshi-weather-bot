@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 26, 5:44 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 26, 5:55 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 105608 | 5477 | 26 (0%) | 1.1% | -$457.55 (-56%) | Hold to the end: -$457.55 (-56%) |
+| 105617 | 5477 | 26 (0%) | 1.1% | -$457.55 (-56%) | Hold to the end: -$457.55 (-56%) |
 
-*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5477 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 100104 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 100116 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 53456 | 63 | 2% | 1% | -89% | -97% | 3 min |
-| eBasketball Game | ✘ | 5312 | 15 | 6% | 3% | -74% | -88% | 3 min |
+| eSoccer Game | ✘ | 53466 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eBasketball Game | ✘ | 5314 | 15 | 6% | 3% | -74% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2424 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -416,20 +416,29 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-27 00:41 | eSoccer Game | FC Barcelona (Krocs) | ✘ | — | — | In play | — |
-| 12-27 00:39 | eSoccer Game | Girona (Arkon) | ✘ | — | — | In play | — |
-| 12-27 00:38 | eBasketball Game | Golden State Warriors (Dirk) | ✘ | — | — | In play | — |
+| 12-27 00:53 | eSoccer Game | CA Osasuna (Nyvex) | ✘ | — | — | In play | — |
+| 12-27 00:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 00:51 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | — | In play | — |
+| 12-27 00:50 | eSoccer Game | Universitario (Nazario) | ✘ | — | — | In play | — |
+| 12-27 00:50 | eSoccer Game | São Paulo (Thomas) | ✘ | — | — | In play | — |
+| 12-27 00:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 00:50 | eSoccer Game | Flamengo (Ricardo) | ✘ | — | — | In play | — |
+| 12-27 00:49 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | — | In play | — |
+| 12-27 00:49 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | — | In play | — |
+| 12-27 00:41 | eSoccer Game | FC Barcelona (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 00:39 | eSoccer Game | Girona (Arkon) | ✘ | — | 26¢ | ❌ Lost | -$0.15 |
+| 12-27 00:38 | eBasketball Game | Golden State Warriors (Dirk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 00:38 | eFootball Game | Cincinnati (Mace) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 00:36 | eSoccer Game | Estudiantes (Nazario) | ✘ | — | — | In play | — |
-| 12-27 00:36 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 00:36 | eSoccer Game | Nantes (Rachel) | ✘ | — | — | In play | — |
-| 12-27 00:36 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 00:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 00:35 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | — | In play | — |
-| 12-27 00:34 | eSoccer Game | Botafogo (Ricardo) | ✘ | — | — | In play | — |
-| 12-27 00:34 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 00:36 | eSoccer Game | Estudiantes (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 00:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 00:36 | eSoccer Game | Nantes (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 00:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 00:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 00:35 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 00:34 | eSoccer Game | Botafogo (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 00:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 00:33 | Venezuelan Winter League (LVBP) | Tiburones De La Guaira | ✘ | — | — | In play | — |
-| 12-27 00:32 | eBasketball Game | Los Angeles Lakers (Tim) | ✘ | — | — | In play | — |
+| 12-27 00:32 | eBasketball Game | Los Angeles Lakers (Tim) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 00:30 | NBA Game | Utah | ✔ | 6.6 - 4th · IND 117 - UTAH 114 | 1¢ | ❌ Lost | -$0.15 |
 | 12-27 00:23 | eSoccer Game | RC Celta (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 00:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -437,15 +446,6 @@
 | 12-27 00:21 | eSoccer Game | São Paulo (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 00:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 00:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 00:21 | eSoccer Game | Estudiantes (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 00:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 00:21 | eSoccer Game | RC Lens (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 00:21 | eSoccer Game | Nantes (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 00:19 | eFootball Game | San Francisco (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 00:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 00:12 | eSoccer Game | CA Osasuna (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 00:09 | eBasketball Game | Brooklyn Nets (Jalen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 00:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
