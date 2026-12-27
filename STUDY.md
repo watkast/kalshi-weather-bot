@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 26, 7:19 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 26, 7:29 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 105690 | 5480 | 26 (0%) | 1.1% | -$458.00 (-56%) | Hold to the end: -$458.00 (-56%) |
+| 105700 | 5480 | 26 (0%) | 1.1% | -$458.00 (-56%) | Hold to the end: -$458.00 (-56%) |
 
-*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5480 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 100179 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 100192 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 53514 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 53524 | 63 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5320 | 15 | 6% | 3% | -74% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2424 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -211,9 +211,9 @@
 | Egyptian Premier League Game | ✘ | 91 | 0 | 18% | 10% | -100% | -70% | 5 min |
 | Japan B.League One Game | ✘ | 90 | 0 | 4% | 2% | -100% | -92% | 364 min |
 | China League 1 Game | ✘ | 89 | 0 | 9% | 4% | -100% | -84% | 12 min |
+| Mexican Pacific League | ✘ | 89 | 0 | 0% | 0% | -100% | -100% | 3 min |
 | Korea K League Game | ✘ | 88 | 1 | 14% | 6% | +6% | -76% | 9 min |
 | Hungarian NB I Game | ✘ | 88 | 0 | 12% | 6% | -100% | -78% | 9 min |
-| Mexican Pacific League | ✘ | 88 | 0 | 0% | 0% | -100% | -100% | 3 min |
 | Adriatic ABA Game | ✘ | 86 | 1 | 10% | 3% | +9% | -82% | 9 min |
 | Spanish Liga F Game | ✘ | 86 | 0 | 13% | 7% | -100% | -78% | 14 min |
 | LNB Elite Game | ✘ | 83 | 1 | 5% | 1% | +12% | -92% | 9 min |
@@ -274,8 +274,8 @@
 | Call of Duty Games | ✘ | 46 | 0 | 0% | 0% | -100% | -100% | 35 min |
 | Croatia Premijer Liga Game | ✘ | 45 | 0 | 2% | 0% | -100% | -96% | 8 min |
 | Latvian Virsliga Game | ✘ | 45 | 0 | 16% | 7% | -100% | -73% | 22 min |
+| Puerto Rican Winter League (LBPRC) | ✘ | 42 | 2 | 5% | 5% | +344% | -92% | 49 min |
 | Slovenia 1. SKL Game | ✘ | 41 | 0 | 5% | 5% | -100% | -92% | 15 min |
-| Puerto Rican Winter League (LBPRC) | ✘ | 41 | 2 | 5% | 5% | +355% | -92% | 50 min |
 | Canadian Premier League | ✘ | 40 | 1 | 15% | 12% | +133% | -74% | 17 min |
 | Faroe Islands Premier League Game | ✘ | 40 | 0 | 2% | 0% | -100% | -96% | 31 min |
 | Turkey TBL Game | ✘ | 38 | 0 | 11% | 5% | -100% | -82% | 12 min |
@@ -302,8 +302,8 @@
 | Women's Bundesliga Basketball Game | ✘ | 24 | 0 | 4% | 4% | -100% | -93% | 7 min |
 | Scottish Women Premier League Game | ✘ | 24 | 0 | 12% | 0% | -100% | -78% | 9 min |
 | Israel National League Game | ✘ | 24 | 1 | 8% | 4% | +289% | -86% | 22 min |
+| Colombian Winter League (LPB) | ✘ | 24 | 0 | 0% | 0% | -100% | -100% | 19 min |
 | Ukraine SuperLeague Game | ✘ | 23 | 0 | 9% | 0% | -100% | -85% | 14 min |
-| Colombian Winter League (LPB) | ✘ | 23 | 0 | 0% | 0% | -100% | -100% | 21 min |
 | Professional Baseball Game | partly | 22 | 0 | 14% | 9% | -100% | -76% | 2 min |
 | Philippines PBA Game | ✘ | 22 | 0 | 5% | 0% | -100% | -92% | 13 min |
 | Greek Cup Game | ✘ | 22 | 0 | 14% | 5% | -100% | -76% | 12 min |
@@ -416,36 +416,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-27 02:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 02:18 | eSoccer Game | Crystal Palace (Krocs) | ✘ | — | — | In play | — |
+| 12-27 02:29 | eBasketball Game | Denver Nuggets (Tatum) | ✘ | — | — | In play | — |
+| 12-27 02:29 | eSoccer Game | Everton (Arkon) | ✘ | — | — | In play | — |
+| 12-27 02:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 02:28 | Women's T20 Match | Sparks | ✘ | — | — | In play | — |
+| 12-27 02:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 02:26 | eSoccer Game | RC Lens (Adri) | ✘ | — | — | In play | — |
+| 12-27 02:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 02:26 | NBA Game | Toronto | ✔ | 1:06 - 4th · TOR 84 - ORL 92 | — | In play | — |
+| 12-27 02:21 | eSoccer Game | Nantes (Rachel) | ✘ | — | — | In play | — |
+| 12-27 02:21 | Mexican Pacific League | Aguilas de Mexicali | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 02:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 02:18 | eSoccer Game | Crystal Palace (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 02:17 | NHL Game | New Jersey | ✔ | 7:19 - 3rd · NJ 1 - BUF 4 | — | In play | — |
-| 12-27 02:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 02:14 | eSoccer Game | Montpellier (Kitana) | ✘ | — | — | In play | — |
-| 12-27 02:13 | eSoccer Game | São Paulo (Nazario) | ✘ | — | — | In play | — |
-| 12-27 02:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 02:13 | eSoccer Game | Universitario (Ricardo) | ✘ | — | — | In play | — |
-| 12-27 02:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 02:12 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 02:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 02:14 | eSoccer Game | Montpellier (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 02:13 | eSoccer Game | São Paulo (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 02:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 02:13 | eSoccer Game | Universitario (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 02:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 02:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 02:12 | NHL Game | New York I | ✔ | 14:18 - 3rd · NYI 1 - BOS 4 | — | In play | — |
-| 12-27 02:11 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | — | In play | — |
+| 12-27 02:11 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 02:11 | NHL Game | Pittsburgh | ✔ | 12:13 - 3rd · PIT 2 - CAR 5 | — | In play | — |
 | 12-27 02:05 | Puerto Rican Winter League (LBPRC) | Criollos de Caguas | ✘ | — | — | In play | — |
 | 12-27 02:04 | eFootball Game | Chicago (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 02:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 02:04 | eSoccer Game | Everton (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 02:04 | Colombian Winter League (LPB) | Leones de Barranquilla | ✘ | — | — | In play | — |
+| 12-27 02:04 | Colombian Winter League (LPB) | Leones de Barranquilla | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 02:02 | eBasketball Game | Indiana Pacers (Dirk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 02:00 | eBasketball Game | Dallas Mavericks (Tim) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 02:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 01:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 01:59 | eSoccer Game | Flamengo (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 01:57 | eSoccer Game | São Paulo (Nazario) | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
-| 12-27 01:56 | Puerto Rican Winter League (LBPRC) | Cangrejeros de Santurce | ✘ | — | — | In play | — |
-| 12-27 01:53 | eSoccer Game | Sevilla FC (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 01:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 01:48 | Colombian Winter League (LPB) | Vaqueros de Montería | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 01:46 | Women's T20 Match | Wellington Blaze | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 01:45 | eSoccer Game | Flamengo (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
