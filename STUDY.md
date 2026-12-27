@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 26, 5:23 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 26, 5:33 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 105593 | 5475 | 26 (0%) | 1.1% | -$457.25 (-56%) | Hold to the end: -$457.25 (-56%) |
+| 105596 | 5475 | 26 (0%) | 1.1% | -$457.25 (-56%) | Hold to the end: -$457.25 (-56%) |
 
-*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5475 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 100093 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 100101 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 53446 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 53454 | 63 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5312 | 15 | 6% | 3% | -74% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2424 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -416,16 +416,19 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-27 00:33 | Venezuelan Winter League (LVBP) | Tiburones De La Guaira | ✘ | — | — | In play | — |
+| 12-27 00:32 | eBasketball Game | Los Angeles Lakers (Tim) | ✘ | — | — | In play | — |
+| 12-27 00:30 | NBA Game | Utah | ✔ | 6.6 - 4th · IND 117 - UTAH 114 | — | In play | — |
 | 12-27 00:23 | eSoccer Game | RC Celta (Nyvex) | ✘ | — | — | In play | — |
 | 12-27 00:23 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 00:22 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 00:21 | eSoccer Game | São Paulo (Andres) | ✘ | — | — | In play | — |
-| 12-27 00:21 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 00:21 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 00:21 | eSoccer Game | Estudiantes (Kroupi) | ✘ | — | — | In play | — |
-| 12-27 00:21 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 00:21 | eSoccer Game | RC Lens (Adri) | ✘ | — | — | In play | — |
-| 12-27 00:21 | eSoccer Game | Nantes (Rachel) | ✘ | — | — | In play | — |
+| 12-27 00:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 00:21 | eSoccer Game | São Paulo (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 00:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 00:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 00:21 | eSoccer Game | Estudiantes (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 00:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 00:21 | eSoccer Game | RC Lens (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 00:21 | eSoccer Game | Nantes (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 00:19 | eFootball Game | San Francisco (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 00:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 00:12 | eSoccer Game | CA Osasuna (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -443,9 +446,6 @@
 | 12-26 23:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 23:55 | eFootball Game | Seattle (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 23:55 | eSoccer Game | River Plate (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 23:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 23:54 | eSoccer Game | Nantes (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 23:53 | eSoccer Game | Palmeiras (Kroupi) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
