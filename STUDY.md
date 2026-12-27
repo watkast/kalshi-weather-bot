@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 27, 2:52 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 27, 3:03 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 106862 | 5507 | 26 (0%) | 1.1% | -$462.05 (-56%) | Hold to the end: -$462.05 (-56%) |
+| 106866 | 5507 | 26 (0%) | 1.1% | -$462.05 (-56%) | Hold to the end: -$462.05 (-56%) |
 
-*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5507 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 101331 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 101338 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 54266 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 54270 | 63 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5395 | 16 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2428 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -184,8 +184,8 @@
 | Saudi Pro League Game | ✘ | 118 | 3 | 17% | 11% | +137% | -71% | 13 min |
 | Super League Greece Game | ✘ | 118 | 1 | 17% | 6% | -21% | -71% | 15 min |
 | Eliteserien Game | ✘ | 117 | 0 | 15% | 4% | -100% | -73% | 16 min |
+| Brazil NBB Basketball Game | ✘ | 117 | 0 | 9% | 3% | -100% | -84% | 18 min |
 | Liga Portugal Game | ✘ | 116 | 0 | 11% | 4% | -100% | -81% | 13 min |
-| Brazil NBB Basketball Game | ✘ | 116 | 0 | 9% | 3% | -100% | -84% | 18 min |
 | AFC Champions League Game | ✘ | 115 | 1 | 13% | 6% | -19% | -77% | 14 min |
 | Ligue 2 Game | ✘ | 114 | 0 | 8% | 4% | -100% | -86% | 11 min |
 | Bolivia Premier Division Game | ✘ | 114 | 0 | 7% | 2% | -100% | -88% | 11 min |
@@ -326,8 +326,8 @@
 | Powerslap Match Winner | ✘ | 18 | 0 | 6% | 6% | -100% | -90% | 6 min |
 | England Women League Cup Game | ✘ | 18 | 0 | 6% | 6% | -100% | -90% | 60 min |
 | Italy Serie A (W) Game | ✘ | 18 | 0 | 6% | 0% | -100% | -90% | 12 min |
+| France Top 14 Rugby Match | ✘ | 18 | 0 | 6% | 6% | -100% | -90% | 25 min |
 | Bare Knuckle Fight Match | ✘ | 17 | 0 | 12% | 0% | -100% | -80% | 23 min |
-| France Top 14 Rugby Match | ✘ | 17 | 0 | 6% | 6% | -100% | -90% | 25 min |
 | Brasileiro Serie C Game | ✘ | 16 | 0 | 19% | 12% | -100% | -68% | 5 min |
 | PREM Rugby Match | ✘ | 16 | 0 | 0% | 0% | -100% | -100% | 16 min |
 | Coppa Italia Lega Pro Game | ✘ | 16 | 0 | 6% | 6% | -100% | -89% | 9 min |
@@ -382,6 +382,7 @@
 | Liga Sudamericana Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | FIVB Women's Club World Championship Match | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 34 min |
 | Italy Super Cup Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 4 min |
+| Six Kings Slam Match | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 40 min |
 | England Super League Rugby Match | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 5 min |
 | Rugby NRL Match | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Men's Global Lacrosse Games Game | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 208 min |
@@ -389,7 +390,6 @@
 | College Football Division III Game | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 98 min |
 | College Football Division II Game | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 9 min |
 | LOVB Pro Match | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 9 min |
-| Six Kings Slam Match | ✘ | 1 | 0 | 0% | 0% | -100% | -100% | 28 min |
 | TGL Golf Match | ✘ | 1 | 0 | 100% | 0% | -100% | +73% | 45 min |
 
 ## By time left when it hit 1¢
@@ -418,11 +418,15 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-27 21:51 | eSoccer Game | Manchester City (Maddy) | ✘ | — | — | In play | — |
-| 12-27 21:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 21:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 22:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 22:01 | eSoccer Game | Chelsea (Kate) | ✘ | — | — | In play | — |
+| 12-27 21:56 | Brazil NBB Basketball Game | Minas Tenis Clube MG | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 21:53 | TGL Golf Match | Jupiter Links Golf Club | ✘ | — | — | In play | — |
+| 12-27 21:51 | eSoccer Game | Manchester City (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 21:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 21:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 21:44 | eBasketball Game | New Orleans Pelicans (Larry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 21:44 | eSoccer Game | FC Bayern (Echo) | ✘ | — | — | In play | — |
+| 12-27 21:44 | eSoccer Game | FC Bayern (Echo) | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
 | 12-27 21:44 | eBasketball Game | Dallas Mavericks (Devin) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 21:43 | eSoccer Game | Manchester City (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 21:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -441,13 +445,9 @@
 | 12-27 21:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 21:28 | eSoccer Game | Chelsea (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 21:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 21:26 | France Top 14 Rugby Match | RC Toulon | ✘ | — | — | In play | — |
+| 12-27 21:26 | France Top 14 Rugby Match | RC Toulon | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 21:26 | eSoccer Game | United States (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 21:26 | United Rugby Championship Match | Leinster | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 21:24 | AHL Game | Rochester Americans | ✘ | — | — | In play | — |
-| 12-27 21:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 21:18 | eSoccer Game | England (Lucy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 21:18 | eSoccer Game | France (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
