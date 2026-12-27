@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 26, 10:35 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 26, 10:46 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 105864 | 5492 | 26 (0%) | 1.1% | -$459.80 (-56%) | Hold to the end: -$459.80 (-56%) |
+| 105871 | 5493 | 26 (0%) | 1.1% | -$459.95 (-56%) | Hold to the end: -$459.95 (-56%) |
 
-*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 5492 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 100343 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 5493 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 100352 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 26 | 0% | -$459.80 | -56% |
-| Sell at 2¢ | 775 | 14% | -$622.30 | -76% |
-| Sell at 3¢ | 550 | 10% | -$609.30 | -74% |
-| Sell at 5¢ | 363 | 7% | -$587.85 | -71% |
-| Sell at 10¢ | 158 | 3% | -$616.82 | -75% |
-| Sell at 25¢ | 61 | 1% | -$621.89 | -75% |
-| Sell at 50¢ | 44 | 1% | -$526.80 | -64% |
+| Hold to the end | 26 | 0% | -$459.95 | -56% |
+| Sell at 2¢ | 775 | 14% | -$622.45 | -76% |
+| Sell at 3¢ | 550 | 10% | -$609.45 | -74% |
+| Sell at 5¢ | 363 | 7% | -$588.00 | -71% |
+| Sell at 10¢ | 158 | 3% | -$616.97 | -75% |
+| Sell at 25¢ | 61 | 1% | -$622.04 | -75% |
+| Sell at 50¢ | 44 | 1% | -$526.95 | -64% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 53641 | 63 | 2% | 1% | -89% | -97% | 3 min |
-| eBasketball Game | ✘ | 5332 | 15 | 6% | 3% | -74% | -88% | 3 min |
+| eSoccer Game | ✘ | 53648 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eBasketball Game | ✘ | 5333 | 15 | 6% | 3% | -74% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2425 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -107,8 +107,8 @@
 | Dota 2 Game | ✘ | 655 | 1 | 2% | 1% | -86% | -97% | 31 min |
 | Darts Match | ✘ | 616 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 616 | 3 | 6% | 3% | -55% | -90% | 8 min |
-| Men's T20 Cricket Match | ✘ | 592 | 2 | 14% | 6% | -68% | -76% | 27 min |
-| NHL Game | ✔ | 502 | 4 | 14% | 7% | -26% | -76% | 5 min |
+| Men's T20 Cricket Match | ✘ | 593 | 2 | 14% | 6% | -69% | -76% | 27 min |
+| NHL Game | ✔ | 503 | 4 | 14% | 7% | -26% | -76% | 5 min |
 | Women's College Volleyball Match | ✘ | 498 | 2 | 3% | 2% | -63% | -94% | 56 min |
 | NBA Game | partly | 433 | 0 | 19% | 7% | -100% | -67% | 10 min |
 | AHL Game | ✘ | 420 | 0 | 4% | 2% | -100% | -93% | 6 min |
@@ -396,7 +396,7 @@
 |---|---|---|---|---|---|
 | Under 5 min | 1949 | 4% | 1% | 0% | -94% |
 | 5–15 min | 1256 | 16% | 7% | 1% | -73% |
-| 15–30 min | 860 | 24% | 11% | 1% | -58% |
+| 15–30 min | 861 | 24% | 11% | 1% | -58% |
 | 30–60 min | 686 | 20% | 12% | 1% | -65% |
 | Over 60 min | 709 | 22% | 10% | 0% | -61% |
 
@@ -416,20 +416,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-27 05:43 | NHL Game | Vegas | ✔ | In SO · VGK 3 - SJ 3 | — | In play | — |
+| 12-27 05:42 | eBasketball Game | Denver Nuggets (Dirk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 05:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 05:42 | eSoccer Game | Sevilla FC (Thomas) | ✘ | — | — | In play | — |
+| 12-27 05:42 | eBasketball Game | Indiana Pacers (Tatum) | ✘ | — | — | In play | — |
+| 12-27 05:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 05:42 | eSoccer Game | Real Sociedad (Francesco) | ✘ | — | — | In play | — |
 | 12-27 05:34 | Australia NBL Game | New Zealand Breakers | ✘ | — | — | In play | — |
-| 12-27 05:34 | eSoccer Game | Newcastle Utd (Nyvex) | ✘ | — | — | In play | — |
-| 12-27 05:34 | eSoccer Game | Nottingham Forest (Arkon) | ✘ | — | — | In play | — |
+| 12-27 05:34 | eSoccer Game | Newcastle Utd (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 05:34 | eSoccer Game | Nottingham Forest (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 05:33 | ITF Men's Singles Match | Andrei Corneliu Gadoiu | ✘ | — | — | In play | — |
-| 12-27 05:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 05:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 05:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 05:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 05:27 | eSoccer Game | Argentina (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 05:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 05:26 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
+| 12-27 05:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 05:26 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 05:26 | eSoccer Game | Real Sociedad (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 05:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 05:25 | NBA Game | Los Angeles C | ✔ | End of 3rd · MEM 99 - LAC 78 | — | In play | — |
-| 12-27 05:23 | NHL Game | Utah | ✔ | 8:54 - 3rd · UTA 0 - LA 3 | — | In play | — |
-| 12-27 05:22 | eSoccer Game | Valencia CF (Ricardo) | ✘ | — | — | In play | — |
+| 12-27 05:23 | NHL Game | Utah | ✔ | 8:54 - 3rd · UTA 0 - LA 3 | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 05:22 | eSoccer Game | Valencia CF (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 05:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 05:18 | eBasketball Game | Indiana Pacers (Conor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 05:18 | eSoccer Game | Spurs (Arkon) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
@@ -439,13 +446,6 @@
 | 12-27 05:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 05:13 | Counter-Strike 2 Game | Kaleido | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 05:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 05:13 | eSoccer Game | Spain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 05:12 | eSoccer Game | Mönchengladbach (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 05:11 | eSoccer Game | Frankfurt (Ricardo) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-27 05:11 | eSoccer Game | England (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 05:11 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 05:09 | Men's T20 Cricket Match | Wellington Firebirds | ✘ | — | — | In play | — |
-| 12-27 05:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
