@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Dec 27, 8:48 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Dec 27, 8:59 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 92907 | 92818 | 348 (0%) | 1.07% | -$6,295.80 (-56%) | Hold to the close: -$6,295.80 (-56%) |
+| 92910 | 92818 | 348 (0%) | 1.07% | -$6,295.80 (-56%) | Hold to the close: -$6,295.80 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/27 8:59:02 AM | DOGE | DOWN | 57 sec | +0.074% | — | In play | — |
+| 12/27 8:57:58 AM | NEAR | UP | 2.0 min | -0.269% | — | In play | — |
+| 12/27 8:56:15 AM | ETH | DOWN | 3.7 min | +0.211% | — | In play | — |
 | 12/27 8:44:24 AM | SOL | DOWN | 36 sec | +0.058% | 0¢ | ❌ Lost | -$0.15 |
 | 12/27 8:44:02 AM | BNB | UP | 58 sec | -0.108% | 0¢ | ❌ Lost | $0.00 |
 | 12/27 8:44:02 AM | DOGE | UP | 58 sec | -0.119% | 0¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 12/27 7:59:35 AM | DOGE | UP | 24 sec | -0.070% | 0¢ | ❌ Lost | $0.00 |
 | 12/27 7:59:35 AM | NEAR | UP | 24 sec | -0.023% | 0¢ | ❌ Lost | -$0.15 |
 | 12/27 7:59:03 AM | XRP | UP | 56 sec | -0.112% | 1¢ | ❌ Lost | -$0.15 |
-| 12/27 7:59:03 AM | ZEC | UP | 56 sec | -0.168% | 0¢ | ❌ Lost | $0.00 |
-| 12/27 7:58:47 AM | BNB | UP | 72 sec | -0.115% | 1¢ | ❌ Lost | -$0.15 |
-| 12/27 7:58:47 AM | ETH | UP | 72 sec | -0.146% | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
