@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 27, 3:37 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 27, 3:47 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 106893 | 5509 | 26 (0%) | 1.1% | -$462.35 (-56%) | Hold to the end: -$462.35 (-56%) |
+| 106908 | 5510 | 26 (0%) | 1.1% | -$462.50 (-56%) | Hold to the end: -$462.50 (-56%) |
 
-*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 5509 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 101355 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 5510 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 101370 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 26 | 0% | -$462.35 | -56% |
-| Sell at 2¢ | 777 | 14% | -$624.33 | -76% |
-| Sell at 3¢ | 552 | 10% | -$611.07 | -74% |
-| Sell at 5¢ | 364 | 7% | -$589.75 | -71% |
-| Sell at 10¢ | 159 | 3% | -$618.06 | -75% |
-| Sell at 25¢ | 61 | 1% | -$624.44 | -76% |
-| Sell at 50¢ | 44 | 1% | -$529.35 | -64% |
+| Hold to the end | 26 | 0% | -$462.50 | -56% |
+| Sell at 2¢ | 777 | 14% | -$624.48 | -76% |
+| Sell at 3¢ | 552 | 10% | -$611.22 | -74% |
+| Sell at 5¢ | 364 | 7% | -$589.90 | -71% |
+| Sell at 10¢ | 159 | 3% | -$618.21 | -75% |
+| Sell at 25¢ | 61 | 1% | -$624.59 | -76% |
+| Sell at 50¢ | 44 | 1% | -$529.50 | -64% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 54282 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 54292 | 63 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5396 | 16 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2428 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -108,10 +108,10 @@
 | Darts Match | ✘ | 618 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 616 | 3 | 6% | 3% | -55% | -90% | 8 min |
 | Men's T20 Cricket Match | ✘ | 601 | 2 | 14% | 6% | -69% | -76% | 28 min |
-| NHL Game | ✔ | 504 | 4 | 14% | 7% | -26% | -76% | 5 min |
+| NHL Game | ✔ | 505 | 4 | 14% | 7% | -26% | -76% | 5 min |
 | Women's College Volleyball Match | ✘ | 498 | 2 | 3% | 2% | -63% | -94% | 56 min |
 | NBA Game | partly | 434 | 0 | 19% | 7% | -100% | -67% | 10 min |
-| AHL Game | ✘ | 421 | 0 | 4% | 2% | -100% | -93% | 6 min |
+| AHL Game | ✘ | 426 | 1 | 4% | 2% | -78% | -93% | 6 min |
 | ITF Women's Singles Match | ✘ | 372 | 2 | 15% | 7% | -50% | -75% | 8 min |
 | College Hockey Game | ✘ | 368 | 0 | 1% | 0% | -100% | -99% | 18 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
@@ -396,7 +396,7 @@
 
 | Time left in game | Bets | ≥2¢ | ≥5¢ | Won | Sell@2¢ return |
 |---|---|---|---|---|---|
-| Under 5 min | 1953 | 4% | 1% | 0% | -94% |
+| Under 5 min | 1954 | 4% | 1% | 0% | -94% |
 | 5–15 min | 1257 | 16% | 7% | 1% | -73% |
 | 15–30 min | 865 | 24% | 11% | 1% | -58% |
 | 30–60 min | 691 | 20% | 12% | 1% | -65% |
@@ -418,36 +418,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-27 22:36 | NHL Game | Philadelphia | ✔ | 0:49 - 3rd · PHI 1 - CHI 3 | — | In play | — |
-| 12-27 22:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 22:35 | eSoccer Game | Real Madrid (Nyvex) | ✘ | — | — | In play | — |
-| 12-27 22:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 22:31 | eSoccer Game | Palmeiras (Endrick) | ✘ | — | — | In play | — |
-| 12-27 22:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 22:30 | eSoccer Game | Spurs (Moana) | ✘ | — | — | In play | — |
-| 12-27 22:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 22:28 | eSoccer Game | Arsenal (Rose) | ✘ | — | — | In play | — |
-| 12-27 22:28 | AHL Game | Utica Comets | ✘ | — | — | In play | — |
-| 12-27 22:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 22:27 | eSoccer Game | Flamengo (Hector) | ✘ | — | — | In play | — |
+| 12-27 22:45 | eFootball Game | Philadelphia (Speed) | ✘ | — | — | In play | — |
+| 12-27 22:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 22:45 | eSoccer Game | Universitario (Castle) | ✘ | — | — | In play | — |
+| 12-27 22:45 | NBA Game | Houston | ✔ | 4:35 - 4th · OKC 111 - HOU 93 | — | In play | — |
+| 12-27 22:45 | eBasketball Game | Denver Nuggets (Jalen) | ✘ | — | — | In play | — |
+| 12-27 22:44 | eSoccer Game | Chelsea (Kate) | ✘ | — | — | In play | — |
+| 12-27 22:44 | eSoccer Game | Arsenal (Rose) | ✘ | — | — | In play | — |
+| 12-27 22:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 22:44 | eSoccer Game | Flamengo (Bradley) | ✘ | — | — | In play | — |
+| 12-27 22:44 | eSoccer Game | River Plate (Luis) | ✘ | — | — | In play | — |
+| 12-27 22:43 | eSoccer Game | Spurs (Moana) | ✘ | — | — | In play | — |
+| 12-27 22:41 | AHL Game | Hershey Bears | ✘ | — | — | In play | — |
+| 12-27 22:41 | eBasketball Game | Indiana Pacers (Tatum) | ✘ | — | — | In play | — |
+| 12-27 22:39 | AHL Game | Hartford Wolf Pack | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 22:37 | AHL Game | Syracuse Crunch | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 22:36 | NHL Game | Philadelphia | ✔ | 0:49 - 3rd · PHI 1 - CHI 3 | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 22:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 22:35 | eSoccer Game | Real Madrid (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 22:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 22:31 | eSoccer Game | Palmeiras (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 22:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 22:30 | eSoccer Game | Spurs (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 22:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 22:28 | eSoccer Game | Arsenal (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 22:28 | AHL Game | Utica Comets | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 22:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 22:27 | eSoccer Game | Flamengo (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 22:24 | eFootball Game | Buffalo (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 22:24 | Liga Portugal 2 Game | Portimonense SAD | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 22:22 | eSoccer Game | Sevilla FC (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 22:22 | eSoccer Game | Real Sociedad (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 22:19 | eSoccer Game | Manchester Utd (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 22:19 | AHL Game | Providence Bruins | ✘ | — | — | In play | — |
-| 12-27 22:19 | eBasketball Game | Dallas Mavericks (Jimmy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 22:19 | eSoccer Game | Flamengo (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 22:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 22:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 22:19 | eSoccer Game | Boca Juniors (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 22:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 22:19 | eSoccer Game | Manchester City (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 22:19 | eSoccer Game | Spurs (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 22:19 | Liga Portugal 2 Game | Farense | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-27 22:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 22:01 | eSoccer Game | Chelsea (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 21:56 | Brazil NBB Basketball Game | Minas Tenis Clube MG | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
