@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 26, 4:51 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 26, 5:02 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 105561 | 5475 | 26 (0%) | 1.1% | -$457.25 (-56%) | Hold to the end: -$457.25 (-56%) |
+| 105570 | 5475 | 26 (0%) | 1.1% | -$457.25 (-56%) | Hold to the end: -$457.25 (-56%) |
 
-*In play right now: 19. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5475 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 100067 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 100071 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 53424 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 53428 | 63 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5310 | 15 | 6% | 3% | -74% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2424 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -416,11 +416,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-26 23:59 | eSoccer Game | RC Celta (Krocs) | ✘ | — | — | In play | — |
+| 12-26 23:59 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-26 23:55 | eFootball Game | Seattle (Pablo) | ✘ | — | — | In play | — |
+| 12-26 23:55 | eSoccer Game | River Plate (Nazario) | ✘ | — | — | In play | — |
+| 12-26 23:54 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-26 23:54 | eSoccer Game | Nantes (Rachel) | ✘ | — | — | In play | — |
+| 12-26 23:53 | eSoccer Game | Palmeiras (Kroupi) | ✘ | — | — | In play | — |
+| 12-26 23:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 23:52 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 23:51 | eSoccer Game | Flamengo (Ricardo) | ✘ | — | — | In play | — |
 | 12-26 23:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-26 23:50 | NFL Game | Indianapolis | ✔ | 2:19 - 3rd · CIN 27 - IND 16 | — | In play | — |
-| 12-26 23:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-26 23:45 | eSoccer Game | Getafe CF (Krocs) | ✘ | — | — | In play | — |
+| 12-26 23:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-26 23:45 | eSoccer Game | Getafe CF (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 23:40 | eSoccer Game | Boca Juniors (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 23:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 23:39 | eSoccer Game | Universitario (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -437,15 +446,6 @@
 | 12-26 23:26 | eSoccer Game | Universitario (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 23:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-26 23:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 23:25 | eSoccer Game | Spurs (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 23:25 | eSoccer Game | Chelsea (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 23:24 | eSoccer Game | Arsenal (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 23:23 | Venezuelan Winter League (LVBP) | Navegantes de Magallanes | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 23:22 | eSoccer Game | Flamengo (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 23:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 23:17 | eSoccer Game | Girona (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 23:17 | eSoccer Game | Getafe CF (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-26 23:15 | eBasketball Game | New Orleans Pelicans (Conor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
