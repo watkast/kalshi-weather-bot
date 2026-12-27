@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 27, 10:36 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 27, 10:46 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 106597 | 5497 | 26 (0%) | 1.1% | -$460.55 (-56%) | Hold to the end: -$460.55 (-56%) |
+| 106605 | 5497 | 26 (0%) | 1.1% | -$460.55 (-56%) | Hold to the end: -$460.55 (-56%) |
 
-*In play right now: 38. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5497 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 101062 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 101078 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 54103 | 63 | 2% | 1% | -89% | -97% | 3 min |
-| eBasketball Game | ✘ | 5379 | 16 | 6% | 3% | -72% | -88% | 3 min |
+| eSoccer Game | ✘ | 54111 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eBasketball Game | ✘ | 5381 | 16 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2427 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -107,7 +107,7 @@
 | Dota 2 Game | ✘ | 659 | 1 | 2% | 1% | -86% | -96% | 31 min |
 | Darts Match | ✘ | 618 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 616 | 3 | 6% | 3% | -55% | -90% | 8 min |
-| Men's T20 Cricket Match | ✘ | 598 | 2 | 14% | 6% | -69% | -76% | 27 min |
+| Men's T20 Cricket Match | ✘ | 599 | 2 | 14% | 6% | -69% | -76% | 28 min |
 | NHL Game | ✔ | 504 | 4 | 14% | 7% | -26% | -76% | 5 min |
 | Women's College Volleyball Match | ✘ | 498 | 2 | 3% | 2% | -63% | -94% | 56 min |
 | NBA Game | partly | 434 | 0 | 19% | 7% | -100% | -67% | 10 min |
@@ -215,11 +215,11 @@
 | Adriatic ABA Game | ✘ | 89 | 1 | 10% | 3% | +5% | -82% | 10 min |
 | Korea K League Game | ✘ | 88 | 1 | 14% | 6% | +6% | -76% | 9 min |
 | Hungarian NB I Game | ✘ | 88 | 0 | 12% | 6% | -100% | -78% | 9 min |
+| LNB Elite Game | ✘ | 86 | 1 | 6% | 1% | +9% | -90% | 10 min |
 | Korea KBL Game | ✘ | 86 | 0 | 6% | 3% | -100% | -90% | 7 min |
 | Spanish Liga F Game | ✘ | 86 | 0 | 13% | 7% | -100% | -78% | 14 min |
-| LNB Elite Game | ✘ | 85 | 1 | 6% | 1% | +10% | -90% | 10 min |
+| Spain Liga ACB Game | ✘ | 85 | 0 | 7% | 2% | -100% | -88% | 14 min |
 | Finland Korisliiga Game | ✘ | 83 | 1 | 6% | 4% | +12% | -90% | 10 min |
-| Spain Liga ACB Game | ✘ | 83 | 0 | 7% | 2% | -100% | -87% | 14 min |
 | Swiss Super League Game | ✘ | 83 | 1 | 8% | 4% | +12% | -85% | 8 min |
 | Bundesliga Basketball Game | ✘ | 82 | 0 | 10% | 6% | -100% | -83% | 13 min |
 | Croatia HNL Game | ✘ | 82 | 1 | 10% | 4% | +14% | -83% | 16 min |
@@ -283,17 +283,17 @@
 | Singapore Premier League Game | ✘ | 37 | 0 | 11% | 3% | -100% | -81% | 20 min |
 | Japan NPB Game | ✘ | 36 | 0 | 0% | 0% | -100% | -100% | 2 min |
 | Men's Iceland Basketball Premier League Game | ✘ | 36 | 1 | 14% | 8% | +159% | -76% | 9 min |
+| GBL Basketball Game | ✘ | 36 | 0 | 6% | 0% | -100% | -90% | 13 min |
 | Poland PLK Game | ✘ | 36 | 0 | 11% | 3% | -100% | -81% | 14 min |
-| GBL Basketball Game | ✘ | 35 | 0 | 6% | 0% | -100% | -90% | 14 min |
 | Israel Super League Game | ✘ | 35 | 0 | 9% | 9% | -100% | -85% | 5 min |
 | Australia A League Women Game | ✘ | 34 | 1 | 9% | 3% | +175% | -85% | 6 min |
 | EuroLeague (W) Game | ✘ | 32 | 0 | 6% | 0% | -100% | -89% | 24 min |
 | NBL Australia (W) Game | ✘ | 32 | 0 | 6% | 3% | -100% | -89% | 17 min |
 | DFB Pokal Game | ✘ | 32 | 0 | 16% | 6% | -100% | -73% | 18 min |
+| Latvian-Estonian Basketball League Game | ✘ | 32 | 0 | 6% | 3% | -100% | -89% | 10 min |
 | China CBA (W) Game | ✘ | 32 | 0 | 3% | 3% | -100% | -95% | 16 min |
 | Ukrainian Premier League Game | ✘ | 31 | 0 | 3% | 0% | -100% | -94% | 14 min |
 | EuroBasket (W) Game | ✘ | 31 | 0 | 10% | 0% | -100% | -83% | 11 min |
-| Latvian-Estonian Basketball League Game | ✘ | 31 | 0 | 3% | 3% | -100% | -94% | 10 min |
 | T10 Match | ✘ | 31 | 0 | 10% | 6% | -100% | -83% | 11 min |
 | Slovakian Cup Game | ✘ | 30 | 0 | 7% | 3% | -100% | -88% | 16 min |
 | Bulgaria First League Game | ✘ | 28 | 0 | 14% | 11% | -100% | -75% | 10 min |
@@ -416,20 +416,28 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-27 17:46 | eSoccer Game | Manchester Utd (Antonio) | ✘ | — | — | In play | — |
+| 12-27 17:46 | LNB Elite 2 Game | Champagne Basketball | ✘ | — | — | In play | — |
+| 12-27 17:44 | LNB Elite 2 Game | JA Vichy-Clermont | ✘ | — | — | In play | — |
+| 12-27 17:43 | Spain Liga ACB Game | iLERNA Lleida | ✘ | — | — | In play | — |
+| 12-27 17:41 | English Premier League Game | Nottingham Forest | ✔ | 53' · NFO 0 - MAN 2 | — | In play | — |
+| 12-27 17:39 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 17:38 | eSoccer Game | Frankfurt (Echo) | ✘ | — | — | In play | — |
+| 12-27 17:36 | GBL Basketball Game | PAOK BC | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 17:34 | Bundesliga Basketball Game | Baskets Oldenburg | ✘ | — | — | In play | — |
-| 12-27 17:34 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 17:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 17:33 | Serie B Game | Pisa | ✘ | — | — | In play | — |
-| 12-27 17:33 | eSoccer Game | Montpellier (July) | ✘ | — | — | In play | — |
-| 12-27 17:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 17:32 | eSoccer Game | Manchester Utd (Fede) | ✘ | — | — | In play | — |
-| 12-27 17:32 | eSoccer Game | OL Lyonnes (Alicia) | ✘ | — | — | In play | — |
-| 12-27 17:32 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | — | In play | — |
-| 12-27 17:31 | eSoccer Game | Spurs (Rooney) | ✘ | — | — | In play | — |
-| 12-27 17:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 17:33 | eSoccer Game | Montpellier (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 17:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 17:32 | eSoccer Game | Manchester Utd (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 17:32 | eSoccer Game | OL Lyonnes (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 17:32 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 17:31 | eSoccer Game | Spurs (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 17:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 17:30 | AFC Champions League Game | Al Nassr | ✘ | — | — | In play | — |
-| 12-27 17:30 | eBasketball Game | Dallas Mavericks (Larry) | ✘ | — | — | In play | — |
-| 12-27 17:30 | eBasketball Game | Indiana Pacers (Jimmy) | ✘ | — | — | In play | — |
-| 12-27 17:27 | LNB Elite Game | JL Bourg Basket | ✘ | — | — | In play | — |
+| 12-27 17:30 | eBasketball Game | Dallas Mavericks (Larry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 17:30 | eBasketball Game | Indiana Pacers (Jimmy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 17:27 | LNB Elite Game | JL Bourg Basket | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 17:26 | Czech NBL Game | BK Nova Hut Ostrava | ✘ | — | — | In play | — |
 | 12-27 17:23 | eFootball Game | Cincinnati (Dexy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 17:20 | Austria BSL Game | Kufstein Towers | ✘ | — | — | In play | — |
@@ -438,14 +446,6 @@
 | 12-27 17:19 | eSoccer Game | Chelsea (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 17:18 | eSoccer Game | RC Lens (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 17:18 | eSoccer Game | OL Lyonnes (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 17:18 | eSoccer Game | Olympique de Marseille (Quinnie) | ✘ | — | 13¢ | ❌ Lost | -$0.15 |
-| 12-27 17:18 | eSoccer Game | Sunderland (Eder) | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
-| 12-27 17:16 | LNB Elite 2 Game | ALM Evreux Basket | ✘ | — | — | In play | — |
-| 12-27 17:13 | Spain Liga ACB Game | CB Coruna | ✘ | — | — | In play | — |
-| 12-27 17:08 | LNB Elite 2 Game | Hyeres Toulon | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 17:07 | Egyptian Premier League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 17:07 | Spain Liga ACB Game | CB San Pablo Burgos | ✘ | — | — | In play | — |
-| 12-27 17:06 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
