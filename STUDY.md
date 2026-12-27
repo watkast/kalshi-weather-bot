@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 26, 6:47 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 26, 6:58 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 105662 | 5479 | 26 (0%) | 1.1% | -$457.85 (-56%) | Hold to the end: -$457.85 (-56%) |
+| 105667 | 5479 | 26 (0%) | 1.1% | -$457.85 (-56%) | Hold to the end: -$457.85 (-56%) |
 
-*In play right now: 22. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5479 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 100161 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 100165 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 53502 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 53506 | 63 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5318 | 15 | 6% | 3% | -74% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2424 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -416,11 +416,16 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-27 01:57 | eSoccer Game | São Paulo (Nazario) | ✘ | — | — | In play | — |
+| 12-27 01:56 | Puerto Rican Winter League (LBPRC) | Cangrejeros de Santurce | ✘ | — | — | In play | — |
+| 12-27 01:53 | eSoccer Game | Sevilla FC (Arkon) | ✘ | — | — | In play | — |
+| 12-27 01:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 01:48 | Colombian Winter League (LPB) | Vaqueros de Montería | ✘ | — | — | In play | — |
 | 12-27 01:46 | Women's T20 Match | Wellington Blaze | ✘ | — | — | In play | — |
-| 12-27 01:45 | eSoccer Game | Flamengo (Andres) | ✘ | — | — | In play | — |
-| 12-27 01:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 01:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 01:44 | eSoccer Game | Universitario (Kroupi) | ✘ | — | — | In play | — |
+| 12-27 01:45 | eSoccer Game | Flamengo (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 01:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 01:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 01:44 | eSoccer Game | Universitario (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 01:40 | eFootball Game | New England (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 01:37 | Women's T20 Match | Auckland Hearts | ✘ | — | — | In play | — |
 | 12-27 01:36 | eSoccer Game | Real Betis (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -441,11 +446,6 @@
 | 12-27 01:21 | NHL Game | Tampa Bay | ✔ | 9:34 - 3rd · TB 1 - FLA 4 | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 01:19 | eSoccer Game | São Paulo (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 01:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 01:17 | eSoccer Game | Estudiantes (Nazario) | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
-| 12-27 01:17 | eSoccer Game | Nantes (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 01:17 | eSoccer Game | Tie | ✘ | — | 18¢ | ❌ Lost | -$0.15 |
-| 12-27 01:17 | eSoccer Game | RC Lens (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 01:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
