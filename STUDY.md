@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 27, 4:09 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 27, 4:20 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 106163 | 5495 | 26 (0%) | 1.1% | -$460.25 (-56%) | Hold to the end: -$460.25 (-56%) |
+| 106167 | 5495 | 26 (0%) | 1.1% | -$460.25 (-56%) | Hold to the end: -$460.25 (-56%) |
 
-*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5495 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 100639 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 100647 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 53851 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 53855 | 63 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5357 | 16 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2426 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -138,7 +138,7 @@
 | English Premier League Game | ✔ | 186 | 2 | 14% | 8% | +0% | -76% | 9 min |
 | Liiga Game | ✘ | 183 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Eerste Divisie Game | ✘ | 182 | 0 | 9% | 5% | -100% | -84% | 11 min |
-| Indonesia Super League Game | ✘ | 178 | 1 | 13% | 8% | -48% | -77% | 12 min |
+| Indonesia Super League Game | ✘ | 180 | 1 | 13% | 8% | -48% | -77% | 12 min |
 | Ettan Game | ✘ | 177 | 0 | 5% | 1% | -100% | -92% | 10 min |
 | Serie A Game | ✔ | 174 | 0 | 11% | 6% | -100% | -81% | 12 min |
 | Argentine Nacional B Game | ✘ | 173 | 0 | 9% | 5% | -100% | -85% | 8 min |
@@ -205,9 +205,9 @@
 | Mobile Legends Bang Bang Game | ✘ | 101 | 0 | 0% | 0% | -100% | -100% | 4 min |
 | Slovakian 2. Liga Game | ✘ | 100 | 0 | 5% | 4% | -100% | -91% | 44 min |
 | Uruguay Primera Division Game | ✘ | 98 | 0 | 12% | 6% | -100% | -79% | 10 min |
+| Japan B.League One Game | ✘ | 98 | 0 | 5% | 2% | -100% | -91% | 345 min |
 | Serbian SuperLiga Game | ✘ | 97 | 0 | 7% | 2% | -100% | -87% | 16 min |
 | England Women's Super League Game | ✘ | 96 | 0 | 14% | 6% | -100% | -77% | 21 min |
-| Japan B.League One Game | ✘ | 96 | 0 | 5% | 2% | -100% | -91% | 347 min |
 | Vietnam V-League 1 Game | ✘ | 94 | 1 | 7% | 3% | -1% | -87% | 12 min |
 | Mexican Pacific League | ✘ | 92 | 0 | 0% | 0% | -100% | -100% | 3 min |
 | Egyptian Premier League Game | ✘ | 91 | 0 | 18% | 10% | -100% | -70% | 5 min |
@@ -416,13 +416,17 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-27 11:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 11:06 | eSoccer Game | United States (Demi) | ✘ | — | — | In play | — |
+| 12-27 11:14 | eSoccer Game | Everton (Elmatador) | ✘ | — | — | In play | — |
+| 12-27 11:14 | eSoccer Game | Manchester City (NINJA) | ✘ | — | — | In play | — |
+| 12-27 11:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 11:10 | eSoccer Game | England (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 11:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 11:06 | eSoccer Game | United States (Demi) | ✘ | — | 31¢ | ❌ Lost | -$0.15 |
 | 12-27 11:03 | Men's ODI Cricket Match | Uttar Pradesh | ✘ | — | — | In play | — |
 | 12-27 11:01 | ITF Men's Singles Match | Pyotr Nesterov | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 10:59 | Men's ODI Cricket Match | Madhya Pradesh | ✘ | — | — | In play | — |
 | 12-27 10:57 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 10:56 | Indonesia Super League Game | Tie | ✘ | — | — | In play | — |
+| 12-27 10:56 | Indonesia Super League Game | Tie | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-27 10:55 | eSoccer Game | Crystal Palace (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 10:55 | eBasketball Game | New York Knicks (Lonzo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 10:54 | eSoccer Game | Tie | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
@@ -435,17 +439,13 @@
 | 12-27 10:46 | eFootball Game | Kansas City (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 10:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 10:46 | eSoccer Game | Chelsea (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 10:45 | Indonesia Super League Game | Persik Kediri | ✘ | — | — | In play | — |
+| 12-27 10:45 | Indonesia Super League Game | Persik Kediri | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 10:44 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 10:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 10:43 | eSoccer Game | Mönchengladbach (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 10:43 | eSoccer Game | Frankfurt (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 10:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 10:42 | eSoccer Game | RB Leipzig (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 10:42 | Men's ODI Cricket Match | Tripura | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 10:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 10:39 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 10:38 | Men's ODI Cricket Match | Mumbai | ✘ | — | — | In play | — |
 
 ## Raw data
 
