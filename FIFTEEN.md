@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Dec 27, 2:02 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Dec 27, 2:13 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 93080 | 92991 | 348 (0%) | 1.07% | -$6,315.15 (-56%) | Hold to the close: -$6,315.15 (-56%) |
+| 93083 | 92991 | 348 (0%) | 1.07% | -$6,315.15 (-56%) | Hold to the close: -$6,315.15 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/27 2:13:37 PM | BTC | DOWN | 82 sec | +0.147% | — | In play | — |
+| 12/27 2:13:06 PM | HYPE | DOWN | 1.9 min | +0.257% | — | In play | — |
+| 12/27 2:12:05 PM | XRP | DOWN | 2.9 min | +0.213% | — | In play | — |
 | 12/27 1:58:18 PM | NEAR | UP | 1.7 min | -0.424% | 1¢ | ❌ Lost | -$0.15 |
 | 12/27 1:56:32 PM | ZEC | UP | 3.5 min | -0.886% | 0¢ | ❌ Lost | $0.00 |
 | 12/27 1:56:19 PM | BTC | UP | 3.7 min | -0.326% | 1¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 12/27 1:27:11 PM | BTC | DOWN | 2.8 min | +0.167% | 1¢ | ❌ Lost | -$0.15 |
 | 12/27 1:25:54 PM | ZEC | UP | 4.1 min | -0.609% | 1¢ | ❌ Lost | -$0.15 |
 | 12/27 1:14:07 PM | HYPE | UP | 53 sec | -0.117% | 0¢ | ❌ Lost | $0.00 |
-| 12/27 1:11:38 PM | ZEC | UP | 3.4 min | -0.576% | 0¢ | ❌ Lost | $0.00 |
-| 12/27 1:10:48 PM | BTC | UP | 4.2 min | -0.264% | 1¢ | ❌ Lost | -$0.15 |
-| 12/27 1:10:48 PM | NEAR | UP | 4.2 min | -0.357% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
