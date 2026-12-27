@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Dec 26, 11:18 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Dec 26, 11:29 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 105902 | 5495 | 26 (0%) | 1.1% | -$460.25 (-56%) | Hold to the end: -$460.25 (-56%) |
+| 105909 | 5495 | 26 (0%) | 1.1% | -$460.25 (-56%) | Hold to the end: -$460.25 (-56%) |
 
-*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5495 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 100383 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 100391 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 53668 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 53676 | 63 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5336 | 15 | 6% | 3% | -74% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2425 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -416,11 +416,18 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-27 06:17 | eSoccer Game | Girona (Frenkie) | ✘ | — | — | In play | — |
-| 12-27 06:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 06:17 | eSoccer Game | CA Osasuna (Pedri) | ✘ | — | — | In play | — |
-| 12-27 06:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 06:15 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | — | In play | — |
+| 12-27 06:25 | ITF Men's Singles Match | Mukkesh Sabaresh Vijay Shankar | ✘ | — | — | In play | — |
+| 12-27 06:21 | Japan B.League One Game | Tachikawa Dice | ✘ | — | — | In play | — |
+| 12-27 06:19 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 06:19 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 06:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 06:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 06:18 | eSoccer Game | Nantes (Mantis) | ✘ | — | — | In play | — |
+| 12-27 06:17 | eSoccer Game | Girona (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 06:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 06:17 | eSoccer Game | CA Osasuna (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 06:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 06:15 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 06:15 | Men's T20 Cricket Match | Auckland Aces | ✘ | — | — | In play | — |
 | 12-27 06:11 | eBasketball Game | Indiana Pacers (Conor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 06:10 | ITF Men's Singles Match | Stefan Menichella | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -439,13 +446,6 @@
 | 12-27 06:03 | eSoccer Game | Chelsea (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 06:01 | Men's T20 Cricket Match | Otago Volts | ✘ | — | — | In play | — |
 | 12-27 06:01 | Japan B League Game | Saga Ballooners | ✘ | — | — | In play | — |
-| 12-27 05:55 | NBL Australia (W) Game | Canberra Capitals | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 05:51 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 05:51 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 05:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 05:49 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 05:46 | ITF Men's Singles Match | Lucky Candra Kurniawan | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 05:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
