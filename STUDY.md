@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 27, 1:51 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 27, 2:04 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 106053 | 5495 | 26 (0%) | 1.1% | -$460.25 (-56%) | Hold to the end: -$460.25 (-56%) |
+| 106058 | 5495 | 26 (0%) | 1.1% | -$460.25 (-56%) | Hold to the end: -$460.25 (-56%) |
 
-*In play right now: 33. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5495 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 100525 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 100537 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 53771 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 53781 | 63 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5346 | 15 | 6% | 3% | -74% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2426 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -233,8 +233,8 @@
 | Czech NBL Game | ✘ | 76 | 0 | 5% | 3% | -100% | -91% | 16 min |
 | Indian Super League Game | ✘ | 76 | 0 | 13% | 5% | -100% | -77% | 9 min |
 | Italy Serie A Game | ✘ | 75 | 0 | 5% | 4% | -100% | -91% | 8 min |
+| Australian A League Game | ✘ | 75 | 1 | 13% | 5% | +24% | -77% | 10 min |
 | French Women's Première Ligue Game | ✘ | 74 | 0 | 9% | 7% | -100% | -84% | 15 min |
-| Australian A League Game | ✘ | 73 | 1 | 12% | 5% | +28% | -79% | 10 min |
 | FIFA Women's Game | ✘ | 72 | 1 | 12% | 7% | +30% | -78% | 43 min |
 | Turkey BSL Game | ✘ | 70 | 0 | 6% | 3% | -100% | -90% | 13 min |
 | Ligue Magnus Game | ✘ | 70 | 0 | 1% | 1% | -100% | -98% | 7 min |
@@ -416,14 +416,19 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-27 08:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 08:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 08:49 | eSoccer Game | Montpellier (Trinity) | ✘ | — | — | In play | — |
-| 12-27 08:49 | eSoccer Game | Paris Saint-Germain (Millie) | ✘ | — | — | In play | — |
-| 12-27 08:49 | eSoccer Game | Arsenal (Frenkie) | ✘ | — | — | In play | — |
+| 12-27 09:03 | eBasketball Game | New York Knicks (Wemby) | ✘ | — | — | In play | — |
+| 12-27 09:03 | eSoccer Game | RC Lens (Lotta) | ✘ | — | — | In play | — |
+| 12-27 08:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 08:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 08:52 | eSoccer Game | OGC Nice (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 08:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 08:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 08:49 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 08:49 | eSoccer Game | Paris Saint-Germain (Millie) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
+| 12-27 08:49 | eSoccer Game | Arsenal (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 08:48 | Korea KBL (W) Game | Shinhan Bank S-Birds | ✘ | — | — | In play | — |
-| 12-27 08:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 08:46 | eSoccer Game | Slavia Praha (Declan) | ✘ | — | — | In play | — |
+| 12-27 08:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 08:46 | eSoccer Game | Slavia Praha (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 08:41 | eSoccer Game | Olympique Lyon (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 08:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 08:38 | eFootball Game | San Francisco (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -441,11 +446,6 @@
 | 12-27 08:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 08:24 | eSoccer Game | Strasbourg (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 08:24 | Japan B League Game | Kyoto Hannaryz | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 08:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 08:24 | eSoccer Game | Arsenal (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 08:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 08:22 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 08:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
