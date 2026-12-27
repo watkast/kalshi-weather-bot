@@ -1,8 +1,6 @@
 {
- "saved_at": "2026-12-27T18:39:12+00:00",
+ "saved_at": "2026-12-27T19:06:26+00:00",
  "windows_watched": 9,
- "trades": 115034,
- "errors": [
-  "2026-12-27T14:23:40+00:00 refresh KXXRP15M: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
- ]
+ "trades": 115050,
+ "errors": []
 }
