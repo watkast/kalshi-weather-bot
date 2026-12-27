@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 27, 12:22 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 27, 12:33 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 105962 | 5495 | 26 (0%) | 1.1% | -$460.25 (-56%) | Hold to the end: -$460.25 (-56%) |
+| 105976 | 5495 | 26 (0%) | 1.1% | -$460.25 (-56%) | Hold to the end: -$460.25 (-56%) |
 
-*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5495 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 100444 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 100446 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -99,7 +99,7 @@
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Men's College Basketball Game | partly | 1758 | 6 | 19% | 9% | -68% | -66% | 25 min |
-| eFootball Game | ✘ | 1740 | 7 | 4% | 2% | -62% | -93% | 2 min |
+| eFootball Game | ✘ | 1741 | 7 | 4% | 2% | -62% | -93% | 2 min |
 | Women's College Basketball Game | partly | 1623 | 7 | 15% | 6% | -60% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
@@ -135,7 +135,7 @@
 | Men's ODI Cricket Match | ✘ | 195 | 3 | 14% | 6% | +44% | -75% | 71 min |
 | German 3. Liga Game | ✘ | 189 | 0 | 10% | 4% | -100% | -83% | 11 min |
 | English Premier League Game | ✔ | 186 | 2 | 14% | 8% | +0% | -76% | 9 min |
-| Japan B League Game | ✘ | 184 | 1 | 10% | 3% | -49% | -83% | 15 min |
+| Japan B League Game | ✘ | 185 | 1 | 10% | 3% | -50% | -83% | 15 min |
 | Liiga Game | ✘ | 183 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Eerste Divisie Game | ✘ | 182 | 0 | 9% | 5% | -100% | -84% | 11 min |
 | Indonesia Super League Game | ✘ | 178 | 1 | 13% | 8% | -48% | -77% | 12 min |
@@ -416,6 +416,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-27 07:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 07:31 | Japan B League Game | Yokohama B-Corsairs | ✘ | — | — | In play | — |
+| 12-27 07:30 | eSoccer Game | Toulouse FC (Elmatador) | ✘ | — | — | In play | — |
+| 12-27 07:29 | Japan B League Game | Shiga Lakestars | ✘ | — | — | In play | — |
+| 12-27 07:28 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 07:28 | eSoccer Game | RCD Mallorca (Pedri) | ✘ | — | — | In play | — |
+| 12-27 07:28 | eSoccer Game | Sevilla FC (Declan) | ✘ | — | — | In play | — |
+| 12-27 07:27 | eSoccer Game | Manchester City (Gigi) | ✘ | — | — | In play | — |
+| 12-27 07:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 07:26 | ITF Women's Singles Match | Victoria Milovanova | ✘ | — | — | In play | — |
+| 12-27 07:26 | eSoccer Game | Real Betis (Frenkie) | ✘ | — | — | In play | — |
+| 12-27 07:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 07:23 | eFootball Game | Seattle (Joey) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 07:23 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
 | 12-27 07:18 | Japan B.League One Game | Tryhoop Okayama | ✘ | — | — | In play | — |
 | 12-27 07:17 | Japan B League Game | Akita Northern Happinets | ✘ | — | — | In play | — |
 | 12-27 07:17 | Japan B.League One Game | Kanazawa Samuraiz | ✘ | — | — | In play | — |
@@ -432,20 +446,6 @@
 | 12-27 07:11 | eSoccer Game | Sevilla FC (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 07:09 | eBasketball Game | Indiana Pacers (Donovan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 07:09 | ITF Men's Singles Match | Dmitrii Shirokii | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-27 07:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 07:03 | eSoccer Game | Toulouse FC (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 07:02 | Korea KBL Game | Samsung Thunders | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-27 07:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 06:59 | eSoccer Game | Getafe CF (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 06:58 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 06:58 | eSoccer Game | Chelsea (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 06:57 | eFootball Game | Philadelphia (Joey) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 06:56 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 06:56 | eSoccer Game | Girona (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 06:56 | Japan B.League One Game | Bambitious Nara | ✘ | — | — | In play | — |
-| 12-27 06:53 | Korea KBL Game | Seoul SK Knights | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 06:52 | Japan B League Game | Levanga Hokkaido | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-27 06:52 | Japan B League Game | Osaka Evessa | ✘ | — | — | In play | — |
 
 ## Raw data
 
