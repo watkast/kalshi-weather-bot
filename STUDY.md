@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 27, 12:56 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 27, 1:07 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 105999 | 5495 | 26 (0%) | 1.1% | -$460.25 (-56%) | Hold to the end: -$460.25 (-56%) |
+| 106009 | 5495 | 26 (0%) | 1.1% | -$460.25 (-56%) | Hold to the end: -$460.25 (-56%) |
 
-*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5495 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 100476 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 100484 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,10 +92,10 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 53735 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 53741 | 63 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5342 | 15 | 6% | 3% | -74% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
-| Counter-Strike 2 Game | ✘ | 2425 | 4 | 6% | 3% | -85% | -90% | 12 min |
+| Counter-Strike 2 Game | ✘ | 2426 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | Men's College Basketball Game | partly | 1758 | 6 | 19% | 9% | -68% | -66% | 25 min |
@@ -228,7 +228,7 @@
 | Serie A Femminile Game | ✘ | 81 | 1 | 7% | 4% | +15% | -87% | 15 min |
 | Czech National Football League Game | ✘ | 81 | 0 | 14% | 7% | -100% | -76% | 11 min |
 | Spain Liga ACB Game | ✘ | 80 | 0 | 6% | 2% | -100% | -89% | 14 min |
-| Australia NBL Game | ✘ | 77 | 0 | 6% | 4% | -100% | -89% | 11 min |
+| Australia NBL Game | ✘ | 78 | 0 | 6% | 4% | -100% | -89% | 11 min |
 | Danish Superliga Game | ✘ | 77 | 0 | 8% | 5% | -100% | -86% | 13 min |
 | Czech NBL Game | ✘ | 76 | 0 | 5% | 3% | -100% | -91% | 16 min |
 | Indian Super League Game | ✘ | 76 | 0 | 13% | 5% | -100% | -77% | 9 min |
@@ -416,18 +416,28 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-27 07:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-27 07:55 | eSoccer Game | Sevilla FC (Declan) | ✘ | — | — | In play | — |
-| 12-27 07:55 | eSoccer Game | RCD Mallorca (Rooney) | ✘ | — | — | In play | — |
-| 12-27 07:55 | eSoccer Game | Real Madrid (Danny) | ✘ | — | — | In play | — |
+| 12-27 08:06 | Japan B League Game | Shinshu Brave Warriors | ✘ | — | — | In play | — |
+| 12-27 08:06 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 08:06 | eBasketball Game | Brooklyn Nets (Lonzo) | ✘ | — | — | In play | — |
+| 12-27 08:06 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-27 08:06 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | — | In play | — |
+| 12-27 08:05 | eSoccer Game | RCD Mallorca (Pedri) | ✘ | — | — | In play | — |
+| 12-27 08:00 | eBasketball Game | New York Knicks (Davis) | ✘ | — | — | In play | — |
+| 12-27 07:59 | Japan B League Game | Kobe Storks | ✘ | — | — | In play | — |
+| 12-27 07:58 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 07:57 | eSoccer Game | Rennes (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 07:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 07:55 | eSoccer Game | Sevilla FC (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 07:55 | eSoccer Game | RCD Mallorca (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-27 07:55 | eSoccer Game | Real Madrid (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 07:51 | eSoccer Game | Arsenal (Demi) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-27 07:47 | Australia A League Women Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 07:46 | eFootball Game | Denver (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 07:45 | Australia NBL Game | Cairns Taipans | ✘ | — | — | In play | — |
+| 12-27 07:45 | Australia NBL Game | Cairns Taipans | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 12-27 07:45 | eSoccer Game | Nantes (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 07:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 07:45 | Australia A League Women Game | Central Coast Mariners | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 07:44 | Counter-Strike 2 Game | Beast Gaming | ✘ | — | — | In play | — |
+| 12-27 07:44 | Counter-Strike 2 Game | Beast Gaming | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 07:42 | eBasketball Game | Denver Nuggets (Kyle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 07:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 07:42 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -436,16 +446,6 @@
 | 12-27 07:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 07:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 07:39 | eSoccer Game | Real Betis (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 07:38 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 07:37 | eBasketball Game | New Orleans Pelicans (Wemby) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 07:36 | Australia A League Women Game | Adelaide United | ✘ | — | 99¢ | ✅ Won | $13.85 |
-| 12-27 07:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 07:31 | Japan B League Game | Yokohama B-Corsairs | ✘ | — | — | In play | — |
-| 12-27 07:30 | eSoccer Game | Toulouse FC (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 07:29 | Japan B League Game | Shiga Lakestars | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 07:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 07:28 | eSoccer Game | RCD Mallorca (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 07:28 | eSoccer Game | Sevilla FC (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
