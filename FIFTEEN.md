@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Mon Dec 28, 4:34 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Mon Dec 28, 4:45 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 94088 | 93999 | 353 (0%) | 1.07% | -$6,370.85 (-56%) | Hold to the close: -$6,370.85 (-56%) |
+| 94104 | 93999 | 353 (0%) | 1.07% | -$6,370.85 (-56%) | Hold to the close: -$6,370.85 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 22. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,22 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/28 4:44:45 AM | DOGE | UP | 14 sec | -0.096% | — | In play | — |
+| 12/28 4:44:45 AM | NATGAS | UP | 14 sec | — | — | In play | — |
+| 12/28 4:44:29 AM | BNB | UP | 30 sec | -0.140% | — | In play | — |
+| 12/28 4:44:29 AM | NEAR | UP | 30 sec | -0.123% | — | In play | — |
+| 12/28 4:44:29 AM | SOL | UP | 30 sec | -0.082% | — | In play | — |
+| 12/28 4:44:29 AM | XRP | UP | 30 sec | -0.052% | — | In play | — |
+| 12/28 4:44:13 AM | BTC | UP | 47 sec | -0.072% | — | In play | — |
+| 12/28 4:44:13 AM | ETH | UP | 47 sec | -0.081% | — | In play | — |
+| 12/28 4:44:13 AM | USDMXN | UP | 47 sec | — | — | In play | — |
+| 12/28 4:44:13 AM | WTI | UP | 47 sec | — | — | In play | — |
+| 12/28 4:43:57 AM | BRENT | UP | 63 sec | — | — | In play | — |
+| 12/28 4:43:57 AM | ZEC | UP | 63 sec | -0.216% | — | In play | — |
+| 12/28 4:43:03 AM | PLATINUM | UP | 1.9 min | — | — | In play | — |
+| 12/28 4:42:26 AM | PALLADIUM | UP | 2.6 min | — | — | In play | — |
+| 12/28 4:41:17 AM | AUDUSD | DOWN | 3.7 min | — | — | In play | — |
+| 12/28 4:41:01 AM | USDCAD | UP | 4.0 min | — | — | In play | — |
 | 12/28 4:29:54 AM | GOLD | UP | 5 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/28 4:29:54 AM | SILVER | UP | 5 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/28 4:29:37 AM | COPPER | UP | 22 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -204,22 +220,6 @@
 | 12/28 4:27:44 AM | SOL | UP | 2.3 min | -0.168% | 1¢ | ❌ Lost | -$0.15 |
 | 12/28 4:27:26 AM | USDMXN | DOWN | 2.6 min | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/28 4:26:54 AM | BRENT | DOWN | 3.1 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 4:26:38 AM | AUDUSD | UP | 3.4 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 4:26:38 AM | EURUSD | UP | 3.4 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 4:26:17 AM | USDCAD | DOWN | 3.7 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 4:26:17 AM | WTI | DOWN | 3.7 min | — | 1¢ | ❌ Lost | -$0.15 |
-| 12/28 4:26:17 AM | ZEC | UP | 3.7 min | -0.369% | 1¢ | ❌ Lost | -$0.15 |
-| 12/28 4:26:01 AM | XRP | UP | 4.0 min | -0.312% | 1¢ | ❌ Lost | -$0.15 |
-| 12/28 4:25:45 AM | NATGAS | DOWN | 4.2 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 4:24:22 AM | PLATINUM | UP | 5.6 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 4:14:33 AM | PALLADIUM | UP | 26 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 4:14:33 AM | USDCAD | UP | 26 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 4:14:17 AM | PLATINUM | UP | 42 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 4:14:01 AM | COPPER | DOWN | 58 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 4:13:45 AM | NATGAS | DOWN | 75 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 4:12:29 AM | XRP | DOWN | 2.5 min | +0.300% | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 4:12:14 AM | DOGE | DOWN | 2.8 min | +0.196% | 1¢ | ❌ Lost | -$0.15 |
-| 12/28 4:11:56 AM | BTC | DOWN | 3.1 min | +0.241% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
