@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 27, 5:11 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 27, 5:22 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -10,7 +10,7 @@
 
 | Rule | Based on | Hit rate | P&L (14 per buy) | Return | Avg per bet | Earlier half / later half |
 |---|---|---|---|---|---|---|
-| ESPN win probability ≥ 2%, hold to the end | 297 finished bets | 1% | -$2.55 | -6% | -0.86¢ | -$8.20 / $5.65 |
+| ESPN win probability ≥ 2%, hold to the end | 298 finished bets | 1% | -$2.70 | -6% | -0.91¢ | -$8.35 / $5.65 |
 
 *Expect about **3 buys a day**, roughly **$0.50/day** at risk; max loss per buy **15¢**.*
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 106982 | 5512 | 26 (0%) | 1.1% | -$462.80 (-56%) | Hold to the end: -$462.80 (-56%) |
+| 106988 | 5513 | 26 (0%) | 1.1% | -$462.95 (-56%) | Hold to the end: -$462.95 (-56%) |
 
-*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -46,7 +46,7 @@
 
 | Model | Bets scored | Avg chance it gave | Actual win rate | Accuracy vs market | Verdict |
 |---|---|---|---|---|---|
-| ESPN win probability | 1544 | 2.6% | 0.3% (5) | -134% | ❌ Worse |
+| ESPN win probability | 1545 | 2.6% | 0.3% (5) | -134% | ❌ Worse |
 
 *Accuracy vs market compares the model's predictions with Kalshi's 1¢ price (log-loss skill). Positive = the model predicted outcomes better than the market.*
 
@@ -54,8 +54,8 @@
 
 | Buy only when… | Bets | Won | Hold return | Sell@2¢ | Sell@3¢ | Sell@5¢ |
 |---|---|---|---|---|---|---|
-| **Any 1¢ (no model)** | 1544 | 5 | -70% | -70% | -69% | -70% |
-| ESPN win probability ≥ 2% | 297 | 3 | -6% | -60% | -56% | -61% |
+| **Any 1¢ (no model)** | 1545 | 5 | -70% | -70% | -69% | -70% |
+| ESPN win probability ≥ 2% | 298 | 3 | -6% | -60% | -56% | -61% |
 | ESPN win probability ≥ 5% | 116 | 1 | -20% | -84% | -84% | -81% |
 | ESPN win probability ≥ 10% | 70 | 1 | +33% | -85% | -85% | -88% |
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 5512 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 101442 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 5513 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 101455 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 26 | 0% | -$462.80 | -56% |
-| Sell at 2¢ | 777 | 14% | -$624.78 | -76% |
-| Sell at 3¢ | 552 | 10% | -$611.52 | -74% |
-| Sell at 5¢ | 364 | 7% | -$590.20 | -71% |
-| Sell at 10¢ | 159 | 3% | -$618.51 | -75% |
-| Sell at 25¢ | 61 | 1% | -$624.89 | -76% |
-| Sell at 50¢ | 44 | 1% | -$529.80 | -64% |
+| Hold to the end | 26 | 0% | -$462.95 | -56% |
+| Sell at 2¢ | 777 | 14% | -$624.93 | -76% |
+| Sell at 3¢ | 552 | 10% | -$611.67 | -74% |
+| Sell at 5¢ | 364 | 7% | -$590.35 | -71% |
+| Sell at 10¢ | 159 | 3% | -$618.66 | -75% |
+| Sell at 25¢ | 61 | 1% | -$625.04 | -76% |
+| Sell at 50¢ | 44 | 1% | -$529.95 | -64% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 54349 | 63 | 2% | 1% | -89% | -97% | 3 min |
-| eBasketball Game | ✘ | 5402 | 16 | 6% | 3% | -72% | -88% | 3 min |
+| eSoccer Game | ✘ | 54359 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eBasketball Game | ✘ | 5404 | 16 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2428 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -148,7 +148,7 @@
 | National League Game | ✘ | 163 | 2 | 1% | 1% | +15% | -98% | 6 min |
 | ELH Game | ✘ | 161 | 0 | 1% | 1% | -100% | -98% | 6 min |
 | La Liga Game | ✔ | 160 | 0 | 17% | 9% | -100% | -71% | 10 min |
-| NFL Game | ✔ | 158 | 3 | 17% | 6% | +77% | -70% | 9 min |
+| NFL Game | ✔ | 159 | 3 | 17% | 6% | +76% | -71% | 9 min |
 | CONCACAF Nations League Game | partly | 156 | 2 | 20% | 8% | +20% | -66% | 20 min |
 | ATP Tennis Match | ✘ | 155 | 0 | 15% | 6% | -100% | -73% | 4 min |
 | Tweede Divisie Game | ✘ | 153 | 0 | 1% | 1% | -100% | -98% | 8 min |
@@ -273,8 +273,8 @@
 | Dominican Winter League (LIDOM) | ✘ | 48 | 0 | 0% | 0% | -100% | -100% | 50 min |
 | Croatia Premijer Liga Game | ✘ | 46 | 0 | 2% | 0% | -100% | -96% | 8 min |
 | Call of Duty Games | ✘ | 46 | 0 | 0% | 0% | -100% | -100% | 35 min |
+| Puerto Rican Winter League (LBPRC) | ✘ | 46 | 2 | 4% | 4% | +306% | -92% | 48 min |
 | Latvian Virsliga Game | ✘ | 45 | 0 | 16% | 7% | -100% | -73% | 22 min |
-| Puerto Rican Winter League (LBPRC) | ✘ | 45 | 2 | 4% | 4% | +315% | -92% | 49 min |
 | Slovenia 1. SKL Game | ✘ | 41 | 0 | 5% | 5% | -100% | -92% | 15 min |
 | Canadian Premier League | ✘ | 40 | 1 | 15% | 12% | +133% | -74% | 17 min |
 | Faroe Islands Premier League Game | ✘ | 40 | 0 | 2% | 0% | -100% | -96% | 31 min |
@@ -398,7 +398,7 @@
 |---|---|---|---|---|---|
 | Under 5 min | 1955 | 4% | 1% | 0% | -94% |
 | 5–15 min | 1258 | 16% | 7% | 1% | -73% |
-| 15–30 min | 865 | 24% | 11% | 1% | -58% |
+| 15–30 min | 866 | 24% | 11% | 1% | -58% |
 | 30–60 min | 691 | 20% | 12% | 1% | -65% |
 | Over 60 min | 711 | 22% | 10% | 0% | -61% |
 
@@ -418,36 +418,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-28 00:10 | eBasketball Game | New York Knicks (Conor) | ✘ | — | — | In play | — |
-| 12-28 00:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-28 00:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-28 00:07 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-28 00:07 | eSoccer Game | Spurs (Moana) | ✘ | — | — | In play | — |
+| 12-28 00:21 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 00:20 | eSoccer Game | Manchester Utd (Adri) | ✘ | — | — | In play | — |
+| 12-28 00:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 00:18 | eSoccer Game | São Paulo (Hector) | ✘ | — | — | In play | — |
+| 12-28 00:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 00:13 | eSoccer Game | FC Barcelona (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 00:10 | eBasketball Game | New York Knicks (Conor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 00:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 00:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 00:07 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 00:07 | eSoccer Game | Spurs (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 00:06 | eFootball Game | San Francisco (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 00:06 | eSoccer Game | Universitario (Castle) | ✘ | — | — | In play | — |
+| 12-28 00:06 | eSoccer Game | Universitario (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 00:05 | Colombian Winter League (LPB) | Caimanes de Barranquilla | ✘ | — | — | In play | — |
-| 12-28 00:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-28 00:04 | eSoccer Game | Boca Juniors (Luis) | ✘ | — | — | In play | — |
-| 12-28 00:04 | eSoccer Game | Chelsea (Kate) | ✘ | — | — | In play | — |
-| 12-28 00:01 | eBasketball Game | Brooklyn Nets (Jalen) | ✘ | — | — | In play | — |
+| 12-28 00:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 00:04 | eSoccer Game | Boca Juniors (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 00:04 | eSoccer Game | Chelsea (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 00:01 | eBasketball Game | Brooklyn Nets (Jalen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 23:59 | eSoccer Game | RC Celta (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 23:59 | eSoccer Game | Girona (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 23:57 | NFL Game | Tennessee | ✔ | 2:00 - 4th · TEN 10 - LV 16 | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 23:54 | eSoccer Game | Universitario (Hector) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 23:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 23:54 | NFL Game | San Francisco | ✔ | 4:02 - 4th · SF 9 - KC 20 | — | In play | — |
+| 12-27 23:54 | NFL Game | San Francisco | ✔ | 4:02 - 4th · SF 9 - KC 20 | 1¢ | ❌ Lost | -$0.15 |
 | 12-27 23:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 23:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 23:52 | eSoccer Game | Arsenal (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 23:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 23:51 | eSoccer Game | River Plate (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-27 23:51 | eSoccer Game | Manchester City (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 23:48 | eFootball Game | Seattle (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 23:44 | Puerto Rican Winter League (LBPRC) | Cangrejeros de Santurce | ✘ | — | — | In play | — |
-| 12-27 23:43 | eBasketball Game | Dallas Mavericks (Dirk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 23:41 | eSoccer Game | FC Barcelona (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 23:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-27 23:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
