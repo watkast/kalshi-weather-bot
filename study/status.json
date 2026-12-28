@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-28T01:35:24+00:00",
+ "saved_at": "2026-12-28T01:45:51+00:00",
  "series_watched": 441,
  "markets_in_or_near_play": 145,
  "batch_lookup": true,
@@ -10,7 +10,7 @@
   "matched": 14,
   "unmatched_sample": []
  },
- "bets": 107063,
- "open": 36,
+ "bets": 107071,
+ "open": 28,
  "errors": []
 }
