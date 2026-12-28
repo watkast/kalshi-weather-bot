@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 28, 3:48 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 28, 3:59 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 107493 | 5530 | 26 (0%) | 1.1% | -$465.50 (-56%) | Hold to the end: -$465.50 (-56%) |
+| 107497 | 5530 | 26 (0%) | 1.1% | -$465.50 (-56%) | Hold to the end: -$465.50 (-56%) |
 
-*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5530 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 101937 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 101947 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 54735 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 54745 | 63 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5444 | 16 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2430 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -418,19 +418,23 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-28 10:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 10:54 | eSoccer Game | England (Mei) | ✘ | — | — | In play | — |
+| 12-28 10:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 10:51 | eSoccer Game | Portugal (Olive) | ✘ | — | — | In play | — |
 | 12-28 10:48 | Korea KBL Game | Wonju DB Promy | ✘ | — | — | In play | — |
 | 12-28 10:47 | eBasketball Game | New York Knicks (Miles) | ✘ | — | — | In play | — |
 | 12-28 10:43 | eFootball Game | Pittsburgh (Fred) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 10:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-28 10:43 | eSoccer Game | RB Leipzig (Kylian) | ✘ | — | — | In play | — |
-| 12-28 10:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-28 10:43 | eSoccer Game | Frankfurt (Rooney) | ✘ | — | — | In play | — |
-| 12-28 10:43 | eSoccer Game | United States (Mia) | ✘ | — | — | In play | — |
-| 12-28 10:43 | eSoccer Game | Portugal (Olive) | ✘ | — | — | In play | — |
-| 12-28 10:43 | eSoccer Game | England (Mei) | ✘ | — | — | In play | — |
-| 12-28 10:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-28 10:43 | eSoccer Game | Manchester City (Mordor) | ✘ | — | — | In play | — |
-| 12-28 10:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 10:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 10:43 | eSoccer Game | RB Leipzig (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 10:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 10:43 | eSoccer Game | Frankfurt (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 10:43 | eSoccer Game | United States (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 10:43 | eSoccer Game | Portugal (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 10:43 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 10:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 10:43 | eSoccer Game | Manchester City (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 10:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 10:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 10:31 | eSoccer Game | Everton (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 10:30 | eBasketball Game | New Orleans Pelicans (Gavi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -444,10 +448,6 @@
 | 12-28 10:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 10:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 10:15 | Indonesia Super League Game | Persita | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 10:13 | eSoccer Game | Benfica (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 10:13 | eSoccer Game | Crystal Palace (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 10:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 10:11 | eSoccer Game | FC Bayern (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
