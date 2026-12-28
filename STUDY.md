@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 28, 3:00 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 28, 3:10 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 107903 | 5533 | 26 (0%) | 1.1% | -$465.95 (-56%) | Hold to the end: -$465.95 (-56%) |
+| 107915 | 5533 | 26 (0%) | 1.1% | -$465.95 (-56%) | Hold to the end: -$465.95 (-56%) |
 
-*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5533 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 102341 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 102347 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,14 +92,14 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 55028 | 64 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 55032 | 64 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5472 | 16 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2431 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | eFootball Game | ✘ | 1821 | 7 | 4% | 2% | -64% | -94% | 2 min |
-| Men's College Basketball Game | partly | 1763 | 6 | 19% | 9% | -68% | -66% | 26 min |
+| Men's College Basketball Game | partly | 1764 | 6 | 20% | 9% | -68% | -66% | 26 min |
 | Women's College Basketball Game | partly | 1630 | 7 | 15% | 6% | -60% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
@@ -113,7 +113,7 @@
 | NBA Game | partly | 446 | 0 | 20% | 8% | -100% | -65% | 11 min |
 | AHL Game | ✘ | 432 | 1 | 4% | 2% | -78% | -93% | 6 min |
 | ITF Women's Singles Match | ✘ | 383 | 2 | 14% | 7% | -51% | -76% | 8 min |
-| College Hockey Game | ✘ | 368 | 0 | 1% | 0% | -100% | -99% | 18 min |
+| College Hockey Game | ✘ | 369 | 0 | 1% | 0% | -100% | -99% | 18 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | Valorant game winner | ✘ | 339 | 0 | 6% | 5% | -100% | -90% | 26 min |
 | ITF Men's Singles Match | ✘ | 337 | 0 | 15% | 6% | -100% | -74% | 7 min |
@@ -418,11 +418,23 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-28 22:00 | eSoccer Game | Chelsea (Lexi) | ✘ | — | — | In play | — |
-| 12-28 21:59 | College Hockey Game | St. Lawrence | ✘ | — | — | In play | — |
+| 12-28 22:10 | eBasketball Game | Denver Nuggets (Rodzilla) | ✘ | — | — | In play | — |
+| 12-28 22:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 22:08 | eSoccer Game | RCD Mallorca (Arkon) | ✘ | — | — | In play | — |
+| 12-28 22:06 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 22:05 | eFootball Game | Philadelphia (Pablo) | ✘ | — | — | In play | — |
+| 12-28 22:05 | eSoccer Game | Spurs (July) | ✘ | — | — | In play | — |
+| 12-28 22:04 | eSoccer Game | Flamengo (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 22:04 | eSoccer Game | Palmeiras (Castle) | ✘ | — | — | In play | — |
+| 12-28 22:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 22:02 | eSoccer Game | Boca Juniors (Endrick) | ✘ | — | — | In play | — |
+| 12-28 22:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 22:00 | Liga Portugal Game | Tie | ✘ | — | — | In play | — |
+| 12-28 22:00 | eSoccer Game | Chelsea (Lexi) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
+| 12-28 21:59 | College Hockey Game | St. Lawrence | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 21:58 | Women's College Basketball Game | Dartmouth | ✘ | — | — | In play | — |
-| 12-28 21:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-28 21:51 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | — | In play | — |
+| 12-28 21:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 21:51 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 21:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 21:49 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 21:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -436,18 +448,6 @@
 | 12-28 21:39 | Ligue Magnus Game | Spartiates de Marseille | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 21:38 | NHL Game | Vegas | ✔ | End of OT · VGK 3 - MIN 3 | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 21:33 | Ligue Magnus Game | HC Amiens Somme | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 21:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 21:32 | eSoccer Game | Manchester City (SilentShooter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 21:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 21:29 | eSoccer Game | Chelsea (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 21:29 | eSoccer Game | Manchester City (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 21:29 | eSoccer Game | Crystal Palace (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 21:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 21:28 | eSoccer Game | Portugal (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 21:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 21:28 | Men's College Basketball Game | Columbia College | ✘ | — | — | In play | — |
-| 12-28 21:28 | Men's College Basketball Game | Evergreen St. | ✘ | — | — | In play | — |
-| 12-28 21:28 | Men's College Basketball Game | Lynchburg | ✘ | — | — | In play | — |
 
 ## Raw data
 
