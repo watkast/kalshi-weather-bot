@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Mon Dec 28 20:27 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Mon Dec 28 20:37 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
 | **20¢+ jump, sell +5¢** | 71870 | 62664 | 9206 (291) | 0 | $1154.45 | +0.3% |
-| **20¢+ jump, ride past +5¢** | 42997 | 23312 | 19685 (8890) | 2 | $-13741.15 | -5.0% |
+| **20¢+ jump, ride past +5¢** | 42999 | 23313 | 19686 (8891) | 0 | $-13736.85 | -5.0% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -19,7 +19,7 @@
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
 | 12-28 20:23 | J20 | BTC | UP | 27¢ | 0.61 | 0.67 | 0.27 |
-| 12-28 20:23 | J20R | HYPE | UP | 29¢ | 0.73 | open |  |
+| 12-28 20:23 | J20R | HYPE | UP | 29¢ | 0.73 | 0.97 | 2.23 |
 | 12-28 20:23 | J20 | HYPE | UP | 29¢ | 0.73 | 0.87 | 1.18 |
 | 12-28 20:22 | J20R | SOL | UP | 40¢ | 0.87 | 0.93 | 0.51 |
 | 12-28 20:22 | J20 | SOL | UP | 40¢ | 0.88 | 0.94 | 0.57 |
@@ -29,7 +29,7 @@
 | 12-28 20:21 | J20 | BTC | UP | 20¢ | 0.50 | 0.62 | 0.85 |
 | 12-28 20:21 | J20R | BTC | UP | 20¢ | 0.55 | 0.74 | 1.58 |
 | 12-28 20:21 | J20 | BTC | UP | 20¢ | 0.55 | 0.62 | 0.35 |
-| 12-28 20:21 | J20R | ETH | UP | 20¢ | 0.78 | open |  |
+| 12-28 20:21 | J20R | ETH | UP | 20¢ | 0.78 | yes | 2.07 |
 | 12-28 20:21 | J20 | ETH | UP | 20¢ | 0.78 | 0.83 | 0.27 |
 | 12-28 20:19 | J20R | ZEC | UP | 28¢ | 0.71 | 0.89 | 1.58 |
 | 12-28 20:19 | J20 | ZEC | UP | 28¢ | 0.71 | 0.77 | 0.32 |
