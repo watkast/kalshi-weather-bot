@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 28, 4:24 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 28, 4:35 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 107984 | 5534 | 26 (0%) | 1.1% | -$466.10 (-56%) | Hold to the end: -$466.10 (-56%) |
+| 107995 | 5534 | 26 (0%) | 1.1% | -$466.10 (-56%) | Hold to the end: -$466.10 (-56%) |
 
-*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 37. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5534 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 102422 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 102424 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 55089 | 65 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 55091 | 65 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5478 | 16 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2431 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -418,12 +418,23 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-28 23:33 | eBasketball Game | Dallas Mavericks (Josh) | ✘ | — | — | In play | — |
+| 12-28 23:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 23:31 | eSoccer Game | CA Osasuna (Arkon) | ✘ | — | — | In play | — |
+| 12-28 23:30 | eFootball Game | Detroit (Cooper) | ✘ | — | — | In play | — |
+| 12-28 23:28 | Women's College Basketball Game | Kennesaw St. | ✘ | — | — | In play | — |
+| 12-28 23:28 | Women's College Basketball Game | Bethune-Cookman | ✘ | — | — | In play | — |
+| 12-28 23:28 | Women's College Basketball Game | South Alabama | ✘ | — | — | In play | — |
+| 12-28 23:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 23:25 | eSoccer Game | Chelsea (Lexi) | ✘ | — | — | In play | — |
+| 12-28 23:25 | eSoccer Game | River Plate (Bradley) | ✘ | — | — | In play | — |
+| 12-28 23:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-28 23:24 | eSoccer Game | Arsenal (Alicia) | ✘ | — | — | In play | — |
 | 12-28 23:23 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-28 23:22 | eSoccer Game | Spurs (July) | ✘ | — | — | In play | — |
 | 12-28 23:22 | eSoccer Game | Universitario (Endrick) | ✘ | — | — | In play | — |
-| 12-28 23:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-28 23:15 | eSoccer Game | Girona (Skillz) | ✘ | — | — | In play | — |
+| 12-28 23:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 23:15 | eSoccer Game | Girona (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 23:14 | eSoccer Game | Everton (Lucy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 23:14 | eSoccer Game | Manchester City (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 23:13 | eSoccer Game | River Plate (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -437,17 +448,6 @@
 | 12-28 23:10 | eFootball Game | Seattle (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 23:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 23:02 | eSoccer Game | Real Betis (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 23:02 | Women's College Basketball Game | Gardner-Webb | ✔ | 9:56 - 1st · GWEB 0 - SC 0 | — | In play | — |
-| 12-28 22:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 22:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 22:59 | eSoccer Game | Chelsea (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 22:59 | Women's College Basketball Game | Norfolk St. | ✘ | — | — | In play | — |
-| 12-28 22:58 | eSoccer Game | River Plate (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 22:58 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 22:58 | eSoccer Game | Palmeiras (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 22:56 | eSoccer Game | Tie | ✘ | — | 24¢ | ❌ Lost | -$0.15 |
-| 12-28 22:55 | eSoccer Game | Spurs (July) | ✘ | — | 10¢ | ❌ Lost | -$0.15 |
-| 12-28 22:55 | Women's College Basketball Game | Stonehill | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
