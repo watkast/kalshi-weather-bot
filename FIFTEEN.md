@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Mon Dec 28, 2:48 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Mon Dec 28, 2:58 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 93956 | 93867 | 352 (0%) | 1.07% | -$6,367.60 (-56%) | Hold to the close: -$6,367.60 (-56%) |
+| 93965 | 93867 | 352 (0%) | 1.07% | -$6,367.60 (-56%) | Hold to the close: -$6,367.60 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 15. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,15 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/28 2:58:37 AM | SOL | UP | 82 sec | -0.108% | — | In play | — |
+| 12/28 2:58:20 AM | USDJPY | DOWN | 1.6 min | — | — | In play | — |
+| 12/28 2:56:41 AM | GBPUSD | DOWN | 3.3 min | — | — | In play | — |
+| 12/28 2:56:25 AM | PALLADIUM | DOWN | 3.6 min | — | — | In play | — |
+| 12/28 2:56:04 AM | GOLD | DOWN | 3.9 min | — | — | In play | — |
+| 12/28 2:55:17 AM | SILVER | DOWN | 4.7 min | — | — | In play | — |
+| 12/28 2:55:17 AM | XRP | DOWN | 4.7 min | +0.208% | — | In play | — |
+| 12/28 2:54:42 AM | COPPER | DOWN | 5.3 min | — | — | In play | — |
+| 12/28 2:54:42 AM | PLATINUM | DOWN | 5.3 min | — | — | In play | — |
 | 12/28 2:44:28 AM | XRP | UP | 32 sec | -0.078% | 1¢ | ❌ Lost | -$0.15 |
 | 12/28 2:44:12 AM | DOGE | UP | 48 sec | -0.111% | 0¢ | ❌ Lost | -$0.15 |
 | 12/28 2:43:56 AM | SOL | UP | 64 sec | -0.094% | 0¢ | ❌ Lost | -$0.15 |
@@ -211,15 +220,6 @@
 | 12/28 2:29:51 AM | GBPUSD | DOWN | 9 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/28 2:29:51 AM | USDJPY | DOWN | 9 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/28 2:29:36 AM | BRENT | UP | 23 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 2:29:36 AM | WTI | UP | 23 sec | — | 0¢ | ❌ Lost | $0.00 |
-| 12/28 2:29:18 AM | COPPER | DOWN | 41 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 2:29:18 AM | GOLD | DOWN | 41 sec | — | 0¢ | ❌ Lost | $0.00 |
-| 12/28 2:29:18 AM | SILVER | DOWN | 41 sec | — | 0¢ | ❌ Lost | $0.00 |
-| 12/28 2:29:18 AM | USDMXN | DOWN | 41 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 2:29:02 AM | EURUSD | DOWN | 57 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 2:27:41 AM | AUDUSD | DOWN | 2.3 min | — | 6¢ | ❌ Lost | -$0.15 |
-| 12/28 2:26:09 AM | USDCAD | UP | 3.8 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 2:25:20 AM | HYPE | DOWN | 4.7 min | +0.363% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
