@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 28, 1:13 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 28, 1:24 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 107800 | 5530 | 26 (0%) | 1.1% | -$465.50 (-56%) | Hold to the end: -$465.50 (-56%) |
+| 107814 | 5530 | 26 (0%) | 1.1% | -$465.50 (-56%) | Hold to the end: -$465.50 (-56%) |
 
-*In play right now: 38. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 41. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5530 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 102232 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 102243 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 54957 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 54965 | 63 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5464 | 16 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2431 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -173,7 +173,7 @@
 | Thai League 1 Game | ✘ | 130 | 0 | 13% | 5% | -100% | -77% | 12 min |
 | Euroleague Game | ✘ | 128 | 0 | 20% | 6% | -100% | -66% | 13 min |
 | Belgian Pro League Game | ✘ | 128 | 0 | 14% | 5% | -100% | -76% | 15 min |
-| SHL Game | ✘ | 125 | 0 | 2% | 2% | -100% | -96% | 6 min |
+| SHL Game | ✘ | 127 | 0 | 2% | 2% | -100% | -96% | 6 min |
 | Peru Liga 1 Game | ✘ | 124 | 0 | 15% | 6% | -100% | -75% | 14 min |
 | LNB Elite 2 Game | ✘ | 122 | 0 | 2% | 1% | -100% | -96% | 7 min |
 | R6 Game | ✘ | 121 | 1 | 10% | 4% | -23% | -83% | 8 min |
@@ -278,8 +278,8 @@
 | Slovenia 1. SKL Game | ✘ | 41 | 0 | 5% | 5% | -100% | -92% | 15 min |
 | Canadian Premier League | ✘ | 40 | 1 | 15% | 12% | +133% | -74% | 17 min |
 | Faroe Islands Premier League Game | ✘ | 40 | 0 | 2% | 0% | -100% | -96% | 31 min |
+| Israel Super League Game | ✘ | 40 | 0 | 10% | 10% | -100% | -83% | 5 min |
 | Turkey TBL Game | ✘ | 40 | 0 | 10% | 5% | -100% | -83% | 12 min |
-| Israel Super League Game | ✘ | 39 | 0 | 10% | 10% | -100% | -82% | 5 min |
 | Poland PLK Game | ✘ | 38 | 0 | 13% | 3% | -100% | -77% | 16 min |
 | FA Cup Game | ✘ | 38 | 0 | 18% | 11% | -100% | -68% | 34 min |
 | Singapore Premier League Game | ✘ | 37 | 0 | 11% | 3% | -100% | -81% | 20 min |
@@ -418,36 +418,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-28 20:23 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 20:22 | eBasketball Game | New York Knicks (Lonzo) | ✘ | — | — | In play | — |
+| 12-28 20:22 | eSoccer Game | FC Bayern (Kovboj) | ✘ | — | — | In play | — |
+| 12-28 20:20 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 20:19 | Six Kings Slam Match | Alexander Zverev | ✘ | — | — | In play | — |
+| 12-28 20:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 20:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 20:18 | eSoccer Game | Manchester City (Antonio) | ✘ | — | — | In play | — |
+| 12-28 20:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 20:16 | eSoccer Game | Everton (Bony) | ✘ | — | — | In play | — |
+| 12-28 20:16 | eSoccer Game | Portugal (Millie) | ✘ | — | — | In play | — |
+| 12-28 20:16 | eSoccer Game | England (Trinity) | ✘ | — | — | In play | — |
+| 12-28 20:15 | SHL Game | Linkoping HC | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 20:14 | Women's College Basketball Game | Morgan St. | ✘ | — | — | In play | — |
 | 12-28 20:13 | eBasketball Game | Golden State Warriors (Donovan) | ✘ | — | — | In play | — |
-| 12-28 20:12 | SHL Game | Timra IK | ✘ | — | — | In play | — |
-| 12-28 20:11 | Israel Super League Game | Maccabi Ironi Ramat Gan | ✘ | — | — | In play | — |
-| 12-28 20:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 20:12 | SHL Game | Timra IK | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 20:11 | Israel Super League Game | Maccabi Ironi Ramat Gan | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 20:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 20:09 | SHL Game | Växjö Lakers | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 20:08 | eSoccer Game | Real Madrid (Kovboj) | ✘ | — | — | In play | — |
+| 12-28 20:08 | eSoccer Game | Real Madrid (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 20:07 | Romania Division A Game | CS Valcea 1924 Rm Valcea | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 20:06 | Men's College Basketball Game | Southern University at New Orleans | ✘ | — | — | In play | — |
 | 12-28 20:06 | eFootball Game | Atlanta (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 20:06 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-28 20:06 | eSoccer Game | England (Trinity) | ✘ | — | — | In play | — |
-| 12-28 20:06 | eSoccer Game | Aston Villa (Antonio) | ✘ | — | — | In play | — |
-| 12-28 20:06 | eSoccer Game | Nottingham Forest (Eder) | ✘ | — | — | In play | — |
+| 12-28 20:06 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 20:06 | eSoccer Game | England (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 20:06 | eSoccer Game | Aston Villa (Antonio) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 20:06 | eSoccer Game | Nottingham Forest (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 20:06 | Women's College Basketball Game | Georgia Southern | ✘ | — | — | In play | — |
 | 12-28 20:02 | Women's College Basketball Game | Kent St. | ✔ | 9:47 - 1st · KENT 0 - UK 2 | — | In play | — |
-| 12-28 20:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-28 20:02 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 20:01 | eSoccer Game | Arsenal (Bony) | ✘ | — | — | In play | — |
-| 12-28 20:00 | Egyptian Premier League Game | Al Qanah | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 20:00 | Egyptian Premier League Game | Petrojet | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 19:59 | LNB Elite Game | ASVEL Lyon-Villeurbanne | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 19:56 | Women's College Basketball Game | Bowling Green | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-28 19:55 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 19:55 | eSoccer Game | Arsenal (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 19:52 | SHL Game | HV71 | ✘ | — | — | In play | — |
-| 12-28 19:51 | Israel Super League Game | Maccabi Rishon LeZion | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 19:50 | eSoccer Game | Spain (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 19:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 19:50 | eSoccer Game | United States (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 19:47 | eSoccer Game | France (Gigi) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
+| 12-28 20:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
