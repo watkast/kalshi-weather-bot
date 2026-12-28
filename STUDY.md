@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 27, 9:20 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 27, 9:31 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 107190 | 5527 | 26 (0%) | 1.1% | -$465.05 (-56%) | Hold to the end: -$465.05 (-56%) |
+| 107196 | 5527 | 26 (0%) | 1.1% | -$465.05 (-56%) | Hold to the end: -$465.05 (-56%) |
 
-*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5527 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 101637 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 101649 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 54498 | 63 | 2% | 1% | -89% | -97% | 3 min |
-| eBasketball Game | ✘ | 5418 | 16 | 6% | 3% | -72% | -88% | 3 min |
+| eSoccer Game | ✘ | 54508 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eBasketball Game | ✘ | 5420 | 16 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2428 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -418,18 +418,24 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-28 04:20 | eBasketball Game | Brooklyn Nets (Tatum) | ✘ | — | — | In play | — |
-| 12-28 04:20 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-28 04:19 | eSoccer Game | England (Moana) | ✘ | — | — | In play | — |
-| 12-28 04:18 | eSoccer Game | Stuttgart (Bradley) | ✘ | — | — | In play | — |
-| 12-28 04:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-28 04:18 | eBasketball Game | New York Knicks (Bryce) | ✘ | — | — | In play | — |
-| 12-28 04:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-28 04:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 04:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 04:29 | eSoccer Game | Stuttgart (Hector) | ✘ | — | — | In play | — |
+| 12-28 04:29 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
+| 12-28 04:25 | eFootball Game | Houston (Cooper) | ✘ | — | — | In play | — |
+| 12-28 04:23 | eSoccer Game | Manchester Utd (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 04:23 | eSoccer Game | Newcastle Utd (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 04:20 | eBasketball Game | Brooklyn Nets (Tatum) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 04:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 04:19 | eSoccer Game | England (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 04:18 | eSoccer Game | Stuttgart (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 04:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 04:18 | eBasketball Game | New York Knicks (Bryce) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 04:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 04:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 04:16 | NBA Game | Memphis | ✔ | 4:16 - 4th · MEM 87 - LAL 101 | — | In play | — |
-| 12-28 04:15 | eSoccer Game | Mönchengladbach (Frenkie) | ✘ | — | — | In play | — |
+| 12-28 04:15 | eSoccer Game | Mönchengladbach (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 04:15 | NBA Game | Los Angeles C | ✔ | 51.9 - 4th · PHI 117 - LAC 111 | — | In play | — |
-| 12-28 04:15 | eSoccer Game | Spain (Adri) | ✘ | — | — | In play | — |
+| 12-28 04:15 | eSoccer Game | Spain (Adri) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-28 04:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 04:03 | eSoccer Game | Leverkusen (Bradley) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 04:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -442,12 +448,6 @@
 | 12-28 03:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 03:49 | eSoccer Game | Leverkusen (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 03:49 | eSoccer Game | France (Maddy) | ✘ | — | 19¢ | ❌ Lost | -$0.15 |
-| 12-28 03:49 | eSoccer Game | Tie | ✘ | — | 71¢ | ❌ Lost | -$0.15 |
-| 12-28 03:48 | AHL Game | Bakersfield Condors | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 03:48 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 03:47 | eSoccer Game | FSV Mainz 05 (Castle) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-28 03:47 | eSoccer Game | Spain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 03:46 | eFootball Game | Los Angeles (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
