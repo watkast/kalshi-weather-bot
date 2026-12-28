@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sun Dec 27, 7:07 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sun Dec 27, 7:18 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 107084 | 5520 | 26 (0%) | 1.1% | -$464.00 (-56%) | Hold to the end: -$464.00 (-56%) |
+| 107094 | 5520 | 26 (0%) | 1.1% | -$464.00 (-56%) | Hold to the end: -$464.00 (-56%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5520 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 101543 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 101545 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 54423 | 63 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 54425 | 63 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5412 | 16 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2428 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -418,8 +418,18 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-28 02:07 | eSoccer Game | Chelsea (Krocs) | ✘ | — | — | In play | — |
-| 12-28 02:07 | eSoccer Game | Everton (Zaroth) | ✘ | — | — | In play | — |
+| 12-28 02:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 02:16 | eSoccer Game | Manchester City (Krocs) | ✘ | — | — | In play | — |
+| 12-28 02:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 02:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 02:13 | eSoccer Game | Montpellier (Moana) | ✘ | — | — | In play | — |
+| 12-28 02:13 | eSoccer Game | Universitario (Castle) | ✘ | — | — | In play | — |
+| 12-28 02:12 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 02:11 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-28 02:11 | eSoccer Game | Botafogo (Luis) | ✘ | — | — | In play | — |
+| 12-28 02:09 | eSoccer Game | RC Lens (Adri) | ✘ | — | — | In play | — |
+| 12-28 02:07 | eSoccer Game | Chelsea (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-28 02:07 | eSoccer Game | Everton (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 02:03 | eBasketball Game | New Orleans Pelicans (Jalen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 02:01 | eBasketball Game | Denver Nuggets (Conor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 02:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -438,16 +448,6 @@
 | 12-28 01:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 01:42 | eSoccer Game | Estudiantes (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-28 01:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 01:38 | eSoccer Game | RCD Mallorca (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 01:35 | NHL Game | Columbus | ✔ | 4:08 - OT · EDM 3 - CBJ 3 | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 01:34 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 01:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 01:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 01:31 | eSoccer Game | Botafogo (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 01:31 | eBasketball Game | New Orleans Pelicans (Jalen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 01:31 | eFootball Game | Kansas City (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 01:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-28 01:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
