@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Sun Dec 27, 11:06 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Sun Dec 27, 11:25 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 93675 | 93586 | 350 (0%) | 1.07% | -$6,360.80 (-56%) | Hold to the close: -$6,360.80 (-56%) |
+| 93678 | 93586 | 350 (0%) | 1.07% | -$6,360.80 (-56%) | Hold to the close: -$6,360.80 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 9. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,9 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/27 11:25:07 PM | USDMXN | UP | 4.9 min | — | — | In play | — |
+| 12/27 11:24:34 PM | EURUSD | DOWN | 5.4 min | — | — | In play | — |
+| 12/27 11:24:34 PM | GBPUSD | DOWN | 5.4 min | — | — | In play | — |
 | 12/27 10:59:47 PM | PALLADIUM | DOWN | 12 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/27 10:59:31 PM | BTC | UP | 28 sec | -0.029% | 0¢ | ❌ Lost | $0.00 |
 | 12/27 10:58:59 PM | BNB | UP | 60 sec | -0.096% | 1¢ | ❌ Lost | -$0.15 |
@@ -217,9 +220,6 @@
 | 12/27 10:44:37 PM | NATGAS | UP | 22 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/27 10:44:37 PM | PLATINUM | UP | 22 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/27 10:44:14 PM | BNB | DOWN | 46 sec | +0.028% | 0¢ | ❌ Lost | $0.00 |
-| 12/27 10:44:14 PM | BTC | DOWN | 46 sec | +0.071% | 0¢ | ❌ Lost | $0.00 |
-| 12/27 10:43:58 PM | AUDUSD | UP | 62 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/27 10:43:58 PM | COPPER | DOWN | 62 sec | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
