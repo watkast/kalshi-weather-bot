@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 28, 8:49 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 28, 9:00 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 108130 | 5545 | 26 (0%) | 1.1% | -$467.75 (-56%) | Hold to the end: -$467.75 (-56%) |
+| 108141 | 5545 | 26 (0%) | 1.1% | -$467.75 (-56%) | Hold to the end: -$467.75 (-56%) |
 
-*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5545 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 102562 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 102569 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 55195 | 65 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 55201 | 65 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5486 | 16 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2431 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -268,9 +268,9 @@
 | Malaysia Super League Game | ✘ | 54 | 0 | 11% | 6% | -100% | -81% | 10 min |
 | Belgium Challenger Pro League Game | ✘ | 54 | 2 | 15% | 6% | +246% | -74% | 12 min |
 | Slovakia Niké liga Game | ✘ | 51 | 0 | 8% | 4% | -100% | -86% | 15 min |
+| Dominican Winter League (LIDOM) | ✘ | 51 | 0 | 0% | 0% | -100% | -100% | 48 min |
 | Rugby French 14 Match | ✘ | 50 | 0 | 0% | 0% | -100% | -100% | 8 min |
 | Scottish Championship Game | ✘ | 50 | 0 | 6% | 4% | -100% | -90% | 14 min |
-| Dominican Winter League (LIDOM) | ✘ | 50 | 0 | 0% | 0% | -100% | -100% | 49 min |
 | Croatia Premijer Liga Game | ✘ | 47 | 0 | 2% | 0% | -100% | -96% | 8 min |
 | Call of Duty Games | ✘ | 46 | 0 | 0% | 0% | -100% | -100% | 35 min |
 | Puerto Rican Winter League (LBPRC) | ✘ | 46 | 2 | 4% | 4% | +306% | -92% | 48 min |
@@ -418,11 +418,22 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-29 03:48 | eSoccer Game | United States (Alicia) | ✘ | — | — | In play | — |
+| 12-29 03:59 | eFootball Game | Los Angeles (Cooper) | ✘ | — | — | In play | — |
+| 12-29 03:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 03:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 03:53 | eSoccer Game | Crystal Palace (Zaroth) | ✘ | — | — | In play | — |
+| 12-29 03:50 | eSoccer Game | France (Quinnie) | ✘ | — | — | In play | — |
+| 12-29 03:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 03:50 | eSoccer Game | Dortmund (Vini) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 03:50 | Colombian Winter League (LPB) | Vaqueros de Montería | ✘ | — | — | In play | — |
+| 12-29 03:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 03:50 | eSoccer Game | Leverkusen (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 03:50 | eSoccer Game | FSV Mainz 05 (Castle) | ✘ | — | — | In play | — |
+| 12-29 03:48 | eSoccer Game | United States (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 03:41 | NBA Game | Golden State | ✔ | 3:54 - 3rd · GS 65 - PHX 88 | — | In play | — |
 | 12-29 03:39 | eFootball Game | Los Angeles (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 03:39 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-29 03:39 | eSoccer Game | Manchester Utd (Zaroth) | ✘ | — | — | In play | — |
+| 12-29 03:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 03:39 | eSoccer Game | Manchester Utd (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 03:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 03:37 | eSoccer Game | Argentina (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 03:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -437,17 +448,6 @@
 | 12-29 03:27 | ITF Men's Singles Match | Aaron Funk | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 03:26 | Colombian Winter League (LPB) | Tigres de Cartagena | ✘ | — | — | In play | — |
 | 12-29 03:23 | eSoccer Game | Argentina (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 03:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 03:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 03:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 03:22 | eSoccer Game | 1. FC Köln (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 03:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 03:22 | eSoccer Game | Crystal Palace (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 03:22 | eSoccer Game | FSV Mainz 05 (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 03:20 | AHL Game | Rockford Icehogs | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 03:20 | Liga Nacional de Basquetbol Game | CA Platense | ✘ | — | — | In play | — |
-| 12-29 03:20 | eBasketball Game | Los Angeles Lakers (Brandon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 03:20 | eSoccer Game | United States (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
