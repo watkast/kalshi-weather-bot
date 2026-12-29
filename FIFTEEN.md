@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Tue Dec 29, 7:32 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Tue Dec 29, 7:42 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 95369 | 95280 | 360 (0%) | 1.07% | -$6,428.70 (-56%) | Hold to the close: -$6,428.70 (-56%) |
+| 95377 | 95280 | 360 (0%) | 1.07% | -$6,428.70 (-56%) | Hold to the close: -$6,428.70 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 14. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,14 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/29 7:42:47 AM | AUDUSD | UP | 2.2 min | — | — | In play | — |
+| 12/29 7:41:41 AM | PALLADIUM | UP | 3.3 min | — | — | In play | — |
+| 12/29 7:41:41 AM | USDCAD | DOWN | 3.3 min | — | — | In play | — |
+| 12/29 7:40:36 AM | GOLD | UP | 4.4 min | — | — | In play | — |
+| 12/29 7:39:46 AM | ZEC | DOWN | 5.2 min | +1.710% | — | In play | — |
+| 12/29 7:39:30 AM | PLATINUM | UP | 5.5 min | — | — | In play | — |
+| 12/29 7:38:55 AM | COPPER | UP | 6.1 min | — | — | In play | — |
+| 12/29 7:37:14 AM | SILVER | UP | 7.8 min | — | — | In play | — |
 | 12/29 7:29:59 AM | BRENT | DOWN | 0 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/29 7:29:59 AM | GBPUSD | DOWN | 0 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/29 7:29:59 AM | PALLADIUM | DOWN | 0 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -212,14 +220,6 @@
 | 12/29 7:14:59 AM | ETH | UP | 0 sec | -0.030% | 0¢ | ❌ Lost | $0.00 |
 | 12/29 7:14:59 AM | GOLD | DOWN | 0 sec | — | 0¢ | ❌ Lost | $0.00 |
 | 12/29 7:14:59 AM | NATGAS | UP | 0 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/29 7:14:43 AM | BTC | DOWN | 17 sec | +0.006% | 0¢ | ❌ Lost | $0.00 |
-| 12/29 7:14:26 AM | DOGE | UP | 33 sec | -0.048% | 0¢ | ❌ Lost | $0.00 |
-| 12/29 7:14:26 AM | SOL | UP | 33 sec | -0.089% | 0¢ | ❌ Lost | $0.00 |
-| 12/29 7:14:10 AM | 10YRRATE | DOWN | 49 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/29 7:14:10 AM | COPPER | DOWN | 49 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/29 7:14:10 AM | GBPUSD | DOWN | 49 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/29 7:14:10 AM | XRP | UP | 49 sec | -0.133% | 0¢ | ❌ Lost | $0.00 |
-| 12/29 7:13:54 AM | PALLADIUM | DOWN | 65 sec | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
