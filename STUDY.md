@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 29, 1:58 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 29, 6:20 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 108404 | 5549 | 26 (0%) | 1.1% | -$468.35 (-56%) | Hold to the end: -$468.35 (-56%) |
+| 108424 | 5549 | 26 (0%) | 1.1% | -$468.35 (-56%) | Hold to the end: -$468.35 (-56%) |
 
 *In play right now: 33. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5549 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 102822 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 102842 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 55403 | 66 | 2% | 1% | -89% | -97% | 3 min |
-| eBasketball Game | ✘ | 5505 | 16 | 6% | 3% | -73% | -88% | 3 min |
+| eSoccer Game | ✘ | 55419 | 66 | 2% | 1% | -89% | -97% | 3 min |
+| eBasketball Game | ✘ | 5506 | 16 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2433 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -125,10 +125,10 @@
 | Japan J2 League Game | ✘ | 234 | 1 | 12% | 5% | -60% | -79% | 8 min |
 | EFL League One Game | ✔ | 228 | 1 | 9% | 3% | -59% | -85% | 7 min |
 | Serie B Game | ✘ | 224 | 0 | 12% | 4% | -100% | -79% | 10 min |
-| Women's T20 Match | ✘ | 220 | 0 | 15% | 6% | -100% | -75% | 28 min |
+| Women's T20 Match | ✘ | 221 | 0 | 14% | 6% | -100% | -75% | 28 min |
 | UEFA Nations League Game | ✔ | 215 | 0 | 13% | 7% | -100% | -78% | 10 min |
 | LaLiga 2 Game | partly | 209 | 1 | 17% | 8% | -55% | -71% | 9 min |
-| Men's ODI Cricket Match | ✘ | 208 | 3 | 14% | 6% | +35% | -76% | 72 min |
+| Men's ODI Cricket Match | ✘ | 209 | 3 | 14% | 6% | +34% | -76% | 72 min |
 | Liga DIMAYOR Game | ✘ | 207 | 1 | 10% | 3% | -55% | -83% | 8 min |
 | Japan J League Game | ✘ | 206 | 2 | 15% | 5% | -9% | -75% | 10 min |
 | WTA Tennis Match | ✘ | 203 | 0 | 13% | 3% | -100% | -77% | 5 min |
@@ -259,8 +259,8 @@
 | KBO Game | ✘ | 57 | 0 | 11% | 5% | -100% | -82% | 6 min |
 | Slovakia SBL Game | ✘ | 57 | 0 | 2% | 0% | -100% | -97% | 15 min |
 | England Super League Basketball Game | ✘ | 57 | 0 | 0% | 0% | -100% | -100% | 8 min |
+| Women's ODI Cricket Match | ✘ | 56 | 0 | 12% | 4% | -100% | -78% | 50 min |
 | South African Premiership Game | ✘ | 56 | 0 | 0% | 0% | -100% | -100% | 7 min |
-| Women's ODI Cricket Match | ✘ | 55 | 0 | 13% | 4% | -100% | -78% | 50 min |
 | EFL Trophy Game | ✘ | 55 | 0 | 13% | 5% | -100% | -78% | 43 min |
 | UAE Pro League | ✘ | 55 | 0 | 5% | 4% | -100% | -91% | 14 min |
 | KNVB Cup Game | ✘ | 55 | 0 | 18% | 13% | -100% | -68% | 15 min |
@@ -418,36 +418,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-29 08:55 | eSoccer Game | OGC Nice (Elmatador) | ✘ | — | — | In play | — |
-| 12-29 08:54 | eSoccer Game | Olympique de Marseille (Strudl) | ✘ | — | — | In play | — |
-| 12-29 08:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-29 08:51 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | — | In play | — |
-| 12-29 08:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-29 08:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-29 08:49 | eSoccer Game | Slavia Praha (Thiago) | ✘ | — | — | In play | — |
-| 12-29 08:48 | eSoccer Game | Liverpool (Frost) | ✘ | — | — | In play | — |
-| 12-29 08:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-29 08:48 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | — | In play | — |
-| 12-29 08:44 | Women's T20 Match | Philippines | ✘ | — | — | In play | — |
-| 12-29 08:42 | Women's ODI Cricket Match | Chhattisgarh Women | ✘ | — | — | In play | — |
-| 12-29 08:41 | eSoccer Game | Paris Saint-Germain (Strudl) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:38 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:37 | eBasketball Game | New York Knicks (Jason) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:37 | eSoccer Game | RC Lens (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:36 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:36 | eSoccer Game | Real Madrid (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:36 | ITF Women's Singles Match | Swanika Roy | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
-| 12-29 08:34 | Men's ODI Cricket Match | Assam | ✘ | — | — | In play | — |
-| 12-29 08:33 | eSoccer Game | Liverpool (Ousmane) | ✘ | — | 12¢ | ❌ Lost | -$0.15 |
-| 12-29 08:31 | Men's ODI Cricket Match | Services | ✘ | — | — | In play | — |
-| 12-29 08:30 | eBasketball Game | Golden State Warriors (Ray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:27 | eSoccer Game | OGC Nice (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:27 | eSoccer Game | Strasbourg (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:23 | ITF Women's Singles Match | Michika Ozeki | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
+| 12-29 13:18 | eBasketball Game | Denver Nuggets (Ray) | ✘ | — | — | In play | — |
+| 12-29 13:16 | eSoccer Game | Leverkusen (Rendeto) | ✘ | — | — | In play | — |
+| 12-29 13:16 | eSoccer Game | Werder Bremen (Thiago) | ✘ | — | — | In play | — |
+| 12-29 13:15 | eSoccer Game | FC Bayern (Ousmane) | ✘ | — | — | In play | — |
+| 12-29 13:15 | eSoccer Game | Hoffenheim (Paolo) | ✘ | — | — | In play | — |
+| 12-29 13:14 | ITF Men's Singles Match | Ghali Komat | ✘ | — | — | In play | — |
+| 12-29 13:13 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
+| 12-29 13:13 | eSoccer Game | England (Mei) | ✘ | — | — | In play | — |
+| 12-29 13:12 | eBasketball Game | New Orleans Pelicans (IceKimi) | ✘ | — | — | In play | — |
+| 12-29 13:12 | Chinese Basketball Association Game  | Xinjiang Flying Tigers | ✘ | — | — | In play | — |
+| 12-29 13:12 | eSoccer Game | United States (Mia) | ✘ | — | — | In play | — |
+| 12-29 13:12 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 13:12 | Men's ODI Cricket Match | Jammu & Kashmir | ✘ | — | — | In play | — |
+| 12-29 09:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 09:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 09:04 | eSoccer Game | RC Lens (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 09:04 | eSoccer Game | Arsenal (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 09:02 | eBasketball Game | New York Knicks (Zach) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 09:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 09:01 | eSoccer Game | Liverpool (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 08:55 | eSoccer Game | OGC Nice (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 08:54 | eSoccer Game | Olympique de Marseille (Strudl) | ✘ | — | 11¢ | ❌ Lost | -$0.15 |
+| 12-29 08:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 08:51 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 08:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 08:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 08:49 | eSoccer Game | Slavia Praha (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 08:48 | eSoccer Game | Liverpool (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 08:48 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 08:48 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
