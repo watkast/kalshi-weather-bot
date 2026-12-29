@@ -1,18 +1,18 @@
 {
- "saved_at": "2026-12-29T04:21:06+00:00",
+ "saved_at": "2026-12-29T04:31:34+00:00",
  "series_watched": 442,
- "markets_in_or_near_play": 139,
+ "markets_in_or_near_play": 142,
  "batch_lookup": true,
  "espn_games_linked": 6,
  "espn_check": {
-  "at": "2026-12-29T03:51:01+00:00",
-  "started_games": 6,
-  "matched": 5,
+  "at": "2026-12-29T04:23:44+00:00",
+  "started_games": 5,
+  "matched": 4,
   "unmatched_sample": [
    "KXNCAAMBGAME-26DEC28CORWASH"
   ]
  },
- "bets": 108163,
- "open": 28,
+ "bets": 108173,
+ "open": 24,
  "errors": []
 }
