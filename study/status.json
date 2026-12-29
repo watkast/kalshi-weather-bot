@@ -1,9 +1,9 @@
 {
- "saved_at": "2026-12-28T23:56:36+00:00",
+ "saved_at": "2026-12-29T00:07:08+00:00",
  "series_watched": 442,
  "markets_in_or_near_play": 150,
  "batch_lookup": true,
- "espn_games_linked": 15,
+ "espn_games_linked": 17,
  "espn_check": {
   "at": "2026-12-28T23:49:24+00:00",
   "started_games": 21,
@@ -21,7 +21,7 @@
    "KXNCAAMBGAME-26DEC28CHSOODU"
   ]
  },
- "bets": 108016,
- "open": 35,
+ "bets": 108025,
+ "open": 31,
  "errors": []
 }
