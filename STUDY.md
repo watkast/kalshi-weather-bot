@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 29, 6:41 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 29, 6:51 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 108441 | 5549 | 26 (0%) | 1.1% | -$468.35 (-56%) | Hold to the end: -$468.35 (-56%) |
+| 108450 | 5549 | 26 (0%) | 1.1% | -$468.35 (-56%) | Hold to the end: -$468.35 (-56%) |
 
-*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5549 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 102868 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 102871 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -93,7 +93,7 @@
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
 | eSoccer Game | ✘ | 55440 | 67 | 2% | 1% | -89% | -97% | 3 min |
-| eBasketball Game | ✘ | 5508 | 16 | 6% | 3% | -73% | -88% | 3 min |
+| eBasketball Game | ✘ | 5509 | 16 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2433 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -115,7 +115,7 @@
 | ITF Women's Singles Match | ✘ | 392 | 2 | 15% | 7% | -52% | -75% | 8 min |
 | College Hockey Game | ✘ | 369 | 0 | 1% | 0% | -100% | -99% | 18 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
-| ITF Men's Singles Match | ✘ | 341 | 0 | 15% | 6% | -100% | -75% | 7 min |
+| ITF Men's Singles Match | ✘ | 342 | 0 | 15% | 6% | -100% | -75% | 7 min |
 | Valorant game winner | ✘ | 339 | 0 | 6% | 5% | -100% | -90% | 26 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
 | EFL Championship Game | ✔ | 294 | 1 | 10% | 6% | -68% | -82% | 8 min |
@@ -155,10 +155,10 @@
 | TFF 1. Lig Game | ✘ | 153 | 0 | 9% | 5% | -100% | -84% | 12 min |
 | Bundesliga Game | ✔ | 152 | 1 | 14% | 7% | -39% | -75% | 9 min |
 | DEL Game | ✘ | 149 | 0 | 2% | 1% | -100% | -97% | 6 min |
+| Chinese Basketball Association Game  | ✘ | 147 | 0 | 10% | 4% | -100% | -82% | 11 min |
 | UEFA Champions League Game | partly | 147 | 2 | 13% | 5% | +27% | -78% | 8 min |
 | Liga MX Game | ✔ | 146 | 0 | 15% | 7% | -100% | -74% | 6 min |
 | Overwatch Game | ✘ | 146 | 0 | 2% | 1% | -100% | -96% | 6 min |
-| Chinese Basketball Association Game  | ✘ | 146 | 0 | 10% | 4% | -100% | -82% | 11 min |
 | UEFA Conference League Game | partly | 144 | 0 | 12% | 7% | -100% | -78% | 13 min |
 | ATP Challenger Singles Match  | ✘ | 142 | 0 | 11% | 4% | -100% | -80% | 6 min |
 | Italy Serie A2 Game | ✘ | 140 | 1 | 1% | 1% | -33% | -98% | 6 min |
@@ -418,11 +418,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-29 13:35 | ITF Men's Singles Match | Gioele Cerelli | ✘ | — | — | In play | — |
+| 12-29 13:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 13:50 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
+| 12-29 13:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 13:49 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | — | In play | — |
+| 12-29 13:47 | eBasketball Game | New Orleans Pelicans (IceKimi) | ✘ | — | — | In play | — |
+| 12-29 13:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 13:46 | eSoccer Game | Spurs (Mordor) | ✘ | — | — | In play | — |
+| 12-29 13:45 | UAE Pro League | Al-Nasr | ✘ | — | — | In play | — |
+| 12-29 13:42 | eBasketball Game | Dallas Mavericks (Gavi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 13:35 | ITF Men's Singles Match | Gioele Cerelli | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 13:34 | eSoccer Game | Nottingham Forest (Strudl) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 13:34 | eSoccer Game | Tie | ✘ | — | 99¢ | ✅ Won | $13.85 |
 | 12-29 13:32 | eSoccer Game | Newcastle Utd (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 13:31 | Chinese Basketball Association Game  | Ningbo Rockets | ✘ | — | — | In play | — |
+| 12-29 13:31 | Chinese Basketball Association Game  | Ningbo Rockets | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 13:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 13:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 13:29 | eSoccer Game | Hoffenheim (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -439,15 +448,6 @@
 | 12-29 13:16 | eSoccer Game | Leverkusen (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 13:16 | eSoccer Game | Werder Bremen (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 13:15 | eSoccer Game | FC Bayern (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 13:15 | eSoccer Game | Hoffenheim (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 13:14 | ITF Men's Singles Match | Ghali Komat | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-29 13:13 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 13:13 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 13:12 | eBasketball Game | New Orleans Pelicans (IceKimi) | ✘ | — | 18¢ | ❌ Lost | -$0.15 |
-| 12-29 13:12 | Chinese Basketball Association Game  | Xinjiang Flying Tigers | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 13:12 | eSoccer Game | United States (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 13:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 13:12 | Men's ODI Cricket Match | Jammu & Kashmir | ✘ | — | — | In play | — |
 
 ## Raw data
 
