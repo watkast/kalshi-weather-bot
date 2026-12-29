@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Tue Dec 29, 1:32 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Tue Dec 29, 1:42 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 95611 | 95522 | 360 (0%) | 1.07% | -$6,456.30 (-56%) | Hold to the close: -$6,456.30 (-56%) |
+| 95616 | 95522 | 360 (0%) | 1.07% | -$6,456.30 (-56%) | Hold to the close: -$6,456.30 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 11. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,11 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/29 1:42:41 PM | 2YRRATE | DOWN | 2.3 min | — | — | In play | — |
+| 12/29 1:41:58 PM | 30YRRATE | DOWN | 3.0 min | — | — | In play | — |
+| 12/29 1:40:15 PM | HYPE | UP | 4.8 min | -1.069% | — | In play | — |
+| 12/29 1:39:55 PM | WTI | UP | 5.1 min | — | — | In play | — |
+| 12/29 1:39:39 PM | BRENT | UP | 5.3 min | — | — | In play | — |
 | 12/29 1:29:50 PM | AUDUSD | UP | 10 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/29 1:29:50 PM | BNB | UP | 10 sec | -0.042% | 0¢ | ❌ Lost | $0.00 |
 | 12/29 1:29:50 PM | DOGE | DOWN | 10 sec | -0.037% | 0¢ | ❌ Lost | $0.00 |
@@ -215,11 +220,6 @@
 | 12/29 1:14:57 PM | 5YRRATE | UP | 2 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/29 1:14:57 PM | GBPUSD | UP | 2 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/29 1:14:57 PM | HYPE | UP | 2 sec | -0.013% | 0¢ | ❌ Lost | $0.00 |
-| 12/29 1:14:57 PM | SOL | DOWN | 2 sec | +0.013% | 0¢ | ❌ Lost | $0.00 |
-| 12/29 1:14:41 PM | USDJPY | DOWN | 18 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/29 1:14:41 PM | WTI | UP | 18 sec | — | 0¢ | ❌ Lost | $0.00 |
-| 12/29 1:14:25 PM | GOLD | DOWN | 34 sec | — | 1¢ | ❌ Lost | -$0.15 |
-| 12/29 1:14:08 PM | NEAR | UP | 51 sec | -0.195% | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
