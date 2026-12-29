@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 29, 1:47 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 29, 1:58 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 108394 | 5549 | 26 (0%) | 1.1% | -$468.35 (-56%) | Hold to the end: -$468.35 (-56%) |
+| 108404 | 5549 | 26 (0%) | 1.1% | -$468.35 (-56%) | Hold to the end: -$468.35 (-56%) |
 
-*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 33. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -418,6 +418,16 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-29 08:55 | eSoccer Game | OGC Nice (Elmatador) | ✘ | — | — | In play | — |
+| 12-29 08:54 | eSoccer Game | Olympique de Marseille (Strudl) | ✘ | — | — | In play | — |
+| 12-29 08:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 08:51 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | — | In play | — |
+| 12-29 08:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 08:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 08:49 | eSoccer Game | Slavia Praha (Thiago) | ✘ | — | — | In play | — |
+| 12-29 08:48 | eSoccer Game | Liverpool (Frost) | ✘ | — | — | In play | — |
+| 12-29 08:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 08:48 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | — | In play | — |
 | 12-29 08:44 | Women's T20 Match | Philippines | ✘ | — | — | In play | — |
 | 12-29 08:42 | Women's ODI Cricket Match | Chhattisgarh Women | ✘ | — | — | In play | — |
 | 12-29 08:41 | eSoccer Game | Paris Saint-Germain (Strudl) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -438,16 +448,6 @@
 | 12-29 08:27 | eSoccer Game | OGC Nice (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 08:27 | eSoccer Game | Strasbourg (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 08:23 | ITF Women's Singles Match | Michika Ozeki | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-29 08:23 | eSoccer Game | Juventus (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:21 | eSoccer Game | Paris Saint-Germain (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:21 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:18 | eSoccer Game | Arsenal (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:14 | eSoccer Game | Stade Brestois 29 (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 08:14 | eSoccer Game | AS Monaco (Strudl) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
