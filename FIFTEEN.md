@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Mon Dec 28, 7:46 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Mon Dec 28, 7:56 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 94616 | 94527 | 354 (0%) | 1.07% | -$6,421.95 (-56%) | Hold to the close: -$6,421.95 (-56%) |
+| 94623 | 94527 | 354 (0%) | 1.07% | -$6,421.95 (-56%) | Hold to the close: -$6,421.95 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 13. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,13 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/28 7:56:49 PM | DOGE | UP | 3.2 min | -0.295% | — | In play | — |
+| 12/28 7:56:49 PM | USDMXN | UP | 3.2 min | — | — | In play | — |
+| 12/28 7:56:33 PM | ETH | UP | 3.4 min | -0.185% | — | In play | — |
+| 12/28 7:56:16 PM | BNB | UP | 3.7 min | -0.197% | — | In play | — |
+| 12/28 7:56:16 PM | HYPE | UP | 3.7 min | -0.335% | — | In play | — |
+| 12/28 7:55:54 PM | XRP | UP | 4.1 min | -0.351% | — | In play | — |
+| 12/28 7:55:22 PM | BTC | UP | 4.6 min | -0.307% | — | In play | — |
 | 12/28 7:44:47 PM | BRENT | DOWN | 12 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/28 7:44:47 PM | ETH | DOWN | 12 sec | +0.003% | 0¢ | ❌ Lost | $0.00 |
 | 12/28 7:44:47 PM | EURUSD | UP | 12 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -213,13 +220,6 @@
 | 12/28 7:28:03 PM | USDMXN | UP | 1.9 min | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/28 7:27:43 PM | XRP | DOWN | 2.3 min | +0.222% | 0¢ | ❌ Lost | -$0.15 |
 | 12/28 7:27:27 PM | ETH | DOWN | 2.5 min | +0.192% | 1¢ | ❌ Lost | -$0.15 |
-| 12/28 7:27:27 PM | NEAR | DOWN | 2.5 min | +0.359% | 1¢ | ❌ Lost | -$0.15 |
-| 12/28 7:27:11 PM | AUDUSD | DOWN | 2.8 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 7:27:11 PM | BNB | DOWN | 2.8 min | +0.148% | 1¢ | ❌ Lost | -$0.15 |
-| 12/28 7:27:11 PM | BRENT | DOWN | 2.8 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/28 7:27:11 PM | BTC | DOWN | 2.8 min | +0.226% | 1¢ | ❌ Lost | -$0.15 |
-| 12/28 7:27:11 PM | DOGE | DOWN | 2.8 min | +0.265% | 1¢ | ❌ Lost | -$0.15 |
-| 12/28 7:27:11 PM | SOL | DOWN | 2.8 min | +0.237% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
