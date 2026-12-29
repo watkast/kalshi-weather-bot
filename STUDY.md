@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 29, 11:44 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 29, 11:55 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 108702 | 5549 | 26 (0%) | 1.1% | -$468.35 (-56%) | Hold to the end: -$468.35 (-56%) |
+| 108707 | 5549 | 26 (0%) | 1.1% | -$468.35 (-56%) | Hold to the end: -$468.35 (-56%) |
 
-*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 34. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5549 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 103118 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 103124 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 55618 | 67 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 55622 | 67 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5529 | 16 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2435 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -137,7 +137,7 @@
 | Japan B League Game | ✘ | 191 | 1 | 9% | 3% | -51% | -84% | 15 min |
 | German 3. Liga Game | ✘ | 189 | 0 | 10% | 4% | -100% | -83% | 11 min |
 | Indonesia Super League Game | ✘ | 186 | 1 | 13% | 8% | -50% | -78% | 12 min |
-| Liiga Game | ✘ | 184 | 0 | 0% | 0% | -100% | -100% | 6 min |
+| Liiga Game | ✘ | 185 | 0 | 0% | 0% | -100% | -100% | 6 min |
 | Eerste Divisie Game | ✘ | 182 | 0 | 9% | 5% | -100% | -84% | 11 min |
 | Ettan Game | ✘ | 177 | 0 | 5% | 1% | -100% | -92% | 10 min |
 | Serie A Game | ✔ | 174 | 0 | 11% | 6% | -100% | -81% | 12 min |
@@ -308,11 +308,11 @@
 | United Rugby Championship Match | ✘ | 23 | 0 | 0% | 0% | -100% | -100% | 12 min |
 | Philippines PBA Game | ✘ | 23 | 0 | 4% | 0% | -100% | -92% | 11 min |
 | Ukraine SuperLeague Game | ✘ | 23 | 0 | 9% | 0% | -100% | -85% | 14 min |
+| Romania Division A Game | ✘ | 23 | 0 | 4% | 4% | -100% | -92% | 13 min |
 | Professional Baseball Game | partly | 22 | 0 | 14% | 9% | -100% | -76% | 2 min |
 | Greek Cup Game | ✘ | 22 | 0 | 14% | 5% | -100% | -76% | 12 min |
 | EFL Cup Game | ✘ | 22 | 0 | 18% | 0% | -100% | -68% | 17 min |
 | USL Super League Women Game | ✘ | 22 | 0 | 9% | 5% | -100% | -84% | 8 min |
-| Romania Division A Game | ✘ | 22 | 0 | 5% | 5% | -100% | -92% | 13 min |
 | AFC Champions League Two Game | ✘ | 22 | 0 | 14% | 5% | -100% | -76% | 14 min |
 | FIBA Game | ✘ | 22 | 0 | 14% | 9% | -100% | -76% | 16 min |
 | Morocco Botola Pro Game | ✘ | 22 | 0 | 9% | 0% | -100% | -84% | 35 min |
@@ -418,14 +418,19 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-29 18:44 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
-| 12-29 18:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 18:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 18:54 | Women's Bundesliga Basketball Game | Herner TC | ✘ | — | — | In play | — |
+| 12-29 18:53 | eSoccer Game | RC Lens (Lotta) | ✘ | — | — | In play | — |
+| 12-29 18:52 | Israel National League Game | Hapoel Hevel Modi'in | ✘ | — | — | In play | — |
+| 12-29 18:49 | Liiga Game | KalPa Kuopio | ✘ | — | — | In play | — |
+| 12-29 18:44 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 18:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 18:44 | eSoccer Game | Real Madrid (SilentShooter) | ✘ | — | — | In play | — |
 | 12-29 18:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-29 18:44 | KHL Game | Spartak Moscow | ✘ | — | — | In play | — |
-| 12-29 18:40 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-29 18:39 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | — | In play | — |
-| 12-29 18:39 | Romania Division A Game | CSM Targu Mures | ✘ | — | — | In play | — |
+| 12-29 18:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 18:39 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 18:39 | Romania Division A Game | CSM Targu Mures | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 18:37 | KHL Game | SKA St. Petersburg | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 18:37 | Men's T20 Cricket Match | Karwan | ✘ | — | — | In play | — |
 | 12-29 18:36 | eFootball Game | Kansas City (Joey) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -443,11 +448,6 @@
 | 12-29 18:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 18:26 | eBasketball Game | New Orleans Pelicans (Kyle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 18:25 | Bulgaria NBL Game | BC Yambol | ✘ | — | — | In play | — |
-| 12-29 18:25 | eSoccer Game | OL Lyonnes (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 18:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 18:17 | eSoccer Game | Arsenal (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 18:16 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 18:16 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
