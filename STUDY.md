@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Mon Dec 28, 8:28 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Mon Dec 28, 8:39 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 108115 | 5544 | 26 (0%) | 1.1% | -$467.60 (-56%) | Hold to the end: -$467.60 (-56%) |
+| 108126 | 5544 | 26 (0%) | 1.1% | -$467.60 (-56%) | Hold to the end: -$467.60 (-56%) |
 
-*In play right now: 33. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5544 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 102538 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 102551 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 55177 | 65 | 2% | 1% | -89% | -97% | 3 min |
-| eBasketball Game | ✘ | 5484 | 16 | 6% | 3% | -73% | -88% | 3 min |
+| eSoccer Game | ✘ | 55187 | 65 | 2% | 1% | -89% | -97% | 3 min |
+| eBasketball Game | ✘ | 5486 | 16 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2431 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -116,7 +116,7 @@
 | College Hockey Game | ✘ | 369 | 0 | 1% | 0% | -100% | -99% | 18 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | Valorant game winner | ✘ | 339 | 0 | 6% | 5% | -100% | -90% | 26 min |
-| ITF Men's Singles Match | ✘ | 338 | 0 | 15% | 6% | -100% | -74% | 7 min |
+| ITF Men's Singles Match | ✘ | 339 | 0 | 15% | 6% | -100% | -74% | 7 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
 | EFL Championship Game | ✔ | 294 | 1 | 10% | 6% | -68% | -82% | 8 min |
 | English National League Game | ✘ | 268 | 1 | 7% | 4% | -65% | -88% | 10 min |
@@ -418,36 +418,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-29 03:27 | eBasketball Game | Golden State Warriors (Larry) | ✘ | — | — | In play | — |
-| 12-29 03:27 | ITF Men's Singles Match | Aaron Funk | ✘ | — | — | In play | — |
+| 12-29 03:39 | eSoccer Game | Manchester Utd (Zaroth) | ✘ | — | — | In play | — |
+| 12-29 03:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 03:37 | eSoccer Game | Argentina (July) | ✘ | — | — | In play | — |
+| 12-29 03:36 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 03:35 | eSoccer Game | Portugal (Lexi) | ✘ | — | — | In play | — |
+| 12-29 03:35 | eFootball Game | Tampa Bay (Pablo) | ✘ | — | — | In play | — |
+| 12-29 03:35 | eSoccer Game | 1. FC Köln (Bradley) | ✘ | — | — | In play | — |
+| 12-29 03:35 | eSoccer Game | Spain (Nicol) | ✘ | — | — | In play | — |
+| 12-29 03:34 | ITF Men's Singles Match | Hao Sheng Koay | ✘ | — | — | In play | — |
+| 12-29 03:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 03:33 | eSoccer Game | Dortmund (Luis) | ✘ | — | — | In play | — |
+| 12-29 03:27 | eBasketball Game | Golden State Warriors (Larry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 03:27 | ITF Men's Singles Match | Aaron Funk | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 03:26 | Colombian Winter League (LPB) | Tigres de Cartagena | ✘ | — | — | In play | — |
-| 12-29 03:23 | eSoccer Game | Argentina (July) | ✘ | — | — | In play | — |
-| 12-29 03:23 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-29 03:22 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-29 03:22 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-29 03:22 | eSoccer Game | 1. FC Köln (Luis) | ✘ | — | — | In play | — |
-| 12-29 03:22 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-29 03:22 | eSoccer Game | Crystal Palace (Skillz) | ✘ | — | — | In play | — |
-| 12-29 03:22 | eSoccer Game | FSV Mainz 05 (Castle) | ✘ | — | — | In play | — |
+| 12-29 03:23 | eSoccer Game | Argentina (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 03:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 03:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 03:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 03:22 | eSoccer Game | 1. FC Köln (Luis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 03:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 03:22 | eSoccer Game | Crystal Palace (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 03:22 | eSoccer Game | FSV Mainz 05 (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 03:20 | AHL Game | Rockford Icehogs | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 03:20 | Liga Nacional de Basquetbol Game | CA Platense | ✘ | — | — | In play | — |
-| 12-29 03:20 | eBasketball Game | Los Angeles Lakers (Brandon) | ✘ | — | — | In play | — |
-| 12-29 03:20 | eSoccer Game | United States (Alicia) | ✘ | — | — | In play | — |
-| 12-29 03:20 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 03:20 | eBasketball Game | Los Angeles Lakers (Brandon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 03:20 | eSoccer Game | United States (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 03:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 03:20 | ITF Men's Singles Match | Oleg Prihodko | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 03:20 | Dominican Winter League (LIDOM) | Tigres del Licey | ✘ | — | — | In play | — |
 | 12-29 03:20 | NBA Game | Cleveland | ✔ | 7:04 - 4th · CLE 100 - BOS 118 | — | In play | — |
-| 12-29 03:20 | Men's College Basketball Game | Incarnate Word | ✔ | 13:51 - 2nd · UIW 31 - ARIZ 69 | — | In play | — |
-| 12-29 03:20 | Men's College Basketball Game | Cornell | ✘ | — | — | In play | — |
-| 12-29 01:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 01:19 | eSoccer Game | Nantes (Lucy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 01:18 | eSoccer Game | Estudiantes (Endrick) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 01:17 | eSoccer Game | OL Lyonnes (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 01:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 01:16 | Liga Nacional de Basquetbol Game | Argentino Junin | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-29 01:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 01:14 | NHL Game | Tampa Bay | ✔ | 15:19 - 2nd · TB 0 - CAR 5 | 1¢ | ❌ Lost | -$0.15 |
-| 12-29 01:14 | eSoccer Game | Botafogo (Castle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
