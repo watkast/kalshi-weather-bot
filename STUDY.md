@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Tue Dec 29, 8:28 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Tue Dec 29, 8:38 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 108527 | 5549 | 26 (0%) | 1.1% | -$468.35 (-56%) | Hold to the end: -$468.35 (-56%) |
+| 108532 | 5549 | 26 (0%) | 1.1% | -$468.35 (-56%) | Hold to the end: -$468.35 (-56%) |
 
-*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5549 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 102955 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 102963 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 55498 | 67 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 55506 | 67 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5515 | 16 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2434 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -418,13 +418,18 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-29 15:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-29 15:27 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
-| 12-29 15:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-29 15:26 | eSoccer Game | Strasbourg (Pedri) | ✘ | — | — | In play | — |
-| 12-29 15:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-29 15:25 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
-| 12-29 15:25 | eSoccer Game | OGC Nice (Frenkie) | ✘ | — | — | In play | — |
+| 12-29 15:37 | eFootball Game | Detroit (Lamar) | ✘ | — | — | In play | — |
+| 12-29 15:32 | Darts Match | Max Hopp | ✘ | — | — | In play | — |
+| 12-29 15:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-29 15:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 15:28 | eSoccer Game | FC Koln (SilentShooter) | ✘ | — | — | In play | — |
+| 12-29 15:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 15:27 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 15:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 15:26 | eSoccer Game | Strasbourg (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 15:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 15:25 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-29 15:25 | eSoccer Game | OGC Nice (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 15:25 | KHL Game | Neftekhimik Nizhnekamsk | ✘ | — | — | In play | — |
 | 12-29 15:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 15:16 | eSoccer Game | FC Bayern (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -443,11 +448,6 @@
 | 12-29 14:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 14:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-29 14:59 | eSoccer Game | FC Koln (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 14:58 | eSoccer Game | Chelsea (Millie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 14:58 | eSoccer Game | Rennes (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 14:58 | eSoccer Game | Manchester Utd (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-29 14:56 | eSoccer Game | Stade Brestois 29 (Pedri) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-29 14:55 | Dota 2 Game | Legends Gaming | ✘ | — | — | In play | — |
 
 ## Raw data
 
