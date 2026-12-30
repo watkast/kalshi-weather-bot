@@ -1,9 +1,9 @@
 {
- "saved_at": "2026-12-29T23:52:15+00:00",
+ "saved_at": "2026-12-30T00:02:50+00:00",
  "series": 51,
  "markets_watched": 23,
  "batch_lookup": true,
- "bets": 95701,
+ "bets": 95716,
  "open": 0,
  "coinbase_spot": {
   "BNB": true,
@@ -16,5 +16,10 @@
   "ZEC": true,
   "DOGE": true
  },
- "errors": []
+ "errors": [
+  "2026-12-30T00:01:23+00:00 refresh KXUSDZAR15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDZAR15M&status=open&limit=1000",
+  "2026-12-30T00:01:39+00:00 refresh KXUSDTWD15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDTWD15M&status=open&limit=1000",
+  "2026-12-30T00:01:54+00:00 refresh KXUSDTRY15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDTRY15M&status=open&limit=1000",
+  "2026-12-30T00:02:10+00:00 refresh KXUSDTHB15M: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXUSDTHB15M&status=open&limit=1000"
+ ]
 }
