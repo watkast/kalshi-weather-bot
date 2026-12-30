@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 30, 8:22 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 30, 8:33 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 109601 | 5610 | 27 (0%) | 1.1% | -$463.50 (-55%) | Hold to the end: -$463.50 (-55%) |
+| 109611 | 5610 | 27 (0%) | 1.1% | -$463.50 (-55%) | Hold to the end: -$463.50 (-55%) |
 
-*In play right now: 19. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5610 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 103972 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 103974 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 56199 | 69 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 56201 | 69 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5585 | 16 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2437 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -419,9 +419,19 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-30 15:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-30 15:29 | eSoccer Game | Leverkusen (Dzen) | ✘ | — | — | In play | — |
+| 12-30 15:28 | eFootball Game | Detroit (Walter) | ✘ | — | — | In play | — |
+| 12-30 15:28 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-30 15:28 | eSoccer Game | Manchester City (Annie) | ✘ | — | — | In play | — |
+| 12-30 15:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-30 15:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-30 15:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-30 15:25 | eSoccer Game | Chelsea (Olive) | ✘ | — | — | In play | — |
+| 12-30 15:25 | eSoccer Game | Paris Saint-Germain (Declan) | ✘ | — | — | In play | — |
 | 12-30 15:21 | eSoccer Game | OGC Nice (Frenkie) | ✘ | — | — | In play | — |
-| 12-30 15:18 | eSoccer Game | Werder Bremen (Dzen) | ✘ | — | — | In play | — |
-| 12-30 15:17 | eSoccer Game | FC Bayern (Echo) | ✘ | — | — | In play | — |
+| 12-30 15:18 | eSoccer Game | Werder Bremen (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 15:17 | eSoccer Game | FC Bayern (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 15:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 15:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 15:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -439,16 +449,6 @@
 | 12-30 14:57 | eSoccer Game | Chelsea (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 14:56 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 14:56 | eSoccer Game | AS Monaco (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 14:49 | ITF Men's Singles Match | Juan Esteban Inostroza Alfaro | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 14:49 | eFootball Game | Buffalo (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 14:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 14:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 14:46 | eBasketball Game | Denver Nuggets (Miles) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 14:46 | Men's T20 Cricket Match | Seven Rings Cement | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-30 14:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 14:45 | eSoccer Game | Manchester City (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 14:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 14:45 | eBasketball Game | New Orleans Pelicans (Jason) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
