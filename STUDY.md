@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 30, 4:43 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 30, 4:53 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 110017 | 5626 | 27 (0%) | 1.1% | -$465.90 (-55%) | Hold to the end: -$465.90 (-55%) |
+| 110028 | 5626 | 27 (0%) | 1.1% | -$465.90 (-55%) | Hold to the end: -$465.90 (-55%) |
 
 *In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5626 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 104365 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 104376 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 56451 | 69 | 2% | 1% | -89% | -97% | 3 min |
-| eBasketball Game | ✘ | 5609 | 16 | 6% | 3% | -73% | -88% | 3 min |
+| eSoccer Game | ✘ | 56459 | 69 | 2% | 1% | -89% | -97% | 3 min |
+| eBasketball Game | ✘ | 5611 | 16 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| eFootball Game | ✘ | 1906 | 8 | 4% | 2% | -61% | -94% | 2 min |
+| eFootball Game | ✘ | 1907 | 8 | 4% | 2% | -61% | -94% | 2 min |
 | Men's College Basketball Game | partly | 1848 | 6 | 20% | 9% | -70% | -66% | 26 min |
 | Women's College Basketball Game | partly | 1672 | 7 | 15% | 6% | -61% | -74% | 31 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
@@ -419,16 +419,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-30 23:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-30 23:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-30 23:53 | eSoccer Game | Chelsea (Lotta) | ✘ | — | — | In play | — |
+| 12-30 23:53 | eSoccer Game | Palmeiras (Eder) | ✘ | — | — | In play | — |
+| 12-30 23:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-30 23:51 | eSoccer Game | Universitario (Shaq) | ✘ | — | — | In play | — |
+| 12-30 23:51 | College Football Game | Kentucky | ✔ | 0:07 - 4th · PSU 27 - UK 20 | — | In play | — |
+| 12-30 23:46 | eFootball Game | Denver (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 23:46 | Women's College Basketball Game | East Carolina | ✘ | — | — | In play | — |
+| 12-30 23:44 | eBasketball Game | Indiana Pacers (Donovan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 23:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-30 23:42 | eSoccer Game | FC Barcelona (Skillz) | ✘ | — | — | In play | — |
-| 12-30 23:42 | eBasketball Game | Dallas Mavericks (Cade) | ✘ | — | — | In play | — |
-| 12-30 23:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-30 23:41 | eSoccer Game | Palmeiras (Fede) | ✘ | — | — | In play | — |
-| 12-30 23:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-30 23:41 | eSoccer Game | Manchester City (Gigi) | ✘ | — | — | In play | — |
-| 12-30 23:40 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-30 23:40 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-30 23:39 | eSoccer Game | Flamengo (Shaq) | ✘ | — | — | In play | — |
-| 12-30 23:39 | eSoccer Game | Arsenal (Demi) | ✘ | — | — | In play | — |
+| 12-30 23:42 | eBasketball Game | Dallas Mavericks (Cade) | ✘ | — | 7¢ | ❌ Lost | -$0.15 |
+| 12-30 23:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 23:41 | eSoccer Game | Palmeiras (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 23:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 23:41 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 23:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 23:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 23:39 | eSoccer Game | Flamengo (Shaq) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 23:39 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 23:33 | NHL Game | New York I | ✔ | 1:52 - 3rd · WSH 3 - NYI 2 | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 23:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 23:27 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -438,17 +449,6 @@
 | 12-30 23:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 23:24 | eSoccer Game | Universitario (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 23:24 | eSoccer Game | Flamengo (Hurricane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 23:22 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 23:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 23:22 | Women's College Basketball Game | Houston | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 23:18 | eFootball Game | Detroit (Fred) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 23:17 | eSoccer Game | Girona (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 23:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 23:17 | Women's College Basketball Game | New Haven | ✘ | — | — | In play | — |
-| 12-30 23:14 | eSoccer Game | Flamengo (Hurricane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 23:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 23:14 | eSoccer Game | Arsenal (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 23:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
