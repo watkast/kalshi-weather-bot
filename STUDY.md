@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 30, 10:58 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 30, 11:08 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 109729 | 5610 | 27 (0%) | 1.1% | -$463.50 (-55%) | Hold to the end: -$463.50 (-55%) |
+| 109737 | 5610 | 27 (0%) | 1.1% | -$463.50 (-55%) | Hold to the end: -$463.50 (-55%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -419,6 +419,14 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-30 18:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-30 18:03 | Finland Korisliiga Game | Kipina Basket | ✘ | — | — | In play | — |
+| 12-30 18:03 | eSoccer Game | Juventus (Dzen) | ✘ | — | — | In play | — |
+| 12-30 18:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-30 18:01 | Czech NBL Game | BK Olomoucko | ✘ | — | — | In play | — |
+| 12-30 18:01 | eSoccer Game | Chelsea (Rooney) | ✘ | — | — | In play | — |
+| 12-30 18:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-30 18:00 | eSoccer Game | Nottingham Forest (Kylian) | ✘ | — | — | In play | — |
 | 12-30 17:57 | Europe Adriatic League 2 Game | KK TFT Skopje | ✘ | — | — | In play | — |
 | 12-30 17:52 | eSoccer Game | Hoffenheim (Echo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 17:50 | eSoccer Game | Werder Bremen (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -441,14 +449,6 @@
 | 12-30 17:30 | eBasketball Game | New Orleans Pelicans (Miles) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 17:29 | eSoccer Game | Paris Saint-Germain (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 17:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 17:28 | eSoccer Game | Spurs (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 17:24 | eFootball Game | Chicago (Joey) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 17:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 17:19 | Hungary NB I. A Game | NKA Universitas Pecs | ✘ | — | — | In play | — |
-| 12-30 17:19 | eSoccer Game | Chelsea (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 17:19 | eSoccer Game | Sunderland (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 17:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 17:18 | eSoccer Game | Crystal Palace (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
