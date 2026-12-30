@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 30, 5:33 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 30, 5:44 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 109447 | 5610 | 27 (0%) | 1.1% | -$463.50 (-55%) | Hold to the end: -$463.50 (-55%) |
+| 109452 | 5610 | 27 (0%) | 1.1% | -$463.50 (-55%) | Hold to the end: -$463.50 (-55%) |
 
-*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5610 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 103814 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 103822 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 56087 | 69 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 56095 | 69 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5574 | 16 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2437 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -418,13 +418,18 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-30 12:33 | eSoccer Game | Hoffenheim (Frost) | ✘ | — | — | In play | — |
-| 12-30 12:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-30 12:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-30 12:30 | eSoccer Game | 1. FC Köln (Rendeto) | ✘ | — | — | In play | — |
-| 12-30 12:29 | eSoccer Game | France (Rachel) | ✘ | — | — | In play | — |
-| 12-30 12:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-30 12:28 | eSoccer Game | Spain (Adri) | ✘ | — | — | In play | — |
+| 12-30 12:43 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-30 12:42 | eSoccer Game | Portugal (Kate) | ✘ | — | — | In play | — |
+| 12-30 12:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-30 12:36 | eSoccer Game | Spurs (Strudl) | ✘ | — | — | In play | — |
+| 12-30 12:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 12:33 | eSoccer Game | Hoffenheim (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 12:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 12:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 12:30 | eSoccer Game | 1. FC Köln (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 12:29 | eSoccer Game | France (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 12:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-30 12:28 | eSoccer Game | Spain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 12:25 | Chinese Basketball Association Game  | Guangzhou Loong Lions | ✘ | — | — | In play | — |
 | 12-30 12:25 | ITF Women's Singles Match | Ela Plosnik | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 09:21 | eSoccer Game | Olympique Lyon (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -443,11 +448,6 @@
 | 12-30 09:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 09:05 | eSoccer Game | Slavia Praha (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-30 09:05 | eSoccer Game | Liverpool (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 09:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 09:01 | eSoccer Game | Real Madrid (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 09:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 09:01 | eSoccer Game | RC Lens (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-30 08:58 | eBasketball Game | Brooklyn Nets (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
