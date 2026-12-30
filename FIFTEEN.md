@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Tue Dec 29, 8:31 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Tue Dec 29, 8:42 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 96093 | 96004 | 364 (0%) | 1.07% | -$6,459.55 (-56%) | Hold to the close: -$6,459.55 (-56%) |
+| 96095 | 96004 | 364 (0%) | 1.07% | -$6,459.55 (-56%) | Hold to the close: -$6,459.55 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 8. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,8 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/29 8:41:52 PM | HYPE | DOWN | 3.1 min | +0.312% | — | In play | — |
+| 12/29 8:41:20 PM | BTC | UP | 3.7 min | -0.215% | — | In play | — |
 | 12/29 8:29:47 PM | COPPER | UP | 12 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/29 8:29:47 PM | HYPE | DOWN | 12 sec | -0.002% | 0¢ | ❌ Lost | -$0.15 |
 | 12/29 8:29:47 PM | USDCAD | UP | 12 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -218,8 +220,6 @@
 | 12/29 8:13:09 PM | USDJPY | DOWN | 1.8 min | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/29 8:13:09 PM | WTI | UP | 1.8 min | — | 1¢ | ❌ Lost | -$0.15 |
 | 12/29 8:12:37 PM | BTC | DOWN | 2.4 min | +0.276% | 0¢ | ❌ Lost | -$0.15 |
-| 12/29 8:12:12 PM | DOGE | DOWN | 2.8 min | +0.228% | 1¢ | ❌ Lost | -$0.15 |
-| 12/29 8:12:12 PM | ETH | DOWN | 2.8 min | +0.338% | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
