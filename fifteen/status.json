@@ -1,22 +1,20 @@
 {
- "saved_at": "2026-12-30T19:40:41+00:00",
+ "saved_at": "2026-12-30T22:17:20+00:00",
  "series": 51,
- "markets_watched": 28,
+ "markets_watched": 14,
  "batch_lookup": true,
- "bets": 97011,
- "open": 2,
+ "bets": 97022,
+ "open": 0,
  "coinbase_spot": {
-  "ETH": true,
-  "XRP": true,
-  "BTC": true,
   "SOL": true,
   "DOGE": true,
-  "ZEC": true,
-  "NEAR": true,
+  "BTC": true,
+  "BNB": true,
+  "ETH": true,
+  "XRP": true,
   "HYPE": true,
-  "BNB": true
+  "NEAR": true,
+  "ZEC": true
  },
- "errors": [
-  "2026-12-30T14:35:51+00:00 refresh KXADA15M: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
- ]
+ "errors": []
 }
