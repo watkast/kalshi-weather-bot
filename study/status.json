@@ -1,11 +1,11 @@
 {
- "saved_at": "2026-12-30T17:12:37+00:00",
+ "saved_at": "2026-12-30T17:24:45+00:00",
  "series_watched": 442,
- "markets_in_or_near_play": 168,
+ "markets_in_or_near_play": 196,
  "batch_lookup": true,
  "espn_games_linked": 1,
  "espn_check": {
-  "at": "2026-12-30T16:48:12+00:00",
+  "at": "2026-12-30T17:21:27+00:00",
   "started_games": 3,
   "matched": 1,
   "unmatched_sample": [
@@ -13,7 +13,7 @@
    "KXNCAAMBGAME-26DEC30TOLMICH"
   ]
  },
- "bets": 109696,
- "open": 24,
+ "bets": 109706,
+ "open": 28,
  "errors": []
 }
