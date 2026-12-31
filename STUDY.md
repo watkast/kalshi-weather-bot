@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 31, 12:39 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 31, 12:49 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 110954 | 5647 | 28 (0%) | 1.1% | -$455.05 (-54%) | Hold to the end: -$455.05 (-54%) |
+| 110964 | 5647 | 28 (0%) | 1.1% | -$455.05 (-54%) | Hold to the end: -$455.05 (-54%) |
 
-*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 34. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5647 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 105275 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 105283 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57124 | 71 | 2% | 1% | -88% | -97% | 3 min |
+| eSoccer Game | ✘ | 57132 | 71 | 2% | 1% | -88% | -97% | 3 min |
 | eBasketball Game | ✘ | 5677 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -419,16 +419,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-31 19:38 | eSoccer Game | England (Mei) | ✘ | — | — | In play | — |
-| 12-31 19:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 19:37 | eSoccer Game | Fulham (Elastico) | ✘ | — | — | In play | — |
-| 12-31 19:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 19:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 19:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 19:48 | eSoccer Game | England (Mei) | ✘ | — | — | In play | — |
+| 12-31 19:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 19:47 | eSoccer Game | United States (Alicia) | ✘ | — | — | In play | — |
+| 12-31 19:47 | Women's College Basketball Game | Pittsburgh | ✔ | 2:05 - 2nd · VT 43 - PITT 26 | — | In play | — |
+| 12-31 19:45 | Women's College Basketball Game | Northern Illinois | ✘ | — | — | In play | — |
+| 12-31 19:44 | Women's College Basketball Game | Vermont | ✘ | — | — | In play | — |
+| 12-31 19:43 | Women's College Basketball Game | Evansville | ✘ | — | — | In play | — |
+| 12-31 19:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 19:40 | eSoccer Game | Liverpool (Dzen) | ✘ | — | — | In play | — |
+| 12-31 19:38 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 19:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 19:37 | eSoccer Game | Fulham (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 19:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 19:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 19:37 | Women's College Basketball Game | Purdue Fort Wayne | ✘ | — | — | In play | — |
 | 12-31 19:36 | Women's College Basketball Game | Wright St. | ✘ | — | — | In play | — |
-| 12-31 19:35 | eSoccer Game | Spain (Nicol) | ✘ | — | — | In play | — |
-| 12-31 19:35 | eSoccer Game | Nottingham Forest (Nate) | ✘ | — | — | In play | — |
-| 12-31 19:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 19:35 | eSoccer Game | Spain (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 19:35 | eSoccer Game | Nottingham Forest (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 19:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 19:32 | eFootball Game | Tampa Bay (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 19:27 | eBasketball Game | Brooklyn Nets (Jason) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 19:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -439,16 +449,6 @@
 | 12-31 19:22 | eSoccer Game | Aston Villa (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 19:22 | eSoccer Game | OL Lyonnes (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 19:22 | eSoccer Game | Paris Saint-Germain (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 19:22 | eBasketball Game | New York Knicks (Miles) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 19:14 | eFootball Game | Pittsburgh (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 19:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 19:11 | eSoccer Game | Slavia Praha (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 19:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 19:10 | eSoccer Game | Arsenal (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 19:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 19:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 19:08 | eSoccer Game | RC Lens (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 19:08 | eSoccer Game | Aston Villa (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
