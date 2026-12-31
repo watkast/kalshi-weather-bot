@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Wed Dec 30, 7:01 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Wed Dec 30, 7:12 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 97361 | 97270 | 367 (0%) | 1.07% | -$6,571.30 (-56%) | Hold to the close: -$6,571.30 (-56%) |
+| 97365 | 97270 | 367 (0%) | 1.07% | -$6,571.30 (-56%) | Hold to the close: -$6,571.30 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 10. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,10 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/30 7:11:34 PM | BRENT | DOWN | 3.4 min | — | — | In play | — |
+| 12/30 7:11:18 PM | WTI | DOWN | 3.7 min | — | — | In play | — |
+| 12/30 7:10:59 PM | EURUSD | UP | 4.0 min | — | — | In play | — |
+| 12/30 7:09:56 PM | PLATINUM | DOWN | 5.1 min | — | — | In play | — |
 | 12/30 6:59:31 PM | NATGAS | UP | 28 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/30 6:59:31 PM | SOL | DOWN | 28 sec | +0.087% | 0¢ | ❌ Lost | $0.00 |
 | 12/30 6:59:31 PM | XRP | DOWN | 28 sec | +0.144% | 0¢ | ❌ Lost | $0.00 |
@@ -216,10 +220,6 @@
 | 12/30 6:44:40 PM | PALLADIUM | DOWN | 20 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/30 6:44:40 PM | PLATINUM | DOWN | 20 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/30 6:44:40 PM | USDCAD | UP | 20 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/30 6:44:25 PM | BRENT | UP | 34 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/30 6:44:25 PM | WTI | UP | 34 sec | — | 0¢ | ❌ Lost | $0.00 |
-| 12/30 6:43:47 PM | GBPUSD | UP | 73 sec | — | 11¢ | ❌ Lost | -$0.15 |
-| 12/30 6:43:47 PM | USDMXN | DOWN | 73 sec | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
