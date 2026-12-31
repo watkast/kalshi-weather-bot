@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 31, 2:24 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 31, 2:34 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111068 | 5650 | 28 (0%) | 1.1% | -$455.50 (-54%) | Hold to the end: -$455.50 (-54%) |
+| 111077 | 5651 | 28 (0%) | 1.1% | -$455.65 (-54%) | Hold to the end: -$455.65 (-54%) |
 
-*In play right now: 35. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -46,7 +46,7 @@
 
 | Model | Bets scored | Avg chance it gave | Actual win rate | Accuracy vs market | Verdict |
 |---|---|---|---|---|---|
-| ESPN win probability | 1621 | 2.5% | 0.4% (6) | -123% | ❌ Worse |
+| ESPN win probability | 1622 | 2.5% | 0.4% (6) | -123% | ❌ Worse |
 
 *Accuracy vs market compares the model's predictions with Kalshi's 1¢ price (log-loss skill). Positive = the model predicted outcomes better than the market.*
 
@@ -54,7 +54,7 @@
 
 | Buy only when… | Bets | Won | Hold return | Sell@2¢ | Sell@3¢ | Sell@5¢ |
 |---|---|---|---|---|---|---|
-| **Any 1¢ (no model)** | 1621 | 6 | -65% | -70% | -68% | -69% |
+| **Any 1¢ (no model)** | 1622 | 6 | -65% | -70% | -68% | -69% |
 | ESPN win probability ≥ 2% | 308 | 3 | -9% | -58% | -54% | -56% |
 | ESPN win probability ≥ 5% | 122 | 1 | -23% | -79% | -79% | -72% |
 | ESPN win probability ≥ 10% | 73 | 1 | +28% | -83% | -82% | -82% |
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 5650 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 105383 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 5651 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 105396 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 28 | 0% | -$455.50 | -54% |
-| Sell at 2¢ | 802 | 14% | -$638.98 | -75% |
-| Sell at 3¢ | 572 | 10% | -$624.42 | -74% |
-| Sell at 5¢ | 378 | 7% | -$601.80 | -71% |
-| Sell at 10¢ | 166 | 3% | -$630.04 | -74% |
-| Sell at 25¢ | 66 | 1% | -$629.04 | -74% |
-| Sell at 50¢ | 47 | 1% | -$530.25 | -63% |
+| Hold to the end | 28 | 0% | -$455.65 | -54% |
+| Sell at 2¢ | 802 | 14% | -$639.13 | -75% |
+| Sell at 3¢ | 572 | 10% | -$624.57 | -74% |
+| Sell at 5¢ | 378 | 7% | -$601.95 | -71% |
+| Sell at 10¢ | 166 | 3% | -$630.19 | -74% |
+| Sell at 25¢ | 66 | 1% | -$629.19 | -74% |
+| Sell at 50¢ | 47 | 1% | -$530.40 | -63% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,15 +92,15 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57185 | 71 | 2% | 1% | -88% | -97% | 3 min |
-| eBasketball Game | ✘ | 5681 | 17 | 6% | 3% | -72% | -88% | 3 min |
+| eSoccer Game | ✘ | 57191 | 71 | 2% | 1% | -88% | -97% | 3 min |
+| eBasketball Game | ✘ | 5683 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| eFootball Game | ✘ | 1944 | 8 | 4% | 2% | -62% | -94% | 2 min |
-| Men's College Basketball Game | partly | 1891 | 6 | 20% | 9% | -70% | -66% | 26 min |
-| Women's College Basketball Game | partly | 1738 | 8 | 15% | 6% | -57% | -74% | 30 min |
+| eFootball Game | ✘ | 1945 | 8 | 4% | 2% | -62% | -94% | 2 min |
+| Men's College Basketball Game | partly | 1893 | 6 | 20% | 9% | -70% | -66% | 26 min |
+| Women's College Basketball Game | partly | 1741 | 8 | 15% | 6% | -57% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 826 | 5 | 11% | 5% | -44% | -80% | 23 min |
@@ -401,7 +401,7 @@
 | 5–15 min | 1285 | 16% | 8% | 1% | -73% |
 | 15–30 min | 891 | 24% | 11% | 1% | -58% |
 | 30–60 min | 707 | 21% | 12% | 1% | -64% |
-| Over 60 min | 736 | 22% | 10% | 0% | -62% |
+| Over 60 min | 737 | 22% | 10% | 0% | -62% |
 
 ## Speed & liquidity
 
@@ -419,36 +419,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-31 21:22 | eFootball Game | Buffalo (Walter) | ✘ | — | — | In play | — |
+| 12-31 21:31 | eSoccer Game | Manchester City (Kovboj) | ✘ | — | — | In play | — |
+| 12-31 21:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 21:28 | eSoccer Game | Chelsea (Ousmane) | ✘ | — | — | In play | — |
+| 12-31 21:28 | Men's College Basketball Game | Life Pacific | ✘ | — | — | In play | — |
+| 12-31 21:28 | Women's College Basketball Game | Portland St. | ✘ | — | — | In play | — |
+| 12-31 21:27 | Women's College Basketball Game | West Florida | ✔ | 9:02 - 4th · UK 60 - FLA 43 | — | In play | — |
+| 12-31 21:27 | Men's College Basketball Game | Arkansas St. | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 21:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 21:26 | eSoccer Game | Portugal (Lexi) | ✘ | — | — | In play | — |
+| 12-31 21:22 | eFootball Game | Buffalo (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 21:22 | Women's College Basketball Game | University at Albany | ✘ | — | — | In play | — |
 | 12-31 21:22 | NHL Game | Tampa Bay | ✔ | 11:57 - 3rd · MTL 4 - TB 1 | — | In play | — |
-| 12-31 21:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 21:18 | Women's College Basketball Game | Florida St. | ✘ | — | — | In play | — |
-| 12-31 21:18 | eSoccer Game | Benfica (Dzen) | ✘ | — | — | In play | — |
-| 12-31 21:16 | eSoccer Game | Crystal Palace (Ousmane) | ✘ | — | — | In play | — |
-| 12-31 21:16 | eSoccer Game | Everton (Paolo) | ✘ | — | — | In play | — |
-| 12-31 21:15 | eBasketball Game | New Orleans Pelicans (IceKimi) | ✘ | — | — | In play | — |
+| 12-31 21:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 21:18 | Women's College Basketball Game | Florida St. | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
+| 12-31 21:18 | eSoccer Game | Benfica (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 21:16 | eSoccer Game | Crystal Palace (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 21:16 | eSoccer Game | Everton (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 21:15 | eBasketball Game | New Orleans Pelicans (IceKimi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 21:15 | Men's College Basketball Game | Coastal Carolina | ✘ | — | — | In play | — |
 | 12-31 21:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 21:14 | eSoccer Game | United States (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 21:14 | eBasketball Game | Denver Nuggets (Gavi) | ✘ | — | — | In play | — |
-| 12-31 21:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 21:12 | eSoccer Game | Sunderland (Rendeto) | ✘ | — | — | In play | — |
+| 12-31 21:14 | eBasketball Game | Denver Nuggets (Gavi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 21:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 21:12 | eSoccer Game | Sunderland (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 21:11 | College Football Game | SMU | ✔ | 13:57 - 3rd · SMU 0 - UCLA 17 | — | In play | — |
-| 12-31 21:11 | Women's College Basketball Game | Stephen F. Austin | ✘ | — | — | In play | — |
+| 12-31 21:11 | Women's College Basketball Game | Stephen F. Austin | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 21:07 | Men's College Basketball Game | Central Arkansas | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 21:05 | NHL Game | Columbus | ✔ | 18:57 - 3rd · WSH 6 - CBJ 3 | — | In play | — |
 | 12-31 21:04 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 21:03 | Men's College Basketball Game | Campbell | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 12-31 21:03 | eSoccer Game | Manchester City (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 21:02 | eFootball Game | Buffalo (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 21:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 21:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 21:01 | eSoccer Game | Crystal Palace (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 21:01 | eSoccer Game | Manchester City (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 21:00 | Women's College Basketball Game | Texas A&M | ✘ | — | — | In play | — |
-| 12-31 20:59 | eSoccer Game | Spain (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 20:59 | eSoccer Game | Tie | ✘ | — | 11¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
