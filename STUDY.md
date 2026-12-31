@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 31, 12:07 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 31, 12:18 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 110923 | 5647 | 28 (0%) | 1.1% | -$455.05 (-54%) | Hold to the end: -$455.05 (-54%) |
+| 110933 | 5647 | 28 (0%) | 1.1% | -$455.05 (-54%) | Hold to the end: -$455.05 (-54%) |
 
-*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5647 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 105253 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 105255 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57106 | 71 | 2% | 1% | -88% | -97% | 3 min |
+| eSoccer Game | ✘ | 57108 | 71 | 2% | 1% | -88% | -97% | 3 min |
 | eBasketball Game | ✘ | 5675 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -419,6 +419,16 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12-31 19:14 | eFootball Game | Pittsburgh (Walter) | ✘ | — | — | In play | — |
+| 12-31 19:12 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 19:11 | eSoccer Game | Slavia Praha (Dzen) | ✘ | — | — | In play | — |
+| 12-31 19:10 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 19:10 | eSoccer Game | Arsenal (Rendeto) | ✘ | — | — | In play | — |
+| 12-31 19:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 19:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 19:08 | eSoccer Game | RC Lens (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 19:08 | eSoccer Game | Aston Villa (Frost) | ✘ | — | — | In play | — |
+| 12-31 19:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 12-31 19:06 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | — | In play | — |
 | 12-31 19:06 | Women's College Basketball Game | Georgia | ✔ | 7:49 - 1st · TEX 8 - UGA 0 | — | In play | — |
 | 12-31 19:02 | Saudi Pro League Game | Al-Ittihad | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -439,16 +449,6 @@
 | 12-31 18:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 18:43 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 18:43 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 18:43 | eSoccer Game | Slavia Praha (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 18:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 18:39 | eSoccer Game | OL Lyonnes (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 18:31 | Men's College Basketball Game | Bowie St. | ✘ | — | — | In play | — |
-| 12-31 18:30 | Women's College Basketball Game | Cleveland St. | ✘ | — | — | In play | — |
-| 12-31 18:30 | eBasketball Game | New Orleans Pelicans (Ray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 18:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 18:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 18:28 | eSoccer Game | Liverpool (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 18:28 | eBasketball Game | Denver Nuggets (Zach) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
