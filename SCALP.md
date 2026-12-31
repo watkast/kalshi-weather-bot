@@ -1,6 +1,6 @@
 # Range-Scalp Bot
 
-*Updated Thu Dec 31 01:27 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
+*Updated Thu Dec 31 01:30 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
@@ -10,10 +10,10 @@
 
 | Sell at | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **+5¢** | 107578 | 93854 | 13724 (283) | 1 | $-28887.28 | -4.3% |
-| **+10¢** | 79529 | 63443 | 16086 (352) | 2 | $-27523.59 | -5.5% |
-| **+15¢** | 66514 | 49221 | 17293 (443) | 2 | $-24673.08 | -5.9% |
-| **+20¢** | 59189 | 41002 | 18187 (545) | 2 | $-22188.73 | -6.0% |
+| **+5¢** | 107579 | 93855 | 13724 (283) | 0 | $-28886.18 | -4.3% |
+| **+10¢** | 79531 | 63444 | 16087 (352) | 0 | $-27527.37 | -5.5% |
+| **+15¢** | 66516 | 49222 | 17294 (443) | 0 | $-24676.86 | -5.9% |
+| **+20¢** | 59191 | 41002 | 18189 (545) | 0 | $-22199.98 | -6.0% |
 | **+10¢ (15¢ stop)** | 129369 | 128981 | 388 (233) | 0 | $-45725.98 | -5.7% |
 
 ## Latest trades
@@ -42,9 +42,9 @@
 | 12-31 01:20 | +10 | DOGE | UP | 0.69 | 0.80 | 0.83 |
 | 12-31 01:20 | +5 | DOGE | UP | 0.69 | 0.80 | 0.83 |
 | 12-31 01:19 | +10 stop | NEAR | DOWN | 0.48 | 0.31 | -2.03 |
-| 12-31 01:19 | +20 | NEAR | DOWN | 0.48 | open |  |
-| 12-31 01:19 | +15 | NEAR | DOWN | 0.48 | open |  |
-| 12-31 01:19 | +10 | NEAR | DOWN | 0.48 | open |  |
+| 12-31 01:19 | +20 | NEAR | DOWN | 0.48 | yes | -4.98 |
+| 12-31 01:19 | +15 | NEAR | DOWN | 0.48 | yes | -4.98 |
+| 12-31 01:19 | +10 | NEAR | DOWN | 0.48 | yes | -4.98 |
 | 12-31 01:19 | +5 | NEAR | DOWN | 0.48 | 0.56 | 0.44 |
 | 12-31 01:18 | +10 | BNB | UP | 0.71 | 0.82 | 0.84 |
 | 12-31 01:18 | +5 | BNB | UP | 0.71 | 0.78 | 0.42 |
