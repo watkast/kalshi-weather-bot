@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Wed Dec 30, 10:37 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Wed Dec 30, 10:48 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 110363 | 5645 | 28 (0%) | 1.1% | -$454.75 (-54%) | Hold to the end: -$454.75 (-54%) |
+| 110373 | 5646 | 28 (0%) | 1.1% | -$454.90 (-54%) | Hold to the end: -$454.90 (-54%) |
 
-*In play right now: 18. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -69,8 +69,8 @@
 
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
-| Verified | 5645 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 104700 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Verified | 5646 | 14% | 10% | 7% | 3% | 1% | 1% |
+| Unverified | 104703 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -78,13 +78,13 @@
 
 | Strategy | Hits | Hit rate | P&L | Return |
 |---|---|---|---|---|
-| Hold to the end | 28 | 0% | -$454.75 | -54% |
-| Sell at 2¢ | 800 | 14% | -$638.75 | -75% |
-| Sell at 3¢ | 570 | 10% | -$624.45 | -74% |
-| Sell at 5¢ | 378 | 7% | -$601.05 | -71% |
-| Sell at 10¢ | 166 | 3% | -$629.29 | -74% |
-| Sell at 25¢ | 66 | 1% | -$628.29 | -74% |
-| Sell at 50¢ | 47 | 1% | -$529.50 | -63% |
+| Hold to the end | 28 | 0% | -$454.90 | -54% |
+| Sell at 2¢ | 800 | 14% | -$638.90 | -75% |
+| Sell at 3¢ | 570 | 10% | -$624.60 | -74% |
+| Sell at 5¢ | 378 | 7% | -$601.20 | -71% |
+| Sell at 10¢ | 166 | 3% | -$629.44 | -74% |
+| Sell at 25¢ | 66 | 1% | -$628.44 | -74% |
+| Sell at 50¢ | 47 | 1% | -$529.65 | -63% |
 
 ![Exit strategies](study/charts/exits.png)
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 56674 | 69 | 2% | 1% | -89% | -97% | 3 min |
-| eBasketball Game | ✘ | 5633 | 16 | 6% | 3% | -73% | -88% | 3 min |
+| eSoccer Game | ✘ | 56676 | 69 | 2% | 1% | -89% | -97% | 3 min |
+| eBasketball Game | ✘ | 5634 | 16 | 6% | 3% | -73% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -108,7 +108,7 @@
 | Darts Match | ✘ | 623 | 0 | 0% | 0% | -100% | -100% | 7 min |
 | Serie C Game | ✘ | 616 | 3 | 6% | 3% | -55% | -90% | 8 min |
 | Men's T20 Cricket Match | ✘ | 614 | 3 | 14% | 7% | -54% | -76% | 28 min |
-| NHL Game | ✔ | 526 | 4 | 14% | 7% | -29% | -76% | 5 min |
+| NHL Game | ✔ | 527 | 4 | 14% | 7% | -29% | -76% | 5 min |
 | Women's College Volleyball Match | ✘ | 498 | 2 | 3% | 2% | -63% | -94% | 56 min |
 | NBA Game | partly | 463 | 0 | 20% | 8% | -100% | -66% | 11 min |
 | AHL Game | ✘ | 447 | 1 | 4% | 2% | -79% | -93% | 7 min |
@@ -419,10 +419,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-31 05:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 05:42 | AHL Game | San Jose Barracuda | ✘ | — | — | In play | — |
+| 12-31 05:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 05:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 05:41 | eBasketball Game | Indiana Pacers (Wemby) | ✘ | — | — | In play | — |
+| 12-31 05:41 | eBasketball Game | Dallas Mavericks (Kyle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 05:41 | eSoccer Game | Sevilla FC (Fede) | ✘ | — | — | In play | — |
+| 12-31 05:41 | eSoccer Game | Athletic Club (Shaq) | ✘ | — | — | In play | — |
+| 12-31 05:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 05:41 | eSoccer Game | Manchester Utd (Skillz) | ✘ | — | — | In play | — |
+| 12-31 05:38 | NHL Game | Toronto | ✔ | 0:02 - 3rd · TOR 2 - LA 3 | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 05:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 05:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 05:29 | NBA Game | Houston | ✔ | 0.1 - 4th · HOU 105 - GS 106 | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 05:29 | eSoccer Game | Newcastle Utd (Skillz) | ✘ | — | — | In play | — |
+| 12-31 05:29 | eSoccer Game | Newcastle Utd (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 05:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 05:27 | eSoccer Game | Sevilla FC (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 05:27 | eSoccer Game | England (Trinity) | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
@@ -439,16 +449,6 @@
 | 12-31 05:14 | Mexican Pacific League | Caneros de los Mochis | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 05:13 | eBasketball Game | Indiana Pacers (Davis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 05:13 | eSoccer Game | Freiburg (Shaq) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 05:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 05:13 | eSoccer Game | RB Leipzig (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 05:13 | eSoccer Game | Tie | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-31 05:13 | eSoccer Game | England (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 05:13 | eSoccer Game | Spain (Demi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 05:06 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 05:04 | eSoccer Game | Manchester Utd (Skillz) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 05:01 | eSoccer Game | RB Leipzig (Eder) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 05:00 | eSoccer Game | Frankfurt (Fede) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 04:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
