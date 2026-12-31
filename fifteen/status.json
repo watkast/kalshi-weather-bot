@@ -1,22 +1,20 @@
 {
- "saved_at": "2026-12-31T09:15:10+00:00",
+ "saved_at": "2026-12-31T12:28:57+00:00",
  "series": 51,
  "markets_watched": 27,
  "batch_lookup": true,
- "bets": 97700,
- "open": 22,
+ "bets": 97712,
+ "open": 12,
  "coinbase_spot": {
-  "ZEC": true,
-  "XRP": true,
-  "SOL": true,
-  "NEAR": true,
-  "HYPE": true,
-  "ETH": true,
   "DOGE": true,
+  "HYPE": true,
+  "XRP": true,
   "BTC": true,
-  "BNB": true
+  "ETH": true,
+  "ZEC": true,
+  "BNB": true,
+  "NEAR": true,
+  "SOL": true
  },
- "errors": [
-  "2026-12-31T08:33:59+00:00 settle KXETH15M-26DEC310300-00: 500 Server Error: Internal Server Error for url: https://api.elections.kalshi.com/trade-api/v2/markets/KXETH15M-26DEC310300-00"
- ]
+ "errors": []
 }
