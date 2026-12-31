@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 31, 6:07 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 31, 6:19 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 110740 | 5646 | 28 (0%) | 1.1% | -$454.90 (-54%) | Hold to the end: -$454.90 (-54%) |
+| 110753 | 5646 | 28 (0%) | 1.1% | -$454.90 (-54%) | Hold to the end: -$454.90 (-54%) |
 
-*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5646 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 105068 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 105075 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 56962 | 70 | 2% | 1% | -89% | -97% | 3 min |
+| eSoccer Game | ✘ | 56968 | 70 | 2% | 1% | -89% | -97% | 3 min |
 | eBasketball Game | ✘ | 5662 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -283,10 +283,10 @@
 | Australia A League Women Game | ✘ | 40 | 1 | 10% | 5% | +133% | -83% | 6 min |
 | Turkey TBL Game | ✘ | 40 | 0 | 10% | 5% | -100% | -83% | 12 min |
 | Poland PLK Game | ✘ | 39 | 0 | 13% | 3% | -100% | -78% | 14 min |
+| China CBA (W) Game | ✘ | 38 | 0 | 8% | 3% | -100% | -86% | 16 min |
 | FA Cup Game | ✘ | 38 | 0 | 18% | 11% | -100% | -68% | 34 min |
 | Singapore Premier League Game | ✘ | 37 | 0 | 11% | 3% | -100% | -81% | 20 min |
 | GBL Basketball Game | ✘ | 37 | 0 | 5% | 0% | -100% | -91% | 13 min |
-| China CBA (W) Game | ✘ | 37 | 0 | 5% | 3% | -100% | -91% | 16 min |
 | Japan NPB Game | ✘ | 36 | 0 | 0% | 0% | -100% | -100% | 2 min |
 | NBL Australia (W) Game | ✘ | 34 | 0 | 6% | 3% | -100% | -90% | 17 min |
 | Latvian-Estonian Basketball League Game | ✘ | 33 | 0 | 6% | 3% | -100% | -89% | 10 min |
@@ -419,13 +419,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-31 13:07 | China CBA (W) Game | Shanghai Pudong Development Bank | ✘ | — | — | In play | — |
-| 12-31 13:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 13:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 13:01 | eSoccer Game | FC Bayern (Nazario) | ✘ | — | — | In play | — |
-| 12-31 13:01 | eSoccer Game | Nottingham Forest (Mantis) | ✘ | — | — | In play | — |
-| 12-31 13:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 12:59 | eSoccer Game | 1. FC Köln (Francesco) | ✘ | — | — | In play | — |
+| 12-31 13:19 | eSoccer Game | Spurs (NINJA) | ✘ | — | — | In play | — |
+| 12-31 13:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 13:15 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 13:15 | eSoccer Game | Leverkusen (Andres) | ✘ | — | — | In play | — |
+| 12-31 13:15 | eSoccer Game | Werder Bremen (Ricardo) | ✘ | — | — | In play | — |
+| 12-31 13:15 | eSoccer Game | FC Bayern (Thomas) | ✘ | — | — | In play | — |
+| 12-31 13:14 | eBasketball Game | New Orleans Pelicans (Clyde) | ✘ | — | — | In play | — |
+| 12-31 13:14 | eBasketball Game | Dallas Mavericks (Melo) | ✘ | — | — | In play | — |
+| 12-31 13:13 | eSoccer Game | France (Quinnie) | ✘ | — | — | In play | — |
+| 12-31 13:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 13:11 | eSoccer Game | Spain (Adri) | ✘ | — | — | In play | — |
+| 12-31 13:11 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
+| 12-31 13:11 | eSoccer Game | England (Lucy) | ✘ | — | — | In play | — |
+| 12-31 13:07 | China CBA (W) Game | Shanghai Pudong Development Bank | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
+| 12-31 13:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 13:01 | eSoccer Game | Tie | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
+| 12-31 13:01 | eSoccer Game | FC Bayern (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 13:01 | eSoccer Game | Nottingham Forest (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 13:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 12:59 | eSoccer Game | 1. FC Köln (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 12:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 12:59 | China CBA (W) Game | Shanxi Zhuyeqing | ✘ | — | — | In play | — |
 | 12-31 12:58 | eSoccer Game | Argentina (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -436,19 +449,6 @@
 | 12-31 12:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 12:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 12:47 | eSoccer Game | Newcastle Utd (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 12:47 | Taca de Portugal Game | Reg Time: Tie | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-31 12:47 | eBasketball Game | Denver Nuggets (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 12:46 | eBasketball Game | Indiana Pacers (Shaq) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 12:46 | eSoccer Game | Leverkusen (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 12:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 12:46 | eSoccer Game | 1. FC Köln (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 12:46 | eSoccer Game | France (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 12:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 12:38 | Taca de Portugal Game | Reg Time: Estrela Amadora | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 12:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 12:36 | eSoccer Game | Spurs (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 12:33 | eSoccer Game | Leverkusen (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 12:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
