@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-31T08:32:29+00:00",
+ "saved_at": "2026-12-31T08:43:00+00:00",
  "series": 51,
  "markets_watched": 27,
  "batch_lookup": true,
@@ -16,5 +16,7 @@
   "BTC": true,
   "BNB": true
  },
- "errors": []
+ "errors": [
+  "2026-12-31T08:33:59+00:00 settle KXETH15M-26DEC310300-00: 500 Server Error: Internal Server Error for url: https://api.elections.kalshi.com/trade-api/v2/markets/KXETH15M-26DEC310300-00"
+ ]
 }
