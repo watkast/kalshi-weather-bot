@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Thu Dec 31, 12:17 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Thu Dec 31, 12:28 AM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 97747 | 97656 | 371 (0%) | 1.07% | -$6,563.75 (-56%) | Hold to the close: -$6,563.75 (-56%) |
+| 97763 | 97656 | 371 (0%) | 1.07% | -$6,563.75 (-56%) | Hold to the close: -$6,563.75 (-56%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 22. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,22 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/31 12:28:40 AM | NATGAS | UP | 79 sec | — | — | In play | — |
+| 12/31 12:28:40 AM | WTI | UP | 79 sec | — | — | In play | — |
+| 12/31 12:28:18 AM | BRENT | UP | 1.7 min | — | — | In play | — |
+| 12/31 12:28:18 AM | PALLADIUM | DOWN | 1.7 min | — | — | In play | — |
+| 12/31 12:28:18 AM | PLATINUM | DOWN | 1.7 min | — | — | In play | — |
+| 12/31 12:28:02 AM | EURUSD | UP | 1.9 min | — | — | In play | — |
+| 12/31 12:27:30 AM | USDCAD | DOWN | 2.5 min | — | — | In play | — |
+| 12/31 12:27:12 AM | DOGE | DOWN | 2.8 min | +0.182% | — | In play | — |
+| 12/31 12:27:12 AM | SOL | DOWN | 2.8 min | +0.235% | — | In play | — |
+| 12/31 12:27:12 AM | XRP | DOWN | 2.8 min | +0.184% | — | In play | — |
+| 12/31 12:26:40 AM | USDMXN | UP | 3.3 min | — | — | In play | — |
+| 12/31 12:26:25 AM | BNB | DOWN | 3.6 min | +0.186% | — | In play | — |
+| 12/31 12:26:25 AM | ETH | DOWN | 3.6 min | +0.227% | — | In play | — |
+| 12/31 12:26:25 AM | NEAR | DOWN | 3.6 min | +0.536% | — | In play | — |
+| 12/31 12:26:04 AM | HYPE | DOWN | 3.9 min | +0.392% | — | In play | — |
+| 12/31 12:25:48 AM | BTC | DOWN | 4.2 min | +0.262% | — | In play | — |
 | 12/31 12:14:58 AM | GBPUSD | DOWN | 2 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/31 12:14:58 AM | PALLADIUM | UP | 2 sec | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/31 12:14:58 AM | SILVER | UP | 2 sec | — | 0¢ | ❌ Lost | -$0.15 |
@@ -204,22 +220,6 @@
 | 12/31 12:12:59 AM | GOLD | UP | 2.0 min | — | 1¢ | ❌ Lost | -$0.15 |
 | 12/31 12:12:59 AM | USDMXN | DOWN | 2.0 min | — | 0¢ | ❌ Lost | -$0.15 |
 | 12/31 12:12:28 AM | USDCAD | UP | 2.5 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/31 12:11:51 AM | ETH | UP | 3.1 min | -0.193% | 1¢ | ❌ Lost | -$0.15 |
-| 12/31 12:11:19 AM | AUDUSD | UP | 3.7 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/31 12:11:03 AM | HYPE | UP | 4.0 min | -0.392% | 3¢ | ❌ Lost | -$0.15 |
-| 12/31 12:11:03 AM | NATGAS | DOWN | 4.0 min | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/31 12:09:08 AM | XRP | UP | 5.9 min | -0.497% | 1¢ | ❌ Lost | -$0.15 |
-| 12/31 12:08:53 AM | DOGE | UP | 6.1 min | -0.487% | 1¢ | ❌ Lost | -$0.15 |
-| 12/31 12:08:53 AM | SOL | UP | 6.1 min | -0.423% | 1¢ | ❌ Lost | -$0.15 |
-| 12/30 11:59:59 PM | HYPE | DOWN | 1 sec | +0.071% | 0¢ | ❌ Lost | -$0.15 |
-| 12/30 11:59:59 PM | NATGAS | DOWN | 1 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/30 11:59:59 PM | PALLADIUM | DOWN | 1 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/30 11:59:59 PM | USDJPY | DOWN | 1 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/30 11:59:28 PM | AUDUSD | DOWN | 31 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/30 11:59:28 PM | COPPER | UP | 31 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/30 11:59:28 PM | EURUSD | UP | 31 sec | — | 0¢ | ❌ Lost | -$0.15 |
-| 12/30 11:56:13 PM | BNB | UP | 3.8 min | -0.229% | 0¢ | ❌ Lost | $0.00 |
-| 12/30 11:56:13 PM | NEAR | UP | 3.8 min | -0.760% | 1¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
