@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 31, 6:30 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 31, 6:40 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 110763 | 5646 | 28 (0%) | 1.1% | -$454.90 (-54%) | Hold to the end: -$454.90 (-54%) |
+| 110769 | 5646 | 28 (0%) | 1.1% | -$454.90 (-54%) | Hold to the end: -$454.90 (-54%) |
 
-*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5646 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 105089 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 105102 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 56979 | 71 | 2% | 1% | -88% | -97% | 3 min |
+| eSoccer Game | ✘ | 56989 | 71 | 2% | 1% | -88% | -97% | 3 min |
 | eBasketball Game | ✘ | 5664 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| eFootball Game | ✘ | 1929 | 8 | 4% | 2% | -61% | -94% | 2 min |
+| eFootball Game | ✘ | 1930 | 8 | 4% | 2% | -61% | -94% | 2 min |
 | Men's College Basketball Game | partly | 1877 | 6 | 20% | 9% | -70% | -66% | 26 min |
 | Women's College Basketball Game | partly | 1711 | 8 | 15% | 6% | -56% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
@@ -114,7 +114,7 @@
 | AHL Game | ✘ | 448 | 1 | 4% | 2% | -79% | -93% | 7 min |
 | ITF Women's Singles Match | ✘ | 420 | 2 | 14% | 7% | -56% | -76% | 7 min |
 | College Hockey Game | ✘ | 374 | 0 | 1% | 0% | -100% | -99% | 18 min |
-| ITF Men's Singles Match | ✘ | 370 | 0 | 15% | 6% | -100% | -74% | 7 min |
+| ITF Men's Singles Match | ✘ | 371 | 0 | 15% | 6% | -100% | -74% | 7 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | Valorant game winner | ✘ | 339 | 0 | 6% | 5% | -100% | -90% | 26 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
@@ -152,8 +152,8 @@
 | CONCACAF Nations League Game | partly | 156 | 2 | 20% | 8% | +20% | -66% | 20 min |
 | ATP Tennis Match | ✘ | 155 | 0 | 15% | 6% | -100% | -73% | 4 min |
 | Tweede Divisie Game | ✘ | 153 | 0 | 1% | 1% | -100% | -98% | 8 min |
+| Chinese Basketball Association Game  | ✘ | 153 | 0 | 10% | 4% | -100% | -83% | 11 min |
 | TFF 1. Lig Game | ✘ | 153 | 0 | 9% | 5% | -100% | -84% | 12 min |
-| Chinese Basketball Association Game  | ✘ | 152 | 0 | 10% | 4% | -100% | -83% | 11 min |
 | Bundesliga Game | ✔ | 152 | 1 | 14% | 7% | -39% | -75% | 9 min |
 | DEL Game | ✘ | 150 | 0 | 2% | 1% | -100% | -97% | 6 min |
 | Italy Serie A2 Game | ✘ | 150 | 1 | 1% | 1% | -38% | -98% | 6 min |
@@ -419,16 +419,22 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-31 13:28 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 13:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 13:27 | eSoccer Game | Werder Bremen (Thomas) | ✘ | — | — | In play | — |
-| 12-31 13:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 13:26 | ITF Men's Singles Match | Egor Khotchenkov | ✘ | — | — | In play | — |
-| 12-31 13:26 | eSoccer Game | France (Quinnie) | ✘ | — | — | In play | — |
+| 12-31 13:40 | eBasketball Game | New Orleans Pelicans (Clyde) | ✘ | — | — | In play | — |
+| 12-31 13:32 | eFootball Game | Houston (Sheerpy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 13:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 13:31 | China CBA (W) Game | Dalian Wenti Lv | ✘ | — | — | In play | — |
+| 12-31 13:31 | eBasketball Game | Dallas Mavericks (Barry) | ✘ | — | — | In play | — |
+| 12-31 13:31 | eSoccer Game | Nottingham Forest (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 13:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 13:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 13:27 | eSoccer Game | Werder Bremen (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 13:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 13:26 | ITF Men's Singles Match | Egor Khotchenkov | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 13:26 | eSoccer Game | France (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 13:25 | Chinese Basketball Association Game  | Liaoning Flying Leopards | ✘ | — | — | In play | — |
-| 12-31 13:25 | eSoccer Game | FC Bayern (Ricardo) | ✘ | — | — | In play | — |
-| 12-31 13:24 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 13:24 | eSoccer Game | Portugal (Kate) | ✘ | — | — | In play | — |
+| 12-31 13:25 | eSoccer Game | FC Bayern (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 13:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 13:24 | eSoccer Game | Portugal (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 13:19 | eSoccer Game | Spurs (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 13:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 13:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -443,12 +449,6 @@
 | 12-31 13:11 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 13:11 | eSoccer Game | England (Lucy) | ✘ | — | 99¢ | ✅ Won | $13.85 |
 | 12-31 13:07 | China CBA (W) Game | Shanghai Pudong Development Bank | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 12-31 13:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 13:01 | eSoccer Game | Tie | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-31 13:01 | eSoccer Game | FC Bayern (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 13:01 | eSoccer Game | Nottingham Forest (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 13:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 12:59 | eSoccer Game | 1. FC Köln (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
