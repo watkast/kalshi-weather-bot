@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 31, 4:42 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 31, 4:52 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111210 | 5663 | 28 (0%) | 1.1% | -$457.45 (-54%) | Hold to the end: -$457.45 (-54%) |
+| 111221 | 5663 | 28 (0%) | 1.1% | -$457.45 (-54%) | Hold to the end: -$457.45 (-54%) |
 
-*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5663 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 105517 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 105526 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,15 +92,15 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57270 | 71 | 2% | 1% | -88% | -96% | 3 min |
-| eBasketball Game | ✘ | 5691 | 17 | 6% | 3% | -72% | -88% | 3 min |
+| eSoccer Game | ✘ | 57276 | 71 | 2% | 1% | -88% | -96% | 3 min |
+| eBasketball Game | ✘ | 5693 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | eFootball Game | ✘ | 1950 | 8 | 4% | 2% | -62% | -94% | 2 min |
 | Men's College Basketball Game | partly | 1907 | 6 | 20% | 9% | -71% | -66% | 26 min |
-| Women's College Basketball Game | partly | 1757 | 8 | 15% | 6% | -58% | -74% | 30 min |
+| Women's College Basketball Game | partly | 1758 | 8 | 15% | 6% | -58% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 827 | 5 | 11% | 5% | -44% | -80% | 23 min |
@@ -419,13 +419,24 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-31 23:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 23:41 | eSoccer Game | Universitario (Danny) | ✘ | — | — | In play | — |
-| 12-31 23:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 23:41 | eSoccer Game | Spurs (Trinity) | ✘ | — | — | In play | — |
-| 12-31 23:41 | eBasketball Game | Indiana Pacers (Donovan) | ✘ | — | — | In play | — |
-| 12-31 23:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 23:36 | eSoccer Game | Flamengo (Kylian) | ✘ | — | — | In play | — |
+| 12-31 23:52 | eSoccer Game | Manchester City (Gigi) | ✘ | — | — | In play | — |
+| 12-31 23:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 23:51 | eSoccer Game | Flamengo (Declan) | ✘ | — | — | In play | — |
+| 12-31 23:51 | eFootball Game | Seattle (Charlie) | ✘ | — | — | In play | — |
+| 12-31 23:49 | eBasketball Game | Dallas Mavericks (Cade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 23:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 23:49 | Women's College Basketball Game | California | ✔ | 1:32 - 4th · CAL 70 - ND 78 | — | In play | — |
+| 12-31 23:48 | Men's College Basketball Game | Middle Tennessee | ✘ | — | — | In play | — |
+| 12-31 23:47 | eSoccer Game | Arsenal (Lotta) | ✘ | — | — | In play | — |
+| 12-31 23:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 23:44 | eSoccer Game | Getafe CF (Krocs) | ✘ | — | — | In play | — |
+| 12-31 23:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 23:41 | eSoccer Game | Universitario (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 23:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 23:41 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 23:41 | eBasketball Game | Indiana Pacers (Donovan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 23:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 23:36 | eSoccer Game | Flamengo (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 23:36 | Women's College Basketball Game | Pacific | ✘ | — | — | In play | — |
 | 12-31 23:34 | Men's College Basketball Game | Southern Utah | ✘ | — | — | In play | — |
 | 12-31 23:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -438,17 +449,6 @@
 | 12-31 23:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 23:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 23:25 | eSoccer Game | Boca Juniors (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 23:25 | eSoccer Game | Flamengo (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 23:25 | AHL Game | Manitoba Moose | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 23:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 23:24 | eSoccer Game | Chelsea (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 23:23 | eBasketball Game | Dallas Mavericks (Rodzilla) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 23:21 | NBA Game | Minnesota | ✔ | 3:44 - 4th · DEN 114 - MIN 100 | 1¢ | ❌ Lost | -$0.15 |
-| 12-31 23:17 | eSoccer Game | Getafe CF (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 23:17 | eSoccer Game | Girona (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 23:14 | eSoccer Game | Manchester City (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 23:14 | eSoccer Game | Spurs (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 23:13 | eBasketball Game | Indiana Pacers (Donovan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
