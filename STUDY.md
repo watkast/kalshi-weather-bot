@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 31, 7:47 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 31, 7:59 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 110829 | 5646 | 28 (0%) | 1.1% | -$454.90 (-54%) | Hold to the end: -$454.90 (-54%) |
+| 110839 | 5646 | 28 (0%) | 1.1% | -$454.90 (-54%) | Hold to the end: -$454.90 (-54%) |
 
-*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5646 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 105157 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 105168 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57029 | 71 | 2% | 1% | -88% | -97% | 3 min |
-| eBasketball Game | ✘ | 5668 | 17 | 6% | 3% | -72% | -88% | 3 min |
+| eSoccer Game | ✘ | 57039 | 71 | 2% | 1% | -88% | -97% | 3 min |
+| eBasketball Game | ✘ | 5669 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -419,17 +419,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 12-31 14:46 | eBasketball Game | Dallas Mavericks (Ray) | ✘ | — | — | In play | — |
+| 12-31 14:58 | eFootball Game | Seattle (Lamar) | ✘ | — | — | In play | — |
+| 12-31 14:58 | eSoccer Game | Rennes (Frost) | ✘ | — | — | In play | — |
+| 12-31 14:58 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 14:58 | eSoccer Game | AS Monaco (Rendeto) | ✘ | — | — | In play | — |
+| 12-31 14:58 | eSoccer Game | Manchester Utd (Nicol) | ✘ | — | — | In play | — |
+| 12-31 14:58 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 12-31 14:54 | Bundesliga Basketball Game | Alba Berlin | ✘ | — | — | In play | — |
+| 12-31 14:51 | Men's T20 Cricket Match | Acme | ✘ | — | — | In play | — |
+| 12-31 14:49 | eSoccer Game | Leverkusen (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 14:49 | eSoccer Game | FC Bayern (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 14:46 | eBasketball Game | Dallas Mavericks (Ray) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 | 12-31 14:46 | Saudi Pro League Game | Tie | ✘ | — | — | In play | — |
-| 12-31 14:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 14:45 | eSoccer Game | AS Monaco (Thiago) | ✘ | — | — | In play | — |
-| 12-31 14:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 14:44 | eSoccer Game | Arsenal (Alicia) | ✘ | — | — | In play | — |
-| 12-31 14:44 | eSoccer Game | Chelsea (Lexi) | ✘ | — | — | In play | — |
+| 12-31 14:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 14:45 | eSoccer Game | AS Monaco (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 14:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 14:44 | eSoccer Game | Arsenal (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 14:44 | eSoccer Game | Chelsea (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 14:42 | eFootball Game | Philadelphia (Lamar) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 14:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 12-31 14:42 | eSoccer Game | Stade Brestois 29 (Ousmane) | ✘ | — | — | In play | — |
-| 12-31 14:41 | eSoccer Game | Manchester City (Annie) | ✘ | — | — | In play | — |
+| 12-31 14:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 12-31 14:42 | eSoccer Game | Stade Brestois 29 (Ousmane) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
+| 12-31 14:41 | eSoccer Game | Manchester City (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 14:35 | eSoccer Game | FC Koln (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 14:35 | eSoccer Game | Werder Bremen (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 14:31 | eSoccer Game | Toulouse FC (Frost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -439,16 +449,6 @@
 | 12-31 14:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 14:30 | eSoccer Game | Arsenal (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 12-31 14:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 14:28 | eSoccer Game | Manchester City (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 14:26 | Saudi Pro League Game | Al-Fayha | ✘ | — | — | In play | — |
-| 12-31 14:22 | eFootball Game | Buffalo (Walter) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 14:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 14:17 | eSoccer Game | Leverkusen (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 14:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 14:17 | DEL Game | Kolner Haie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 14:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 12-31 14:16 | eSoccer Game | AS Monaco (Paolo) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 12-31 14:16 | eSoccer Game | Stade Brestois 29 (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
