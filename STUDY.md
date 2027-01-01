@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Jan 1, 1:52 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Jan 1, 2:03 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 112032 | 5689 | 28 (0%) | 1.1% | -$461.35 (-54%) | Hold to the end: -$461.35 (-54%) |
+| 112044 | 5689 | 28 (0%) | 1.1% | -$461.35 (-54%) | Hold to the end: -$461.35 (-54%) |
 
-*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5689 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106312 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106323 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,15 +92,15 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57857 | 72 | 2% | 1% | -88% | -96% | 3 min |
+| eSoccer Game | ✘ | 57865 | 72 | 2% | 1% | -88% | -96% | 3 min |
 | eBasketball Game | ✘ | 5756 | 18 | 6% | 3% | -71% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
 | eFootball Game | ✘ | 1985 | 8 | 4% | 2% | -62% | -94% | 2 min |
-| Men's College Basketball Game | partly | 1924 | 6 | 20% | 9% | -71% | -66% | 26 min |
-| Women's College Basketball Game | partly | 1791 | 8 | 15% | 6% | -58% | -74% | 30 min |
+| Men's College Basketball Game | partly | 1925 | 6 | 20% | 9% | -71% | -66% | 26 min |
+| Women's College Basketball Game | partly | 1793 | 8 | 15% | 6% | -58% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 830 | 5 | 11% | 5% | -44% | -80% | 23 min |
@@ -421,15 +421,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-01 20:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 21:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 21:02 | eSoccer Game | England (Lucy) | ✘ | — | — | In play | — |
+| 01-01 21:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 21:01 | Men's College Basketball Game | Westminster (UT) | ✔ | 19:21 - 1st · WUUT 0 - USU 0 | — | In play | — |
+| 01-01 21:01 | eSoccer Game | Manchester City (Elastico) | ✘ | — | — | In play | — |
+| 01-01 21:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 21:00 | eSoccer Game | Portugal (Lexi) | ✘ | — | — | In play | — |
+| 01-01 21:00 | Men's College Basketball Game | Saint Peter's | ✘ | — | — | In play | — |
+| 01-01 20:57 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 20:57 | eSoccer Game | Crystal Palace (Paolo) | ✘ | — | — | In play | — |
+| 01-01 20:56 | Men's College Basketball Game | Gardner-Webb | ✘ | — | — | In play | — |
+| 01-01 20:53 | Women's College Basketball Game | Hampton | ✘ | — | — | In play | — |
+| 01-01 20:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 20:51 | Women's College Basketball Game | Stony Brook | ✘ | — | — | In play | — |
-| 01-01 20:51 | eSoccer Game | Leverkusen (Dzen) | ✘ | — | — | In play | — |
-| 01-01 20:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 20:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 20:47 | eSoccer Game | Manchester City (Thiago) | ✘ | — | — | In play | — |
-| 01-01 20:46 | eSoccer Game | Sunderland (Nate) | ✘ | — | — | In play | — |
-| 01-01 20:46 | eSoccer Game | Portugal (Lexi) | ✘ | — | — | In play | — |
-| 01-01 20:46 | eSoccer Game | United States (Alicia) | ✘ | — | — | In play | — |
+| 01-01 20:51 | eSoccer Game | Leverkusen (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:47 | eSoccer Game | Manchester City (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:46 | eSoccer Game | Sunderland (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:46 | eSoccer Game | Portugal (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:46 | eSoccer Game | United States (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 20:46 | eBasketball Game | Denver Nuggets (Bryce) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 01-01 20:46 | English Premier League Game | Everton | ✔ | 45' · EVE 0 - LEE 2 | — | In play | — |
 | 01-01 20:44 | eBasketball Game | New Orleans Pelicans (Tatum) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -439,18 +451,6 @@
 | 01-01 20:35 | eSoccer Game | Paris Saint-Germain (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 20:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 20:34 | eSoccer Game | France (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 20:33 | Women's College Basketball Game | Belmont | ✘ | — | — | In play | — |
-| 01-01 20:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 20:31 | eSoccer Game | United States (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 20:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 20:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 20:29 | eSoccer Game | Everton (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 20:29 | Men's College Basketball Game | Canisius | ✘ | — | — | In play | — |
-| 01-01 20:29 | eSoccer Game | Manchester City (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 20:23 | Men's College Basketball Game | Manhattan | ✘ | — | — | In play | — |
-| 01-01 20:22 | Men's College Basketball Game | UNC Asheville | ✘ | — | — | In play | — |
-| 01-01 20:22 | Men's College Basketball Game | Niagara | ✘ | — | — | In play | — |
-| 01-01 20:22 | eFootball Game | Houston (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
