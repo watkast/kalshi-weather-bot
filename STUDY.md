@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 31, 6:46 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 31, 6:56 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111323 | 5667 | 28 (0%) | 1.1% | -$458.05 (-54%) | Hold to the end: -$458.05 (-54%) |
+| 111327 | 5667 | 28 (0%) | 1.1% | -$458.05 (-54%) | Hold to the end: -$458.05 (-54%) |
 
 *In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5667 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 105633 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 105637 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57344 | 71 | 2% | 1% | -88% | -96% | 3 min |
+| eSoccer Game | ✘ | 57348 | 71 | 2% | 1% | -88% | -96% | 3 min |
 | eBasketball Game | ✘ | 5701 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -420,9 +420,13 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-01 01:45 | eSoccer Game | Universitario (Danny) | ✘ | — | — | In play | — |
-| 01-01 01:45 | eSoccer Game | Estudiantes (Frenkie) | ✘ | — | — | In play | — |
-| 01-01 01:45 | eSoccer Game | Botafogo (Pedri) | ✘ | — | — | In play | — |
+| 01-01 01:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 01:50 | eSoccer Game | Real Madrid (Krocs) | ✘ | — | — | In play | — |
+| 01-01 01:49 | Women's College Basketball Game | Illinois St. | ✘ | — | — | In play | — |
+| 01-01 01:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 01:45 | eSoccer Game | Universitario (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 01:45 | eSoccer Game | Estudiantes (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 01:45 | eSoccer Game | Botafogo (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 01:45 | College Hockey Game | Niagara | ✘ | — | — | In play | — |
 | 01-01 01:42 | eFootball Game | Kansas City (Fred) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 01:41 | Men's College Basketball Game | Butler | ✔ | 11:58 - 2nd · CONN 51 - BTLR 36 | — | In play | — |
@@ -446,10 +450,6 @@
 | 01-01 01:22 | eFootball Game | Chicago (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 01:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 01:18 | eSoccer Game | Botafogo (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 01:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 01:16 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 01:16 | eSoccer Game | São Paulo (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 01:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
