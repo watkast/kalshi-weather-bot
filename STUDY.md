@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Jan 1, 4:44 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Jan 1, 4:55 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111730 | 5681 | 28 (0%) | 1.1% | -$460.15 (-54%) | Hold to the end: -$460.15 (-54%) |
+| 111739 | 5681 | 28 (0%) | 1.1% | -$460.15 (-54%) | Hold to the end: -$460.15 (-54%) |
 
-*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5681 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106017 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 106030 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57635 | 71 | 2% | 1% | -89% | -96% | 3 min |
+| eSoccer Game | ✘ | 57645 | 71 | 2% | 1% | -89% | -96% | 3 min |
 | eBasketball Game | ✘ | 5733 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -106,7 +106,7 @@
 | College Football Game | partly | 829 | 5 | 11% | 5% | -44% | -80% | 23 min |
 | Dota 2 Game | ✘ | 665 | 1 | 2% | 2% | -86% | -96% | 31 min |
 | Darts Match | ✘ | 623 | 0 | 0% | 0% | -100% | -100% | 7 min |
-| Men's T20 Cricket Match | ✘ | 618 | 3 | 14% | 7% | -55% | -76% | 28 min |
+| Men's T20 Cricket Match | ✘ | 619 | 3 | 14% | 7% | -55% | -76% | 28 min |
 | Serie C Game | ✘ | 616 | 3 | 6% | 3% | -55% | -90% | 8 min |
 | NHL Game | ✔ | 535 | 4 | 13% | 7% | -30% | -77% | 5 min |
 | Women's College Volleyball Match | ✘ | 498 | 2 | 3% | 2% | -63% | -94% | 56 min |
@@ -298,10 +298,10 @@
 | T10 Match | ✘ | 31 | 0 | 10% | 6% | -100% | -83% | 11 min |
 | Slovakian Cup Game | ✘ | 30 | 0 | 7% | 3% | -100% | -88% | 16 min |
 | Colombian Winter League (LPB) | ✘ | 30 | 0 | 0% | 0% | -100% | -100% | 23 min |
+| Australian Baseball League (ABL) | ✘ | 29 | 0 | 0% | 0% | -100% | -100% | 9 min |
 | Bulgaria First League Game | ✘ | 28 | 0 | 14% | 11% | -100% | -75% | 10 min |
 | RAF Match Result | ✘ | 28 | 0 | 11% | 7% | -100% | -81% | 712 min |
 | Israel National League Game | ✘ | 28 | 1 | 11% | 4% | +233% | -81% | 27 min |
-| Australian Baseball League (ABL) | ✘ | 28 | 0 | 0% | 0% | -100% | -100% | 9 min |
 | Morocco Botola Pro Game | ✘ | 26 | 0 | 8% | 0% | -100% | -87% | 35 min |
 | Women's Bundesliga Basketball Game | ✘ | 25 | 0 | 4% | 4% | -100% | -93% | 9 min |
 | Korea KBL (W) Game | ✘ | 25 | 0 | 8% | 4% | -100% | -86% | 12 min |
@@ -340,13 +340,13 @@
 | FIDE World Chess Championship Match | ✘ | 12 | 0 | 8% | 0% | -100% | -86% | 100 min |
 | Bulgaria NBL Game | ✘ | 12 | 0 | 0% | 0% | -100% | -100% | 52 min |
 | Womens TGL Match | ✘ | 11 | 0 | 9% | 0% | -100% | -84% | 51 min |
+| WTA Singles Match | ✘ | 11 | 0 | 18% | 9% | -100% | -68% | 6 min |
 | CONMEBOL Sudamericana Game | ✘ | 10 | 0 | 0% | 0% | -100% | -100% | 10 min |
 | SAFF Championship Game | ✘ | 10 | 0 | 30% | 10% | -100% | -48% | 31 min |
 | Liga MX Women Game | ✘ | 10 | 0 | 10% | 0% | -100% | -83% | 5 min |
 | Slovenian Cup Game | ✘ | 10 | 0 | 10% | 10% | -100% | -83% | 20 min |
 | Switzerland SBL Game | ✘ | 10 | 0 | 0% | 0% | -100% | -100% | 9 min |
 | Rocket League Game | ✘ | 10 | 0 | 10% | 0% | -100% | -83% | 39 min |
-| WTA Singles Match | ✘ | 10 | 0 | 20% | 10% | -100% | -65% | 6 min |
 | CONMEBOL Libertadores Game | ✘ | 9 | 0 | 33% | 0% | -100% | -42% | 11 min |
 | Copa do Brasil Game | ✘ | 9 | 0 | 22% | 0% | -100% | -61% | 19 min |
 | Europe Adriatic League 2 Game | ✘ | 8 | 0 | 12% | 12% | -100% | -78% | 24 min |
@@ -421,18 +421,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-01 11:42 | eSoccer Game | Manchester Utd (NINJA) | ✘ | — | — | In play | — |
-| 01-01 11:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 11:38 | eSoccer Game | Stuttgart (Andres) | ✘ | — | — | In play | — |
-| 01-01 11:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 11:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 11:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 11:35 | eSoccer Game | Manchester City (Mantis) | ✘ | — | — | In play | — |
+| 01-01 11:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 11:51 | eSoccer Game | Freiburg (Andres) | ✘ | — | — | In play | — |
+| 01-01 11:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 11:50 | eSoccer Game | England (Rachel) | ✘ | — | — | In play | — |
+| 01-01 11:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 11:50 | Men's ODI Cricket Match | Pakistan Television | ✘ | — | — | In play | — |
+| 01-01 11:49 | eSoccer Game | Frankfurt (Kroupi) | ✘ | — | — | In play | — |
+| 01-01 11:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 11:46 | eSoccer Game | Spain (Adri) | ✘ | — | — | In play | — |
+| 01-01 11:42 | eSoccer Game | Manchester Utd (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 11:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 11:38 | eSoccer Game | Stuttgart (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 11:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 11:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 11:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 11:35 | eSoccer Game | Manchester City (Mantis) | ✘ | — | 22¢ | ❌ Lost | -$0.15 |
 | 01-01 11:35 | Men's ODI Cricket Match | Khan Research Laboratories | ✘ | — | — | In play | — |
-| 01-01 11:34 | eSoccer Game | England (Rachel) | ✘ | — | — | In play | — |
-| 01-01 11:34 | eSoccer Game | RB Leipzig (Leo) | ✘ | — | — | In play | — |
-| 01-01 11:34 | WTA Singles Match | Belinda Bencic | ✘ | — | — | In play | — |
-| 01-01 11:33 | eSoccer Game | Spain (Adri) | ✘ | — | — | In play | — |
+| 01-01 11:34 | eSoccer Game | England (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 11:34 | eSoccer Game | RB Leipzig (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 11:34 | WTA Singles Match | Belinda Bencic | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
+| 01-01 11:33 | eSoccer Game | Spain (Adri) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
 | 01-01 11:33 | Men's T20 Cricket Match | Hobart Hurricanes | ✘ | — | — | In play | — |
 | 01-01 11:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 11:26 | Men's ODI Cricket Match | Markhor IT Solutions | ✘ | — | — | In play | — |
@@ -442,15 +451,6 @@
 | 01-01 11:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 11:24 | eSoccer Game | Argentina (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 11:21 | eBasketball Game | New York Knicks (Melo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 11:21 | eSoccer Game | Mönchengladbach (Thomas) | ✘ | — | 19¢ | ❌ Lost | -$0.15 |
-| 01-01 11:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 11:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 11:20 | eSoccer Game | Stuttgart (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 11:20 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 11:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 11:13 | eSoccer Game | Manchester City (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 11:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 11:09 | eSoccer Game | England (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
