@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Jan 1, 2:55 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Jan 1, 3:06 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 112086 | 5692 | 28 (0%) | 1.1% | -$461.80 (-54%) | Hold to the end: -$461.80 (-54%) |
+| 112098 | 5692 | 28 (0%) | 1.1% | -$461.80 (-54%) | Hold to the end: -$461.80 (-54%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5692 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106373 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106377 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57900 | 72 | 2% | 1% | -88% | -96% | 3 min |
+| eSoccer Game | ✘ | 57904 | 72 | 2% | 1% | -88% | -96% | 3 min |
 | eBasketball Game | ✘ | 5760 | 18 | 6% | 3% | -71% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -421,12 +421,24 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-01 21:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 21:50 | eSoccer Game | Manchester City (Annie) | ✘ | — | — | In play | — |
-| 01-01 21:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 22:06 | NHL Game | Florida | ✔ | In SO · FLA 3 - NSH 3 | — | In play | — |
+| 01-01 22:06 | eSoccer Game | Real Madrid (Zaroth) | ✘ | — | — | In play | — |
+| 01-01 22:05 | eFootball Game | Philadelphia (Marlon) | ✘ | — | — | In play | — |
+| 01-01 22:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 22:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 22:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 22:03 | eSoccer Game | Arsenal (Mia) | ✘ | — | — | In play | — |
+| 01-01 22:03 | eBasketball Game | New Orleans Pelicans (Tatum) | ✘ | — | — | In play | — |
+| 01-01 22:03 | eSoccer Game | Palmeiras (Declan) | ✘ | — | — | In play | — |
+| 01-01 22:03 | eSoccer Game | Manchester City (Annie) | ✘ | — | — | In play | — |
+| 01-01 22:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 22:02 | eSoccer Game | Boca Juniors (Rooney) | ✘ | — | — | In play | — |
+| 01-01 21:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 21:50 | eSoccer Game | Manchester City (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 21:48 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 21:48 | PREM Rugby Match | Bristol Bears | ✘ | — | — | In play | — |
 | 01-01 21:47 | eBasketball Game | Denver Nuggets (Dirk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:46 | eSoccer Game | Arsenal (Mia) | ✘ | — | — | In play | — |
+| 01-01 21:46 | eSoccer Game | Arsenal (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 21:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 21:44 | eSoccer Game | FC Bayern (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 21:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -439,18 +451,6 @@
 | 01-01 21:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 21:30 | eSoccer Game | Argentina (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 21:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:28 | eSoccer Game | Crystal Palace (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:28 | eFootball Game | Denver (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:27 | eSoccer Game | Portugal (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:25 | eSoccer Game | Everton (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:17 | English Premier League Game | Tie | ✔ | 56' · EVE 0 - LEE 3 | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:16 | eSoccer Game | Crystal Palace (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:16 | eBasketball Game | Dallas Mavericks (Jalen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
