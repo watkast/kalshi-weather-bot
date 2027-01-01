@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Jan 1, 2:24 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Jan 1, 2:34 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 112062 | 5690 | 28 (0%) | 1.1% | -$461.50 (-54%) | Hold to the end: -$461.50 (-54%) |
+| 112072 | 5690 | 28 (0%) | 1.1% | -$461.50 (-54%) | Hold to the end: -$461.50 (-54%) |
 
-*In play right now: 19. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5690 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106353 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106354 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -98,7 +98,7 @@
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| eFootball Game | ✘ | 1986 | 8 | 4% | 2% | -62% | -94% | 2 min |
+| eFootball Game | ✘ | 1987 | 8 | 4% | 2% | -62% | -94% | 2 min |
 | Men's College Basketball Game | partly | 1930 | 6 | 20% | 9% | -71% | -66% | 26 min |
 | Women's College Basketball Game | partly | 1796 | 8 | 15% | 6% | -58% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
@@ -421,6 +421,16 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 01-01 21:34 | eSoccer Game | Leverkusen (Dzen) | ✘ | — | — | In play | — |
+| 01-01 21:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 21:30 | eSoccer Game | Argentina (July) | ✘ | — | — | In play | — |
+| 01-01 21:29 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 21:28 | eSoccer Game | Crystal Palace (Thiago) | ✘ | — | — | In play | — |
+| 01-01 21:28 | eFootball Game | Denver (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 21:28 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 21:27 | eSoccer Game | Portugal (Lexi) | ✘ | — | — | In play | — |
+| 01-01 21:25 | eSoccer Game | Everton (Nate) | ✘ | — | — | In play | — |
+| 01-01 21:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 01-01 21:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 21:17 | English Premier League Game | Tie | ✔ | 56' · EVE 0 - LEE 3 | — | In play | — |
 | 01-01 21:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -441,16 +451,6 @@
 | 01-01 21:04 | eFootball Game | Detroit (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 21:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 21:02 | eSoccer Game | England (Lucy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:01 | Men's College Basketball Game | Westminster (UT) | ✔ | 19:21 - 1st · WUUT 0 - USU 0 | — | In play | — |
-| 01-01 21:01 | eSoccer Game | Manchester City (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:00 | eSoccer Game | Portugal (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 21:00 | Men's College Basketball Game | Saint Peter's | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 20:57 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 20:57 | eSoccer Game | Crystal Palace (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 20:56 | Men's College Basketball Game | Gardner-Webb | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 20:53 | Women's College Basketball Game | Hampton | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
