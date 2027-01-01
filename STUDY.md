@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Jan 1, 1:20 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Jan 1, 1:31 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111999 | 5688 | 28 (0%) | 1.1% | -$461.20 (-54%) | Hold to the end: -$461.20 (-54%) |
+| 112012 | 5688 | 28 (0%) | 1.1% | -$461.20 (-54%) | Hold to the end: -$461.20 (-54%) |
 
 *In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5688 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106286 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106299 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57837 | 72 | 2% | 1% | -88% | -96% | 3 min |
-| eBasketball Game | ✘ | 5752 | 18 | 6% | 3% | -71% | -88% | 3 min |
+| eSoccer Game | ✘ | 57847 | 72 | 2% | 1% | -88% | -96% | 3 min |
+| eBasketball Game | ✘ | 5754 | 18 | 6% | 3% | -71% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| eFootball Game | ✘ | 1983 | 8 | 4% | 2% | -62% | -94% | 2 min |
+| eFootball Game | ✘ | 1984 | 8 | 4% | 2% | -62% | -94% | 2 min |
 | Men's College Basketball Game | partly | 1924 | 6 | 20% | 9% | -71% | -66% | 26 min |
 | Women's College Basketball Game | partly | 1791 | 8 | 15% | 6% | -58% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
@@ -421,15 +421,28 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-01 20:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 20:19 | eSoccer Game | England (Lucy) | ✘ | — | — | In play | — |
-| 01-01 20:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 20:19 | eSoccer Game | Chelsea (Ousmane) | ✘ | — | — | In play | — |
-| 01-01 20:19 | eSoccer Game | Leverkusen (Kovboj) | ✘ | — | — | In play | — |
-| 01-01 20:18 | eSoccer Game | Manchester City (Elastico) | ✘ | — | — | In play | — |
-| 01-01 20:14 | eBasketball Game | Los Angeles Lakers (Dirk) | ✘ | — | — | In play | — |
-| 01-01 20:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 20:12 | eSoccer Game | Spain (Nicol) | ✘ | — | — | In play | — |
+| 01-01 20:31 | eSoccer Game | United States (Alicia) | ✘ | — | — | In play | — |
+| 01-01 20:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 20:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 20:29 | eSoccer Game | Everton (Nate) | ✘ | — | — | In play | — |
+| 01-01 20:29 | Men's College Basketball Game | Canisius | ✘ | — | — | In play | — |
+| 01-01 20:29 | eSoccer Game | Manchester City (Rendeto) | ✘ | — | — | In play | — |
+| 01-01 20:23 | Men's College Basketball Game | Manhattan | ✘ | — | — | In play | — |
+| 01-01 20:22 | Men's College Basketball Game | UNC Asheville | ✘ | — | — | In play | — |
+| 01-01 20:22 | Men's College Basketball Game | Niagara | ✘ | — | — | In play | — |
+| 01-01 20:22 | eFootball Game | Houston (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:22 | eBasketball Game | Golden State Warriors (Conor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:19 | eSoccer Game | England (Lucy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:19 | eSoccer Game | Chelsea (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:19 | eSoccer Game | Leverkusen (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:18 | eSoccer Game | Manchester City (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:14 | eBasketball Game | Los Angeles Lakers (Dirk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 20:12 | eSoccer Game | Spain (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 20:10 | eSoccer Game | Real Madrid (Dzen) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 20:10 | eSoccer Game | Liverpool (Ryft) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 20:08 | College Football Game | Iowa | ✔ | 7:08 - 4th · IOWA 21 - ND 31 | — | In play | — |
@@ -438,19 +451,6 @@
 | 01-01 20:05 | eSoccer Game | Arsenal (Nate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 20:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 20:05 | eSoccer Game | France (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 20:04 | eSoccer Game | Aston Villa (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 20:03 | eFootball Game | Los Angeles (Pablo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 20:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 20:01 | eSoccer Game | Portugal (Lexi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 19:54 | eSoccer Game | Arsenal (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 19:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 19:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 19:51 | eSoccer Game | Brighton (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 19:51 | eSoccer Game | Nottingham Forest (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 19:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 19:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 19:49 | eSoccer Game | France (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 19:49 | eSoccer Game | United States (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
