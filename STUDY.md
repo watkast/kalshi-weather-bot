@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Jan 1, 4:34 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Jan 1, 4:44 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111720 | 5681 | 28 (0%) | 1.1% | -$460.15 (-54%) | Hold to the end: -$460.15 (-54%) |
+| 111730 | 5681 | 28 (0%) | 1.1% | -$460.15 (-54%) | Hold to the end: -$460.15 (-54%) |
 
-*In play right now: 22. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 32. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -421,6 +421,16 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 01-01 11:42 | eSoccer Game | Manchester Utd (NINJA) | ✘ | — | — | In play | — |
+| 01-01 11:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 11:38 | eSoccer Game | Stuttgart (Andres) | ✘ | — | — | In play | — |
+| 01-01 11:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 11:37 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 11:35 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 11:35 | eSoccer Game | Manchester City (Mantis) | ✘ | — | — | In play | — |
+| 01-01 11:35 | Men's ODI Cricket Match | Khan Research Laboratories | ✘ | — | — | In play | — |
+| 01-01 11:34 | eSoccer Game | England (Rachel) | ✘ | — | — | In play | — |
+| 01-01 11:34 | eSoccer Game | RB Leipzig (Leo) | ✘ | — | — | In play | — |
 | 01-01 11:34 | WTA Singles Match | Belinda Bencic | ✘ | — | — | In play | — |
 | 01-01 11:33 | eSoccer Game | Spain (Adri) | ✘ | — | — | In play | — |
 | 01-01 11:33 | Men's T20 Cricket Match | Hobart Hurricanes | ✘ | — | — | In play | — |
@@ -441,16 +451,6 @@
 | 01-01 11:13 | eSoccer Game | Manchester City (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 11:10 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 11:09 | eSoccer Game | England (Rachel) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 11:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 11:06 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 11:05 | eFootball Game | Kansas City (Dexy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 11:00 | Australian Baseball League (ABL) | Adelaide Giants | ✘ | — | — | In play | — |
-| 01-01 11:00 | eBasketball Game | Los Angeles Lakers (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 10:57 | eBasketball Game | Brooklyn Nets (Shaq) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 10:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 10:53 | ITF Men's Singles Match | Sydney Zick | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 01-01 10:52 | eSoccer Game | Spain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 10:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
