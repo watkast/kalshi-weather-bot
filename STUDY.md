@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 31, 7:50 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 31, 8:00 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111368 | 5671 | 28 (0%) | 1.1% | -$458.65 (-54%) | Hold to the end: -$458.65 (-54%) |
+| 111382 | 5671 | 28 (0%) | 1.1% | -$458.65 (-54%) | Hold to the end: -$458.65 (-54%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5671 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 105676 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 105681 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57374 | 71 | 2% | 1% | -88% | -96% | 3 min |
+| eSoccer Game | ✘ | 57378 | 71 | 2% | 1% | -88% | -96% | 3 min |
 | eBasketball Game | ✘ | 5705 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -359,6 +359,7 @@
 | Hong Kong Premier League Game | ✘ | 6 | 0 | 17% | 17% | -100% | -71% | 10 min |
 | Men's Rugby Union Nations Championship Match | ✘ | 5 | 0 | 0% | 0% | -100% | -100% | 52 min |
 | Women's Global Lacrosse Games Game | ✘ | 5 | 0 | 0% | 0% | -100% | -100% | 78 min |
+| WTA Singles Match | ✘ | 5 | 0 | 20% | 20% | -100% | -65% | 6 min |
 | Club Friendlies | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 17 min |
 | State Cup Game | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 137 min |
 | Scottish Cup Game | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 6 min |
@@ -368,7 +369,6 @@
 | ATP Singles Match | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 4 min |
 | FIFA Intercontinental Cup Game | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 60 min |
 | European North Basketball League Game | ✘ | 4 | 0 | 0% | 0% | -100% | -100% | 49 min |
-| WTA Singles Match | ✘ | 4 | 0 | 25% | 25% | -100% | -57% | 7 min |
 | Men's Test Cricket Match | ✘ | 3 | 0 | 33% | 0% | -100% | -42% | 2766 min |
 | Six Kings Slam Match | ✘ | 3 | 0 | 0% | 0% | -100% | -100% | 28 min |
 | USL Cup Game | ✘ | 2 | 0 | 0% | 0% | -100% | -100% | 2 min |
@@ -420,10 +420,24 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-01 02:45 | eSoccer Game | Chelsea (Nyvex) | ✘ | — | — | In play | — |
-| 01-01 02:45 | eSoccer Game | Manchester City (Arkon) | ✘ | — | — | In play | — |
-| 01-01 02:41 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
-| 01-01 02:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 02:59 | eBasketball Game | New York Knicks (Lonzo) | ✘ | — | — | In play | — |
+| 01-01 02:59 | eSoccer Game | Arsenal (Krocs) | ✘ | — | — | In play | — |
+| 01-01 02:59 | eSoccer Game | Crystal Palace (Nyvex) | ✘ | — | — | In play | — |
+| 01-01 02:59 | eBasketball Game | Brooklyn Nets (Davis) | ✘ | — | — | In play | — |
+| 01-01 02:59 | eFootball Game | Atlanta (Charlie) | ✘ | — | — | In play | — |
+| 01-01 02:56 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 02:55 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
+| 01-01 02:54 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 02:53 | eSoccer Game | Universitario (Kylian) | ✘ | — | — | In play | — |
+| 01-01 02:53 | eSoccer Game | Estudiantes (Frenkie) | ✘ | — | — | In play | — |
+| 01-01 02:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 02:53 | eSoccer Game | OL Lyonnes (Lotta) | ✘ | — | — | In play | — |
+| 01-01 02:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 02:50 | WTA Singles Match | Jodie Burrage | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:45 | eSoccer Game | Chelsea (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:45 | eSoccer Game | Manchester City (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:41 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 02:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 02:38 | eSoccer Game | Paris Saint-Germain (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 02:31 | WTA Singles Match | Oleksandra Oliynykova | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -436,20 +450,6 @@
 | 01-01 02:24 | eSoccer Game | Paris Saint-Germain (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 02:24 | eBasketball Game | Denver Nuggets (Wemby) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
 | 01-01 02:23 | eBasketball Game | New Orleans Pelicans (Kyle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:22 | AHL Game | Texas Stars | ✘ | — | 49¢ | ❌ Lost | -$0.15 |
-| 01-01 02:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:17 | Women's College Basketball Game | Coastal Carolina | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:16 | eSoccer Game | Manchester City (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:15 | eSoccer Game | Universitario (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:13 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:13 | eSoccer Game | São Paulo (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:13 | eSoccer Game | Flamengo (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:12 | eSoccer Game | Paris Saint-Germain (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:08 | eFootball Game | Chicago (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:07 | Women's College Basketball Game | Arkansas | ✔ | 6:30 - 1st · ARK 7 - VAN 12 | — | In play | — |
 
 ## Raw data
 
