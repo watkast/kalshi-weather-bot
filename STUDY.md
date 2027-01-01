@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Jan 1, 10:32 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Jan 1, 10:42 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111863 | 5685 | 28 (0%) | 1.1% | -$460.75 (-54%) | Hold to the end: -$460.75 (-54%) |
+| 111868 | 5685 | 28 (0%) | 1.1% | -$460.75 (-54%) | Hold to the end: -$460.75 (-54%) |
 
-*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5685 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106155 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 106162 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57735 | 71 | 2% | 1% | -89% | -96% | 3 min |
+| eSoccer Game | ✘ | 57742 | 71 | 2% | 1% | -89% | -96% | 3 min |
 | eBasketball Game | ✘ | 5741 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -421,11 +421,16 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-01 17:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 17:30 | eSoccer Game | OL Lyonnes (Alicia) | ✘ | — | — | In play | — |
-| 01-01 17:30 | eSoccer Game | Olympique de Marseille (Quinnie) | ✘ | — | — | In play | — |
-| 01-01 17:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 17:30 | eSoccer Game | Spurs (Thiago) | ✘ | — | — | In play | — |
+| 01-01 17:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 17:37 | Poland PLK Game | Legia Warszawa | ✘ | — | — | In play | — |
+| 01-01 17:36 | eSoccer Game | Freiburg (Kovboj) | ✘ | — | — | In play | — |
+| 01-01 17:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 17:35 | eSoccer Game | Manchester Utd (Ousmane) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 17:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 17:30 | eSoccer Game | OL Lyonnes (Alicia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 17:30 | eSoccer Game | Olympique de Marseille (Quinnie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 17:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 17:30 | eSoccer Game | Spurs (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 17:29 | eBasketball Game | New Orleans Pelicans (Jalen) | ✘ | — | — | In play | — |
 | 01-01 17:26 | eBasketball Game | Dallas Mavericks (Tatum) | ✘ | — | — | In play | — |
 | 01-01 17:22 | eFootball Game | Chicago (Joshua) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -446,11 +451,6 @@
 | 01-01 17:05 | eSoccer Game | Manchester City (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 17:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 17:04 | EFL Championship Game | Tie | ✔ | 90'+12' · POR 1 - BIR 2 | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 17:04 | eSoccer Game | RC Lens (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 17:03 | EFL League One Game | Blackpool | ✔ | 90'+4' · DON 2 - BLP 2 | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 17:03 | EFL League One Game | Doncaster | ✔ | 90'+4' · DON 2 - BLP 2 | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 17:03 | EFL Championship Game | Portsmouth | ✔ | 90'+10' · POR 1 - BIR 2 | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 17:03 | eFootball Game | Cincinnati (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
