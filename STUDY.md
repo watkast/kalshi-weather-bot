@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Jan 1, 10:53 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Jan 1, 11:03 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111875 | 5685 | 28 (0%) | 1.1% | -$460.75 (-54%) | Hold to the end: -$460.75 (-54%) |
+| 111883 | 5685 | 28 (0%) | 1.1% | -$460.75 (-54%) | Hold to the end: -$460.75 (-54%) |
 
-*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5685 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106167 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 106173 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57744 | 71 | 2% | 1% | -89% | -96% | 3 min |
+| eSoccer Game | ✘ | 57750 | 71 | 2% | 1% | -89% | -96% | 3 min |
 | eBasketball Game | ✘ | 5743 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -421,12 +421,20 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-01 17:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 17:51 | eSoccer Game | Hoffenheim (Kovboj) | ✘ | — | — | In play | — |
-| 01-01 17:47 | eSoccer Game | Sunderland (Paolo) | ✘ | — | — | In play | — |
-| 01-01 17:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 17:45 | eSoccer Game | Manchester City (Ousmane) | ✘ | — | — | In play | — |
-| 01-01 17:45 | eSoccer Game | Manchester Utd (Elastico) | ✘ | — | — | In play | — |
+| 01-01 18:02 | eBasketball Game | New Orleans Pelicans (Jalen) | ✘ | — | — | In play | — |
+| 01-01 18:02 | eSoccer Game | Real Madrid (Dzen) | ✘ | — | — | In play | — |
+| 01-01 18:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 18:01 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 18:01 | eSoccer Game | Newcastle Utd (Thiago) | ✘ | — | — | In play | — |
+| 01-01 18:00 | eBasketball Game | Denver Nuggets (Tim) | ✘ | — | — | In play | — |
+| 01-01 17:59 | eSoccer Game | Everton (Paolo) | ✘ | — | — | In play | — |
+| 01-01 17:56 | Turkey BSL Game | Bordo BK | ✘ | — | — | In play | — |
+| 01-01 17:52 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 17:51 | eSoccer Game | Hoffenheim (Kovboj) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 17:47 | eSoccer Game | Sunderland (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 17:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 17:45 | eSoccer Game | Manchester City (Ousmane) | ✘ | — | 7¢ | ❌ Lost | -$0.15 |
+| 01-01 17:45 | eSoccer Game | Manchester Utd (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 17:43 | eFootball Game | Kansas City (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 17:38 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 17:37 | Poland PLK Game | Legia Warszawa | ✘ | — | — | In play | — |
@@ -443,14 +451,6 @@
 | 01-01 17:22 | eFootball Game | Chicago (Joshua) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 17:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 17:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 17:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 17:19 | eSoccer Game | Chelsea (Thiago) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 17:19 | eSoccer Game | Crystal Palace (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 17:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 17:17 | eSoccer Game | Olympique de Marseille (Quinnie) | ✘ | — | 8¢ | ❌ Lost | -$0.15 |
-| 01-01 17:17 | eSoccer Game | RC Lens (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 17:09 | eBasketball Game | New York Knicks (Tatum) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 17:06 | eSoccer Game | Montpellier (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
