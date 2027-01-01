@@ -1,6 +1,6 @@
 # 15-Minute 1¢ Study
 
-*Updated Thu Dec 31, 11:47 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
+*Updated Thu Dec 31, 11:58 PM MT. Paper money: every Kalshi 15-minute up/down market (crypto, currencies, commodities). Each time the UP or DOWN side hits 1¢ we buy 14 contracts (14¢ + 1¢ fee) and track that side's price every ~2 seconds until the window closes.*
 
 [← Back to all bots](README.md) · [Sports 1¢ Study](STUDY.md)
 
@@ -34,9 +34,9 @@
 
 | 1¢ moments caught | Finished | Came back & won | Break-even win rate | Hold-to-close P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 98676 | 98585 | 378 (0%) | 1.07% | -$6,573.90 (-55%) | Hold to the close: -$6,573.90 (-55%) |
+| 98677 | 98585 | 378 (0%) | 1.07% | -$6,573.90 (-55%) | Hold to the close: -$6,573.90 (-55%) |
 
-*In play or awaiting result: 6. Commodity markets can take a few hours to settle.*
+*In play or awaiting result: 7. Commodity markets can take a few hours to settle.*
 
 ## Prediction models
 
@@ -190,6 +190,7 @@
 
 | When (MT) | Market | Side | Time left | Gap | Peak bid | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 12/31 11:56:04 PM | HYPE | UP | 3.9 min | -0.611% | — | In play | — |
 | 12/31 11:44:54 PM | ZEC | DOWN | 6 sec | +0.040% | 0¢ | ❌ Lost | $0.00 |
 | 12/31 11:42:33 PM | BTC | DOWN | 2.5 min | +0.133% | 1¢ | ❌ Lost | -$0.15 |
 | 12/31 11:42:33 PM | ETH | DOWN | 2.5 min | +0.123% | 1¢ | ❌ Lost | -$0.15 |
@@ -219,7 +220,6 @@
 | 12/31 11:08:57 PM | XRP | DOWN | 6.0 min | +0.216% | 1¢ | ❌ Lost | -$0.15 |
 | 12/31 10:59:46 PM | BTC | DOWN | 13 sec | +0.037% | 0¢ | ❌ Lost | $0.00 |
 | 12/31 10:59:46 PM | SOL | UP | 13 sec | -0.042% | 0¢ | ❌ Lost | $0.00 |
-| 12/31 10:59:30 PM | NEAR | DOWN | 29 sec | +0.055% | 0¢ | ❌ Lost | $0.00 |
 
 ## Raw data
 
