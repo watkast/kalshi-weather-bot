@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 31, 8:00 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 31, 8:11 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111382 | 5671 | 28 (0%) | 1.1% | -$458.65 (-54%) | Hold to the end: -$458.65 (-54%) |
+| 111395 | 5671 | 28 (0%) | 1.1% | -$458.65 (-54%) | Hold to the end: -$458.65 (-54%) |
 
-*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5671 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 105681 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 105698 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,15 +92,15 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57378 | 71 | 2% | 1% | -88% | -96% | 3 min |
-| eBasketball Game | ✘ | 5705 | 17 | 6% | 3% | -72% | -88% | 3 min |
+| eSoccer Game | ✘ | 57388 | 71 | 2% | 1% | -88% | -96% | 3 min |
+| eBasketball Game | ✘ | 5707 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| eFootball Game | ✘ | 1956 | 8 | 4% | 2% | -62% | -94% | 2 min |
-| Men's College Basketball Game | partly | 1919 | 6 | 20% | 9% | -71% | -66% | 26 min |
-| Women's College Basketball Game | partly | 1776 | 8 | 15% | 6% | -58% | -74% | 30 min |
+| eFootball Game | ✘ | 1957 | 8 | 4% | 2% | -62% | -94% | 2 min |
+| Men's College Basketball Game | partly | 1920 | 6 | 20% | 9% | -71% | -66% | 26 min |
+| Women's College Basketball Game | partly | 1777 | 8 | 15% | 6% | -58% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
 | College Football Game | partly | 828 | 5 | 11% | 5% | -44% | -80% | 23 min |
@@ -114,7 +114,7 @@
 | AHL Game | ✘ | 453 | 1 | 4% | 2% | -79% | -93% | 7 min |
 | ITF Women's Singles Match | ✘ | 420 | 2 | 14% | 7% | -56% | -76% | 7 min |
 | College Hockey Game | ✘ | 375 | 0 | 1% | 0% | -100% | -99% | 18 min |
-| ITF Men's Singles Match | ✘ | 373 | 0 | 15% | 6% | -100% | -74% | 7 min |
+| ITF Men's Singles Match | ✘ | 375 | 0 | 15% | 6% | -100% | -75% | 7 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | Valorant game winner | ✘ | 339 | 0 | 6% | 5% | -100% | -90% | 26 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
@@ -420,36 +420,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-01 02:59 | eBasketball Game | New York Knicks (Lonzo) | ✘ | — | — | In play | — |
-| 01-01 02:59 | eSoccer Game | Arsenal (Krocs) | ✘ | — | — | In play | — |
-| 01-01 02:59 | eSoccer Game | Crystal Palace (Nyvex) | ✘ | — | — | In play | — |
-| 01-01 02:59 | eBasketball Game | Brooklyn Nets (Davis) | ✘ | — | — | In play | — |
-| 01-01 02:59 | eFootball Game | Atlanta (Charlie) | ✘ | — | — | In play | — |
-| 01-01 02:56 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 02:55 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
-| 01-01 02:54 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 02:53 | eSoccer Game | Universitario (Kylian) | ✘ | — | — | In play | — |
-| 01-01 02:53 | eSoccer Game | Estudiantes (Frenkie) | ✘ | — | — | In play | — |
-| 01-01 02:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 02:53 | eSoccer Game | OL Lyonnes (Lotta) | ✘ | — | — | In play | — |
-| 01-01 02:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 03:10 | eSoccer Game | Manchester City (Krocs) | ✘ | — | — | In play | — |
+| 01-01 03:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 03:09 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
+| 01-01 03:08 | eSoccer Game | 1. FC Köln (Danny) | ✘ | — | — | In play | — |
+| 01-01 03:08 | ITF Men's Singles Match | Sam Ryan Ziegann | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 03:08 | ITF Men's Singles Match | M Rifqi Fitriadi | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 03:07 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 03:07 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 03:07 | eSoccer Game | Leverkusen (Rooney) | ✘ | — | — | In play | — |
+| 01-01 03:07 | eSoccer Game | Paris Saint-Germain (Annie) | ✘ | — | — | In play | — |
+| 01-01 03:06 | Men's College Basketball Game | Utah Tech | ✘ | — | — | In play | — |
+| 01-01 03:05 | eSoccer Game | FSV Mainz 05 (Declan) | ✘ | — | — | In play | — |
+| 01-01 03:03 | Women's College Basketball Game | Utah Valley | ✘ | — | — | In play | — |
+| 01-01 02:59 | eBasketball Game | New York Knicks (Lonzo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:59 | eSoccer Game | Arsenal (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:59 | eSoccer Game | Crystal Palace (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:59 | eBasketball Game | Brooklyn Nets (Davis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:59 | eFootball Game | Atlanta (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:56 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:55 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:53 | eSoccer Game | Universitario (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:53 | eSoccer Game | Estudiantes (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:53 | eSoccer Game | OL Lyonnes (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 02:50 | WTA Singles Match | Jodie Burrage | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 02:45 | eSoccer Game | Chelsea (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 02:45 | eSoccer Game | Manchester City (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 02:41 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:40 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:38 | eSoccer Game | Paris Saint-Germain (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:31 | WTA Singles Match | Oleksandra Oliynykova | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:29 | Women's College Basketball Game | Georgia St. | ✘ | — | — | In play | — |
-| 01-01 02:28 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:27 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:26 | eSoccer Game | Everton (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:24 | eSoccer Game | Paris Saint-Germain (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:24 | eBasketball Game | Denver Nuggets (Wemby) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
-| 01-01 02:23 | eBasketball Game | New Orleans Pelicans (Kyle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
