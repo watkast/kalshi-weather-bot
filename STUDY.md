@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Jan 1, 3:52 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Jan 1, 4:02 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111691 | 5681 | 28 (0%) | 1.1% | -$460.15 (-54%) | Hold to the end: -$460.15 (-54%) |
+| 111697 | 5681 | 28 (0%) | 1.1% | -$460.15 (-54%) | Hold to the end: -$460.15 (-54%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 22. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5681 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 105989 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 105994 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57613 | 71 | 2% | 1% | -88% | -96% | 3 min |
-| eBasketball Game | ✘ | 5729 | 17 | 6% | 3% | -72% | -88% | 3 min |
+| eSoccer Game | ✘ | 57617 | 71 | 2% | 1% | -88% | -96% | 3 min |
+| eBasketball Game | ✘ | 5730 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -421,10 +421,16 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 01-01 11:00 | Australian Baseball League (ABL) | Adelaide Giants | ✘ | — | — | In play | — |
+| 01-01 11:00 | eBasketball Game | Los Angeles Lakers (Barry) | ✘ | — | — | In play | — |
+| 01-01 10:57 | eBasketball Game | Brooklyn Nets (Shaq) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 10:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 10:53 | ITF Men's Singles Match | Sydney Zick | ✘ | — | — | In play | — |
+| 01-01 10:52 | eSoccer Game | Spain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 10:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 01-01 10:51 | eSoccer Game | England (Rachel) | ✘ | — | — | In play | — |
-| 01-01 10:46 | eSoccer Game | Manchester City (NINJA) | ✘ | — | — | In play | — |
-| 01-01 10:45 | eSoccer Game | Chelsea (Mantis) | ✘ | — | — | In play | — |
+| 01-01 10:46 | eSoccer Game | Manchester City (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 10:45 | eSoccer Game | Chelsea (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 10:44 | eFootball Game | New England (Ghost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 10:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 10:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -445,12 +451,6 @@
 | 01-01 10:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 10:28 | eSoccer Game | Paris Saint-Germain (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 10:19 | eFootball Game | New England (Ghost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 10:19 | Japan B League Game | Alvark Tokyo | ✘ | — | 8¢ | ❌ Lost | -$0.15 |
-| 01-01 10:18 | eSoccer Game | Crystal Palace (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 10:18 | eSoccer Game | Manchester City (Mantis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 10:15 | eSoccer Game | FC Bayern (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 10:15 | eSoccer Game | Paris Saint-Germain (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 10:10 | eSoccer Game | Benfica (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
