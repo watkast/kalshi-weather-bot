@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 31, 8:54 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 31, 9:05 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -12,7 +12,7 @@
 |---|---|---|---|---|---|---|
 | ESPN win probability ≥ 5%, hold to the end | 122 finished bets | 1% | -$4.30 | -23% | -3.52¢ | $4.85 / -$9.15 |
 
-*Expect about **1 buys a day**, roughly **$0.20/day** at risk; max loss per buy **15¢**.*
+*Expect about **1 buys a day**, roughly **$0.21/day** at risk; max loss per buy **15¢**.*
 
 <details><summary>Runner-up rules</summary>
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111437 | 5676 | 28 (0%) | 1.1% | -$459.40 (-54%) | Hold to the end: -$459.40 (-54%) |
+| 111449 | 5676 | 28 (0%) | 1.1% | -$459.40 (-54%) | Hold to the end: -$459.40 (-54%) |
 
-*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5676 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 105735 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 105745 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57414 | 71 | 2% | 1% | -88% | -96% | 3 min |
+| eSoccer Game | ✘ | 57422 | 71 | 2% | 1% | -88% | -96% | 3 min |
 | eBasketball Game | ✘ | 5709 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| eFootball Game | ✘ | 1959 | 8 | 4% | 2% | -62% | -94% | 2 min |
+| eFootball Game | ✘ | 1960 | 8 | 4% | 2% | -62% | -94% | 2 min |
 | Men's College Basketball Game | partly | 1922 | 6 | 20% | 9% | -71% | -66% | 26 min |
 | Women's College Basketball Game | partly | 1781 | 8 | 15% | 6% | -58% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
@@ -111,7 +111,7 @@
 | NHL Game | ✔ | 534 | 4 | 13% | 7% | -30% | -77% | 5 min |
 | Women's College Volleyball Match | ✘ | 498 | 2 | 3% | 2% | -63% | -94% | 56 min |
 | NBA Game | partly | 471 | 0 | 20% | 8% | -100% | -65% | 11 min |
-| AHL Game | ✘ | 454 | 1 | 4% | 2% | -79% | -93% | 7 min |
+| AHL Game | ✘ | 455 | 1 | 4% | 2% | -79% | -93% | 7 min |
 | ITF Women's Singles Match | ✘ | 420 | 2 | 14% | 7% | -56% | -76% | 7 min |
 | ITF Men's Singles Match | ✘ | 376 | 0 | 15% | 6% | -100% | -75% | 7 min |
 | College Hockey Game | ✘ | 375 | 0 | 1% | 0% | -100% | -99% | 18 min |
@@ -420,16 +420,28 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-01 03:52 | eSoccer Game | England (Trinity) | ✘ | — | — | In play | — |
+| 01-01 04:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 04:04 | eSoccer Game | 1. FC Köln (Frenkie) | ✘ | — | — | In play | — |
+| 01-01 04:04 | eSoccer Game | Dortmund (Rooney) | ✘ | — | — | In play | — |
+| 01-01 04:02 | eSoccer Game | FC Augsburg (Declan) | ✘ | — | — | In play | — |
+| 01-01 04:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 04:01 | eSoccer Game | Portugal (Annie) | ✘ | — | — | In play | — |
+| 01-01 03:58 | WTA Singles Match | Anastasiia Sobolieva | ✘ | — | — | In play | — |
+| 01-01 03:58 | eFootball Game | Tampa Bay (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 03:58 | Men's College Basketball Game | California Baptist | ✘ | — | — | In play | — |
+| 01-01 03:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 03:55 | College Football Game | Baylor | ✔ | 1:01 - 4th · BAY 28 - MIZ 31 | — | In play | — |
+| 01-01 03:54 | eSoccer Game | Everton (Arkon) | ✘ | — | — | In play | — |
+| 01-01 03:52 | eSoccer Game | England (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 03:52 | WTA Singles Match | Storm Hunter | ✘ | — | — | In play | — |
-| 01-01 03:51 | eSoccer Game | France (Gigi) | ✘ | — | — | In play | — |
-| 01-01 03:51 | eSoccer Game | Leverkusen (Rooney) | ✘ | — | — | In play | — |
-| 01-01 03:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 03:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 03:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 03:49 | eSoccer Game | FC Augsburg (Kylian) | ✘ | — | — | In play | — |
-| 01-01 03:49 | eSoccer Game | Spain (Lotta) | ✘ | — | — | In play | — |
-| 01-01 03:48 | AHL Game | Ontario Reign | ✘ | — | — | In play | — |
+| 01-01 03:51 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 03:51 | eSoccer Game | Leverkusen (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 03:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 03:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 03:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 03:49 | eSoccer Game | FC Augsburg (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 03:49 | eSoccer Game | Spain (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 03:48 | AHL Game | Ontario Reign | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 03:43 | Men's College Basketball Game | Southern Indiana | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 03:41 | eFootball Game | Atlanta (Charlie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 03:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -438,18 +450,6 @@
 | 01-01 03:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 03:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 03:36 | eSoccer Game | England (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 03:36 | eSoccer Game | Dortmund (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 03:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 03:34 | eSoccer Game | FSV Mainz 05 (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 03:33 | NBA Game | Miami | ✔ | 12.6 - 4th · MIA 109 - OKC 114 | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 03:32 | eSoccer Game | Portugal (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 03:28 | WTA Singles Match | Polina Kudermetova | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 03:27 | eSoccer Game | Chelsea (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 03:27 | eSoccer Game | Crystal Palace (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 03:26 | eBasketball Game | New York Knicks (Kyle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 03:26 | ITF Men's Singles Match | Sasikumar Mukund | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 03:22 | eSoccer Game | 1. FC Köln (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 03:22 | eSoccer Game | FC Augsburg (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
