@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Jan 1, 12:54 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Jan 1, 1:04 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111546 | 5681 | 28 (0%) | 1.1% | -$460.15 (-54%) | Hold to the end: -$460.15 (-54%) |
+| 111553 | 5681 | 28 (0%) | 1.1% | -$460.15 (-54%) | Hold to the end: -$460.15 (-54%) |
 
-*In play right now: 22. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5681 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 105843 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 105849 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57499 | 71 | 2% | 1% | -88% | -96% | 3 min |
+| eSoccer Game | ✘ | 57503 | 71 | 2% | 1% | -88% | -96% | 3 min |
 | eBasketball Game | ✘ | 5717 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -275,12 +275,12 @@
 | Croatia Premijer Liga Game | ✘ | 47 | 0 | 2% | 0% | -100% | -96% | 8 min |
 | Call of Duty Games | ✘ | 46 | 0 | 0% | 0% | -100% | -100% | 35 min |
 | Latvian Virsliga Game | ✘ | 45 | 0 | 16% | 7% | -100% | -73% | 22 min |
+| Australia A League Women Game | ✘ | 42 | 1 | 10% | 5% | +122% | -83% | 6 min |
 | Slovenia 1. SKL Game | ✘ | 41 | 0 | 5% | 5% | -100% | -92% | 15 min |
 | Canadian Premier League | ✘ | 40 | 1 | 15% | 12% | +133% | -74% | 17 min |
 | Faroe Islands Premier League Game | ✘ | 40 | 0 | 2% | 0% | -100% | -96% | 31 min |
 | Men's Iceland Basketball Premier League Game | ✘ | 40 | 1 | 15% | 8% | +133% | -74% | 9 min |
 | Israel Super League Game | ✘ | 40 | 0 | 10% | 10% | -100% | -83% | 5 min |
-| Australia A League Women Game | ✘ | 40 | 1 | 10% | 5% | +133% | -83% | 6 min |
 | China CBA (W) Game | ✘ | 40 | 0 | 10% | 2% | -100% | -83% | 16 min |
 | Turkey TBL Game | ✘ | 40 | 0 | 10% | 5% | -100% | -83% | 12 min |
 | Poland PLK Game | ✘ | 39 | 0 | 13% | 3% | -100% | -78% | 14 min |
@@ -421,14 +421,21 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-01 07:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 07:52 | Australia A League Women Game | Tie | ✘ | — | — | In play | — |
-| 01-01 07:52 | eSoccer Game | RC Lens (Adri) | ✘ | — | — | In play | — |
+| 01-01 08:02 | eBasketball Game | Golden State Warriors (Barry) | ✘ | — | — | In play | — |
+| 01-01 07:58 | eSoccer Game | Rennes (Mantis) | ✘ | — | — | In play | — |
+| 01-01 07:58 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 07:57 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 07:56 | eSoccer Game | RCD Mallorca (Leo) | ✘ | — | — | In play | — |
+| 01-01 07:56 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 07:55 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | — | In play | — |
+| 01-01 07:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 07:52 | Australia A League Women Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 07:52 | eSoccer Game | RC Lens (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 07:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 01-01 07:51 | eSoccer Game | Sevilla FC (Nazario) | ✘ | — | — | In play | — |
-| 01-01 07:46 | Australia A League Women Game | Newcastle United Jets Women | ✘ | — | — | In play | — |
-| 01-01 07:46 | eSoccer Game | AS Monaco (NINJA) | ✘ | — | — | In play | — |
-| 01-01 07:46 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 07:46 | Australia A League Women Game | Newcastle United Jets Women | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 07:46 | eSoccer Game | AS Monaco (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 07:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 05:53 | Australian A League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 05:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 05:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -444,13 +451,6 @@
 | 01-01 05:40 | eSoccer Game | Athletic Club (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 05:37 | eBasketball Game | New Orleans Pelicans (Donovan) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
 | 01-01 05:34 | eSoccer Game | Nottingham Forest (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 05:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 05:30 | eSoccer Game | France (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 05:30 | eSoccer Game | England (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 05:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 05:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 05:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 05:27 | eSoccer Game | Real Sociedad (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
