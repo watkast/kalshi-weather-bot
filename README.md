@@ -1,6 +1,6 @@
 # Kalshi Paper Bots — Results
 
-*Updated Fri Jan 1, 10:36 AM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
+*Updated Fri Jan 1, 4:54 PM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
 
 ### → [1¢ Study dashboard](STUDY.md) — every 1¢ moment across all sports, tracked to the final whistle
 
@@ -20,8 +20,8 @@
 
 | Bot | Bets | Settled | Win rate | Paper P&L | Return | Open | Verdict |
 |---|---|---|---|---|---|---|---|
-| **Temperature** | 1586 | 1550 | 36% | -$673.28 | -10.8% | 36 | Losing |
-| **Rain** | 457 | 447 | 29% | -$176.65 | -12.0% | 10 | Losing |
+| **Temperature** | 1589 | 1559 | 36% | -$684.92 | -10.9% | 30 | Losing |
+| **Rain** | 460 | 447 | 29% | -$176.65 | -12.0% | 13 | Losing |
 | **Longshot fade** | 953 | 951 | 93% | -$167.12 | -1.9% | 2 | Break-even |
 
 *Return = profit ÷ money risked on settled bets. Verdicts need at least 20 settled bets.*
@@ -44,6 +44,9 @@
 
 | Day | Market | Bet | Paid | Bot's odds | Outcome | P&L |
 |---|---|---|---|---|---|---|
+| 2027-01-02 | DEN 56-57 | YES | 5¢ | 23% | Open | — |
+| 2027-01-02 | DEN 60-61 | NO | 60¢ | 81% | Open | — |
+| 2027-01-02 | DEN 62-63 | NO | 75¢ | 91% | Open | — |
 | 2027-01-02 | PHIL 43-44 | NO | 50¢ | 74% | Open | — |
 | 2027-01-02 | PHIL 45-46 | YES | 14¢ | 23% | Open | — |
 | 2027-01-02 | LAX 62-63 | NO | 41¢ | 77% | Open | — |
@@ -51,14 +54,14 @@
 | 2027-01-02 | DEN 58-59 | NO | 66¢ | 77% | Open | — |
 | 2027-01-02 | AUS 77-78 | NO | 57¢ | 77% | Open | — |
 | 2027-01-02 | MIA 72-73 | YES | 10¢ | 26% | Open | — |
-| 2027-01-02 | MIA 74-75 | NO | 16¢ | 77% | Open | — |
-| 2027-01-02 | CHI 40-41 | NO | 41¢ | 74% | Open | — |
-| 2027-01-02 | NY 42-43 | NO | 39¢ | 74% | Open | — |
 
 ## Latest rain bets
 
 | Day | Market | Bet | Paid | Bot's odds | Outcome | P&L |
 |---|---|---|---|---|---|---|
+| 2027-01-02 | PHIL | NO | 11¢ | 22% | Open | — |
+| 2027-01-02 | EWR | YES | 44¢ | 72% | Open | — |
+| 2027-01-02 | DC | YES | 37¢ | 51% | Open | — |
 | 2027-01-02 | SFO | YES | 80¢ | 98% | Open | — |
 | 2027-01-02 | SEA | NO | 37¢ | 74% | Open | — |
 | 2027-01-02 | PVD | YES | 8¢ | 33% | Open | — |
@@ -66,9 +69,6 @@
 | 2027-01-02 | LV | YES | 59¢ | 72% | Open | — |
 | 2027-01-02 | LAX | YES | 36¢ | 80% | Open | — |
 | 2027-01-02 | DEN | YES | 11¢ | 26% | Open | — |
-| 2027-01-01 | SFO | NO | 24¢ | 56% | Open | — |
-| 2027-01-01 | LEX | YES | 15¢ | 44% | Open | — |
-| 2027-01-01 | HOU | NO | 79¢ | 93% | Open | — |
 
 ## The bots
 
