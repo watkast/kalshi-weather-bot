@@ -1,13 +1,13 @@
 # Momentum Bot
 
-*Updated Fri Jan 01 06:20 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
+*Updated Fri Jan 01 06:30 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price jumps 20¢ or more within 30 seconds, buy 10 contracts and sell at +5¢ or more. No stop-loss; anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
 | Version | Trades | Sold early | Held to close (won) | Open | P&L | Return |
 |---|---|---|---|---|---|---|
-| **20¢+ jump, sell +5¢** | 74900 | 65315 | 9585 (299) | 0 | $1325.73 | +0.3% |
-| **20¢+ jump, ride past +5¢** | 44684 | 24205 | 20479 (9224) | 2 | $-14599.81 | -5.1% |
+| **20¢+ jump, sell +5¢** | 74901 | 65315 | 9586 (299) | 0 | $1319.95 | +0.3% |
+| **20¢+ jump, ride past +5¢** | 44687 | 24208 | 20479 (9224) | 0 | $-14597.68 | -5.1% |
 | **R5 (retired)** | 732 | 617 | 115 (7) | 0 | $-139.59 | -3.1% |
 | **R10 (retired)** | 624 | 546 | 78 (4) | 0 | $20.16 | +0.5% |
 | **R10R (retired)** | 339 | 214 | 125 (45) | 0 | $-26.54 | -1.3% |
@@ -18,9 +18,11 @@
 
 | Time (UTC) | Version | Coin | Side | Jump | Paid | Sold / result | P&L |
 |---|---|---|---|---|---|---|---|
-| 01-01 06:19 | J20R | DOGE | UP | 20¢ | 0.82 | open |  |
+| 01-01 06:23 | J20R | XRP | UP | 22¢ | 0.84 | 0.94 | 0.81 |
+| 01-01 06:21 | J20 | XRP | DOWN | 29¢ | 0.56 | yes | -5.78 |
+| 01-01 06:19 | J20R | DOGE | UP | 20¢ | 0.82 | 0.88 | 0.41 |
 | 01-01 06:19 | J20 | DOGE | UP | 20¢ | 0.82 | 0.87 | 0.31 |
-| 01-01 06:16 | J20R | XRP | UP | 20¢ | 0.71 | open |  |
+| 01-01 06:16 | J20R | XRP | UP | 20¢ | 0.71 | 0.83 | 0.91 |
 | 01-01 06:16 | J20 | XRP | UP | 20¢ | 0.71 | 0.77 | 0.28 |
 | 01-01 06:14 | J20 | HYPE | DOWN | 59¢ | 0.87 | no | 1.23 |
 | 01-01 06:09 | J20R | HYPE | DOWN | 31¢ | 0.70 | 0.76 | 0.32 |
@@ -56,5 +58,3 @@
 | 01-01 05:42 | J20 | NEAR | UP | 71¢ | 0.82 | 0.91 | 0.70 |
 | 01-01 05:42 | J20 | SOL | UP | 57¢ | 0.85 | 0.92 | 0.52 |
 | 01-01 05:42 | J20 | DOGE | UP | 20¢ | 0.63 | 0.78 | 1.20 |
-| 01-01 05:41 | J20 | DOGE | UP | 20¢ | 0.69 | 0.86 | 1.46 |
-| 01-01 05:41 | J20 | DOGE | UP | 20¢ | 0.79 | 0.86 | 0.49 |
