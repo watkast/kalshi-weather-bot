@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 31, 7:28 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 31, 7:39 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -12,7 +12,7 @@
 |---|---|---|---|---|---|---|
 | ESPN win probability ≥ 5%, hold to the end | 122 finished bets | 1% | -$4.30 | -23% | -3.52¢ | $4.85 / -$9.15 |
 
-*Expect about **1 buys a day**, roughly **$0.21/day** at risk; max loss per buy **15¢**.*
+*Expect about **1 buys a day**, roughly **$0.20/day** at risk; max loss per buy **15¢**.*
 
 <details><summary>Runner-up rules</summary>
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111360 | 5671 | 28 (0%) | 1.1% | -$458.65 (-54%) | Hold to the end: -$458.65 (-54%) |
+| 111363 | 5671 | 28 (0%) | 1.1% | -$458.65 (-54%) | Hold to the end: -$458.65 (-54%) |
 
-*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5671 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 105663 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 105669 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57366 | 71 | 2% | 1% | -88% | -96% | 3 min |
-| eBasketball Game | ✘ | 5703 | 17 | 6% | 3% | -72% | -88% | 3 min |
+| eSoccer Game | ✘ | 57370 | 71 | 2% | 1% | -88% | -96% | 3 min |
+| eBasketball Game | ✘ | 5705 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -420,14 +420,17 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-01 02:28 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
-| 01-01 02:27 | eSoccer Game | Montpellier (Trinity) | ✘ | — | — | In play | — |
+| 01-01 02:38 | eSoccer Game | Paris Saint-Germain (Annie) | ✘ | — | — | In play | — |
+| 01-01 02:31 | WTA Singles Match | Oleksandra Oliynykova | ✘ | — | — | In play | — |
+| 01-01 02:29 | Women's College Basketball Game | Georgia St. | ✘ | — | — | In play | — |
+| 01-01 02:28 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:27 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 02:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 01-01 02:26 | eSoccer Game | Everton (Arkon) | ✘ | — | — | In play | — |
-| 01-01 02:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 02:24 | eSoccer Game | Paris Saint-Germain (Annie) | ✘ | — | — | In play | — |
-| 01-01 02:24 | eBasketball Game | Denver Nuggets (Wemby) | ✘ | — | — | In play | — |
-| 01-01 02:23 | eBasketball Game | New Orleans Pelicans (Kyle) | ✘ | — | — | In play | — |
+| 01-01 02:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:24 | eSoccer Game | Paris Saint-Germain (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 02:24 | eBasketball Game | Denver Nuggets (Wemby) | ✘ | — | 1¢ | ❌ Lost | -$0.15 |
+| 01-01 02:23 | eBasketball Game | New Orleans Pelicans (Kyle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 02:22 | AHL Game | Texas Stars | ✘ | — | — | In play | — |
 | 01-01 02:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 02:17 | Women's College Basketball Game | Coastal Carolina | ✘ | — | — | In play | — |
@@ -447,9 +450,6 @@
 | 01-01 02:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 02:03 | eSoccer Game | Everton (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 02:02 | Women's College Basketball Game | UC Riverside | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:00 | eBasketball Game | New Orleans Pelicans (Cade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 02:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 01:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
