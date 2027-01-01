@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 31, 5:52 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 31, 6:03 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111276 | 5666 | 28 (0%) | 1.1% | -$457.90 (-54%) | Hold to the end: -$457.90 (-54%) |
+| 111285 | 5666 | 28 (0%) | 1.1% | -$457.90 (-54%) | Hold to the end: -$457.90 (-54%) |
 
-*In play right now: 31. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5666 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 105579 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 105589 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,14 +92,14 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57308 | 71 | 2% | 1% | -88% | -96% | 3 min |
+| eSoccer Game | ✘ | 57316 | 71 | 2% | 1% | -88% | -96% | 3 min |
 | eBasketball Game | ✘ | 5697 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| eFootball Game | ✘ | 1952 | 8 | 4% | 2% | -62% | -94% | 2 min |
-| Men's College Basketball Game | partly | 1914 | 6 | 20% | 9% | -71% | -66% | 26 min |
+| eFootball Game | ✘ | 1953 | 8 | 4% | 2% | -62% | -94% | 2 min |
+| Men's College Basketball Game | partly | 1915 | 6 | 20% | 9% | -71% | -66% | 26 min |
 | Women's College Basketball Game | partly | 1767 | 8 | 15% | 6% | -58% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
 | TT Elite Series Match | ✘ | 1304 | 0 | 1% | 1% | -100% | -98% | 5 min |
@@ -419,17 +419,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-01 00:51 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | — | In play | — |
-| 01-01 00:51 | eSoccer Game | Montpellier (Trinity) | ✘ | — | — | In play | — |
+| 01-01 01:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 01:03 | Women's College Basketball Game | Syracuse | ✘ | — | — | In play | — |
+| 01-01 01:02 | eSoccer Game | Universitario (Kylian) | ✘ | — | — | In play | — |
+| 01-01 01:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 01:02 | eSoccer Game | OL Lyonnes (Lotta) | ✘ | — | — | In play | — |
+| 01-01 01:00 | eBasketball Game | New York Knicks (Wemby) | ✘ | — | — | In play | — |
+| 01-01 00:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 00:55 | eSoccer Game | CA Osasuna (Nyvex) | ✘ | — | — | In play | — |
+| 01-01 00:54 | Women's College Basketball Game | Tennessee St. | ✘ | — | — | In play | — |
+| 01-01 00:51 | eSoccer Game | Olympique de Marseille (Gigi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 00:51 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 00:51 | Men's College Basketball Game | Kennesaw St. | ✘ | — | — | In play | — |
-| 01-01 00:51 | eFootball Game | Dallas (Charlie) | ✘ | — | — | In play | — |
-| 01-01 00:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 00:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 00:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 00:49 | eSoccer Game | São Paulo (Frenkie) | ✘ | — | — | In play | — |
-| 01-01 00:49 | eSoccer Game | OL Lyonnes (Lotta) | ✘ | — | — | In play | — |
+| 01-01 00:51 | eFootball Game | Dallas (Charlie) | ✘ | — | 8¢ | ❌ Lost | -$0.15 |
+| 01-01 00:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 00:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 00:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 00:49 | eSoccer Game | São Paulo (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 00:49 | eSoccer Game | OL Lyonnes (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 00:48 | NBA Game | Sacramento | ✔ | 1:05 - 3rd · BKN 95 - SAC 74 | — | In play | — |
-| 01-01 00:48 | eSoccer Game | Flamengo (Declan) | ✘ | — | — | In play | — |
+| 01-01 00:48 | eSoccer Game | Flamengo (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 00:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 00:40 | eSoccer Game | FC Barcelona (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 00:39 | eBasketball Game | New York Knicks (Davis) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -440,15 +449,6 @@
 | 01-01 00:35 | eSoccer Game | Montpellier (Trinity) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 00:35 | eSoccer Game | OL Lyonnes (Lotta) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 00:35 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 00:35 | eSoccer Game | Estudiantes (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 00:34 | eSoccer Game | Botafogo (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 00:33 | Men's College Basketball Game | UC Riverside | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
-| 01-01 00:32 | eFootball Game | San Francisco (Marlon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 00:28 | Men's College Basketball Game | Cornell | ✘ | — | — | In play | — |
-| 01-01 00:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 00:27 | eSoccer Game | RC Celta (Nyvex) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 00:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 00:22 | Men's College Basketball Game | Northern Colorado | ✘ | — | — | In play | — |
 
 ## Raw data
 
