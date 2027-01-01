@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Jan 1, 10:10 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Jan 1, 10:21 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111847 | 5685 | 28 (0%) | 1.1% | -$460.75 (-54%) | Hold to the end: -$460.75 (-54%) |
+| 111855 | 5685 | 28 (0%) | 1.1% | -$460.75 (-54%) | Hold to the end: -$460.75 (-54%) |
 
-*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5685 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106136 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 106146 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57719 | 71 | 2% | 1% | -89% | -96% | 3 min |
-| eBasketball Game | ✘ | 5739 | 17 | 6% | 3% | -72% | -88% | 3 min |
+| eSoccer Game | ✘ | 57727 | 71 | 2% | 1% | -89% | -96% | 3 min |
+| eBasketball Game | ✘ | 5741 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -421,36 +421,36 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-01 17:09 | eBasketball Game | New York Knicks (Tatum) | ✘ | — | — | In play | — |
-| 01-01 17:06 | eSoccer Game | Montpellier (July) | ✘ | — | — | In play | — |
-| 01-01 17:06 | eSoccer Game | Nantes (Lucy) | ✘ | — | — | In play | — |
-| 01-01 17:05 | eBasketball Game | Golden State Warriors (Dirk) | ✘ | — | — | In play | — |
-| 01-01 17:05 | eSoccer Game | Sunderland (Rendeto) | ✘ | — | — | In play | — |
+| 01-01 17:20 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 17:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 17:19 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 17:19 | eSoccer Game | Chelsea (Thiago) | ✘ | — | — | In play | — |
+| 01-01 17:19 | eSoccer Game | Crystal Palace (Paolo) | ✘ | — | — | In play | — |
+| 01-01 17:18 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 17:17 | eSoccer Game | Olympique de Marseille (Quinnie) | ✘ | — | — | In play | — |
+| 01-01 17:17 | eSoccer Game | RC Lens (Nicol) | ✘ | — | — | In play | — |
+| 01-01 17:09 | eBasketball Game | New York Knicks (Tatum) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 17:06 | eSoccer Game | Montpellier (July) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 17:06 | eSoccer Game | Nantes (Lucy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 17:05 | eBasketball Game | Golden State Warriors (Dirk) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 17:05 | eSoccer Game | Sunderland (Rendeto) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 17:05 | Women's College Basketball Game | Purdue | ✔ | 9:22 - 1st · MICH 2 - PUR 0 | — | In play | — |
-| 01-01 17:05 | eSoccer Game | Manchester City (Elastico) | ✘ | — | — | In play | — |
-| 01-01 17:05 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 17:05 | eSoccer Game | Manchester City (Elastico) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 17:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 17:04 | EFL Championship Game | Tie | ✔ | 90'+12' · POR 1 - BIR 2 | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 17:04 | eSoccer Game | RC Lens (Nicol) | ✘ | — | — | In play | — |
+| 01-01 17:04 | eSoccer Game | RC Lens (Nicol) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 17:03 | EFL League One Game | Blackpool | ✔ | 90'+4' · DON 2 - BLP 2 | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 17:03 | EFL League One Game | Doncaster | ✔ | 90'+4' · DON 2 - BLP 2 | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 17:03 | EFL Championship Game | Portsmouth | ✔ | 90'+10' · POR 1 - BIR 2 | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 17:03 | eFootball Game | Cincinnati (Knox) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 17:03 | eSoccer Game | Crystal Palace (Paolo) | ✘ | — | — | In play | — |
-| 01-01 17:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 17:03 | eSoccer Game | Crystal Palace (Paolo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 17:03 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 17:03 | England Super League Basketball Game | Liverpool | ✘ | — | — | In play | — |
 | 01-01 13:31 | eSoccer Game | Nottingham Forest (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 13:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 13:29 | eSoccer Game | Werder Bremen (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 13:27 | eSoccer Game | Argentina (Moana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 13:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 13:26 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 13:26 | eSoccer Game | FC Bayern (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 13:25 | Chinese Basketball Association Game  | Sichuan Blue Whales | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 13:25 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 13:24 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 13:18 | Chinese Basketball Association Game  | Shanghai Sharks | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 13:18 | eBasketball Game | Dallas Mavericks (Melo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 13:15 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
