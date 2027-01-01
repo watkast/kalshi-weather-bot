@@ -1,6 +1,6 @@
 # Kalshi Paper Bots — Results
 
-*Updated Thu Dec 31, 4:46 PM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
+*Updated Fri Jan 1, 12:11 AM MT. Paper money only — no real trades. Study pages refresh about every 10 minutes; this page every few hours.*
 
 ### → [1¢ Study dashboard](STUDY.md) — every 1¢ moment across all sports, tracked to the final whistle
 
@@ -20,8 +20,8 @@
 
 | Bot | Bets | Settled | Win rate | Paper P&L | Return | Open | Verdict |
 |---|---|---|---|---|---|---|---|
-| **Temperature** | 1575 | 1541 | 36% | -$662.63 | -10.7% | 34 | Losing |
-| **Rain** | 449 | 445 | 29% | -$167.10 | -11.4% | 4 | Losing |
+| **Temperature** | 1575 | 1542 | 36% | -$666.80 | -10.7% | 33 | Losing |
+| **Rain** | 450 | 445 | 29% | -$167.10 | -11.4% | 5 | Losing |
 | **Longshot fade** | 953 | 951 | 93% | -$167.12 | -1.9% | 2 | Break-even |
 
 *Return = profit ÷ money risked on settled bets. Verdicts need at least 20 settled bets.*
@@ -59,6 +59,7 @@
 
 | Day | Market | Bet | Paid | Bot's odds | Outcome | P&L |
 |---|---|---|---|---|---|---|
+| 2027-01-01 | SFO | NO | 24¢ | 56% | Open | — |
 | 2027-01-01 | LEX | YES | 15¢ | 44% | Open | — |
 | 2027-01-01 | HOU | NO | 79¢ | 93% | Open | — |
 | 2026-12-31 | LV | YES | 52¢ | 84% | Open | — |
@@ -68,7 +69,6 @@
 | 2026-12-30 | NYC | NO | 11¢ | 24% | YES | -$1.17 |
 | 2026-12-30 | MIA | NO | 28¢ | 70% | YES | -$2.95 |
 | 2026-12-30 | EWR | NO | 8¢ | 23% | YES | -$0.86 |
-| 2026-12-30 | DC | YES | 21¢ | 56% | NO | -$2.22 |
 
 ## The bots
 
