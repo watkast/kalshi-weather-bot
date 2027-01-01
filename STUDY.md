@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Thu Dec 31, 9:58 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Thu Dec 31, 10:09 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,7 +30,7 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 111493 | 5681 | 28 (0%) | 1.1% | -$460.15 (-54%) | Hold to the end: -$460.15 (-54%) |
+| 111500 | 5681 | 28 (0%) | 1.1% | -$460.15 (-54%) | Hold to the end: -$460.15 (-54%) |
 
 *In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5681 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 105792 | 5% | 3% | 2% | 1% | 0% | 0% |
+| Unverified | 105799 | 5% | 3% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57458 | 71 | 2% | 1% | -88% | -96% | 3 min |
-| eBasketball Game | ✘ | 5712 | 17 | 6% | 3% | -72% | -88% | 3 min |
+| eSoccer Game | ✘ | 57463 | 71 | 2% | 1% | -88% | -96% | 3 min |
+| eBasketball Game | ✘ | 5713 | 17 | 6% | 3% | -72% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| eFootball Game | ✘ | 1962 | 8 | 4% | 2% | -62% | -94% | 2 min |
+| eFootball Game | ✘ | 1963 | 8 | 4% | 2% | -62% | -94% | 2 min |
 | Men's College Basketball Game | partly | 1924 | 6 | 20% | 9% | -71% | -66% | 26 min |
 | Women's College Basketball Game | partly | 1782 | 8 | 15% | 6% | -58% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
@@ -421,12 +421,19 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 01-01 05:03 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 05:03 | eSoccer Game | Nottingham Forest (Krocs) | ✘ | — | — | In play | — |
+| 01-01 05:02 | eSoccer Game | RB Leipzig (Danny) | ✘ | — | — | In play | — |
+| 01-01 05:02 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-01 04:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 04:59 | eSoccer Game | Freiburg (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 04:59 | eSoccer Game | Portugal (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 04:57 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 01-01 04:56 | eSoccer Game | England (Trinity) | ✘ | — | — | In play | — |
-| 01-01 04:55 | eFootball Game | Baltimore (Marlon) | ✘ | — | — | In play | — |
-| 01-01 04:50 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-01 04:49 | eBasketball Game | New Orleans Pelicans (Wemby) | ✘ | — | — | In play | — |
-| 01-01 04:49 | eSoccer Game | Liverpool (Arkon) | ✘ | — | — | In play | — |
+| 01-01 04:55 | eFootball Game | Baltimore (Marlon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 04:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 04:49 | eBasketball Game | New Orleans Pelicans (Wemby) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-01 04:49 | eSoccer Game | Liverpool (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 04:47 | eSoccer Game | Stuttgart (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 04:46 | eSoccer Game | RB Leipzig (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 04:46 | eSoccer Game | Freiburg (Rooney) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -444,13 +451,6 @@
 | 01-01 04:33 | eSoccer Game | Frankfurt (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 04:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-01 04:30 | eSoccer Game | Freiburg (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 04:30 | eSoccer Game | Stuttgart (Kylian) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 01-01 04:27 | NBA Game | New York | ✔ | 5:50 - 4th · NY 94 - PHX 111 | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 04:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 04:21 | eSoccer Game | Newcastle Utd (Krocs) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 01-01 04:21 | United Cup Tennis Match | Aleksandr Shevchenko | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
-| 01-01 04:19 | eBasketball Game | Brooklyn Nets (Wemby) | ✘ | — | 95¢ | ❌ Lost | -$0.15 |
-| 01-01 04:19 | WTA Singles Match | Tahlia Kokkinis | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
