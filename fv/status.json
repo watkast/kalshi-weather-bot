@@ -1,5 +1,5 @@
 {
- "saved_at": "2027-01-02T10:58:27+00:00",
+ "saved_at": "2027-01-02T11:09:02+00:00",
  "assets": [
   "ADA",
   "BCH",
@@ -20,7 +20,7 @@
  "trades_v3": 422,
  "trades_v4": 579,
  "trades_v5": 286,
- "trades_v6": 533,
+ "trades_v6": 534,
  "trades_v7": 90,
  "trades_v8": 2433,
  "trades_v9": 375,
@@ -77,17 +77,17 @@
   ]
  },
  "open": 0,
- "results_known": 63504,
+ "results_known": 63515,
  "sigma_pct": {
-  "ZEC": 0.1467,
-  "XRP": 0.0504,
-  "SOL": 0.0528,
-  "NEAR": 0.1117,
-  "HYPE": 0.072,
-  "ETH": 0.0512,
-  "DOGE": 0.0689,
-  "BTC": 0.0459,
-  "BNB": 0.0519
+  "ZEC": 0.167,
+  "XRP": 0.0454,
+  "SOL": 0.0469,
+  "NEAR": 0.1272,
+  "HYPE": 0.0692,
+  "ETH": 0.0493,
+  "DOGE": 0.0713,
+  "BTC": 0.0462,
+  "BNB": 0.0495
  },
  "errors": []
 }
