@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Jan 1, 7:20 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Jan 1, 7:31 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 112248 | 5698 | 28 (0%) | 1.1% | -$462.70 (-54%) | Hold to the end: -$462.70 (-54%) |
+| 112256 | 5698 | 28 (0%) | 1.1% | -$462.70 (-54%) | Hold to the end: -$462.70 (-54%) |
 
-*In play right now: 29. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5698 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106521 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106531 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 58010 | 73 | 2% | 1% | -88% | -96% | 3 min |
+| eSoccer Game | ✘ | 58020 | 73 | 2% | 1% | -88% | -96% | 3 min |
 | eBasketball Game | ✘ | 5771 | 18 | 6% | 3% | -71% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -421,18 +421,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 01-02 02:30 | ATP Singles Match | Geoffrey Blancaneaux | ✘ | — | — | In play | — |
+| 01-02 02:30 | eBasketball Game | Dallas Mavericks (IceKimi) | ✘ | — | — | In play | — |
+| 01-02 02:30 | College Hockey Game | Bowling Green | ✘ | — | — | In play | — |
+| 01-02 02:30 | eFootball Game | Pittsburgh (Cooper) | ✘ | — | — | In play | — |
+| 01-02 02:26 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 02:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 02:25 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | — | In play | — |
+| 01-02 02:24 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | — | In play | — |
 | 01-02 02:20 | College Hockey Game | Alaska Anchorage | ✘ | — | — | In play | — |
 | 01-02 02:18 | College Hockey Game | Brown | ✘ | — | — | In play | — |
-| 01-02 02:17 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 02:16 | eSoccer Game | Crystal Palace (Arkon) | ✘ | — | — | In play | — |
-| 01-02 02:14 | eSoccer Game | Montpellier (Mei) | ✘ | — | — | In play | — |
-| 01-02 02:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 02:14 | eSoccer Game | Universitario (Declan) | ✘ | — | — | In play | — |
-| 01-02 02:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 02:13 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 02:12 | eSoccer Game | Botafogo (Frenkie) | ✘ | — | — | In play | — |
-| 01-02 02:12 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 02:12 | eSoccer Game | Paris Saint-Germain (Olive) | ✘ | — | — | In play | — |
+| 01-02 02:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 02:16 | eSoccer Game | Crystal Palace (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 02:14 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 02:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 02:14 | eSoccer Game | Universitario (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 02:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 02:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 02:12 | eSoccer Game | Botafogo (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 02:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 02:12 | eSoccer Game | Paris Saint-Germain (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 02:11 | eFootball Game | Green Bay (Fred) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 02:08 | ATP Singles Match | Toby Samuel | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 02:07 | ATP Singles Match | Soonwoo Kwon | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -443,14 +451,6 @@
 | 01-02 02:00 | eSoccer Game | Flamengo (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 02:00 | eSoccer Game | Estudiantes (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 01:59 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 01:58 | eSoccer Game | Universitario (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 01:58 | WTA Singles Match | Monique Barry | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 01:57 | eBasketball Game | Denver Nuggets (Jason) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 01:54 | College Hockey Game | Yale | ✘ | — | — | In play | — |
-| 01-02 01:50 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 01:49 | eSoccer Game | Real Madrid (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 01:46 | WTA Singles Match | Olivia Gadecki | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 01:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
