@@ -1,10 +1,10 @@
 {
- "saved_at": "2027-01-02T00:35:00+00:00",
+ "saved_at": "2027-01-02T00:45:40+00:00",
  "series": 51,
- "markets_watched": 9,
+ "markets_watched": 8,
  "batch_lookup": true,
- "bets": 98962,
- "open": 0,
+ "bets": 98971,
+ "open": 2,
  "coinbase_spot": {
   "ZEC": true,
   "XRP": true,
