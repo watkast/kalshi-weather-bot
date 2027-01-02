@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Jan 2, 2:39 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Jan 2, 2:50 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 112575 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
+| 112585 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
 
-*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 26. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5703 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106845 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106856 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 58252 | 73 | 2% | 1% | -88% | -96% | 3 min |
-| eBasketball Game | ✘ | 5796 | 18 | 6% | 3% | -71% | -88% | 3 min |
+| eSoccer Game | ✘ | 58260 | 73 | 2% | 1% | -88% | -96% | 3 min |
+| eBasketball Game | ✘ | 5798 | 18 | 6% | 3% | -71% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2439 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| eFootball Game | ✘ | 2009 | 8 | 4% | 2% | -63% | -94% | 2 min |
+| eFootball Game | ✘ | 2010 | 8 | 4% | 2% | -63% | -94% | 2 min |
 | Men's College Basketball Game | partly | 1935 | 6 | 20% | 9% | -71% | -66% | 26 min |
 | Women's College Basketball Game | partly | 1800 | 8 | 15% | 6% | -59% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
@@ -421,17 +421,27 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-02 09:35 | eFootball Game | Cincinnati (Dray) | ✘ | — | — | In play | — |
-| 01-02 09:34 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 09:34 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | — | In play | — |
-| 01-02 09:34 | eBasketball Game | Denver Nuggets (Kyle) | ✘ | — | — | In play | — |
-| 01-02 09:33 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 09:33 | eSoccer Game | Leverkusen (Ricardo) | ✘ | — | — | In play | — |
-| 01-02 09:32 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | — | In play | — |
-| 01-02 09:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 09:31 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | — | In play | — |
-| 01-02 09:31 | eSoccer Game | Paris Saint-Germain (Nazario) | ✘ | — | — | In play | — |
-| 01-02 09:27 | eBasketball Game | Indiana Pacers (Barry) | ✘ | — | — | In play | — |
+| 01-02 09:49 | Australian Baseball League (ABL) | Sydney Blue Sox | ✘ | — | — | In play | — |
+| 01-02 09:47 | eSoccer Game | Leverkusen (Leo) | ✘ | — | — | In play | — |
+| 01-02 09:47 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 09:46 | NBL Australia (W) Game | Geelong Venom | ✘ | — | — | In play | — |
+| 01-02 09:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 09:45 | eSoccer Game | Montpellier (Kitana) | ✘ | — | — | In play | — |
+| 01-02 09:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 09:44 | eSoccer Game | Manchester City (Andres) | ✘ | — | — | In play | — |
+| 01-02 09:44 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 09:41 | eSoccer Game | RC Lens (Adri) | ✘ | — | — | In play | — |
+| 01-02 09:35 | eFootball Game | Cincinnati (Dray) | ✘ | — | 24¢ | ❌ Lost | -$0.15 |
+| 01-02 09:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 09:34 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 09:34 | eBasketball Game | Denver Nuggets (Kyle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 09:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 09:33 | eSoccer Game | Leverkusen (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 09:32 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 09:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 09:31 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 09:31 | eSoccer Game | Paris Saint-Germain (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 09:27 | eBasketball Game | Indiana Pacers (Barry) | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
 | 01-02 09:24 | eSoccer Game | Olympique de Marseille (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 09:24 | eSoccer Game | Olympique Lyon (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 09:24 | Men's ODI Cricket Match | Chhattisgarh | ✘ | — | — | In play | — |
@@ -441,16 +451,6 @@
 | 01-02 09:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 09:19 | eSoccer Game | Arsenal (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 09:19 | eSoccer Game | Real Madrid (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:15 | eSoccer Game | RC Lens (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:13 | eFootball Game | Cincinnati (Shade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:11 | ITF Women's Singles Match | Shrivalli Rashmikaa Bhamidipaty | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:08 | eSoccer Game | Paris Saint-Germain (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:08 | Korea KBL (W) Game | Hana Bank | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:05 | eSoccer Game | Real Madrid (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:05 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
