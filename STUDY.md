@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Jan 1, 10:16 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Jan 1, 10:26 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 112398 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
+| 112404 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
 
-*In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 18. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5703 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106675 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106683 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 58128 | 73 | 2% | 1% | -88% | -96% | 3 min |
-| eBasketball Game | ✘ | 5781 | 18 | 6% | 3% | -71% | -88% | 3 min |
+| eSoccer Game | ✘ | 58134 | 73 | 2% | 1% | -88% | -96% | 3 min |
+| eBasketball Game | ✘ | 5783 | 18 | 6% | 3% | -71% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -421,12 +421,18 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-02 05:16 | eSoccer Game | France (Annie) | ✘ | — | — | In play | — |
-| 01-02 05:16 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 05:25 | eSoccer Game | United States (Mia) | ✘ | — | — | In play | — |
+| 01-02 05:24 | eSoccer Game | Valencia CF (Declan) | ✘ | — | — | In play | — |
+| 01-02 05:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 05:18 | eSoccer Game | Spurs (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 05:17 | eBasketball Game | New Orleans Pelicans (IceKimi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 05:16 | eBasketball Game | Denver Nuggets (Ray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 05:16 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 05:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 05:16 | Men's T20 Cricket Match | Northern Brave Men | ✘ | — | — | In play | — |
-| 01-02 05:11 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 05:11 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 05:10 | eFootball Game | Seattle (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 05:07 | eSoccer Game | United States (Mia) | ✘ | — | — | In play | — |
+| 01-02 05:07 | eSoccer Game | United States (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 05:04 | eSoccer Game | Tie | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
 | 01-02 05:03 | eSoccer Game | Manchester Utd (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 05:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -445,12 +451,6 @@
 | 01-02 04:47 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 04:47 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 04:47 | eFootball Game | Buffalo (Speed) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 04:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 04:46 | eSoccer Game | RB Leipzig (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 04:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 04:46 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 04:45 | eSoccer Game | Portugal (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 04:43 | eSoccer Game | Stuttgart (Declan) | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
