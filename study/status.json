@@ -1,26 +1,27 @@
 {
- "saved_at": "2027-01-02T17:23:29+00:00",
+ "saved_at": "2027-01-02T17:34:11+00:00",
  "series_watched": 443,
- "markets_in_or_near_play": 340,
+ "markets_in_or_near_play": 323,
  "batch_lookup": true,
- "espn_games_linked": 19,
+ "espn_games_linked": 26,
  "espn_check": {
-  "at": "2027-01-02T16:59:47+00:00",
-  "started_games": 16,
-  "matched": 7,
+  "at": "2027-01-02T17:31:53+00:00",
+  "started_games": 45,
+  "matched": 12,
   "unmatched_sample": [
-   "KXNCAAWBGAME-27JAN02NMSUFIU",
-   "KXNCAAWBGAME-27JAN02NCCUNORF",
-   "KXNCAAMBGAME-27JAN02KSUBAY",
-   "KXNCAAMBGAME-27JAN02RUTGPUR",
-   "KXNCAAMBGAME-27JAN02OSUIOWA",
-   "KXNCAAMBGAME-27JAN02HALLXAV",
-   "KXNCAAMBGAME-27JAN02GTSYR",
-   "KXNCAAMBGAME-27JAN02UNHMASSL",
-   "KXNCAAMBGAME-27JAN02TOWSCAMP"
+   "KXNCAAWBGAME-27JAN02COOKFAMU",
+   "KXNCAAWBGAME-27JAN02RICHSBON",
+   "KXNCAAWBGAME-27JAN02LMDARMY",
+   "KXNCAAWBGAME-27JAN02MHULMC",
+   "KXNCAAWBGAME-27JAN02CHSCCSU",
+   "KXNCAAWBGAME-27JAN02YSUNKU",
+   "KXNCAAWBGAME-27JAN02BRYME",
+   "KXNCAAWBGAME-27JAN02EMUWMU",
+   "KXNCAAWBGAME-27JAN02BGSUOHIO",
+   "KXNCAAWBGAME-27JAN02CMUBALL"
   ]
  },
- "bets": 112886,
- "open": 27,
+ "bets": 112902,
+ "open": 29,
  "errors": []
 }
