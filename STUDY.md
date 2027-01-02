@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Jan 2, 1:47 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Jan 2, 1:57 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 112528 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
+| 112541 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
 
-*In play right now: 19. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5703 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106806 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106813 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 58223 | 73 | 2% | 1% | -88% | -96% | 3 min |
+| eSoccer Game | ✘ | 58226 | 73 | 2% | 1% | -88% | -96% | 3 min |
 | eBasketball Game | ✘ | 5794 | 18 | 6% | 3% | -71% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2439 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| eFootball Game | ✘ | 2007 | 8 | 4% | 2% | -63% | -94% | 2 min |
+| eFootball Game | ✘ | 2008 | 8 | 4% | 2% | -63% | -94% | 2 min |
 | Men's College Basketball Game | partly | 1935 | 6 | 20% | 9% | -71% | -66% | 26 min |
 | Women's College Basketball Game | partly | 1800 | 8 | 15% | 6% | -59% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
@@ -273,8 +273,8 @@
 | Scottish Championship Game | ✘ | 50 | 0 | 6% | 4% | -100% | -90% | 14 min |
 | Puerto Rican Winter League (LBPRC) | ✘ | 48 | 2 | 4% | 4% | +289% | -93% | 48 min |
 | Croatia Premijer Liga Game | ✘ | 47 | 0 | 2% | 0% | -100% | -96% | 8 min |
+| Australia A League Women Game | ✘ | 47 | 1 | 9% | 4% | +99% | -85% | 5 min |
 | Call of Duty Games | ✘ | 46 | 0 | 0% | 0% | -100% | -100% | 35 min |
-| Australia A League Women Game | ✘ | 46 | 1 | 9% | 4% | +103% | -85% | 6 min |
 | Latvian Virsliga Game | ✘ | 45 | 0 | 16% | 7% | -100% | -73% | 22 min |
 | China CBA (W) Game | ✘ | 42 | 0 | 12% | 2% | -100% | -79% | 15 min |
 | Slovenia 1. SKL Game | ✘ | 41 | 0 | 5% | 5% | -100% | -92% | 15 min |
@@ -347,6 +347,7 @@
 | Slovenian Cup Game | ✘ | 10 | 0 | 10% | 10% | -100% | -83% | 20 min |
 | Switzerland SBL Game | ✘ | 10 | 0 | 0% | 0% | -100% | -100% | 9 min |
 | Rocket League Game | ✘ | 10 | 0 | 10% | 0% | -100% | -83% | 39 min |
+| Hong Kong Premier League Game | ✘ | 10 | 0 | 10% | 10% | -100% | -83% | 7 min |
 | CONMEBOL Libertadores Game | ✘ | 9 | 0 | 33% | 0% | -100% | -42% | 11 min |
 | Copa do Brasil Game | ✘ | 9 | 0 | 22% | 0% | -100% | -61% | 19 min |
 | Europe Adriatic League 2 Game | ✘ | 8 | 0 | 12% | 12% | -100% | -78% | 24 min |
@@ -354,7 +355,6 @@
 | Padel Match | ✘ | 8 | 0 | 0% | 0% | -100% | -100% | 2 min |
 | Georgia Superleague Game | ✘ | 8 | 0 | 12% | 12% | -100% | -78% | 74 min |
 | ATP Singles Match | ✘ | 8 | 0 | 0% | 0% | -100% | -100% | 4 min |
-| Hong Kong Premier League Game | ✘ | 8 | 0 | 12% | 12% | -100% | -78% | 10 min |
 | Professional Football Game | ✔ | 6 | 0 | 17% | 0% | -100% | -71% | 6 min |
 | Japan J League Cup Game | ✘ | 6 | 0 | 0% | 0% | -100% | -100% | 4 min |
 | Davis Cup Match | ✘ | 6 | 0 | 33% | 0% | -100% | -42% | 11 min |
@@ -421,9 +421,22 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 01-02 08:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 08:55 | eSoccer Game | Olympique de Marseille (Mordor) | ✘ | — | — | In play | — |
+| 01-02 08:54 | Hong Kong Premier League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 08:52 | eSoccer Game | Liverpool (Leo) | ✘ | — | — | In play | — |
+| 01-02 08:52 | eSoccer Game | Arsenal (Thomas) | ✘ | — | — | In play | — |
+| 01-02 08:51 | eBasketball Game | Brooklyn Nets (Barry) | ✘ | — | — | In play | — |
+| 01-02 08:51 | eSoccer Game | Montpellier (Kitana) | ✘ | — | — | In play | — |
+| 01-02 08:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 08:51 | Hong Kong Premier League Game | Eastern District | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 08:49 | eFootball Game | San Francisco (Ghost) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 08:48 | Australia A League Women Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 08:48 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 08:47 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | 20¢ | ❌ Lost | -$0.15 |
 | 01-02 08:44 | eSoccer Game | Slavia Praha (Nazario) | ✘ | — | — | In play | — |
-| 01-02 08:42 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 08:41 | eSoccer Game | Paris Saint-Germain (Mordor) | ✘ | — | — | In play | — |
+| 01-02 08:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 08:41 | eSoccer Game | Paris Saint-Germain (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 08:37 | eSoccer Game | Juventus (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 08:37 | eSoccer Game | Liverpool (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 08:37 | eSoccer Game | RC Lens (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -438,19 +451,6 @@
 | 01-02 08:28 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 08:27 | eSoccer Game | Strasbourg (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 08:24 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 08:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 08:23 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 08:22 | eSoccer Game | Montpellier (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 08:22 | eSoccer Game | Slavia Praha (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 08:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 08:21 | eFootball Game | Denver (Dray) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 08:21 | eSoccer Game | RC Lens (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 08:20 | eSoccer Game | Real Madrid (Leo) | ✘ | — | 9¢ | ❌ Lost | -$0.15 |
-| 01-02 08:19 | Japan B League Game | Nagasaki Velca | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 08:13 | eSoccer Game | AS Monaco (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 08:13 | eSoccer Game | Stade Brestois 29 (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 08:09 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 08:08 | eSoccer Game | Real Betis (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
