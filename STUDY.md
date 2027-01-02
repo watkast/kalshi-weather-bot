@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Jan 2, 4:14 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Jan 2, 4:25 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 112647 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
+| 112658 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
 
-*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5703 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106921 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106928 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 58305 | 73 | 2% | 1% | -88% | -96% | 3 min |
+| eSoccer Game | ✘ | 58311 | 73 | 2% | 1% | -88% | -96% | 3 min |
 | eBasketball Game | ✘ | 5804 | 18 | 6% | 3% | -71% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2440 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -292,11 +292,11 @@
 | Latvian-Estonian Basketball League Game | ✘ | 33 | 0 | 6% | 3% | -100% | -89% | 10 min |
 | EuroLeague (W) Game | ✘ | 32 | 0 | 6% | 0% | -100% | -89% | 24 min |
 | DFB Pokal Game | ✘ | 32 | 0 | 16% | 6% | -100% | -73% | 18 min |
+| Australian Baseball League (ABL) | ✘ | 32 | 0 | 0% | 0% | -100% | -100% | 11 min |
 | Portugal LPB Game | ✘ | 31 | 0 | 10% | 3% | -100% | -83% | 23 min |
 | Ukrainian Premier League Game | ✘ | 31 | 0 | 3% | 0% | -100% | -94% | 14 min |
 | EuroBasket (W) Game | ✘ | 31 | 0 | 10% | 0% | -100% | -83% | 11 min |
 | T10 Match | ✘ | 31 | 0 | 10% | 6% | -100% | -83% | 11 min |
-| Australian Baseball League (ABL) | ✘ | 31 | 0 | 0% | 0% | -100% | -100% | 10 min |
 | Slovakian Cup Game | ✘ | 30 | 0 | 7% | 3% | -100% | -88% | 16 min |
 | Israel National League Game | ✘ | 30 | 1 | 13% | 3% | +211% | -77% | 27 min |
 | Colombian Winter League (LPB) | ✘ | 30 | 0 | 0% | 0% | -100% | -100% | 23 min |
@@ -421,12 +421,23 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-02 11:14 | eSoccer Game | Everton (Mordor) | ✘ | — | — | In play | — |
-| 01-02 11:10 | eSoccer Game | England (Kitana) | ✘ | — | — | In play | — |
-| 01-02 11:10 | eSoccer Game | France (Maddy) | ✘ | — | — | In play | — |
-| 01-02 11:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 11:07 | eSoccer Game | Spain (Adri) | ✘ | — | — | In play | — |
-| 01-02 11:01 | Australian Baseball League (ABL) | Perth Heat | ✘ | — | — | In play | — |
+| 01-02 11:24 | eSoccer Game | England (Kitana) | ✘ | — | — | In play | — |
+| 01-02 11:24 | eSoccer Game | Mönchengladbach (Thomas) | ✘ | — | — | In play | — |
+| 01-02 11:24 | eSoccer Game | France (Maddy) | ✘ | — | — | In play | — |
+| 01-02 11:24 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 11:23 | eSoccer Game | Crystal Palace (Mordor) | ✘ | — | — | In play | — |
+| 01-02 11:23 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 11:22 | eSoccer Game | Portugal (Kate) | ✘ | — | — | In play | — |
+| 01-02 11:22 | eSoccer Game | United States (Rose) | ✘ | — | — | In play | — |
+| 01-02 11:22 | eBasketball Game | New York Knicks (Melo) | ✘ | — | — | In play | — |
+| 01-02 11:20 | eSoccer Game | Stuttgart (Nazario) | ✘ | — | — | In play | — |
+| 01-02 11:15 | eSoccer Game | Manchester City (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 11:14 | eSoccer Game | Everton (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 11:10 | eSoccer Game | England (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 11:10 | eSoccer Game | France (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 11:08 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 11:07 | eSoccer Game | Spain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 11:01 | Australian Baseball League (ABL) | Perth Heat | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 11:01 | eSoccer Game | Arsenal (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 10:58 | eBasketball Game | Los Angeles Lakers (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 10:54 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -440,17 +451,6 @@
 | 01-02 10:44 | eSoccer Game | France (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 10:44 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 10:43 | eSoccer Game | Mönchengladbach (Kroupi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 10:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 10:43 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 10:43 | ITF Men's Singles Match | Kasra Rahmani | ✘ | — | 2¢ | ❌ Lost | -$0.15 |
-| 01-02 10:42 | eSoccer Game | Manchester City (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 10:42 | eSoccer Game | RB Leipzig (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 10:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 10:41 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 10:37 | Australian A League Game | Sydney FC | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 10:37 | Australian A League Game | Brisbane | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 10:37 | Counter-Strike 2 Game | madlikewizards | ✘ | — | — | In play | — |
-| 01-02 10:34 | eFootball Game | Kansas City (Shade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
