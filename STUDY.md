@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Jan 2, 12:54 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Jan 2, 1:04 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 112487 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
+| 112491 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
 
-*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5703 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106756 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106763 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 58185 | 73 | 2% | 1% | -88% | -96% | 3 min |
+| eSoccer Game | ✘ | 58189 | 73 | 2% | 1% | -88% | -96% | 3 min |
 | eBasketball Game | ✘ | 5790 | 18 | 6% | 3% | -71% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2439 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| eFootball Game | ✘ | 2005 | 8 | 4% | 2% | -63% | -94% | 2 min |
+| eFootball Game | ✘ | 2006 | 8 | 4% | 2% | -63% | -94% | 2 min |
 | Men's College Basketball Game | partly | 1935 | 6 | 20% | 9% | -71% | -66% | 26 min |
 | Women's College Basketball Game | partly | 1800 | 8 | 15% | 6% | -59% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
@@ -274,8 +274,8 @@
 | Puerto Rican Winter League (LBPRC) | ✘ | 48 | 2 | 4% | 4% | +289% | -93% | 48 min |
 | Croatia Premijer Liga Game | ✘ | 47 | 0 | 2% | 0% | -100% | -96% | 8 min |
 | Call of Duty Games | ✘ | 46 | 0 | 0% | 0% | -100% | -100% | 35 min |
+| Australia A League Women Game | ✘ | 46 | 1 | 9% | 4% | +103% | -85% | 6 min |
 | Latvian Virsliga Game | ✘ | 45 | 0 | 16% | 7% | -100% | -73% | 22 min |
-| Australia A League Women Game | ✘ | 44 | 1 | 9% | 5% | +112% | -84% | 5 min |
 | China CBA (W) Game | ✘ | 42 | 0 | 12% | 2% | -100% | -79% | 15 min |
 | Slovenia 1. SKL Game | ✘ | 41 | 0 | 5% | 5% | -100% | -92% | 15 min |
 | Israel Super League Game | ✘ | 41 | 0 | 10% | 10% | -100% | -83% | 5 min |
@@ -421,18 +421,22 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
+| 01-02 08:00 | eSoccer Game | Rennes (Mordor) | ✘ | — | — | In play | — |
+| 01-02 08:00 | eSoccer Game | Toulouse FC (Elmatador) | ✘ | — | — | In play | — |
+| 01-02 07:58 | eBasketball Game | New York Knicks (Kyle) | ✘ | — | — | In play | — |
+| 01-02 07:54 | Japan B League Game | Yokohama B-Corsairs | ✘ | — | — | In play | — |
 | 01-02 07:54 | Australia NBL Game | Cairns Taipans | ✘ | — | — | In play | — |
 | 01-02 07:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 07:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 07:53 | eSoccer Game | Manchester Utd (Adri) | ✘ | — | — | In play | — |
+| 01-02 07:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 07:53 | eSoccer Game | Manchester Utd (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
 | 01-02 07:52 | eSoccer Game | RCD Mallorca (Leo) | ✘ | — | — | In play | — |
 | 01-02 07:52 | eSoccer Game | Sevilla FC (Nazario) | ✘ | — | — | In play | — |
-| 01-02 07:49 | Australia A League Women Game | Tie | ✘ | — | — | In play | — |
-| 01-02 07:48 | eFootball Game | Denver (Shade) | ✘ | — | — | In play | — |
+| 01-02 07:49 | Australia A League Women Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 07:48 | eFootball Game | Denver (Shade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:47 | eBasketball Game | Dallas Mavericks (Steph) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:46 | eSoccer Game | AS Monaco (Elmatador) | ✘ | — | — | In play | — |
-| 01-02 07:46 | eSoccer Game | Nantes (NINJA) | ✘ | — | — | In play | — |
+| 01-02 07:46 | eSoccer Game | AS Monaco (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 07:46 | eSoccer Game | Nantes (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:44 | Australia A League Women Game | Brisbane Roar | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:44 | Australia A League Women Game | Sydney FC | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:43 | eBasketball Game | Indiana Pacers (Cade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -445,12 +449,8 @@
 | 01-02 07:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:38 | eSoccer Game | Chelsea (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:37 | Japan B League Game | San-En Neophoenix | ✘ | — | — | In play | — |
-| 01-02 07:31 | Australia A League Women Game | Melbourne Victory | ✘ | — | — | In play | — |
+| 01-02 07:31 | Australia A League Women Game | Melbourne Victory | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:29 | eSoccer Game | Toulouse FC (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:28 | WTA Singles Match | Laura Samson | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:27 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:27 | eSoccer Game | Real Sociedad (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
