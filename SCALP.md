@@ -1,6 +1,6 @@
 # Range-Scalp Bot
 
-*Updated Sat Jan 02 04:34 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
+*Updated Sat Jan 02 04:44 UTC. Paper money. Kalshi's 15-minute crypto up/down markets: when either side's price holds between 55¢ and 70¢ for 20 seconds, buy 10 contracts, sell at +5/+10/+15/+20¢, plus a +10¢ version that also cuts losses at −15¢ (five versions side by side), then look for the next one. Anything not sold rides to the close.*
 
 [← Back to all bots](README.md)
 
@@ -13,7 +13,7 @@
 | **+5¢** | 110340 | 96279 | 14061 (292) | 0 | $-29516.27 | -4.3% |
 | **+10¢** | 81579 | 65096 | 16483 (364) | 0 | $-28073.28 | -5.5% |
 | **+15¢** | 68197 | 50468 | 17729 (460) | 0 | $-25238.66 | -5.9% |
-| **+20¢** | 60696 | 42058 | 18638 (564) | 1 | $-22570.91 | -5.9% |
+| **+20¢** | 60697 | 42059 | 18638 (564) | 0 | $-22568.88 | -5.9% |
 | **+10¢ (15¢ stop)** | 132520 | 132123 | 397 (240) | 0 | $-46490.96 | -5.6% |
 
 ## Latest trades
@@ -29,7 +29,7 @@
 | 01-02 04:31 | +10 | DOGE | DOWN | 0.65 | 0.79 | 1.12 |
 | 01-02 04:31 | +5 | DOGE | DOWN | 0.65 | 0.73 | 0.50 |
 | 01-02 04:31 | +10 stop | SOL | DOWN | 0.61 | 0.74 | 0.99 |
-| 01-02 04:31 | +20 | SOL | DOWN | 0.60 | open |  |
+| 01-02 04:31 | +20 | SOL | DOWN | 0.60 | 0.83 | 2.03 |
 | 01-02 04:31 | +15 | SOL | DOWN | 0.60 | 0.76 | 1.30 |
 | 01-02 04:31 | +10 | SOL | DOWN | 0.60 | 0.74 | 1.09 |
 | 01-02 04:31 | +5 | SOL | DOWN | 0.60 | 0.65 | 0.17 |
