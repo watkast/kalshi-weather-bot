@@ -1,9 +1,9 @@
 {
- "saved_at": "2027-01-02T05:35:23+00:00",
+ "saved_at": "2027-01-02T05:46:07+00:00",
  "series": 51,
- "markets_watched": 9,
+ "markets_watched": 7,
  "batch_lookup": true,
- "bets": 99124,
+ "bets": 99133,
  "open": 0,
  "coinbase_spot": {
   "DOGE": true,
