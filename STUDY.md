@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Jan 1, 10:37 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Jan 1, 10:49 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 112413 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
+| 112424 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
 
-*In play right now: 18. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 27. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5703 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106692 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106694 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 58142 | 73 | 2% | 1% | -88% | -96% | 3 min |
+| eSoccer Game | ✘ | 58144 | 73 | 2% | 1% | -88% | -96% | 3 min |
 | eBasketball Game | ✘ | 5783 | 18 | 6% | 3% | -71% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -421,8 +421,19 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-02 05:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 05:31 | eSoccer Game | Newcastle Utd (Krocs) | ✘ | — | — | In play | — |
+| 01-02 05:49 | eSoccer Game | Arsenal (Rose) | ✘ | — | — | In play | — |
+| 01-02 05:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 05:49 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 05:45 | eSoccer Game | Manchester Utd (Krocs) | ✘ | — | — | In play | — |
+| 01-02 05:42 | eSoccer Game | Villarreal CF (Danny) | ✘ | — | — | In play | — |
+| 01-02 05:42 | eSoccer Game | Sevilla FC (Frenkie) | ✘ | — | — | In play | — |
+| 01-02 05:40 | eBasketball Game | Indiana Pacers (Zach) | ✘ | — | — | In play | — |
+| 01-02 05:39 | Australian A League Game | Wellington | ✘ | — | — | In play | — |
+| 01-02 05:39 | eBasketball Game | Denver Nuggets (Ray) | ✘ | — | — | In play | — |
+| 01-02 05:38 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 05:37 | eSoccer Game | Athletic Club (Kylian) | ✘ | — | — | In play | — |
+| 01-02 05:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 05:31 | eSoccer Game | Newcastle Utd (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 05:30 | eFootball Game | Denver (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 05:29 | eSoccer Game | France (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 05:29 | eSoccer Game | England (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -440,17 +451,6 @@
 | 01-02 05:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 05:16 | Men's T20 Cricket Match | Northern Brave Men | ✘ | — | — | In play | — |
 | 01-02 05:11 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 05:10 | eFootball Game | Seattle (Cooper) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 05:07 | eSoccer Game | United States (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 05:04 | eSoccer Game | Tie | ✘ | — | 5¢ | ❌ Lost | -$0.15 |
-| 01-02 05:03 | eSoccer Game | Manchester Utd (Krocs) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 05:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 05:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 05:00 | eSoccer Game | England (Mei) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 01-02 05:00 | eSoccer Game | Freiburg (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 04:59 | eSoccer Game | Spain (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 04:59 | eSoccer Game | Portugal (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 04:56 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
