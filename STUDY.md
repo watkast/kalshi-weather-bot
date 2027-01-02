@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Jan 2, 1:04 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Jan 2, 1:15 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 112491 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
+| 112502 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
 
-*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 30. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5703 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106763 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106769 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,7 +92,7 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 58189 | 73 | 2% | 1% | -88% | -96% | 3 min |
+| eSoccer Game | ✘ | 58195 | 73 | 2% | 1% | -88% | -96% | 3 min |
 | eBasketball Game | ✘ | 5790 | 18 | 6% | 3% | -71% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2439 | 4 | 6% | 3% | -85% | -90% | 12 min |
@@ -421,17 +421,28 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-02 08:00 | eSoccer Game | Rennes (Mordor) | ✘ | — | — | In play | — |
-| 01-02 08:00 | eSoccer Game | Toulouse FC (Elmatador) | ✘ | — | — | In play | — |
+| 01-02 08:13 | eSoccer Game | AS Monaco (Mordor) | ✘ | — | — | In play | — |
+| 01-02 08:13 | eSoccer Game | Stade Brestois 29 (NINJA) | ✘ | — | — | In play | — |
+| 01-02 08:09 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 08:08 | eSoccer Game | Real Betis (Thomas) | ✘ | — | — | In play | — |
+| 01-02 08:08 | eBasketball Game | Golden State Warriors (Barry) | ✘ | — | — | In play | — |
+| 01-02 08:08 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | — | In play | — |
+| 01-02 08:08 | eSoccer Game | Montpellier (Kitana) | ✘ | — | — | In play | — |
+| 01-02 08:08 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 08:08 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | — | In play | — |
+| 01-02 08:07 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 08:06 | eSoccer Game | Real Sociedad (Nazario) | ✘ | — | — | In play | — |
+| 01-02 08:00 | eSoccer Game | Rennes (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 08:00 | eSoccer Game | Toulouse FC (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:58 | eBasketball Game | New York Knicks (Kyle) | ✘ | — | — | In play | — |
 | 01-02 07:54 | Japan B League Game | Yokohama B-Corsairs | ✘ | — | — | In play | — |
 | 01-02 07:54 | Australia NBL Game | Cairns Taipans | ✘ | — | — | In play | — |
-| 01-02 07:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 07:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:53 | eSoccer Game | Manchester Utd (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:53 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 07:52 | eSoccer Game | RCD Mallorca (Leo) | ✘ | — | — | In play | — |
-| 01-02 07:52 | eSoccer Game | Sevilla FC (Nazario) | ✘ | — | — | In play | — |
+| 01-02 07:53 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 07:52 | eSoccer Game | RCD Mallorca (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 07:52 | eSoccer Game | Sevilla FC (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:49 | Australia A League Women Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:48 | eFootball Game | Denver (Shade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:47 | eBasketball Game | Dallas Mavericks (Steph) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -440,17 +451,6 @@
 | 01-02 07:44 | Australia A League Women Game | Brisbane Roar | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:44 | Australia A League Women Game | Sydney FC | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:43 | eBasketball Game | Indiana Pacers (Cade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:42 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:41 | eSoccer Game | Manchester City (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:41 | eSoccer Game | Real Betis (Francesco) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:40 | eSoccer Game | Real Madrid (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:39 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:38 | eSoccer Game | Chelsea (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:37 | Japan B League Game | San-En Neophoenix | ✘ | — | — | In play | — |
-| 01-02 07:31 | Australia A League Women Game | Melbourne Victory | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:30 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
