@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Jan 1, 5:46 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Jan 1, 5:56 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 112163 | 5697 | 28 (0%) | 1.1% | -$462.55 (-54%) | Hold to the end: -$462.55 (-54%) |
+| 112175 | 5697 | 28 (0%) | 1.1% | -$462.55 (-54%) | Hold to the end: -$462.55 (-54%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5697 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106445 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106450 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 57959 | 72 | 2% | 1% | -88% | -96% | 3 min |
-| eBasketball Game | ✘ | 5764 | 18 | 6% | 3% | -71% | -88% | 3 min |
+| eSoccer Game | ✘ | 57963 | 72 | 2% | 1% | -88% | -96% | 3 min |
+| eBasketball Game | ✘ | 5765 | 18 | 6% | 3% | -71% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -421,10 +421,22 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-02 00:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 00:55 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 00:55 | eSoccer Game | Getafe CF (Zaroth) | ✘ | — | — | In play | — |
+| 01-02 00:52 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 00:51 | eSoccer Game | Montpellier (Mei) | ✘ | — | — | In play | — |
+| 01-02 00:51 | eSoccer Game | Estudiantes (Pedri) | ✘ | — | — | In play | — |
+| 01-02 00:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 00:51 | eSoccer Game | Paris Saint-Germain (Olive) | ✘ | — | — | In play | — |
+| 01-02 00:51 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 00:51 | College Hockey Game | Stonehill | ✘ | — | — | In play | — |
+| 01-02 00:51 | WTA Singles Match | Julia Grabher | ✘ | — | — | In play | — |
+| 01-02 00:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 00:46 | eSoccer Game | São Paulo (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 00:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 00:39 | eBasketball Game | Brooklyn Nets (Miles) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 00:38 | eSoccer Game | FC Barcelona (Arkon) | ✘ | — | — | In play | — |
-| 01-02 00:37 | eBasketball Game | New York Knicks (Jason) | ✘ | — | — | In play | — |
+| 01-02 00:38 | eSoccer Game | FC Barcelona (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 00:37 | eBasketball Game | New York Knicks (Jason) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 00:37 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 00:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 00:36 | eSoccer Game | Botafogo (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -439,18 +451,6 @@
 | 01-02 00:22 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 00:22 | eSoccer Game | São Paulo (Kylian) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 00:21 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 00:19 | eSoccer Game | Estudiantes (Danny) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 00:19 | eSoccer Game | Tie | ✘ | — | 7¢ | ❌ Lost | -$0.15 |
-| 01-02 00:19 | eSoccer Game | Manchester Utd (Florie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 00:19 | College Hockey Game | St. Thomas | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 00:19 | Women's College Basketball Game | Saint Peter's | ✘ | — | — | In play | — |
-| 01-02 00:18 | NBA Game | Washington | ✔ | 1:48 - 4th · SA 117 - WSH 97 | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 00:18 | College Football Game | BYU | ✔ | 1:28 - 4th · BYU 7 - UGA 31 | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 00:18 | College Hockey Game | Bentley | ✘ | — | — | In play | — |
-| 01-02 00:18 | Women's College Basketball Game | UNC Wilmington | ✘ | — | — | In play | — |
-| 01-02 00:18 | WTA Singles Match | Irene Burillo Escorihuela | ✘ | — | — | In play | — |
-| 01-01 22:48 | eSoccer Game | Real Sociedad (Zaroth) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-01 22:45 | eSoccer Game | Flamengo (Pedri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
