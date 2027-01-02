@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Jan 2, 5:28 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Jan 2, 5:39 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 112710 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
+| 112723 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
 
-*In play right now: 21. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5703 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106986 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106992 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 58355 | 73 | 2% | 1% | -88% | -96% | 3 min |
-| eBasketball Game | ✘ | 5807 | 18 | 6% | 3% | -71% | -88% | 4 min |
+| eSoccer Game | ✘ | 58359 | 73 | 2% | 1% | -88% | -96% | 3 min |
+| eBasketball Game | ✘ | 5808 | 18 | 6% | 3% | -71% | -88% | 4 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2442 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -114,7 +114,7 @@
 | AHL Game | ✘ | 458 | 1 | 4% | 2% | -80% | -93% | 7 min |
 | ITF Women's Singles Match | ✘ | 427 | 2 | 14% | 7% | -56% | -75% | 7 min |
 | College Hockey Game | ✘ | 385 | 0 | 1% | 0% | -100% | -99% | 18 min |
-| ITF Men's Singles Match | ✘ | 382 | 0 | 15% | 6% | -100% | -75% | 7 min |
+| ITF Men's Singles Match | ✘ | 383 | 0 | 15% | 6% | -100% | -75% | 7 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | Valorant game winner | ✘ | 339 | 0 | 6% | 5% | -100% | -90% | 26 min |
 | TT Star Series Match | ✘ | 320 | 1 | 2% | 2% | -71% | -97% | 5 min |
@@ -421,8 +421,21 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-02 12:20 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 12:20 | eSoccer Game | Manchester Utd (NINJA) | ✘ | — | — | In play | — |
+| 01-02 12:39 | eFootball Game | Atlanta (Ghost) | ✘ | — | — | In play | — |
+| 01-02 12:39 | eSoccer Game | Spurs (Elmatador) | ✘ | — | — | In play | — |
+| 01-02 12:39 | eSoccer Game | Nottingham Forest (Mordor) | ✘ | — | — | In play | — |
+| 01-02 12:39 | Men's ODI Cricket Match | Mustafa Fragrance House Strikers | ✘ | — | — | In play | — |
+| 01-02 12:34 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 12:33 | eSoccer Game | 1. FC Köln (Andres) | ✘ | — | — | In play | — |
+| 01-02 12:33 | eBasketball Game | Denver Nuggets (Barry) | ✘ | — | — | In play | — |
+| 01-02 12:32 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 12:31 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 12:31 | eSoccer Game | England (Kitana) | ✘ | — | — | In play | — |
+| 01-02 12:31 | eSoccer Game | Hoffenheim (Leo) | ✘ | — | — | In play | — |
+| 01-02 12:29 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 12:29 | eSoccer Game | Spain (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 12:20 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 12:20 | eSoccer Game | Manchester Utd (NINJA) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 12:19 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 12:18 | eBasketball Game | Brooklyn Nets (Lonzo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 12:18 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -431,26 +444,13 @@
 | 01-02 12:16 | eFootball Game | Pittsburgh (Shade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 12:16 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 12:16 | eSoccer Game | Werder Bremen (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 12:15 | ITF Men's Singles Match | Kirill Kivattsev | ✘ | — | — | In play | — |
+| 01-02 12:15 | ITF Men's Singles Match | Kirill Kivattsev | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 12:14 | eSoccer Game | England (Kitana) | ✘ | — | 31¢ | ❌ Lost | -$0.15 |
 | 01-02 12:12 | eSoccer Game | Spain (Adri) | ✘ | — | 3¢ | ❌ Lost | -$0.15 |
-| 01-02 12:12 | eBasketball Game | New York Knicks (Barry) | ✘ | — | — | In play | — |
+| 01-02 12:12 | eBasketball Game | New York Knicks (Barry) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 12:06 | eSoccer Game | Arsenal (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 12:06 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 12:06 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 12:03 | eSoccer Game | Mönchengladbach (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 12:03 | China NBL Game | Hubei Culture And Tourism | ✘ | — | — | In play | — |
-| 01-02 12:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 12:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 12:02 | Chinese Basketball Association Game  | Shenzhen Leopards | ✘ | — | — | In play | — |
-| 01-02 12:01 | eSoccer Game | United States (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 12:00 | eSoccer Game | Freiburg (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 11:59 | ITF Women's Singles Match | Astrid Cirotte | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 11:55 | eSoccer Game | Everton (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 11:55 | eSoccer Game | Crystal Palace (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 11:54 | Hong Kong Premier League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 11:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 11:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
