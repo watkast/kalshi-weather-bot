@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Jan 2, 3:01 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Jan 2, 3:11 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 112592 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
+| 112601 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
 
-*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 24. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5703 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106864 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106874 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,8 +92,8 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 58268 | 73 | 2% | 1% | -88% | -96% | 3 min |
-| eBasketball Game | ✘ | 5798 | 18 | 6% | 3% | -71% | -88% | 3 min |
+| eSoccer Game | ✘ | 58276 | 73 | 2% | 1% | -88% | -96% | 3 min |
+| eBasketball Game | ✘ | 5799 | 18 | 6% | 3% | -71% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2439 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
@@ -288,7 +288,7 @@
 | Singapore Premier League Game | ✘ | 37 | 0 | 11% | 3% | -100% | -81% | 20 min |
 | GBL Basketball Game | ✘ | 37 | 0 | 5% | 0% | -100% | -91% | 13 min |
 | Japan NPB Game | ✘ | 36 | 0 | 0% | 0% | -100% | -100% | 2 min |
-| NBL Australia (W) Game | ✘ | 34 | 0 | 6% | 3% | -100% | -90% | 17 min |
+| NBL Australia (W) Game | ✘ | 35 | 0 | 9% | 6% | -100% | -85% | 17 min |
 | Latvian-Estonian Basketball League Game | ✘ | 33 | 0 | 6% | 3% | -100% | -89% | 10 min |
 | EuroLeague (W) Game | ✘ | 32 | 0 | 6% | 0% | -100% | -89% | 24 min |
 | DFB Pokal Game | ✘ | 32 | 0 | 16% | 6% | -100% | -73% | 18 min |
@@ -421,17 +421,26 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-02 10:00 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 10:00 | eSoccer Game | Benfica (Thomas) | ✘ | — | — | In play | — |
+| 01-02 10:07 | eBasketball Game | New Orleans Pelicans (Melo) | ✘ | — | — | In play | — |
+| 01-02 10:04 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 10:02 | eSoccer Game | Everton (Mordor) | ✘ | — | — | In play | — |
+| 01-02 10:02 | eBasketball Game | Dallas Mavericks (Cade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 10:02 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 10:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 10:01 | Australia NBL Game | Adelaide 36ers | ✘ | — | — | In play | — |
+| 01-02 10:01 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 10:01 | eSoccer Game | Manchester City (Andres) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 10:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 10:00 | eSoccer Game | Benfica (Thomas) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 09:59 | eFootball Game | Chicago (Shade) | ✘ | — | — | In play | — |
-| 01-02 09:58 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | — | In play | — |
-| 01-02 09:58 | eSoccer Game | RC Lens (Adri) | ✘ | — | — | In play | — |
+| 01-02 09:58 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
+| 01-02 09:58 | eSoccer Game | RC Lens (Adri) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 09:51 | Men's ODI Cricket Match | Uttar Pradesh | ✘ | — | — | In play | — |
 | 01-02 09:50 | Counter-Strike 2 Game | The Huns Esports | ✘ | — | — | In play | — |
 | 01-02 09:49 | Australian Baseball League (ABL) | Sydney Blue Sox | ✘ | — | — | In play | — |
 | 01-02 09:47 | eSoccer Game | Leverkusen (Leo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 09:47 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:46 | NBL Australia (W) Game | Geelong Venom | ✘ | — | — | In play | — |
+| 01-02 09:46 | NBL Australia (W) Game | Geelong Venom | ✘ | — | 11¢ | ❌ Lost | -$0.15 |
 | 01-02 09:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 09:45 | eSoccer Game | Montpellier (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 09:45 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -442,15 +451,6 @@
 | 01-02 09:34 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 09:34 | eSoccer Game | Olympique de Marseille (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 09:34 | eBasketball Game | Denver Nuggets (Kyle) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:33 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:33 | eSoccer Game | Leverkusen (Ricardo) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:32 | eSoccer Game | OL Lyonnes (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:32 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:31 | eSoccer Game | Paris Saint-Germain (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:31 | eSoccer Game | Paris Saint-Germain (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:27 | eBasketball Game | Indiana Pacers (Barry) | ✘ | — | 4¢ | ❌ Lost | -$0.15 |
-| 01-02 09:24 | eSoccer Game | Olympique de Marseille (Elmatador) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 09:24 | eSoccer Game | Olympique Lyon (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
