@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Sat Jan 2, 12:22 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Sat Jan 2, 12:32 AM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 112451 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
+| 112463 | 5703 | 28 (0%) | 1.1% | -$463.45 (-54%) | Hold to the end: -$463.45 (-54%) |
 
-*In play right now: 20. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 28. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5703 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106728 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106732 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 58165 | 73 | 2% | 1% | -88% | -96% | 3 min |
+| eSoccer Game | ✘ | 58167 | 73 | 2% | 1% | -88% | -96% | 3 min |
 | eBasketball Game | ✘ | 5788 | 18 | 6% | 3% | -71% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| eFootball Game | ✘ | 2004 | 8 | 4% | 2% | -63% | -94% | 2 min |
+| eFootball Game | ✘ | 2005 | 8 | 4% | 2% | -63% | -94% | 2 min |
 | Men's College Basketball Game | partly | 1935 | 6 | 20% | 9% | -71% | -66% | 26 min |
 | Women's College Basketball Game | partly | 1800 | 8 | 15% | 6% | -59% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
@@ -213,8 +213,8 @@
 | Vietnam V-League 1 Game | ✘ | 94 | 1 | 7% | 3% | -1% | -87% | 12 min |
 | Adriatic ABA Game | ✘ | 92 | 1 | 11% | 4% | +1% | -81% | 9 min |
 | Spain Liga ACB Game | ✘ | 91 | 0 | 9% | 2% | -100% | -85% | 14 min |
+| Korea KBL Game | ✘ | 91 | 0 | 7% | 3% | -100% | -89% | 7 min |
 | Liga Nacional de Basquetbol Game | ✘ | 91 | 0 | 4% | 0% | -100% | -92% | 11 min |
-| Korea KBL Game | ✘ | 90 | 0 | 7% | 3% | -100% | -88% | 7 min |
 | China League 1 Game | ✘ | 89 | 0 | 9% | 4% | -100% | -84% | 12 min |
 | Bundesliga Basketball Game | ✘ | 89 | 0 | 11% | 6% | -100% | -81% | 13 min |
 | LNB Elite Game | ✘ | 88 | 1 | 7% | 1% | +6% | -88% | 10 min |
@@ -421,7 +421,19 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-02 07:22 | Korea KBL Game | KT Sonicboom | ✘ | — | — | In play | — |
+| 01-02 07:31 | Australia A League Women Game | Melbourne Victory | ✘ | — | — | In play | — |
+| 01-02 07:30 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 07:29 | eSoccer Game | Toulouse FC (Mordor) | ✘ | — | — | In play | — |
+| 01-02 07:28 | WTA Singles Match | Laura Samson | ✘ | — | — | In play | — |
+| 01-02 07:27 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 07:27 | eSoccer Game | Real Sociedad (Leo) | ✘ | — | — | In play | — |
+| 01-02 07:25 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 07:25 | eSoccer Game | Manchester City (Maddy) | ✘ | — | — | In play | — |
+| 01-02 07:24 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 07:23 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 07:22 | eFootball Game | Seattle (Shade) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 07:22 | eSoccer Game | Sevilla FC (Nazario) | ✘ | — | — | In play | — |
+| 01-02 07:22 | Korea KBL Game | KT Sonicboom | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:21 | eSoccer Game | Arsenal (Rose) | ✘ | — | — | In play | — |
 | 01-02 07:17 | Counter-Strike 2 Game | Chinggis Warriors | ✘ | — | — | In play | — |
 | 01-02 07:14 | eSoccer Game | Spurs (Kitana) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -432,25 +444,13 @@
 | 01-02 07:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:14 | eSoccer Game | Arsenal (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 07:14 | eSoccer Game | Rennes (Mordor) | ✘ | — | — | In play | — |
-| 01-02 07:14 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 07:14 | eSoccer Game | Rennes (Mordor) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 07:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:14 | eSoccer Game | Sevilla FC (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:14 | Japan B League Game | Osaka Evessa | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:14 | Japan B League Game | Seahorses Mikawa | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 07:14 | Japan B League Game | Kyoto Hannaryz | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 06:01 | eSoccer Game | FC Barcelona (Nazario) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 06:00 | eBasketball Game | Dallas Mavericks (Miles) | ✘ | — | 9¢ | ❌ Lost | -$0.15 |
-| 01-02 06:00 | eSoccer Game | Chelsea (Kate) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 06:00 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 05:54 | Australian A League Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 05:54 | NBL Australia (W) Game | Perth Lynx | ✘ | — | — | In play | — |
-| 01-02 05:51 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 05:51 | ITF Women's Singles Match | Ekaterina Yashina | ✘ | — | 14¢ | ❌ Lost | -$0.15 |
-| 01-02 05:50 | eSoccer Game | Manchester City (Maddy) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 05:49 | eSoccer Game | Arsenal (Rose) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 05:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 05:49 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
