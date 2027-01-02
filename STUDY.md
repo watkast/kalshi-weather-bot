@@ -1,6 +1,6 @@
 # 1¢ Study
 
-*Updated Fri Jan 1, 7:41 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
+*Updated Fri Jan 1, 7:52 PM MT. Paper money: each bet buys 14 contracts at 1¢ (14¢ + 1¢ fee). Prices come from Kalshi's own trade records and minute-by-minute bid/ask.*
 
 [← Back to all bots](README.md)
 
@@ -30,9 +30,9 @@
 
 | 1¢ moments (all leagues) | Finished (verified) | Came back & won | Break-even win rate | Hold-to-end P&L | Best exit so far |
 |---|---|---|---|---|---|
-| 112267 | 5698 | 28 (0%) | 1.1% | -$462.70 (-54%) | Hold to the end: -$462.70 (-54%) |
+| 112272 | 5698 | 28 (0%) | 1.1% | -$462.70 (-54%) | Hold to the end: -$462.70 (-54%) |
 
-*In play right now: 25. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
+*In play right now: 23. Verified = ESPN confirmed the game was still being played when we bought. Unverified leagues are shown separately below.*
 
 ## Prediction models
 
@@ -70,7 +70,7 @@
 | Group | Bets | ≥2¢ | ≥3¢ | ≥5¢ | ≥10¢ | ≥25¢ | ≥50¢ |
 |---|---|---|---|---|---|---|---|
 | Verified | 5698 | 14% | 10% | 7% | 3% | 1% | 1% |
-| Unverified | 106544 | 5% | 4% | 2% | 1% | 0% | 0% |
+| Unverified | 106551 | 5% | 4% | 2% | 1% | 0% | 0% |
 
 ## Exit strategies
 
@@ -92,13 +92,13 @@
 
 | League | Verified | Bets | Won | ≥2¢ | ≥5¢ | Hold return | Sell@2¢ return | Typical time left |
 |---|---|---|---|---|---|---|---|---|
-| eSoccer Game | ✘ | 58026 | 73 | 2% | 1% | -88% | -96% | 3 min |
+| eSoccer Game | ✘ | 58030 | 73 | 2% | 1% | -88% | -96% | 3 min |
 | eBasketball Game | ✘ | 5773 | 18 | 6% | 3% | -71% | -88% | 3 min |
 | Russia Liga Pro Match | ✘ | 5163 | 0 | 2% | 1% | -100% | -97% | 4 min |
 | Counter-Strike 2 Game | ✘ | 2438 | 4 | 6% | 3% | -85% | -90% | 12 min |
 | ITF Women's Match | ✘ | 2277 | 8 | 13% | 6% | -67% | -77% | 4 min |
 | ITF Men's Match | ✘ | 2171 | 5 | 14% | 6% | -79% | -76% | 5 min |
-| eFootball Game | ✘ | 1995 | 8 | 4% | 2% | -63% | -94% | 2 min |
+| eFootball Game | ✘ | 1996 | 8 | 4% | 2% | -63% | -94% | 2 min |
 | Men's College Basketball Game | partly | 1935 | 6 | 20% | 9% | -71% | -66% | 26 min |
 | Women's College Basketball Game | partly | 1800 | 8 | 15% | 6% | -59% | -74% | 30 min |
 | Challenger ATP  | ✘ | 1524 | 6 | 13% | 5% | -63% | -78% | 5 min |
@@ -113,7 +113,7 @@
 | NBA Game | partly | 473 | 0 | 20% | 8% | -100% | -66% | 11 min |
 | AHL Game | ✘ | 458 | 1 | 4% | 2% | -80% | -93% | 7 min |
 | ITF Women's Singles Match | ✘ | 423 | 2 | 14% | 7% | -56% | -75% | 7 min |
-| College Hockey Game | ✘ | 380 | 0 | 1% | 0% | -100% | -99% | 18 min |
+| College Hockey Game | ✘ | 381 | 0 | 1% | 0% | -100% | -99% | 18 min |
 | ITF Men's Singles Match | ✘ | 380 | 0 | 14% | 6% | -100% | -75% | 7 min |
 | Challenger WTA | ✘ | 346 | 1 | 13% | 4% | -73% | -77% | 9 min |
 | Valorant game winner | ✘ | 339 | 0 | 6% | 5% | -100% | -90% | 26 min |
@@ -322,12 +322,12 @@
 | Uruguay LUB Basketball Game | ✘ | 21 | 0 | 19% | 5% | -100% | -67% | 12 min |
 | CFL Game | ✘ | 20 | 0 | 5% | 0% | -100% | -91% | 8 min |
 | WTA Challenger Singles Match | ✘ | 19 | 0 | 16% | 11% | -100% | -73% | 10 min |
+| WTA Singles Match | ✘ | 19 | 0 | 26% | 21% | -100% | -54% | 6 min |
 | Women's Pro Basketball Game | ✔ | 18 | 0 | 22% | 6% | -100% | -61% | 6 min |
 | Powerslap Match Winner | ✘ | 18 | 0 | 6% | 6% | -100% | -90% | 6 min |
 | England Women League Cup Game | ✘ | 18 | 0 | 6% | 6% | -100% | -90% | 60 min |
 | Italy Serie A (W) Game | ✘ | 18 | 0 | 6% | 0% | -100% | -90% | 12 min |
 | France Top 14 Rugby Match | ✘ | 18 | 0 | 6% | 6% | -100% | -90% | 25 min |
-| WTA Singles Match | ✘ | 18 | 0 | 22% | 17% | -100% | -61% | 6 min |
 | PREM Rugby Match | ✘ | 17 | 0 | 0% | 0% | -100% | -100% | 17 min |
 | Bare Knuckle Fight Match | ✘ | 17 | 0 | 12% | 0% | -100% | -80% | 23 min |
 | Brasileiro Serie C Game | ✘ | 16 | 0 | 19% | 12% | -100% | -68% | 5 min |
@@ -421,13 +421,18 @@
 
 | When | League | Pick | Verified | Situation at 1¢ | Peak | Result | Hold P&L |
 |---|---|---|---|---|---|---|---|
-| 01-02 02:41 | eSoccer Game | Tie | ✘ | — | — | In play | — |
-| 01-02 02:41 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | — | In play | — |
-| 01-02 02:40 | WTA Singles Match | Ayla Aksu | ✘ | — | — | In play | — |
-| 01-02 02:36 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 02:50 | eSoccer Game | São Paulo (Danny) | ✘ | — | — | In play | — |
+| 01-02 02:49 | eFootball Game | Atlanta (Fred) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 02:47 | NBA Game | Orlando | ✔ | 6:06 - 4th · ORL 93 - DET 108 | — | In play | — |
+| 01-02 02:45 | eSoccer Game | Tie | ✘ | — | — | In play | — |
+| 01-02 02:43 | eSoccer Game | Manchester City (Zaroth) | ✘ | — | — | In play | — |
+| 01-02 02:41 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 02:41 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
+| 01-02 02:40 | WTA Singles Match | Ayla Aksu | ✘ | — | 6¢ | ❌ Lost | -$0.15 |
+| 01-02 02:36 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 02:35 | AHL Game | Lehigh Valley Phantoms | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 02:35 | eBasketball Game | New Orleans Pelicans (Gavi) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 02:34 | eSoccer Game | Paris Saint-Germain (Olive) | ✘ | — | — | In play | — |
+| 01-02 02:34 | eSoccer Game | Paris Saint-Germain (Olive) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 02:34 | AHL Game | Calgary Wranglers | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 02:34 | College Hockey Game | Maine | ✘ | — | — | In play | — |
 | 01-02 02:31 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
@@ -441,16 +446,11 @@
 | 01-02 02:25 | eSoccer Game | Olympique de Marseille (Annie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 02:24 | eSoccer Game | OL Lyonnes (Mia) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 02:20 | College Hockey Game | Alaska Anchorage | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 02:18 | College Hockey Game | Brown | ✘ | — | — | In play | — |
+| 01-02 02:18 | College Hockey Game | Brown | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 02:17 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 02:16 | eSoccer Game | Crystal Palace (Arkon) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 02:14 | eSoccer Game | Montpellier (Mei) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 | 01-02 02:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 02:14 | eSoccer Game | Universitario (Declan) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 02:14 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 02:13 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 02:12 | eSoccer Game | Botafogo (Frenkie) | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
-| 01-02 02:12 | eSoccer Game | Tie | ✘ | — | 0¢ | ❌ Lost | -$0.15 |
 
 ## Raw data
 
